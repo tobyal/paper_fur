@@ -1,0 +1,228 @@
+{
+  "A_common_thermal": {
+    "m1": {
+      "method": "identity",
+      "params": {}
+    },
+    "m2": {
+      "method": "none",
+      "params": {}
+    },
+    "m3": {
+      "method": "ccr",
+      "params": {
+        "save_native": true
+      }
+    },
+    "m4": {
+      "method": "native",
+      "params": {}
+    },
+    "m5": {
+      "method": "shacl",
+      "params": {}
+    },
+    "m6": {
+      "method": "kg",
+      "params": {}
+    },
+    "m7": {
+      "method": "energyplus",
+      "params": {
+        "timeout": 600
+      }
+    }
+  },
+  "B_v1_geometry": {
+    "m1": {
+      "method": "snap",
+      "params": {}
+    },
+    "m2": {
+      "method": "short_gap",
+      "params": {}
+    },
+    "m3": {
+      "method": "ccr",
+      "params": {}
+    },
+    "m4": {
+      "method": "v1",
+      "params": {}
+    },
+    "m5": {
+      "method": "shacl",
+      "params": {}
+    },
+    "m6": {
+      "method": "direct",
+      "params": {}
+    },
+    "m7": {
+      "method": "energyplus",
+      "params": {
+        "timeout": 600
+      }
+    }
+  },
+  "C_exterior_geometry": {
+    "m1": {
+      "method": "regularize",
+      "params": {}
+    },
+    "m2": {
+      "method": "exterior",
+      "params": {}
+    },
+    "m3": {
+      "method": "ccr",
+      "params": {}
+    },
+    "m4": {
+      "method": "projection",
+      "params": {}
+    },
+    "m5": {
+      "method": "shacl",
+      "params": {}
+    },
+    "m6": {
+      "method": "kg",
+      "params": {}
+    },
+    "m7": {
+      "method": "energyplus",
+      "params": {
+        "timeout": 600
+      }
+    }
+  },
+  "D_cage": {
+    "m1": {
+      "method": "identity",
+      "params": {}
+    },
+    "m2": {
+      "method": "none",
+      "params": {}
+    },
+    "m3": {
+      "method": "cage",
+      "params": {}
+    },
+    "m4": {
+      "method": "projection",
+      "params": {}
+    },
+    "m5": {
+      "method": "shacl",
+      "params": {}
+    },
+    "m6": {
+      "method": "kg",
+      "params": {}
+    },
+    "m7": {
+      "method": "energyplus",
+      "params": {
+        "timeout": 600
+      }
+    }
+  },
+  "D_polyroom": {
+    "m1": {
+      "method": "identity",
+      "params": {}
+    },
+    "m2": {
+      "method": "none",
+      "params": {}
+    },
+    "m3": {
+      "method": "polyroom",
+      "params": {}
+    },
+    "m4": {
+      "method": "projection",
+      "params": {}
+    },
+    "m5": {
+      "method": "shacl",
+      "params": {}
+    },
+    "m6": {
+      "method": "kg",
+      "params": {}
+    },
+    "m7": {
+      "method": "energyplus",
+      "params": {
+        "timeout": 600
+      }
+    }
+  },
+  "E_knowledge_feedback": {
+    "m1": {
+      "method": "regularize",
+      "params": {}
+    },
+    "m2": {
+      "method": "exterior",
+      "params": {}
+    },
+    "m3": {
+      "method": "ccr",
+      "params": {}
+    },
+    "m4": {
+      "method": "grc",
+      "params": {}
+    },
+    "m5": {
+      "method": "shacl_repair",
+      "params": {}
+    },
+    "m6": {
+      "method": "kg",
+      "params": {}
+    },
+    "m7": {
+      "method": "energyplus",
+      "params": {
+        "timeout": 600
+      }
+    }
+  },
+  "F_joint_factor": {
+    "m1": {
+      "method": "snap",
+      "params": {}
+    },
+    "m2": {
+      "method": "factor_graph",
+      "params": {}
+    },
+    "m3": {
+      "method": "cell",
+      "params": {}
+    },
+    "m4": {
+      "method": "projection",
+      "params": {}
+    },
+    "m5": {
+      "method": "shacl",
+      "params": {}
+    },
+    "m6": {
+      "method": "kg",
+      "params": {}
+    },
+    "m7": {
+      "method": "energyplus",
+      "params": {
+        "timeout": 600
+      }
+    }
+  }
+}

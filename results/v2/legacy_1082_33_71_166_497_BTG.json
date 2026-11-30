@@ -1,0 +1,193 @@
+{
+  "case": "1082_33_71_166_497",
+  "method": "BTG",
+  "source": "archived paper reproduction package, isolated copy",
+  "status": "ok",
+  "compatibility": "Windows path separators normalized at file-open boundary; geometry algorithm unchanged",
+  "all_spaces": 60,
+  "spaces": 60,
+  "metrics": {
+    "space_precision": 0.5166666666666667,
+    "space_recall": 0.9393939393939394,
+    "space_f1": 0.6666666666666666,
+    "mean_matched_iou": 0.922229202872574,
+    "adjacency_f1": 0.5348837209302325,
+    "boundary_1lsb_area_f1": 0.7014155884094616,
+    "shared_2lsb_area_f1": 0.6871881360942951,
+    "aligned_graph_edit_count": 111,
+    "aligned_graph_similarity": 0.5811320754716981,
+    "area_recovery_ratio": 1.0000408652536366,
+    "area_relative_error": 4.08652536365638e-05,
+    "volume_relative_error": 4.086525363724362e-05,
+    "envelope_relative_error": 3.054887022388154e-05,
+    "predicted_spaces": 60,
+    "reference_spaces": 33,
+    "predicted_adjacencies": 121,
+    "reference_adjacencies": 51,
+    "predicted_area_m2": 28543.751999999997,
+    "reference_area_m2": 28542.58560000001,
+    "predicted_volume_m3": 128446.88399999993,
+    "reference_volume_m3": 128441.6351999999,
+    "predicted_envelope_m2": 24394.446000000004,
+    "reference_envelope_m2": 24393.700799999984,
+    "matching": [
+      {
+        "prediction": "0x2200g6c130460b",
+        "reference": "Room_1377_7c601be4",
+        "iou": 0.7775773553489669
+      },
+      {
+        "prediction": "0xe200achh304b03",
+        "reference": "Room_1393_453cd2b9",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2005ihh304593",
+        "reference": "Room_1394_7d3c183f",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x2220g6c133460b",
+        "reference": "Room_1379_b35b4abf",
+        "iou": 0.7775773553489669
+      },
+      {
+        "prediction": "0xe220achh334c03",
+        "reference": "Room_1395_56d0f392",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2205ihh334693",
+        "reference": "Room_1396_9d941b99",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xf240h167364e60",
+        "reference": "Room_1380_58744d74",
+        "iou": 0.5909090909090909
+      },
+      {
+        "prediction": "0x2240g6c136460b",
+        "reference": "Room_1381_f23cf144",
+        "iou": 0.7775773553489669
+      },
+      {
+        "prediction": "0xe2406chh364703",
+        "reference": "Room_1397_1604e50e",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2405ihh364h93",
+        "reference": "Room_1398_a4536641",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x1260e1c4394k60",
+        "reference": "Room_1382_e15bf31c",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xh260e46h394je0",
+        "reference": "Room_1383_ea95ff55",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x2260g6c139460b",
+        "reference": "Room_1384_169e5924",
+        "iou": 0.7775773553489669
+      },
+      {
+        "prediction": "0xe2605chh394603",
+        "reference": "Room_1399_1a4dd0b8",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2605ihh394h93",
+        "reference": "Room_1400_4c40e319",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xh280e46h3c4je0",
+        "reference": "Room_1385_873604f5",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x2280g6c13c460b",
+        "reference": "Room_1386_9c7d519d",
+        "iou": 0.7775773553489669
+      },
+      {
+        "prediction": "0xe2800chh3c4b03",
+        "reference": "Room_1401_50aaae5a",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2805ihh3c4h93",
+        "reference": "Room_1402_b42f9ebb",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xh2a0e46h3f4je0",
+        "reference": "Room_1387_e4f706c5",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x22a0g6c13f460b",
+        "reference": "Room_1388_264385c4",
+        "iou": 0.7775773553489669
+      },
+      {
+        "prediction": "0xe2a00chh3f4b03",
+        "reference": "Room_1403_b9c6bb8c",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2a05ihh3f4h93",
+        "reference": "Room_1404_6cada2db",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xh2c0e46h3i4je0",
+        "reference": "Room_1389_cc859086",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x22c0g6c13i460b",
+        "reference": "Room_1390_8f1fbcde",
+        "iou": 0.7775773553489669
+      },
+      {
+        "prediction": "0xe2c00chh3i4b03",
+        "reference": "Room_1405_7aa93fd9",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2c05ihh3i4h93",
+        "reference": "Room_1406_1c052680",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x22f0g6c130460b",
+        "reference": "Room_1391_fc727baf",
+        "iou": 0.7775773553489669
+      },
+      {
+        "prediction": "0xe2f05ihh304593",
+        "reference": "Room_1407_1a28548d",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x22h0g6c133460b",
+        "reference": "Room_1392_be4528e3",
+        "iou": 0.7775773553489669
+      },
+      {
+        "prediction": "0xe2h05ihh334593",
+        "reference": "Room_1408_a26f0526",
+        "iou": 1.0
+      }
+    ]
+  },
+  "native_idf_error": "list index out of range",
+  "seconds": 46.72312519326806
+}

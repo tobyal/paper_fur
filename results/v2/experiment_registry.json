@@ -1,0 +1,69 @@
+[
+  {
+    "experiment_id": "development",
+    "planned": 1656,
+    "completed": 1656,
+    "status_counts": {
+      "ok": 1618,
+      "failed": 38
+    },
+    "manifest": "configs/v2/development_manifest.json",
+    "results": "experiments/v2/development"
+  },
+  {
+    "experiment_id": "historical",
+    "planned": 1599,
+    "completed": 1599,
+    "status_counts": {
+      "ok": 1564,
+      "failed": 35
+    },
+    "manifest": "configs/v2/historical_manifest.json",
+    "results": "experiments/v2/historical"
+  },
+  {
+    "experiment_id": "learning_benchmark",
+    "planned": 142,
+    "completed": 142,
+    "status_counts": {
+      "ok": 142
+    },
+    "manifest": "configs/v2/learning_benchmark_manifest.json",
+    "results": "experiments/v2/learning_benchmark"
+  },
+  {
+    "experiment_id": "raw_m3_benchmark",
+    "planned": 213,
+    "completed": 213,
+    "status_counts": {
+      "ok": 213
+    },
+    "manifest": "configs/v2/raw_m3_benchmark_manifest.json",
+    "results": "experiments/v2/raw_m3_benchmark"
+  },
+  {
+    "experiment_id": "boundary_transform_results",
+    "available": true,
+    "results": "results/v2/boundary_transform_results.json"
+  },
+  {
+    "experiment_id": "ultra_results",
+    "available": true,
+    "results": "results/v2/ultra_results.json"
+  },
+  {
+    "experiment_id": "native_export_results",
+    "available": true,
+    "results": "results/v2/native_export_results.json"
+  },
+  {
+    "experiment_id": "legacy_energy_results",
+    "available": true,
+    "results": "results/v2/legacy_energy_results.json"
+  },
+  {
+    "experiment_id": "full_pipeline_results",
+    "available": true,
+    "results": "results/v2/full_pipeline_results.json"
+  }
+]

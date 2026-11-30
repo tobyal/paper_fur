@@ -1,0 +1,16 @@
+{
+  "python": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "gpu": "NVIDIA RTX A6000, 49140 MiB, 595.84\nNVIDIA RTX A6000, 49140 MiB, 595.84\nNVIDIA RTX A6000, 49140 MiB, 595.84\nNVIDIA RTX A6000, 49140 MiB, 595.84",
+  "energyplus": {
+    "path": "/mnt/sda/ubuntu/lkx/papers/paper_fur/third_party/energyplus/energyplus",
+    "sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+    "version": "EnergyPlus, Version 23.1.0-87ed9199d4, YMD=2026.11.30 12:40"
+  },
+  "weather": {
+    "path": "/mnt/sda/ubuntu/lkx/papers/paper_fur/third_party/moosas/MoosasPy/db/CHN_BJ_Beijing-Nanyuan.AP.545120_TMYx.epw",
+    "sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde"
+  },
+  "frozen_protocol": "e83415df70c40a085089bc49b140446c5c0285308021b3dc68a7ae87b9f2744d",
+  "scope": "Captures package versions and artifact digests; excludes credentials, SSH config and environment variables."
+}

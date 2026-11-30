@@ -1,0 +1,62 @@
+--- models/roomformer.py
++++ models/roomformer.py
+@@ -9,8 +9,6 @@
+ from util.misc import NestedTensor, nested_tensor_from_tensor_list, interpolate, inverse_sigmoid
+ 
+ from .backbone import build_backbone
+-from .matcher import build_matcher
+-from .losses import custom_L1_loss, MaskRasterizationLoss
+ from .deformable_transformer import build_deforamble_transformer
+ import copy
+ 
+--- models/backbone.py
++++ models/backbone.py
+@@ -96,7 +96,7 @@
+         norm_layer = FrozenBatchNorm2d
+         backbone = getattr(torchvision.models, name)(
+             replace_stride_with_dilation=[False, False, dilation],
+-            pretrained=True, norm_layer=norm_layer)
++            pretrained=False, norm_layer=norm_layer)
+         # modify the first layer to compatible with single channel input
+         backbone.conv1 = nn.Conv2d(1, 64, kernel_size=7, stride=2, padding=3, bias=False)
+         assert name not in ('resnet18', 'resnet34'), "number of channels are hard coded"
+--- models/ops/functions/ms_deform_attn_func.py
++++ models/ops/functions/ms_deform_attn_func.py
+@@ -15,15 +15,14 @@
+ from torch.autograd import Function
+ from torch.autograd.function import once_differentiable
+ 
+-import MultiScaleDeformableAttention as MSDA
++MSDA = None  # inference uses the upstream PyTorch reference operator
+ 
+ 
+ class MSDeformAttnFunction(Function):
+     @staticmethod
+     def forward(ctx, value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights, im2col_step):
+         ctx.im2col_step = im2col_step
+-        output = MSDA.ms_deform_attn_forward(
+-            value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights, ctx.im2col_step)
++        output = ms_deform_attn_core_pytorch(value, value_spatial_shapes, sampling_locations, attention_weights)
+         ctx.save_for_backward(value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights)
+         return output
+ 
+--- util/poly_ops.py
++++ util/poly_ops.py
+@@ -29,7 +29,7 @@
+         current_length = 0
+         current_segment_index = 0
+         current_segment_length = segment_lengths[0]
+-        result_points = [torch.tensor(vertices[0], dtype = torch.float32)]
++        result_points = [torch.tensor(vertices[0], dtype = torch.float32).cuda()]
+         for i in range(1, m):
+         
+             target_length = i * interval_length
+@@ -56,7 +56,7 @@
+                 # if diff < mindiff and classes[k] != 1:
+                     mindiff = diff
+                     place = k
+-            result_points[place + 1] = torch.tensor(vertices[j])
++            result_points[place + 1] = torch.tensor(vertices[j]).cuda()
+             classes[place + 1] = int(1) 
+             before = place + 1
+             

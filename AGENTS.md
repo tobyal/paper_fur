@@ -4,6 +4,7 @@
 - Local source and delivery mirror: `E:\0-paper_projects\paper_fur`.
 - Run remote commands with `scripts/remote.ps1`; keep the existing SSH reverse proxy tunnel on port 17891 alive for downloads. Do not start duplicate reverse forwards.
 - User requirements are in `references/RESEARCH_BRIEF_V1.md`. Complete an actual V1 experiment, including EnergyPlus, raw results, figures, and a factual report.
+- V2 continuation requirements are in `references/v2/RESEARCH_BRIEF_V2.md`. Preserve V1; run V2 in its own module, configuration, experiment and report directories. Distinguish official inference, mechanism adaptations, partial compatibility checks and deferred candidates.
 - Preserve upstream code and raw data; record adaptations separately. Never treat a proposed implementation, synthetic prediction, or failed simulation as a measured result.
 - Inference may read only observed geometry. Ground truth, original uncorrupted geometry, and defect labels must stay outside reconstruction code.
 - Keep buildings and all their corruptions within one split; group duplicate source cases together.

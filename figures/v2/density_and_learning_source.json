@@ -1,0 +1,56 @@
+[
+  {
+    "method": "cage",
+    "pipeline": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/learning_benchmark/4205_4_24_34_118__missing_exterior_L3_S31__cage/pipeline.json",
+    "normalization": {
+      "min_coords": [
+        23.28479999999999,
+        -7.200000000000002,
+        -0.4509972041189292
+      ],
+      "max_coords": [
+        89.46720000000002,
+        79.20000000000002,
+        4.96096924530822
+      ],
+      "image_res": [
+        256,
+        256
+      ],
+      "z0": 0.0,
+      "z1": 4.5,
+      "seed": 31,
+      "requested_points": 250000,
+      "retained_points": 222154,
+      "sampling": "area-weighted uniform triangle sampling of observed B-rep; synthetic points, no scan visibility",
+      "file": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/cache/m3/c32d09e7efec458320fc803d5e56e767a330d4a49f84560dafb22485d7fee092/floor_0.npz"
+    }
+  },
+  {
+    "method": "polyroom",
+    "pipeline": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/learning_benchmark/4205_4_24_34_118__missing_exterior_L3_S31__polyroom/pipeline.json",
+    "normalization": {
+      "min_coords": [
+        23.28479999999999,
+        -7.200000000000002,
+        -0.4509972041189292
+      ],
+      "max_coords": [
+        89.46720000000002,
+        79.20000000000002,
+        4.96096924530822
+      ],
+      "image_res": [
+        256,
+        256
+      ],
+      "z0": 0.0,
+      "z1": 4.5,
+      "seed": 31,
+      "requested_points": 250000,
+      "retained_points": 222154,
+      "sampling": "area-weighted uniform triangle sampling of observed B-rep; synthetic points, no scan visibility",
+      "file": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/cache/m3/9d5af4f0f0d74287c9ff445dc2f8bf397e0fa77af52fa78e53ca8dec3f8bd87b/floor_0.npz"
+    }
+  }
+]

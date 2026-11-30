@@ -1,0 +1,20 @@
+{
+  "ifc_schema": "IFC4",
+  "spaces": 19,
+  "second_level_boundaries": 326,
+  "corresponding_boundary_sides": 184,
+  "validation_errors": [],
+  "omitted_information": [
+    "construction thickness and layers",
+    "material properties",
+    "HVAC and operation schedules",
+    "opening entities (hosted windows retained in source KG)"
+  ],
+  "scope": "geometry/topology interchange pilot; not a complete bim2sim-ready input",
+  "pythonocc_probe": {
+    "status": "unavailable",
+    "error": "No module named 'OCC'"
+  },
+  "bim2sim_commit": "270cd0a36fa9cd0181503702dcb50f8e7f4bbf39",
+  "bim2sim_scope": "IFC compatibility and prerequisite probe only; external simulation pipeline not claimed"
+}

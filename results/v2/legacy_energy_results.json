@@ -1,0 +1,936 @@
+[
+  {
+    "case_id": "1082_33_71_166_497",
+    "method": "CCR",
+    "source_idf": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/1082_33_71_166_497/CCR/native.idf",
+    "status": "failed",
+    "performance": {
+      "returncode": 1,
+      "runtime_seconds": 1.1392877157777548,
+      "warnings": 23,
+      "severe_errors": 2,
+      "fatal_errors": 1,
+      "native_reference": true,
+      "status": "failed",
+      "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/1082_33_71_166_497/CCR/energy_v2/raw"
+    },
+    "native_reference": true,
+    "interpretation": "Historical native KG-to-IDF thermal/operational defaults; separate from uniform-thermal comparisons"
+  },
+  {
+    "case_id": "4205_4_24_34_118",
+    "method": "BTG",
+    "source_idf": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/4205_4_24_34_118/BTG/native.idf",
+    "status": "failed",
+    "performance": {
+      "returncode": 1,
+      "runtime_seconds": 0.9960124120116234,
+      "warnings": 11,
+      "severe_errors": 38,
+      "fatal_errors": 1,
+      "native_reference": true,
+      "status": "failed",
+      "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/4205_4_24_34_118/BTG/energy_v2/raw"
+    },
+    "native_reference": true,
+    "interpretation": "Historical native KG-to-IDF thermal/operational defaults; separate from uniform-thermal comparisons"
+  },
+  {
+    "case_id": "4205_4_24_34_118",
+    "method": "CCR",
+    "source_idf": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/4205_4_24_34_118/CCR/native.idf",
+    "status": "ok",
+    "performance": {
+      "returncode": 0,
+      "runtime_seconds": 47.71907105669379,
+      "warnings": 22,
+      "severe_errors": 0,
+      "fatal_errors": 0,
+      "native_reference": true,
+      "status": "ok",
+      "hours": 8760,
+      "heating_kwh": 265615.29651509924,
+      "cooling_kwh": 393047.84654411086,
+      "electricity_kwh": 426116.1769919999,
+      "zone_annual": [
+        {
+          "KeyValue": "0XE2002JGH305109_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 20555.110343903696,
+          "max": 16.1476567284264,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2002JGH305109_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 5829.138963321787,
+          "max": 7.6689047124505025,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2202JGH335109_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 25812.967848414097,
+          "max": 24.006183154890323,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2202JGH335109_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 13702.801860108675,
+          "max": 16.078763440743202,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH200I6FA30E150_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 155022.8967156961,
+          "max": 206.9646444308157,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH200I6FA30E150_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 91180.51582371155,
+          "max": 116.50095996862338,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH220I6FA33E350_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 191656.87163609697,
+          "max": 275.39506490263665,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH220I6FA33E350_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 154902.83986795723,
+          "max": 187.1338515043166,
+          "count": 8760
+        }
+      ],
+      "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/4205_4_24_34_118/CCR/energy_v2/raw"
+    },
+    "native_reference": true,
+    "interpretation": "Historical native KG-to-IDF thermal/operational defaults; separate from uniform-thermal comparisons"
+  },
+  {
+    "case_id": "5497_36_52_169_472",
+    "method": "CCR",
+    "source_idf": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/5497_36_52_169_472/CCR/native.idf",
+    "status": "ok",
+    "performance": {
+      "returncode": 0,
+      "runtime_seconds": 235.62916847504675,
+      "warnings": 33,
+      "severe_errors": 0,
+      "fatal_errors": 0,
+      "native_reference": true,
+      "status": "ok",
+      "hours": 8760,
+      "heating_kwh": 1360879.7048934258,
+      "cooling_kwh": 1709247.6759281582,
+      "electricity_kwh": 2035741.8312000006,
+      "zone_annual": [
+        {
+          "KeyValue": "0X2200E119306D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 44918.9045142638,
+          "max": 56.23988467562967,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X2200E119306D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 44721.96685428883,
+          "max": 44.1265843300097,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X2220E119336E6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 52202.43726611593,
+          "max": 66.49262452434603,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X2220E119336E6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 45471.47783956725,
+          "max": 45.19167747641945,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X2240E119366D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 53376.859546212094,
+          "max": 70.01344238100437,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X2240E119366D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 44712.73177833961,
+          "max": 45.48374825160358,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X2260E119396D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 53810.26494112423,
+          "max": 71.32090120004482,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X2260E119396D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 44121.93602018666,
+          "max": 45.26359090544075,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X2280E1193C6D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 55139.80304627414,
+          "max": 74.38910645257535,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X2280E1193C6D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 41038.188445285516,
+          "max": 44.59685768769558,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X22A0E1193F6D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 56618.200236326025,
+          "max": 75.84585244208183,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X22A0E1193F6D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 39162.931508247064,
+          "max": 44.342217027005724,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X22C0E1193I6D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 58387.275701709055,
+          "max": 77.57173383140542,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X22C0E1193I6D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 37305.65339294401,
+          "max": 43.94889178088742,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X22F0E119306D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 60885.01446163788,
+          "max": 80.62528278621983,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X22F0E119306D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 36290.98594593042,
+          "max": 44.18692329879827,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X22H0E119336D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 67207.85126499934,
+          "max": 95.13622487531629,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0X22H0E119336D6I_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 59981.04327007914,
+          "max": 68.60850977487209,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XB240HJI53668I0_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 41669.3000401393,
+          "max": 59.012380555322856,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XB240HJI53668I0_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 38509.538857965745,
+          "max": 38.16277382069315,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XB2A0HJI53F68I0_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 44660.928813552644,
+          "max": 66.58040407433008,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XB2A0HJI53F68I0_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 35296.26416569816,
+          "max": 38.01820571579148,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XB2C0HJI53I68I0_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 45717.75966281582,
+          "max": 68.46321676898913,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XB2C0HJI53I68I0_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 33962.54935195236,
+          "max": 37.832468449532456,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XB2F0HJI53068I0_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 47644.014846545084,
+          "max": 70.9534256648112,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XB2F0HJI53068I0_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 32640.442634317835,
+          "max": 37.83520479731092,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XB2H0HJI53368I0_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 52612.92644079537,
+          "max": 80.99864918165402,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XB2H0HJI53368I0_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 49493.24991858676,
+          "max": 55.07249433532966,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2000CHH304A03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 16544.910005175494,
+          "max": 12.057034380180072,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2000CHH304A03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 10934.143672064196,
+          "max": 11.078561270037364,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2001BHH3040C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 17584.451082029685,
+          "max": 12.042200970812003,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2001BHH3040C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 8902.75953074151,
+          "max": 9.160693075265492,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2200CHH334B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 21165.04565545324,
+          "max": 14.845387297397044,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2200CHH334B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 10897.708099272013,
+          "max": 11.148208377299493,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2201BHH3341C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 21687.27703312192,
+          "max": 15.008858376271048,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2201BHH3341C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 8890.455283937494,
+          "max": 9.216830203577372,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2400CHH364B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 21441.979162192736,
+          "max": 15.041939624927034,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2400CHH364B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 10896.341636320816,
+          "max": 11.171351093029614,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2401BHH3641C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 21980.5207203857,
+          "max": 15.094917766781364,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2401BHH3641C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 8989.389249492995,
+          "max": 9.259425569981971,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2600CHH394B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 21520.0608577568,
+          "max": 15.092579142054007,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2600CHH394B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 10900.056630886389,
+          "max": 11.177786622227135,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2601BHH3941C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 22502.579167628253,
+          "max": 15.72214912651664,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2601BHH3941C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 8565.89957426196,
+          "max": 9.142443425931228,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2800CHH3C4B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 21631.42628565032,
+          "max": 15.18383502913803,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2800CHH3C4B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 10871.607475783545,
+          "max": 11.178997120749917,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2801BHH3C41C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 22647.941134058583,
+          "max": 15.932560532273316,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2801BHH3C41C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 8475.183701882463,
+          "max": 9.123375183979206,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2A00CHH3F4B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 21736.3318488422,
+          "max": 15.258386784859763,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2A00CHH3F4B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 10847.070314151591,
+          "max": 11.190673324827607,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2A01BHH3F41C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 22273.457172211944,
+          "max": 15.403255719265017,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2A01BHH3F41C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 8853.392887037015,
+          "max": 9.25816792181086,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2C00CHH3I4B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 21795.8286659849,
+          "max": 15.340910273939015,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2C00CHH3I4B03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 10793.5848818175,
+          "max": 11.21348926519369,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2C01BHH3I41C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 22284.211203289717,
+          "max": 15.485961464278487,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2C01BHH3I41C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 8767.928792431978,
+          "max": 9.2720007283757,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2F00CHH304A03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 21856.846760910215,
+          "max": 15.53517598152014,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2F00CHH304A03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 10779.795094701421,
+          "max": 11.19966484623608,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2F01BHH3040C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 22366.917379645347,
+          "max": 15.692731078495314,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2F01BHH3040C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 8715.315224870972,
+          "max": 9.236694495120886,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2H00CHH334A03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 22512.630191128363,
+          "max": 19.56720071302864,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2H00CHH334A03_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 19550.267140310487,
+          "max": 19.438374314541583,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2H01BHH3340C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 22876.305070364328,
+          "max": 19.762725198689484,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XE2H01BHH3340C3_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 17288.706136666293,
+          "max": 17.753715692059117,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XG2009BC230AJFI_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 115694.06492167075,
+          "max": 152.65273121817634,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XG2009BC230AJFI_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 115125.64160860854,
+          "max": 121.62860480339714,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XG220ABC233A0FI_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 138125.06916467746,
+          "max": 189.1488807839028,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XG220ABC233A0FI_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 171974.83647333056,
+          "max": 170.2419151365318,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XG2609BC239AJFI_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 162313.03263673058,
+          "max": 215.47496394545854,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XG2609BC239AJFI_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 147812.07803395062,
+          "max": 169.17018283609133,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XG2809BC23CAJFI_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 171855.24902673918,
+          "max": 232.36950176652385,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XG2809BC23CAJFI_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 149338.58346751606,
+          "max": 173.76604214332798,
+          "count": 8760
+        }
+      ],
+      "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/5497_36_52_169_472/CCR/energy_v2/raw"
+    },
+    "native_reference": true,
+    "interpretation": "Historical native KG-to-IDF thermal/operational defaults; separate from uniform-thermal comparisons"
+  },
+  {
+    "case_id": "6208_17_27_76_250",
+    "method": "CCR",
+    "source_idf": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/6208_17_27_76_250/CCR/native.idf",
+    "status": "failed",
+    "performance": {
+      "returncode": 1,
+      "runtime_seconds": 1.293938146904111,
+      "warnings": 8,
+      "severe_errors": 2,
+      "fatal_errors": 1,
+      "native_reference": true,
+      "status": "failed",
+      "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/6208_17_27_76_250/CCR/energy_v2/raw"
+    },
+    "native_reference": true,
+    "interpretation": "Historical native KG-to-IDF thermal/operational defaults; separate from uniform-thermal comparisons"
+  },
+  {
+    "case_id": "7067_8_9_32_96",
+    "method": "BTG",
+    "source_idf": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/7067_8_9_32_96/BTG/native.idf",
+    "status": "ok",
+    "performance": {
+      "returncode": 0,
+      "runtime_seconds": 27.625423660501838,
+      "warnings": 14,
+      "severe_errors": 0,
+      "fatal_errors": 0,
+      "native_reference": true,
+      "status": "ok",
+      "hours": 8760,
+      "heating_kwh": 244420.63571899827,
+      "cooling_kwh": 192970.2833171416,
+      "electricity_kwh": 214082.00985599993,
+      "zone_annual": [
+        {
+          "KeyValue": "0XH200DI35304A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 18755.59016964775,
+          "max": 27.54702654336724,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH200DI35304A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 30520.72837568025,
+          "max": 26.194148077623318,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH220DI35334B9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 21618.011963617646,
+          "max": 33.29712994515512,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH220DI35334B9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 31642.274604070753,
+          "max": 26.990968917987573,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH240DI35364A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 22306.205077695027,
+          "max": 34.16276761993877,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH240DI35364A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 31983.192606931763,
+          "max": 27.317244338584207,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH260DI35394A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 23318.95374510444,
+          "max": 35.34240770566918,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH260DI35394A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 31947.11343726546,
+          "max": 27.48842335778534,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH280DI353C4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 24465.360767417067,
+          "max": 36.741503716069175,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH280DI353C4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 30841.095685044133,
+          "max": 27.536601396677625,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2A0DI353F4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 25360.357978370645,
+          "max": 39.69815560911734,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2A0DI353F4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 29074.019685778287,
+          "max": 27.516126024409516,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2C0DI353I4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 26755.987615224654,
+          "max": 41.31504633498353,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2C0DI353I4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 25395.17009941742,
+          "max": 27.240043478490605,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2F0DI35304A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 30389.816000064366,
+          "max": 53.43097244093271,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2F0DI35304A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 33017.04122481023,
+          "max": 35.698044633384576,
+          "count": 8760
+        }
+      ],
+      "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/7067_8_9_32_96/BTG/energy_v2/raw"
+    },
+    "native_reference": true,
+    "interpretation": "Historical native KG-to-IDF thermal/operational defaults; separate from uniform-thermal comparisons"
+  },
+  {
+    "case_id": "7067_8_9_32_96",
+    "method": "CCR",
+    "source_idf": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/7067_8_9_32_96/CCR/native.idf",
+    "status": "ok",
+    "performance": {
+      "returncode": 0,
+      "runtime_seconds": 25.31897979415953,
+      "warnings": 14,
+      "severe_errors": 0,
+      "fatal_errors": 0,
+      "native_reference": true,
+      "status": "ok",
+      "hours": 8760,
+      "heating_kwh": 245294.80419899547,
+      "cooling_kwh": 194248.70550320327,
+      "electricity_kwh": 214082.00985599993,
+      "zone_annual": [
+        {
+          "KeyValue": "0XH200DI35304A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 18798.03246237107,
+          "max": 27.24517355684845,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH200DI35304A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 30709.736955007967,
+          "max": 26.207052923653542,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH220DI35334B9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 21990.659755148292,
+          "max": 33.268178798886446,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH220DI35334B9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 32086.384647719224,
+          "max": 27.088146781092885,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH240DI35364A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 22409.22918570926,
+          "max": 33.62882235696143,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH240DI35364A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 33073.703349476214,
+          "max": 27.46359220160795,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH260DI35394A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 23841.81802141012,
+          "max": 34.83346735767788,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH260DI35394A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 31362.456424177813,
+          "max": 27.45938507630687,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH280DI353C4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 24326.812793544956,
+          "max": 36.738136898314224,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH280DI353C4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 30677.028773981005,
+          "max": 27.548541022670584,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2A0DI353F4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 25665.862834531174,
+          "max": 40.28585982994338,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2A0DI353F4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 28966.501874395995,
+          "max": 27.57696163253305,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2C0DI353I4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 26928.711603164607,
+          "max": 41.73053609681908,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2C0DI353I4A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 25372.426122797664,
+          "max": 27.289504093920208,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2F0DI35304A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 30287.578847323766,
+          "max": 53.24162503962018,
+          "count": 8760
+        },
+        {
+          "KeyValue": "0XH2F0DI35304A9K_IDEAL LOADS AIR",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 33046.56605143954,
+          "max": 35.68025627020229,
+          "count": 8760
+        }
+      ],
+      "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/legacy/7067_8_9_32_96/CCR/energy_v2/raw"
+    },
+    "native_reference": true,
+    "interpretation": "Historical native KG-to-IDF thermal/operational defaults; separate from uniform-thermal comparisons"
+  }
+]

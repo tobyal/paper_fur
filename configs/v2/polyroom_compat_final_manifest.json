@@ -1,0 +1,146 @@
+[
+  {
+    "case_id": "7321_21_71_118_391",
+    "split": "development",
+    "variant": "clean",
+    "defect": "clean",
+    "severity": 0,
+    "location": "none",
+    "seed": 0,
+    "path": "data/processed/7321_21_71_118_391/clean.geo",
+    "core": true,
+    "id": "7321_21_71_118_391__clean__polyroom",
+    "phase": "polyroom_compat_final",
+    "scope": "official pretrained density adaptation",
+    "input": "data/processed/7321_21_71_118_391/clean.geo",
+    "reference": "data/ground_truth/7321_21_71_118_391/reference.json",
+    "clean": "data/processed/7321_21_71_118_391/clean.geo",
+    "config": {
+      "m1": {
+        "method": "identity",
+        "params": {}
+      },
+      "m2": {
+        "method": "none",
+        "params": {}
+      },
+      "m3": {
+        "method": "polyroom",
+        "params": {}
+      },
+      "m4": {
+        "method": "projection",
+        "params": {}
+      }
+    },
+    "stop_after": "m4"
+  },
+  {
+    "case_id": "7321_21_71_118_391",
+    "split": "development",
+    "variant": "missing_exterior_L3_S31",
+    "defect": "missing",
+    "severity": 3,
+    "location": "exterior",
+    "seed": 31,
+    "path": "data/corrupted/7321_21_71_118_391/missing_exterior_L3_S31/observed.geo",
+    "core": true,
+    "id": "7321_21_71_118_391__missing_exterior_L3_S31__polyroom",
+    "phase": "polyroom_compat_final",
+    "scope": "official pretrained density adaptation",
+    "input": "data/corrupted/7321_21_71_118_391/missing_exterior_L3_S31/observed.geo",
+    "reference": "data/ground_truth/7321_21_71_118_391/reference.json",
+    "clean": "data/processed/7321_21_71_118_391/clean.geo",
+    "config": {
+      "m1": {
+        "method": "identity",
+        "params": {}
+      },
+      "m2": {
+        "method": "none",
+        "params": {}
+      },
+      "m3": {
+        "method": "polyroom",
+        "params": {}
+      },
+      "m4": {
+        "method": "projection",
+        "params": {}
+      }
+    },
+    "stop_after": "m4"
+  },
+  {
+    "case_id": "4205_4_24_34_118",
+    "split": "development",
+    "variant": "clean",
+    "defect": "clean",
+    "severity": 0,
+    "location": "none",
+    "seed": 0,
+    "path": "data/processed/4205_4_24_34_118/clean.geo",
+    "core": true,
+    "id": "4205_4_24_34_118__clean__polyroom",
+    "phase": "polyroom_compat_final",
+    "scope": "official pretrained density adaptation",
+    "input": "data/processed/4205_4_24_34_118/clean.geo",
+    "reference": "data/ground_truth/4205_4_24_34_118/reference.json",
+    "clean": "data/processed/4205_4_24_34_118/clean.geo",
+    "config": {
+      "m1": {
+        "method": "identity",
+        "params": {}
+      },
+      "m2": {
+        "method": "none",
+        "params": {}
+      },
+      "m3": {
+        "method": "polyroom",
+        "params": {}
+      },
+      "m4": {
+        "method": "projection",
+        "params": {}
+      }
+    },
+    "stop_after": "m4"
+  },
+  {
+    "case_id": "4205_4_24_34_118",
+    "split": "development",
+    "variant": "missing_exterior_L3_S31",
+    "defect": "missing",
+    "severity": 3,
+    "location": "exterior",
+    "seed": 31,
+    "path": "data/corrupted/4205_4_24_34_118/missing_exterior_L3_S31/observed.geo",
+    "core": true,
+    "id": "4205_4_24_34_118__missing_exterior_L3_S31__polyroom",
+    "phase": "polyroom_compat_final",
+    "scope": "official pretrained density adaptation",
+    "input": "data/corrupted/4205_4_24_34_118/missing_exterior_L3_S31/observed.geo",
+    "reference": "data/ground_truth/4205_4_24_34_118/reference.json",
+    "clean": "data/processed/4205_4_24_34_118/clean.geo",
+    "config": {
+      "m1": {
+        "method": "identity",
+        "params": {}
+      },
+      "m2": {
+        "method": "none",
+        "params": {}
+      },
+      "m3": {
+        "method": "polyroom",
+        "params": {}
+      },
+      "m4": {
+        "method": "projection",
+        "params": {}
+      }
+    },
+    "stop_after": "m4"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "time_utc": "2026-11-30T04:08:59.885992+00:00",
+  "code_sha256": "e83415df70c40a085089bc49b140446c5c0285308021b3dc68a7ae87b9f2744d",
+  "development_execution": {
+    "jobs": 1656,
+    "counts": {
+      "ok": 1618,
+      "failed": 38
+    },
+    "seconds": 1338.8845257759094
+  },
+  "interpretation": "Exploratory historical comparison: V1 test data previously inspected; not a new held-out generalization claim.",
+  "fixed_defaults": {
+    "m1_snap_tolerance_m": 0.65,
+    "m1_regularize_angle_degrees": 5,
+    "m1_regularize_tolerance_m": 0.65,
+    "m2_collinear_max_gap_m": 3,
+    "m2_extension_max_length_m": 8,
+    "m2_kinetic_pruning_threshold": 1.25,
+    "m2_factor_graph_iterations": 30,
+    "m2_factor_graph_damping": 0.4,
+    "m3_cell_wall_threshold": 0.5,
+    "m3_watershed_resolution": 256,
+    "m3_density_point_budget": 250000,
+    "m3_density_resolution": 256,
+    "m3_density_seed": 31,
+    "m4_grc_tolerance_m": 0.025
+  },
+  "selection_policy": "Keep distinct mechanisms. Exterior recovery chosen for geometry route from validation missing-wall space F1; factor graph retained as a joint mechanism, not selected as an overall winner. Learning models use published thresholds and pretrained weights only.",
+  "frozen_files": {
+    "src/fur_v2/__init__.py": "f56ea3d8dde147bf030751e3b408a8280839bbf24da5b601b62a56d7cec2f9ec",
+    "src/fur_v2/common/__init__.py": "d31731f80a9a464b3f6b60fe92544f7ef57d0a34ab8bfb88d59aaf6d37372a0a",
+    "src/fur_v2/common/density.py": "ba6d801de8964879bd58ef6208a4063a7bbae74fdfd6468da0e5baf18cb27098",
+    "src/fur_v2/common/geometry.py": "dcf5c1bfdbc000e7d1c3f8a38471f543462c9594cdd4f6f601e554656fee193c",
+    "src/fur_v2/common/schema.py": "129e73f3aaf5e22095ee41d61dd772121e849cf983b9a5e9ba5db8578a50fafc",
+    "src/fur_v2/evaluation/__init__.py": "3921855530535ee512ca2b485bfa0b0180e7e37bbe8a5654afd88597fa81bc8f",
+    "src/fur_v2/evaluation/energy.py": "f34640a886e6017de5072fe928d92d70c7ba6c1a28bfccf1e4d9756960c26d6b",
+    "src/fur_v2/evaluation/geometry.py": "5dd2912f5c03d1c6c11bbadf4798502a4de501ec3c9b4c492158bcbc58d47b9c",
+    "src/fur_v2/m1_geometry/__init__.py": "7ab0409bebb957176193c832fb8488d634cd71dfc24b205d3d84e89352be3968",
+    "src/fur_v2/m2_recovery/__init__.py": "0c542b209688316be910f3c8327eb400fd92898ec0fba49cf7759f8b5307eea2",
+    "src/fur_v2/m3_space/__init__.py": "d8fd2a96a7da5d6ab8027c9681d33fb61c290f66ed315e951b8b3c72573ead72",
+    "src/fur_v2/m3_space/learning.py": "0c5f15f05886da2ff397c7f763f9613e6fe68ec2d81c705566d0491a91c00fae",
+    "src/fur_v2/m3_space/native.py": "afb5246d5c00bd442a9f663cf1794d7ddc57f163c20fb7bde7a7ae6a1a61f1e2",
+    "src/fur_v2/m4_topology/__init__.py": "076d24a2556e63eecea9162a08fcc1440e0b6284f8c0ba814b13317ac5650f60",
+    "src/fur_v2/m5_knowledge/__init__.py": "89bca9d9584169273eae72d5032b527af4975c1593d3c4c3256ae6846fa06677",
+    "src/fur_v2/m6_transformation/__init__.py": "e7fce69141af6e2a6ed98f54d90c51d6963cf51f08f51acc8a677912a8525ba2",
+    "src/fur_v2/m7_simulation/__init__.py": "26c201f751042297d5233be4d1303db4f9802c98d0b45d73920358d00939f14c",
+    "src/fur_v2/pipelines/__init__.py": "6596974a492ff9dfe52d8b849e2b2846756d24ab5303b8e176e8c4209205c461",
+    "src/fur_v2/pipelines/runner.py": "02ad1c1d26df169edf2a133a108058c4cf5dbf85d927e6486423415500c78189",
+    "scripts/v2/learning_inference.py": "72d0281d190b945375e5f02ada3b02ea772a5271a32d05f7d3207bb1ec57da50"
+  }
+}

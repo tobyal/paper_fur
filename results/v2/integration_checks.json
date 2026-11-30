@@ -1,0 +1,166 @@
+[
+  {
+    "check": "split V1 adapter geometry",
+    "case": "clean",
+    "method": "short_gap",
+    "passed": true
+  },
+  {
+    "check": "split V1 adapter geometry",
+    "case": "clean",
+    "method": "v1_static",
+    "passed": true
+  },
+  {
+    "check": "split V1 adapter geometry",
+    "case": "clean",
+    "method": "v1_milp",
+    "passed": true
+  },
+  {
+    "check": "CCR space adapter",
+    "case": "clean",
+    "passed": true
+  },
+  {
+    "check": "split V1 adapter geometry",
+    "case": "missing_exterior_L3_S31",
+    "method": "short_gap",
+    "passed": true
+  },
+  {
+    "check": "split V1 adapter geometry",
+    "case": "missing_exterior_L3_S31",
+    "method": "v1_static",
+    "passed": true
+  },
+  {
+    "check": "split V1 adapter geometry",
+    "case": "missing_exterior_L3_S31",
+    "method": "v1_milp",
+    "passed": true
+  },
+  {
+    "check": "CCR space adapter",
+    "case": "missing_exterior_L3_S31",
+    "passed": true
+  },
+  {
+    "check": "uniform direct/KG byte-identical model",
+    "passed": true
+  },
+  {
+    "check": "missing KG host changes validation and blocks export",
+    "passed": true
+  },
+  {
+    "check": "SHACL geometry feedback restores KG host and exact IDF",
+    "passed": true,
+    "feedback": {
+      "conforms": false,
+      "violations": [
+        {
+          "focus": "https://example.org/paper-fur/v2#Window_0",
+          "path": "https://example.org/paper-fur/v2#hostedBy",
+          "message": "Less than 1 values on fur:Window_0->f:hostedBy",
+          "kind": "SHACL"
+        }
+      ],
+      "shacl_conforms": false,
+      "feedback_added": [
+        [
+          "Window_0",
+          "hostedBy",
+          "Surface_30"
+        ]
+      ],
+      "feedback_removed": [],
+      "after_repair": {
+        "conforms": true,
+        "violations": [],
+        "shacl_conforms": true
+      }
+    }
+  },
+  {
+    "check": "actual annual zone simulation",
+    "passed": true,
+    "performance": {
+      "returncode": 0,
+      "runtime_seconds": 51.25617713294923,
+      "warnings": 2,
+      "severe_errors": 0,
+      "fatal_errors": 0,
+      "native_reference": false,
+      "status": "ok",
+      "hours": 8760,
+      "heating_kwh": 245553.97354780292,
+      "cooling_kwh": 303221.6167881882,
+      "electricity_kwh": 269953.48224,
+      "zone_annual": [
+        {
+          "KeyValue": "ROOM_2008_EA84F968 IDEAL LOADS AIR SYSTEM",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 124452.13890176699,
+          "max": 124.74344581635444,
+          "count": 8760
+        },
+        {
+          "KeyValue": "ROOM_2008_EA84F968 IDEAL LOADS AIR SYSTEM",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 101989.31456332472,
+          "max": 91.41914504876766,
+          "count": 8760
+        },
+        {
+          "KeyValue": "ROOM_2009_EF091BFA IDEAL LOADS AIR SYSTEM",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 158955.21316674183,
+          "max": 137.55931548158537,
+          "count": 8760
+        },
+        {
+          "KeyValue": "ROOM_2009_EF091BFA IDEAL LOADS AIR SYSTEM",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 124722.03401710428,
+          "max": 105.74236574570055,
+          "count": 8760
+        },
+        {
+          "KeyValue": "ROOM_2010_2D895FAC IDEAL LOADS AIR SYSTEM",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 7941.707063805557,
+          "max": 11.27587443317869,
+          "count": 8760
+        },
+        {
+          "KeyValue": "ROOM_2010_2D895FAC IDEAL LOADS AIR SYSTEM",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 8075.73255253511,
+          "max": 6.886532534519313,
+          "count": 8760
+        },
+        {
+          "KeyValue": "ROOM_2011_3E7DD8E2 IDEAL LOADS AIR SYSTEM",
+          "Name": "Zone Ideal Loads Supply Air Total Cooling Energy",
+          "sum": 11872.55765587383,
+          "max": 11.847269824843595,
+          "count": 8760
+        },
+        {
+          "KeyValue": "ROOM_2011_3E7DD8E2 IDEAL LOADS AIR SYSTEM",
+          "Name": "Zone Ideal Loads Supply Air Total Heating Energy",
+          "sum": 10766.892414838772,
+          "max": 8.701709953199485,
+          "count": 8760
+        }
+      ],
+      "simulation_executed": true,
+      "idf_sha256": "ef23400764efa30b80e81de7499cb30cbf551ed526ddced2e6745b2f78826c8a",
+      "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+      "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+      "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v2/energy_cache/9a2ae6de82296d294c78573b935a80eae20f54957c2f615a96a5560834970c2c",
+      "cache_hit": true
+    }
+  }
+]

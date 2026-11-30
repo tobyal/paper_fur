@@ -1,0 +1,203 @@
+{
+  "case": "1082_33_71_166_497",
+  "method": "CCR",
+  "source": "archived paper reproduction package, isolated copy",
+  "status": "ok",
+  "compatibility": "Windows path separators normalized at file-open boundary; geometry algorithm unchanged",
+  "all_spaces": 33,
+  "spaces": 33,
+  "metrics": {
+    "space_precision": 1.0,
+    "space_recall": 1.0,
+    "space_f1": 1.0,
+    "mean_matched_iou": 0.9999432409422004,
+    "adjacency_f1": 1.0,
+    "boundary_1lsb_area_f1": 0.9883933052974659,
+    "shared_2lsb_area_f1": 0.9999797094391686,
+    "aligned_graph_edit_count": 0,
+    "aligned_graph_similarity": 1.0,
+    "area_recovery_ratio": 1.0000408652536368,
+    "area_relative_error": 4.086525363669126e-05,
+    "volume_relative_error": 4.0865253637470214e-05,
+    "envelope_relative_error": 3.054887022268845e-05,
+    "predicted_spaces": 33,
+    "reference_spaces": 33,
+    "predicted_adjacencies": 51,
+    "reference_adjacencies": 51,
+    "predicted_area_m2": 28543.752,
+    "reference_area_m2": 28542.58560000001,
+    "predicted_volume_m3": 128446.88399999996,
+    "reference_volume_m3": 128441.6351999999,
+    "predicted_envelope_m2": 24394.445999999974,
+    "reference_envelope_m2": 24393.700799999984,
+    "matching": [
+      {
+        "prediction": "0xe2002chh3061cf",
+        "reference": "Room_1393_453cd2b9",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x62008df130c739",
+        "reference": "Room_1376_372ee9cb",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x8200e3cd306cfj",
+        "reference": "Room_1377_7c601be4",
+        "iou": 0.9997918834547347
+      },
+      {
+        "prediction": "0xe2001igh3050g9",
+        "reference": "Room_1394_7d3c183f",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x62208df133c839",
+        "reference": "Room_1378_4c406ea1",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2202chh3362cf",
+        "reference": "Room_1395_56d0f392",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x8220e3cd336dfj",
+        "reference": "Room_1379_b35b4abf",
+        "iou": 0.9997918834547347
+      },
+      {
+        "prediction": "0xe2201igh3351g9",
+        "reference": "Room_1396_9d941b99",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x8240e3cd366cfj",
+        "reference": "Room_1381_f23cf144",
+        "iou": 0.9997918834547347
+      },
+      {
+        "prediction": "0xe2401igh365cg9",
+        "reference": "Room_1398_a4536641",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe240iiid36g3d6",
+        "reference": "Room_1380_58744d74",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2402dhh365203",
+        "reference": "Room_1397_1604e50e",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x1260e0c4395357",
+        "reference": "Room_1382_e15bf31c",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2601dhh395c03",
+        "reference": "Room_1399_1a4dd0b8",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x8260e3cd396cfj",
+        "reference": "Room_1384_169e5924",
+        "iou": 0.9997918834547347
+      },
+      {
+        "prediction": "0xe2601igh395cg9",
+        "reference": "Room_1400_4c40e319",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xh260e43h396dei",
+        "reference": "Room_1383_ea95ff55",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x8280e3cd3c6cfj",
+        "reference": "Room_1386_9c7d519d",
+        "iou": 0.9997918834547347
+      },
+      {
+        "prediction": "0xe2801igh3c5cg9",
+        "reference": "Room_1402_b42f9ebb",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2800chh3c4b03",
+        "reference": "Room_1401_50aaae5a",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xh280e43h3c6dfi",
+        "reference": "Room_1385_873604f5",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2a00chh3f4b03",
+        "reference": "Room_1403_b9c6bb8c",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x82a0e3cd3f6cfj",
+        "reference": "Room_1388_264385c4",
+        "iou": 0.9997918834547347
+      },
+      {
+        "prediction": "0xe2a01igh3f5cg9",
+        "reference": "Room_1404_6cada2db",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xh2a0e43h3f6dei",
+        "reference": "Room_1387_e4f706c5",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2c00chh3i4b03",
+        "reference": "Room_1405_7aa93fd9",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x82c0e3cd3i6cfj",
+        "reference": "Room_1390_8f1fbcde",
+        "iou": 0.9997918834547347
+      },
+      {
+        "prediction": "0xe2c01igh3i5cg9",
+        "reference": "Room_1406_1c052680",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xh2c0e43h3i6dei",
+        "reference": "Room_1389_cc859086",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x82f0e3cd306cfj",
+        "reference": "Room_1391_fc727baf",
+        "iou": 0.9997918834547347
+      },
+      {
+        "prediction": "0xe2f01igh3050g9",
+        "reference": "Room_1407_1a28548d",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0x82h0e3cd336cfj",
+        "reference": "Room_1392_be4528e3",
+        "iou": 0.9997918834547347
+      },
+      {
+        "prediction": "0xe2h01igh3350g9",
+        "reference": "Room_1408_a26f0526",
+        "iou": 1.0
+      }
+    ]
+  },
+  "native_idf": "exported_after_KG_roundtrip",
+  "seconds": 77.05795465409756
+}

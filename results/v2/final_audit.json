@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "Frozen inference digest",
+      "passed": true,
+      "details": "e83415df70c40a085089bc49b140446c5c0285308021b3dc68a7ae87b9f2744d"
+    },
+    {
+      "check": "Frozen source file hashes",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "V1 reconstruction hash manifest",
+      "passed": true,
+      "details": "src/fur/baseline.py: OK\nsrc/fur/corrupt.py: OK\nsrc/fur/dataset.py: OK\nsrc/fur/evaluate.py: OK\nsrc/fur/__init__.py: OK\nsrc/fur/io.py: OK\nsrc/fur/knowledge.py: OK\nsrc/fur/topology.py: OK\nscripts/worker.py: OK\nscripts/run_experiments.py: OK\nconfigs/experiment_v1.json: OK\n"
+    },
+    {
+      "check": "No V1 research artifacts changed from archived Git commit",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "Integration contracts and actual annual energy",
+      "passed": true,
+      "details": 12
+    },
+    {
+      "check": "development complete unique matrix",
+      "passed": true,
+      "details": {
+        "planned": 1656,
+        "actual": 1656
+      }
+    },
+    {
+      "check": "historical complete unique matrix",
+      "passed": true,
+      "details": {
+        "planned": 1599,
+        "actual": 1599
+      }
+    },
+    {
+      "check": "learning_benchmark complete unique matrix",
+      "passed": true,
+      "details": {
+        "planned": 142,
+        "actual": 142
+      }
+    },
+    {
+      "check": "raw_m3_benchmark complete unique matrix",
+      "passed": true,
+      "details": {
+        "planned": 213,
+        "actual": 213
+      }
+    },
+    {
+      "check": "Result identities match scheduled conditions",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "Original building split preserved",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "Post-freeze result code versions",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "Both official learned models completed all 142 jobs",
+      "passed": true,
+      "details": 142
+    },
+    {
+      "check": "Raw geometric and learned comparisons use identical input bytes",
+      "passed": true,
+      "details": 71
+    },
+    {
+      "check": "Masked target, inverse and deterministic paired alias withheld; no node geometry features",
+      "passed": true,
+      "details": {
+        "queries": 826,
+        "errors": []
+      }
+    },
+    {
+      "check": "ULTRA strict pretrained load and 24 completed buildings",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Full pipeline conditions all have terminal records",
+      "passed": true,
+      "details": {
+        "ok": 121,
+        "failed": 37,
+        "simulation_failed": 3
+      }
+    },
+    {
+      "check": "All successful full simulations have independent reference comparison",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Six independent reference simulations completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Actual SQL: every exported heating/cooling zone has 8760 hours and matching energy totals",
+      "passed": true,
+      "details": {
+        "unique_simulations": 60,
+        "failures": []
+      }
+    },
+    {
+      "check": "Every energy crosswalk conserves mapped plus unmapped prediction energy",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "Current native export records complete and version separated",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "IFC pilot validation, partial scope explicit",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Report relative artifact links resolve",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "counts": {
+    "formal_geometry": 3610,
+    "learning": 142,
+    "knowledge_queries": 826,
+    "full_pipeline": 161,
+    "unique_successful_simulations_audited": 60
+  }
+}

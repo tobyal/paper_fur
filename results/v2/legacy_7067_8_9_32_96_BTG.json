@@ -1,0 +1,78 @@
+{
+  "case": "7067_8_9_32_96",
+  "method": "BTG",
+  "source": "archived paper reproduction package, isolated copy",
+  "status": "ok",
+  "compatibility": "Windows path separators normalized at file-open boundary; geometry algorithm unchanged",
+  "all_spaces": 8,
+  "spaces": 8,
+  "metrics": {
+    "space_precision": 1.0,
+    "space_recall": 1.0,
+    "space_f1": 1.0,
+    "mean_matched_iou": 0.99964234620887,
+    "adjacency_f1": 1.0,
+    "boundary_1lsb_area_f1": 0.9090083224403073,
+    "shared_2lsb_area_f1": 0.9998211411196567,
+    "aligned_graph_edit_count": 0,
+    "aligned_graph_similarity": 1.0,
+    "area_recovery_ratio": 0.99964234620887,
+    "area_relative_error": 0.0003576537911299801,
+    "volume_relative_error": 0.0003576537911299278,
+    "envelope_relative_error": 0.00019817677368192337,
+    "predicted_spaces": 8,
+    "reference_spaces": 8,
+    "predicted_adjacencies": 7,
+    "reference_adjacencies": 7,
+    "predicted_area_m2": 2897.8559999999993,
+    "reference_area_m2": 2898.8927999999987,
+    "predicted_volume_m3": 13040.351999999997,
+    "reference_volume_m3": 13045.017599999994,
+    "predicted_envelope_m2": 3487.1040000000003,
+    "reference_envelope_m2": 3487.7951999999996,
+    "matching": [
+      {
+        "prediction": "0xh200di35304a9k",
+        "reference": "Room_1529_52f26e2a",
+        "iou": 0.99964234620887
+      },
+      {
+        "prediction": "0xh220di35334b9k",
+        "reference": "Room_1530_6a2d4dd5",
+        "iou": 0.99964234620887
+      },
+      {
+        "prediction": "0xh240di35364a9k",
+        "reference": "Room_1531_f5e69204",
+        "iou": 0.99964234620887
+      },
+      {
+        "prediction": "0xh260di35394a9k",
+        "reference": "Room_1532_aeb14e0f",
+        "iou": 0.99964234620887
+      },
+      {
+        "prediction": "0xh280di353c4a9k",
+        "reference": "Room_1533_246a87f8",
+        "iou": 0.99964234620887
+      },
+      {
+        "prediction": "0xh2a0di353f4a9k",
+        "reference": "Room_1534_bf945f44",
+        "iou": 0.99964234620887
+      },
+      {
+        "prediction": "0xh2c0di353i4a9k",
+        "reference": "Room_1535_0b584a8f",
+        "iou": 0.99964234620887
+      },
+      {
+        "prediction": "0xh2f0di35304a9k",
+        "reference": "Room_1536_b08a2948",
+        "iou": 0.99964234620887
+      }
+    ]
+  },
+  "native_idf": "exported_after_KG_roundtrip",
+  "seconds": 12.9537124466151
+}

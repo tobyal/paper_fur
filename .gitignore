@@ -1,4 +1,7 @@
 .venv/
+.venv_v2/
+.venv_dl_v2/
+.venv_bim2sim/
 __pycache__/
 *.pyc
 .pytest_cache/
@@ -9,5 +12,9 @@ __pycache__/
 /logs/*
 !/logs/tests_final.log
 /references/paper_*.html
+/references/v2/*.pdf
+/references/v2/*source.txt
+/references/v2/*.html
+/references/v2/USER_PROMPT_WITH_CONTEXT.md
 .env
 .env.*

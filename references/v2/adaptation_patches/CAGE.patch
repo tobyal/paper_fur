@@ -1,0 +1,55 @@
+--- models/dn_components.py
++++ models/dn_components.py
+@@ -7,9 +7,7 @@
+ import numpy as np
+ 
+ import matplotlib.pyplot as plt
+-from datasets import build_dataset
+-
+-from models.losses import custom_L1_loss, dn_L1_loss,dn_angle_loss
++
+ from util.misc import (NestedTensor, nested_tensor_from_tensor_list,
+                        accuracy, get_world_size, interpolate,
+                        is_dist_avail_and_initialized, inverse_sigmoid)
+--- models/roomformer.py
++++ models/roomformer.py
+@@ -13,8 +13,6 @@
+ from .dn_components import prepare_for_dn, dn_post_process, compute_dn_loss
+ 
+ from .backbone import build_backbone
+-from .matcher import build_matcher
+-from .losses import custom_L1_loss, MaskRasterizationLoss,custom_angle_loss
+ from .deformable_transformer import build_deforamble_transformer
+ import copy
+ 
+--- models/backbone.py
++++ models/backbone.py
+@@ -100,7 +100,7 @@
+         if name in ['resnet18', 'resnet34', 'resnet50', 'resnet101']:
+             backbone = getattr(torchvision.models, name)(
+                 replace_stride_with_dilation=[False, False, dilation],
+-                pretrained=True, norm_layer=norm_layer)
++                pretrained=False, norm_layer=norm_layer)
+         # modify the first layer to compatible with single channel input
+         backbone.conv1 = nn.Conv2d(1, 64, kernel_size=7, stride=2, padding=3, bias=False)
+         assert name not in ('resnet18', 'resnet34'), "number of channels are hard coded"
+--- models/ops/functions/ms_deform_attn_func.py
++++ models/ops/functions/ms_deform_attn_func.py
+@@ -15,15 +15,14 @@
+ from torch.autograd import Function
+ from torch.autograd.function import once_differentiable
+ 
+-import MultiScaleDeformableAttention as MSDA
++MSDA = None  # inference uses the upstream PyTorch reference operator
+ 
+ 
+ class MSDeformAttnFunction(Function):
+     @staticmethod
+     def forward(ctx, value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights, im2col_step):
+         ctx.im2col_step = im2col_step
+-        output = MSDA.ms_deform_attn_forward(
+-            value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights, ctx.im2col_step)
++        output = ms_deform_attn_core_pytorch(value, value_spatial_shapes, sampling_locations, attention_weights)
+         ctx.save_for_backward(value, value_spatial_shapes, value_level_start_index, sampling_locations, attention_weights)
+         return output
+ 

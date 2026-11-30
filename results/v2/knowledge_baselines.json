@@ -1,0 +1,1781 @@
+{
+  "results": [
+    {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 7,
+          "mrr": 0.08627017709530026,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.14285714285714285,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.014734360966908699,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 0.20095238095238094,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 7,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "9454_21_61_117_388",
+      "split": "validation",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 5,
+          "mrr": 0.13916666666666666,
+          "hits1": 0.0,
+          "hits3": 0.2,
+          "hits10": 0.4,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.06388491107590508,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.25,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 4,
+          "mrr": 0.25416666666666665,
+          "hits1": 0.0,
+          "hits3": 0.25,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "9454_21_61_117_388",
+      "split": "validation",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 5,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 4,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "5497_36_52_169_472",
+      "split": "validation",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 12,
+          "mrr": 0.047308374690202416,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.014628046831011543,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.041666666666666664,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 7,
+          "mrr": 0.16666666666666666,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "5497_36_52_169_472",
+      "split": "validation",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 12,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 7,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 5,
+          "mrr": 0.4830687830687831,
+          "hits1": 0.4,
+          "hits3": 0.4,
+          "hits10": 0.6,
+          "precision_top1": 0.4,
+          "recall_top1": 0.4,
+          "f1_top1": 0.4
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.0486052383912105,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.16666666666666666,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 4,
+          "mrr": 0.3125,
+          "hits1": 0.0,
+          "hits3": 0.25,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 5,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 4,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "7321_21_71_118_391",
+      "split": "development",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 6,
+          "mrr": 0.10201964701964704,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.16666666666666666,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.039099607687374416,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.20833333333333334,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 4,
+          "mrr": 0.1437908496732026,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "7321_21_71_118_391",
+      "split": "development",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 6,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 4,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 1,
+          "mrr": 0.2,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 19,
+          "mrr": 0.0399350409684801,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 2,
+          "mrr": 0.13333333333333333,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 1,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 19,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 2,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "1072_18_27_468_184",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 6,
+          "mrr": 0.1358459279511911,
+          "hits1": 0.0,
+          "hits3": 0.16666666666666666,
+          "hits10": 0.5,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.020516479139155126,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 4,
+          "mrr": 0.49999999999999994,
+          "hits1": 0.25,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 0.25,
+          "recall_top1": 0.25,
+          "f1_top1": 0.25
+        }
+      }
+    },
+    {
+      "case_id": "1072_18_27_468_184",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 6,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 4,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "4205_4_24_34_118",
+      "split": "development",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 1,
+          "mrr": 0.5,
+          "hits1": 0.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.0659983291562239,
+          "hits1": 0.0,
+          "hits3": 0.041666666666666664,
+          "hits10": 0.125,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 1,
+          "mrr": 0.5,
+          "hits1": 0.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "4205_4_24_34_118",
+      "split": "development",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 1,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 1,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "6096_25_22_849_339",
+      "split": "development",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 11,
+          "mrr": 0.051672647095216684,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.09090909090909091,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.018473076976414236,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.08333333333333333,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 7,
+          "mrr": 0.2225274725274725,
+          "hits1": 0.0,
+          "hits3": 0.42857142857142855,
+          "hits10": 1.0,
+          "precision_top1": 0.14285714285714285,
+          "recall_top1": 0.14285714285714285,
+          "f1_top1": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "case_id": "6096_25_22_849_339",
+      "split": "development",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 11,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 7,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "2594_20_46_115_328",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 6,
+          "mrr": 0.1074635241301908,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.16666666666666666,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.021929638650008503,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 4,
+          "mrr": 0.125,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "2594_20_46_115_328",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 6,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 4,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 4,
+          "mrr": 0.10218954248366012,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.75,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.036986096521942104,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.25,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 3,
+          "mrr": 0.14285714285714285,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 4,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 3,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 7,
+          "mrr": 0.19615152043723474,
+          "hits1": 0.14285714285714285,
+          "hits3": 0.14285714285714285,
+          "hits10": 0.14285714285714285,
+          "precision_top1": 0.14285714285714285,
+          "recall_top1": 0.14285714285714285,
+          "f1_top1": 0.14285714285714285
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.04341552338731794,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.125,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 0.25999999999999995,
+          "hits1": 0.0,
+          "hits3": 0.2,
+          "hits10": 1.0,
+          "precision_top1": 0.2,
+          "recall_top1": 0.2,
+          "f1_top1": 0.2
+        }
+      }
+    },
+    {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 7,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "2156_9_60_64_259",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 2,
+          "mrr": 0.18181818181818182,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.021675820956449505,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 2,
+          "mrr": 0.4,
+          "hits1": 0.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "2156_9_60_64_259",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 2,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 2,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "5241_26_29_108_668",
+      "split": "development",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 4,
+          "mrr": 0.10275764895330111,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.25,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.08127546733406946,
+          "hits1": 0.0,
+          "hits3": 0.041666666666666664,
+          "hits10": 0.25,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 3,
+          "mrr": 0.19576719576719573,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "5241_26_29_108_668",
+      "split": "development",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 4,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 3,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 9,
+          "mrr": 0.052796241977528524,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.1111111111111111,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.02110042589086757,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 7,
+          "mrr": 0.2095238095238095,
+          "hits1": 0.0,
+          "hits3": 0.14285714285714285,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 9,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 7,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "9878_25_52_122_368",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 8,
+          "mrr": 0.09029572943987255,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.375,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.025691574440185983,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.041666666666666664,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 0.23296703296703294,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "9878_25_52_122_368",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 8,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "3178_25_49_127_383",
+      "split": "validation",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 8,
+          "mrr": 0.08203307750161376,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.25,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.029567160095552273,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.08333333333333333,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 0.21666666666666665,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "3178_25_49_127_383",
+      "split": "validation",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 8,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "5308_25_75_115_349",
+      "split": "development",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 7,
+          "mrr": 0.0787943341229416,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.14285714285714285,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.020067391026389377,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 0.2571428571428571,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.2,
+          "recall_top1": 0.2,
+          "f1_top1": 0.2
+        }
+      }
+    },
+    {
+      "case_id": "5308_25_75_115_349",
+      "split": "development",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 7,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "6398_24_53_844_762",
+      "split": "validation",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 7,
+          "mrr": 0.07304020652649577,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.14285714285714285,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.07033856704947973,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.20833333333333334,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 0.43999999999999995,
+          "hits1": 0.2,
+          "hits3": 0.6,
+          "hits10": 1.0,
+          "precision_top1": 0.2,
+          "recall_top1": 0.2,
+          "f1_top1": 0.2
+        }
+      }
+    },
+    {
+      "case_id": "6398_24_53_844_762",
+      "split": "validation",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 7,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "1082_33_71_166_497",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 10,
+          "mrr": 0.06417795962140165,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.3,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.011935358904242471,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 7,
+          "mrr": 0.21111111111111108,
+          "hits1": 0.0,
+          "hits3": 0.14285714285714285,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "1082_33_71_166_497",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 10,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 7,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "6630_24_60_119_332",
+      "split": "test",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 7,
+          "mrr": 0.09755102040816326,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.14285714285714285,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.06815370081858026,
+          "hits1": 0.0,
+          "hits3": 0.08333333333333333,
+          "hits10": 0.08333333333333333,
+          "precision_top1": 0.041666666666666664,
+          "recall_top1": 0.041666666666666664,
+          "f1_top1": 0.041666666666666664
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 0.1657142857142857,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "6630_24_60_119_332",
+      "split": "test",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 7,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 5,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "6208_17_27_76_250",
+      "split": "validation",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 4,
+          "mrr": 0.12868357487922705,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.5,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.03320909013978321,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.08333333333333333,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 3,
+          "mrr": 0.24444444444444446,
+          "hits1": 0.0,
+          "hits3": 0.3333333333333333,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "6208_17_27_76_250",
+      "split": "validation",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 4,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 3,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "1482_28_51_136_388",
+      "split": "development",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 8,
+          "mrr": 0.054026332583565595,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.0730631202728448,
+          "hits1": 0.0,
+          "hits3": 0.125,
+          "hits10": 0.20833333333333334,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 6,
+          "mrr": 0.19246031746031744,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "1482_28_51_136_388",
+      "split": "development",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 8,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 6,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "1028_17_46_89_255",
+      "split": "validation",
+      "method": "observed_relation_degree",
+      "relations": {
+        "adjacentZone": {
+          "queries": 4,
+          "mrr": 0.09443092179400495,
+          "hits1": 0.0,
+          "hits3": 0.0,
+          "hits10": 0.5,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 0.04813717415026383,
+          "hits1": 0.0,
+          "hits3": 0.041666666666666664,
+          "hits10": 0.041666666666666664,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        },
+        "inStorey": {
+          "queries": 3,
+          "mrr": 0.24444444444444446,
+          "hits1": 0.0,
+          "hits3": 0.3333333333333333,
+          "hits10": 1.0,
+          "precision_top1": 0.0,
+          "recall_top1": 0.0,
+          "f1_top1": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "1028_17_46_89_255",
+      "split": "validation",
+      "method": "geometry_conditional",
+      "relations": {
+        "adjacentZone": {
+          "queries": 4,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "hostedBy": {
+          "queries": 24,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        },
+        "inStorey": {
+          "queries": 3,
+          "mrr": 1.0,
+          "hits1": 1.0,
+          "hits3": 1.0,
+          "hits10": 1.0,
+          "precision_top1": 1.0,
+          "recall_top1": 1.0,
+          "f1_top1": 1.0
+        }
+      }
+    }
+  ],
+  "geometry_baseline_scope": "uses retained reference geometry in the isolated KG task; conditional upper-bound baseline, not a graph-only comparison; edges and assigned host labels excluded from scoring"
+}

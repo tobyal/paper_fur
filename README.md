@@ -1,4 +1,24 @@
-# Engineering Knowledge-Constrained DM–BIM–BEM · V1
+# Engineering Knowledge-Constrained DM–BIM–BEM · V1 / V2
+
+## V2 多模块探索实验
+
+V2 实现 M1–M7 独立调用、逐模块替换、跨模块组合与完整仿真链。正式几何矩阵为 3,610 条（3,537 成功、73 失败）；包含 CAGE/PolyRoom 的 142 条官方预训练推理、相同原始输入的 213 条几何对照，以及 24 栋建筑的 ULTRA/工程知识实验。统一热工流程包含 6 栋建筑、7 条路线、161 个条件：121 条完成全年模拟，37 条在转换前失败，3 条被 EnergyPlus 拒绝。失败原因与全部实际结果见报告。
+
+- [V2 实验报告](reports/v2/EXPERIMENT_REPORT_V2.md) · [浏览器版](reports/v2/EXPERIMENT_REPORT_V2.html)
+- [方法与复现接口](reports/v2/METHODS_AND_REPRODUCIBILITY.md) · [方法/文献登记](references/v2/method_registry.json)
+- [案例与汇总表](results/v2/tables/) · [执行登记](results/v2/experiment_registry.json) · [最终审计](results/v2/final_audit.json)
+- [真实输出诊断图](figures/v2/) · [冻结协议](configs/v2/frozen_protocol.json) · [完整交付校验](results/v2/delivery_manifest.json)
+
+已有 V1 输入与依赖时，在 Linux 运行：
+
+```bash
+bash scripts/v2/bootstrap.sh
+bash scripts/v2/reproduce.sh
+```
+
+新环境先按下方 V1 安装步骤获取原始数据，再运行 `scripts/inspect_data.py` 和 `scripts/prepare.py`；不需要先重做 V1 全部实验。V2 使用独立环境和结果目录。当前原生 MOOSAS 的 26.1 导出、历史论文包的 23.1 原生路线与统一热工的 23.1 模拟分开记录。bim2sim 仅完成 IFC/依赖检查；部分文献采用机制适配或暂缓，实际边界见方法登记。V1 test 已用于诊断，本轮不宣称新留出数据的泛化。
+
+## V1 已完成实验
 
 本项目已完成 72 个唯一建筑、24 个核心建筑、423 个缺陷模型、2,922 次转换运行和 99 个能耗模型条件的 V1 实验。
 

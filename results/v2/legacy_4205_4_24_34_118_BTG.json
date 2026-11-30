@@ -1,0 +1,48 @@
+{
+  "case": "4205_4_24_34_118",
+  "method": "BTG",
+  "source": "archived paper reproduction package, isolated copy",
+  "status": "ok",
+  "compatibility": "Windows path separators normalized at file-open boundary; geometry algorithm unchanged",
+  "all_spaces": 16,
+  "spaces": 16,
+  "metrics": {
+    "space_precision": 0.125,
+    "space_recall": 0.5,
+    "space_f1": 0.2,
+    "mean_matched_iou": 1.0,
+    "adjacency_f1": 0.06666666666666667,
+    "boundary_1lsb_area_f1": 0.1193795805043333,
+    "shared_2lsb_area_f1": 0.0836498440763034,
+    "aligned_graph_edit_count": 44,
+    "aligned_graph_similarity": 0.12,
+    "area_recovery_ratio": 0.999957560688216,
+    "area_relative_error": 4.2439311784059614e-05,
+    "volume_relative_error": 4.243931178421729e-05,
+    "envelope_relative_error": 3.337543773175652e-05,
+    "predicted_spaces": 16,
+    "reference_spaces": 4,
+    "predicted_adjacencies": 26,
+    "reference_adjacencies": 4,
+    "predicted_area_m2": 5767.992,
+    "reference_area_m2": 5768.2368,
+    "predicted_volume_m3": 25955.963999999996,
+    "reference_volume_m3": 25957.065599999998,
+    "predicted_envelope_m2": 8413.092,
+    "reference_envelope_m2": 8413.372800000001,
+    "matching": [
+      {
+        "prediction": "0xe2005ihh304ki3",
+        "reference": "Room_2010_2d895fac",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xe2205ihh334ki3",
+        "reference": "Room_2011_3e7dd8e2",
+        "iou": 1.0
+      }
+    ]
+  },
+  "native_idf": "exported_after_KG_roundtrip",
+  "seconds": 23.266620323061943
+}

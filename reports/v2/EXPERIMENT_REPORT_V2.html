@@ -1,0 +1,2329 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>V2 实验报告</title><style>body{max-width:1400px;margin:36px auto;padding:0 24px;font:16px/1.7 system-ui,sans-serif;color:#172536}h1,h2,h3{line-height:1.3}h2{margin-top:48px;border-bottom:2px solid #d9e3ee;padding-bottom:12px}table{border-collapse:collapse;display:block;overflow:auto;font-size:13px}th,td{padding:8px;border:1px solid #d8e0e8;min-width:60px}th{background:#edf3f8}img{max-width:100%}pre{overflow:auto;padding:16px;background:#edf3f8}a{color:#14679c}</style><body><h1 id="dmbimbem-v2">工程知识约束的 DM–BIM–BEM 自动转换研究：V2 实验报告</h1>
+<p>生成时间：2026-11-30T13:02:17+08:00（Asia/Shanghai）。状态：计划内实验已执行完毕；失败与部分实现保留。</p>
+<p>本轮建立 M1–M7 模块接口，在 V1 的 24 个核心建筑上执行多种计算机制的替换、联合与完整流程实验。正式几何矩阵实际记录 <strong>3610</strong> 个条件，状态分布为 <strong>{'ok': 3537, 'failed': 73}</strong>。统一热工完整流程计划 161 个条件，当前记录 161 个，其中实际全年仿真成功 <strong>121</strong> 个，完成建筑与分区误差比较 <strong>121</strong> 个。所有数字由保存结果生成；模型条件、建筑数量、唯一底层计算和成功仿真数量不混用。</p>
+<p>V2 是机制探索平台，没有定义或宣称一个统一优胜的 “Ours V2”。本报告记录实际方法及结果，不把论文启发的适配代码写成完整论文复现，也不把未运行的候选方法列为成功实验。V1 的代码、数据、结果与完整归档独立保留。</p>
+<h2 id="1">1. 实验环境、数据及评价协议</h2>
+<p>工作目录为 <code>ubuntuA6000:/mnt/sda/ubuntu/lkx/papers/paper_fur</code>，本机镜像为 <code>E:\0-paper_projects\paper_fur</code>。服务器 Ubuntu 22.04.5、GLIBC 2.35、144 个逻辑 CPU、约 503 GB 内存、4 张 RTX A6000。几何与模拟使用独立 <code>.venv_v2</code>，学习推理使用 <code>.venv_dl_v2</code>，GPU 推理限定 GPU 1；CPU 数值库每进程单线程。共享服务器负载、启动和缓存等待都会影响运行时间。</p>
+<p>Python 3.10；几何环境 NumPy 2.2.6 / SciPy 1.15.3 / Shapely 2.1.2 / pySHACL 0.30.1；学习环境 PyTorch 2.1.0+cu121 / NumPy 1.26.4 / MMDetection 3.3.0 / MMCV 2.1.0。ULTRA 使用原始 RSPMM 扩展，CUDA 12.4 本地编译；CAGE/PolyRoom 使用上游 PyTorch 可变形注意力参考前向在 CUDA 上执行。完整版本以 <code>references/v2/</code> 的环境锁文件、来源版本和执行审计为准。</p>
+<p>V1 保留 72 个唯一建筑、495 个输入（72 clean、423 缺陷），V2 采用其中 24 个核心建筑：development 6、validation 6、test 12。划分按建筑隔离，同一建筑的全部缺陷条件保留在同一划分。V1 test 曾被检查，因此本文的 test 表均指<strong>历史测试集上的探索性对照</strong>，不能解释为新的未见测试集泛化估计。原作者 IDF 提供空间和邻接参考；缺陷模型由固定随机种子生成。推理模块只读取观测模型；参考数据在独立评价层加载。</p>
+<p>M1 对 clean、gap、displacement 的选定严重度进行替换；M2 对 clean 和全部 missing 严重度进行替换；M3/联合方法使用 clean 与内外墙 missing L3。学习模型与额外原始输入对照均使用相同的 71 个条件（24 clean，47 个缺墙条件；一个内墙缺失条件不适用）。参数与代码在开发/验证后冻结，历史矩阵及学习矩阵对应 <code>configs/v2/frozen_protocol.json</code>。保留开发阶段的代码版本记录，不将早期试运行算入正式矩阵。</p>
+<p>几何指标先在同一建筑内平均条件，再跨建筑平均；表中 <code>effective_space_f1</code>、<code>effective_adjacency_f1</code> 对执行失败记 0，其余几何误差在有输出的条件上计算。空间采用体积 IoU≥0.5 的一对一匹配；墙体覆盖按 3 cm 容差计算。missing-wall recall、new-wall precision 与误补面积同时报告，不能只看空间 F1。时间是实际运行记录，受缓存和共享负载影响，不作算法速度排名。</p>
+<p>能耗为 EnergyPlus 23.1 真实全年理想供暖/制冷热需求，8760 个小时；不等于 HVAC 用电或燃料。预测分区与参考分区同时采用 Hungarian 一对一匹配和重叠体积权重 crosswalk。后者守恒分配预测能量，并保留未映射能量；不是拆分房间后的物理重仿真。峰值是小时平均热负荷。</p>
+<p>统一热工配置：</p>
+<pre><code class="language-json">{
+  &quot;version&quot;: &quot;23.1&quot;,
+  &quot;weather&quot;: &quot;third_party/moosas/MoosasPy/db/CHN_BJ_Beijing-Nanyuan.AP.545120_TMYx.epw&quot;,
+  &quot;timestep_per_hour&quot;: 6,
+  &quot;wall_resistance_m2K_W&quot;: 2.0,
+  &quot;roof_resistance_m2K_W&quot;: 3.3,
+  &quot;floor_resistance_m2K_W&quot;: 2.0,
+  &quot;interior_resistance_m2K_W&quot;: 0.5,
+  &quot;window_U_W_m2K&quot;: 2.7,
+  &quot;window_SHGC&quot;: 0.4,
+  &quot;heating_setpoint_C&quot;: 20,
+  &quot;cooling_setpoint_C&quot;: 26,
+  &quot;infiltration_ach&quot;: 0.3,
+  &quot;lights_W_m2&quot;: 8,
+  &quot;equipment_W_m2&quot;: 10,
+  &quot;people_per_m2&quot;: 0.05,
+  &quot;activity_W_person&quot;: 120,
+  &quot;occupancy&quot;: &quot;Weekdays 08:00-18:00, weekends off&quot;,
+  &quot;hvac&quot;: &quot;Always available, unlimited ideal loads, no mechanical outdoor-air flow&quot;,
+  &quot;solar_distribution&quot;: &quot;FullExterior&quot;,
+  &quot;year&quot;: 2006,
+  &quot;opaque_mass&quot;: &quot;two 0.10 m concrete layers, k=1.4 W/mK, rho=2200 kg/m3, cp=900 J/kgK&quot;,
+  &quot;ground_temperature_C&quot;: 18.0,
+  &quot;window_clip_margin_m&quot;: 0.005,
+  &quot;interpretation&quot;: &quot;Heating/cooling are thermal demands, not HVAC electricity or fuel use.&quot;
+}
+</code></pre>
+<h3 id="11">1.1 实际矩阵</h3>
+<table>
+<thead>
+<tr>
+<th>experiment_id</th>
+<th>planned</th>
+<th>completed</th>
+<th>status_counts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>development</td>
+<td>1656</td>
+<td>1656</td>
+<td>{'ok': 1618, 'failed': 38}</td>
+</tr>
+<tr>
+<td>historical</td>
+<td>1599</td>
+<td>1599</td>
+<td>{'ok': 1564, 'failed': 35}</td>
+</tr>
+<tr>
+<td>learning_benchmark</td>
+<td>142</td>
+<td>142</td>
+<td>{'ok': 142}</td>
+</tr>
+<tr>
+<td>raw_m3_benchmark</td>
+<td>213</td>
+<td>213</td>
+<td>{'ok': 213}</td>
+</tr>
+</tbody>
+</table>
+<p>以上包含共享阶段缓存的逻辑实验条件，不能全部理解为独立重新运行底层算法。原始阶段输出、首次计算耗时与 cache_hit 均保留。能耗执行在已有子作业完成后从 4 路恢复为 12 路并发，未修改算法和参数；恢复前后日志分别保留，恢复后的批次计时不是整个实验的总墙钟时间。</p>
+<h2 id="2">2. 候选方法与实际实现</h2>
+<p>各模块可独立调用，也可由 <code>configs/v2/pipelines.json</code> 组合。接口、参数、软件修补和复现命令见 <a href="METHODS_AND_REPRODUCIBILITY.md">方法与复现说明</a>。下表概括实际计算机制，完整登记见 <a href="../../references/v2/method_registry.json">method_registry.json</a>。</p>
+<table>
+<thead>
+<tr>
+<th>method_id</th>
+<th>implementation_type</th>
+<th>mechanism</th>
+<th>limitations</th>
+<th>implementation_status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>m1.identity</td>
+<td>Direct implementation</td>
+<td>No coordinate modification</td>
+<td></td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m1.snap</td>
+<td>V1 adapter</td>
+<td>V1 observed slab-coordinate snapping</td>
+<td></td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m1.adaptive</td>
+<td>Direct implementation</td>
+<td>Median wall-length-dependent tolerance</td>
+<td></td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m1.regularize</td>
+<td>Direct implementation</td>
+<td>Global length-weighted parallel-plane consensus followed by endpoint constraints</td>
+<td>Axis-aligned/near-Manhattan constraints; not a reproduction of a full point-cloud paper</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m1.moosas_cleanse</td>
+<td>Official module adapter</td>
+<td>Official transform interrupted at space-generation callback after cleansing</td>
+<td></td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m2.none</td>
+<td>V1 adapter</td>
+<td>V1 recovery with coordinate snapping disabled; M1 handles it separately</td>
+<td></td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m2.short_gap</td>
+<td>V1 adapter</td>
+<td>V1 recovery with coordinate snapping disabled; M1 handles it separately</td>
+<td></td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m2.v1_static</td>
+<td>V1 adapter</td>
+<td>V1 recovery with coordinate snapping disabled; M1 handles it separately</td>
+<td></td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m2.v1_milp</td>
+<td>V1 adapter</td>
+<td>V1 recovery with coordinate snapping disabled; M1 handles it separately</td>
+<td></td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m2.exterior</td>
+<td>Direct implementation</td>
+<td>Recover unsupported footprint-outline segments</td>
+<td>Cannot infer an entirely unsupported interior wall</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m2.conservative</td>
+<td>Direct implementation</td>
+<td>Exterior recovery plus short collinear gaps</td>
+<td>Interior prior limited to facing existing endpoints</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m2.gestalt</td>
+<td>Mechanism-inspired adaptation</td>
+<td>Closure/proximity: outline completion and orphan endpoint extension</td>
+<td>Abstract/metadata verified; full publisher text inaccessible. Not full paper reproduction.</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m2.kinetic</td>
+<td>Mechanism adaptation</td>
+<td>Ordered wall extension events plus support/degree graph pruning</td>
+<td>KELSE full text checked. Uses B-rep evidence, not scanner semantic segmentation, original point support or the original full optimization.</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m2.factor_graph</td>
+<td>Direct constraint adaptation</td>
+<td>Damped min-sum inference on binary wall variables and high-order closure factors</td>
+<td>Joint M2/M5 mechanism; not the paper learned FGNN or its trained layout generator</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m3.ccr</td>
+<td>Official module adapter</td>
+<td>Official space generation and assembly; topology evaluated separately</td>
+<td>Current upstream snapshot differs from historical paper archive</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m3.ccr_raw</td>
+<td>Official module adapter</td>
+<td>Official space generation and assembly; topology evaluated separately</td>
+<td>Current upstream snapshot differs from historical paper archive</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m3.btg</td>
+<td>Official module adapter</td>
+<td>Official space generation and assembly; topology evaluated separately</td>
+<td>Current upstream snapshot differs from historical paper archive</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m3.vfg</td>
+<td>Official module adapter</td>
+<td>Official space generation and assembly; topology evaluated separately</td>
+<td>Current upstream snapshot differs from historical paper archive</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m3.polygonize</td>
+<td>Direct implementation</td>
+<td>Closed cycles of noded observed walls</td>
+<td>B-rep adaptation; not a complete reproduction of any cited scan/semantic segmentation pipeline</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m3.cell</td>
+<td>Direct implementation</td>
+<td>Planar arrangement and graph merging across unsupported boundaries</td>
+<td>B-rep adaptation; not a complete reproduction of any cited scan/semantic segmentation pipeline</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m3.watershed</td>
+<td>Direct implementation</td>
+<td>Occupancy distance-transform markers and watershed regions</td>
+<td>B-rep adaptation; not a complete reproduction of any cited scan/semantic segmentation pipeline</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m3.cage</td>
+<td>Official pretrained inference adapter</td>
+<td>Official ResNet50 weights, edge decoder and published polygon postprocessing</td>
+<td>Synthetic surface density domain shift. Complete active model tensors loaded; unused checkpoint linesegs_embed head recorded. Upstream PyTorch attention reference used on CUDA.</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m3.polyroom</td>
+<td>Official pretrained inference adapter</td>
+<td>Supplied Mask2Former initialization, uniform query sampling and PolyRoom pretrained refinement</td>
+<td>Official input helper CPU/CUDA mismatch fixed in isolated copy. This uses the supplied Mask2Former weights, while README also describes a Mask R-CNN option.</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m4.v1</td>
+<td>V1 adapter</td>
+<td>Exact polygon intersection and height overlap</td>
+<td></td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m4.projection</td>
+<td>Direct implementation</td>
+<td>Split explicit patches at adjacent space intersections and pair matching sides</td>
+<td></td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m4.grc</td>
+<td>Direct implementation</td>
+<td>STRtree screening and tolerant plan/height relation classification</td>
+<td>Conceptual inspiration only; not the original IFC/CAD GRC implementation. Explicit patch geometry is shared with projection builder.</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m4.native</td>
+<td>Official output adapter</td>
+<td>Extract shared native elements, owning spaces and geometry from official TTL</td>
+<td>Native relations retained; explicit BEM patches use common geometric builder and are separately labeled</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m5.shacl</td>
+<td>Standard engine / direct shapes</td>
+<td>pySHACL type/cardinality constraints, paired geometry and retained-assignment consistency</td>
+<td>Retained M4 assignment consistency is not independent missing-link inference. Geometry-only relation checking is reported separately.</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m5.shacl_repair</td>
+<td>Direct implementation</td>
+<td>Rebuild constraints and missing relations from retained geometric evidence</td>
+<td>No learned feedback; cannot invent lost walls or rooms without evidence</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m5.ultra</td>
+<td>Official pretrained inference</td>
+<td>ultra_3g zero-shot typed-tail ranking; original message passing</td>
+<td>No fine-tuning, numeric geometry or hidden/inverse target edges. Building-disjoint evaluation; domain transfer may be poor.</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m5.geometric_relations</td>
+<td>Direct implementation</td>
+<td>Host plane/overlap/orientation, storey elevation and adjacent polygon geometry</td>
+<td>Reference-space conditional upper bound in isolated KG experiment; not graph-only inference</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m6.direct</td>
+<td>V1 adapter</td>
+<td>Uniform thermal export from spaces and observed glazing</td>
+<td></td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m6.kg</td>
+<td>Direct implementation</td>
+<td>Final IDF consumes KG boundary vertices, bounds, pairedWith and hostedBy</td>
+<td>V1 thermal template reused; all its geometric surfaces are discarded before authoritative KG geometry is inserted</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m6.native</td>
+<td>Official implementation</td>
+<td>Official TTL roundtrip and native IDF export in isolated process</td>
+<td>Current snapshot exports EnergyPlus 26.1; raw native operating assumptions differ from uniform 23.1 comparison</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m6.legacy_native</td>
+<td>Archived official implementation</td>
+<td>Paper-package CCR/BTG, native TTL reload and native 23.1 IDF</td>
+<td>Only Linux path and local engine path compatibility adapted; original archived source preserved</td>
+<td>implemented</td>
+</tr>
+<tr>
+<td>m6.ifc_bim2sim</td>
+<td>Interchange / prerequisite probe</td>
+<td>IFC4 spaces and corresponding second-level boundary surfaces validated with IfcOpenShell</td>
+<td>PythonOCC unavailable; materials, operational data and window opening IFC objects not completed. No bim2sim energy result claimed.</td>
+<td>partial</td>
+</tr>
+<tr>
+<td>m7.energyplus</td>
+<td>Official engine / V2 output adapter</td>
+<td>Actual annual 8760-hour simulations; exact IDF/weather/engine cache; building and zone SQL outputs</td>
+<td>Hourly peaks are hourly mean thermal loads. Overlap crosswalk is accounting, not re-simulation of divided zones.</td>
+<td>implemented</td>
+</tr>
+</tbody>
+</table>
+<p>CAGE、PolyRoom、ULTRA 均执行官方预训练权重，未用本研究数据训练。CAGE 检查全部活跃权重均成功加载，另有 6 个上游未使用 <code>linesegs_embed</code> 键；不能称为严格全键加载。PolyRoom 使用发布的 Mask2Former 初始化权重与后续 PolyRoom 权重；输入辅助函数的 CPU/CUDA 混用在隔离副本中修复。逐文件适配补丁与权重 SHA-256 留存。</p>
+<p>学习模型输入为观测 B-rep 面按面积抽样得到的每层点密度图，每层预算 250,000 点、256×256 像素、每轴边界扩展 10%，没有真实扫描可见性过程。官方发布的归一化与后处理阈值保留；世界坐标回投不使用参考空间补房、裁剪或吸附。这一输入分布与模型训练数据不同。每层最多 20 个房间查询也限制其适用范围。</p>
+<p>Gestalt 方法仅借鉴可获取摘要中的闭合/邻近机制；KELSE 阅读全文后适配线段事件传播与图剪枝，没有复现完整扫描语义分割和原始点支持优化；factor_graph 是二元墙变量的阻尼 min-sum 与闭合高阶因子，不是原论文训练的 FGNN。GRC 是自主空间关系检查实现，不能称为原论文工具的源码复现。</p>
+<h2 id="3">3. 模块级实验结果</h2>
+<h3 id="31-m1-geometry-processing-results">3.1 M1 Geometry Processing Results</h3>
+<p>下表为历史 test 的 gap/displacement 条件。空间生成保持 CCR，M2 保持 none；coordinate snapping、尺度自适应容差、全局平行面规整与上游 cleansing 分别执行。近 Manhattan 先验不适用于任意倾斜建筑。</p>
+<table>
+<thead>
+<tr>
+<th>m1</th>
+<th>jobs</th>
+<th>successes</th>
+<th>buildings</th>
+<th>effective_space_f1</th>
+<th>effective_adjacency_f1</th>
+<th>boundary_1lsb_area_f1</th>
+<th>shared_2lsb_area_f1</th>
+<th>wall_surface_f1</th>
+<th>wall_distance_mean_m</th>
+<th>wall_direction_error_deg</th>
+<th>connected_endpoint_fraction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adaptive</td>
+<td>92</td>
+<td>92</td>
+<td>12</td>
+<td>0.9824</td>
+<td>0.9629</td>
+<td>0.9741</td>
+<td>0.9605</td>
+<td>0.9940</td>
+<td>0.0030</td>
+<td>0.2169</td>
+<td>0.9918</td>
+</tr>
+<tr>
+<td>identity</td>
+<td>92</td>
+<td>92</td>
+<td>12</td>
+<td>0.7669</td>
+<td>0.5176</td>
+<td>0.7039</td>
+<td>0.5306</td>
+<td>0.9429</td>
+<td>0.0151</td>
+<td>0.2169</td>
+<td>0.8450</td>
+</tr>
+<tr>
+<td>moosas_cleanse</td>
+<td>92</td>
+<td>92</td>
+<td>12</td>
+<td>0.7659</td>
+<td>0.5166</td>
+<td>0.7036</td>
+<td>0.5301</td>
+<td>0.9307</td>
+<td>0.0142</td>
+<td>0.3322</td>
+<td>0.7291</td>
+</tr>
+<tr>
+<td>regularize</td>
+<td>92</td>
+<td>92</td>
+<td>12</td>
+<td>0.9960</td>
+<td>0.9907</td>
+<td>0.9921</td>
+<td>0.9870</td>
+<td>0.9998</td>
+<td>0.0001</td>
+<td>0.2169</td>
+<td>0.9990</td>
+</tr>
+<tr>
+<td>snap</td>
+<td>92</td>
+<td>92</td>
+<td>12</td>
+<td>0.9962</td>
+<td>0.9913</td>
+<td>0.9932</td>
+<td>0.9890</td>
+<td>1.0000</td>
+<td>0.0000</td>
+<td>0.2169</td>
+<td>0.9992</td>
+</tr>
+</tbody>
+</table>
+<h3 id="32-m2-structural-recovery-results">3.2 M2 Structural Recovery Results</h3>
+<p>M1 固定 snap，M3 固定 CCR。下表区分外墙与内墙缺失；exterior 从仍可观测的水平面轮廓恢复外包络，不能据此声称可恢复完全没有证据的内部隔墙。</p>
+<table>
+<thead>
+<tr>
+<th>m2</th>
+<th>location</th>
+<th>jobs</th>
+<th>successes</th>
+<th>buildings</th>
+<th>effective_space_f1</th>
+<th>effective_adjacency_f1</th>
+<th>boundary_1lsb_area_f1</th>
+<th>shared_2lsb_area_f1</th>
+<th>missing_wall_recall</th>
+<th>new_wall_precision</th>
+<th>false_added_wall_area_m2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>conservative</td>
+<td>exterior</td>
+<td>36</td>
+<td>36</td>
+<td>12</td>
+<td>0.9914</td>
+<td>0.9730</td>
+<td>0.9886</td>
+<td>0.9784</td>
+<td>0.9949</td>
+<td>0.9603</td>
+<td>44.8335</td>
+</tr>
+<tr>
+<td>conservative</td>
+<td>interior</td>
+<td>33</td>
+<td>33</td>
+<td>11</td>
+<td>0.8710</td>
+<td>0.6891</td>
+<td>0.8869</td>
+<td>0.8100</td>
+<td>0.0677</td>
+<td>0.6095</td>
+<td>48.9093</td>
+</tr>
+<tr>
+<td>exterior</td>
+<td>exterior</td>
+<td>36</td>
+<td>36</td>
+<td>12</td>
+<td>0.9914</td>
+<td>0.9730</td>
+<td>0.9886</td>
+<td>0.9784</td>
+<td>0.9949</td>
+<td>0.9603</td>
+<td>44.8335</td>
+</tr>
+<tr>
+<td>exterior</td>
+<td>interior</td>
+<td>33</td>
+<td>33</td>
+<td>11</td>
+<td>0.8710</td>
+<td>0.6891</td>
+<td>0.8869</td>
+<td>0.8100</td>
+<td>0.0677</td>
+<td>0.6095</td>
+<td>48.9093</td>
+</tr>
+<tr>
+<td>factor_graph</td>
+<td>exterior</td>
+<td>36</td>
+<td>36</td>
+<td>12</td>
+<td>0.8760</td>
+<td>0.7567</td>
+<td>0.8337</td>
+<td>0.7765</td>
+<td>0.9824</td>
+<td>0.7002</td>
+<td>496.2825</td>
+</tr>
+<tr>
+<td>factor_graph</td>
+<td>interior</td>
+<td>33</td>
+<td>33</td>
+<td>11</td>
+<td>0.8589</td>
+<td>0.7270</td>
+<td>0.8159</td>
+<td>0.7542</td>
+<td>1.0000</td>
+<td>0.4068</td>
+<td>552.3832</td>
+</tr>
+<tr>
+<td>gestalt</td>
+<td>exterior</td>
+<td>36</td>
+<td>36</td>
+<td>12</td>
+<td>0.9906</td>
+<td>0.9710</td>
+<td>0.9875</td>
+<td>0.9758</td>
+<td>0.9949</td>
+<td>0.9599</td>
+<td>45.7260</td>
+</tr>
+<tr>
+<td>gestalt</td>
+<td>interior</td>
+<td>33</td>
+<td>33</td>
+<td>11</td>
+<td>0.8697</td>
+<td>0.6864</td>
+<td>0.8829</td>
+<td>0.8038</td>
+<td>0.0697</td>
+<td>0.6087</td>
+<td>54.7511</td>
+</tr>
+<tr>
+<td>kinetic</td>
+<td>exterior</td>
+<td>36</td>
+<td>36</td>
+<td>12</td>
+<td>0.6505</td>
+<td>0.4024</td>
+<td>0.5406</td>
+<td>0.3291</td>
+<td>0.0054</td>
+<td>0.8347</td>
+<td>4.8775</td>
+</tr>
+<tr>
+<td>kinetic</td>
+<td>interior</td>
+<td>33</td>
+<td>33</td>
+<td>11</td>
+<td>0.8663</td>
+<td>0.6885</td>
+<td>0.8817</td>
+<td>0.8012</td>
+<td>0.0020</td>
+<td>0.5021</td>
+<td>5.8418</td>
+</tr>
+<tr>
+<td>none</td>
+<td>exterior</td>
+<td>36</td>
+<td>36</td>
+<td>12</td>
+<td>0.6477</td>
+<td>0.4015</td>
+<td>0.5384</td>
+<td>0.3284</td>
+<td>0.0000</td>
+<td>—</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>none</td>
+<td>interior</td>
+<td>33</td>
+<td>33</td>
+<td>11</td>
+<td>0.8677</td>
+<td>0.6918</td>
+<td>0.8859</td>
+<td>0.8080</td>
+<td>0.0000</td>
+<td>—</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>short_gap</td>
+<td>exterior</td>
+<td>36</td>
+<td>36</td>
+<td>12</td>
+<td>0.6477</td>
+<td>0.4015</td>
+<td>0.5384</td>
+<td>0.3284</td>
+<td>0.0000</td>
+<td>—</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>short_gap</td>
+<td>interior</td>
+<td>33</td>
+<td>33</td>
+<td>11</td>
+<td>0.8677</td>
+<td>0.6918</td>
+<td>0.8859</td>
+<td>0.8080</td>
+<td>0.0000</td>
+<td>—</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>v1_milp</td>
+<td>exterior</td>
+<td>36</td>
+<td>36</td>
+<td>12</td>
+<td>0.8699</td>
+<td>0.7484</td>
+<td>0.8344</td>
+<td>0.7785</td>
+<td>0.9994</td>
+<td>0.7049</td>
+<td>492.6900</td>
+</tr>
+<tr>
+<td>v1_milp</td>
+<td>interior</td>
+<td>33</td>
+<td>33</td>
+<td>11</td>
+<td>0.8515</td>
+<td>0.7155</td>
+<td>0.8142</td>
+<td>0.7514</td>
+<td>1.0000</td>
+<td>0.4002</td>
+<td>560.9700</td>
+</tr>
+<tr>
+<td>v1_static</td>
+<td>exterior</td>
+<td>36</td>
+<td>36</td>
+<td>12</td>
+<td>0.8690</td>
+<td>0.7470</td>
+<td>0.8341</td>
+<td>0.7778</td>
+<td>1.0000</td>
+<td>0.6967</td>
+<td>530.1990</td>
+</tr>
+<tr>
+<td>v1_static</td>
+<td>interior</td>
+<td>33</td>
+<td>33</td>
+<td>11</td>
+<td>0.8515</td>
+<td>0.7155</td>
+<td>0.8142</td>
+<td>0.7514</td>
+<td>1.0000</td>
+<td>0.3898</td>
+<td>614.6321</td>
+</tr>
+</tbody>
+</table>
+<p>验证集的选择依据另列如下，后续保留多种机制而非按 test 结果只留下最优项。</p>
+<table>
+<thead>
+<tr>
+<th>m2</th>
+<th>location</th>
+<th>jobs</th>
+<th>effective_space_f1</th>
+<th>missing_wall_recall</th>
+<th>false_added_wall_area_m2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>conservative</td>
+<td>exterior</td>
+<td>18</td>
+<td>0.9887</td>
+<td>0.9929</td>
+<td>329.9940</td>
+</tr>
+<tr>
+<td>conservative</td>
+<td>interior</td>
+<td>18</td>
+<td>0.8893</td>
+<td>0.0514</td>
+<td>329.9940</td>
+</tr>
+<tr>
+<td>exterior</td>
+<td>exterior</td>
+<td>18</td>
+<td>0.9887</td>
+<td>0.9929</td>
+<td>329.9940</td>
+</tr>
+<tr>
+<td>exterior</td>
+<td>interior</td>
+<td>18</td>
+<td>0.8893</td>
+<td>0.0514</td>
+<td>329.9940</td>
+</tr>
+<tr>
+<td>factor_graph</td>
+<td>exterior</td>
+<td>18</td>
+<td>0.8558</td>
+<td>0.9327</td>
+<td>627.6270</td>
+</tr>
+<tr>
+<td>factor_graph</td>
+<td>interior</td>
+<td>18</td>
+<td>0.8395</td>
+<td>1.0000</td>
+<td>713.1960</td>
+</tr>
+<tr>
+<td>gestalt</td>
+<td>exterior</td>
+<td>18</td>
+<td>0.9806</td>
+<td>0.9929</td>
+<td>346.0590</td>
+</tr>
+<tr>
+<td>gestalt</td>
+<td>interior</td>
+<td>18</td>
+<td>0.8926</td>
+<td>0.0585</td>
+<td>337.1340</td>
+</tr>
+<tr>
+<td>kinetic</td>
+<td>exterior</td>
+<td>18</td>
+<td>0.7083</td>
+<td>0.0044</td>
+<td>22.0425</td>
+</tr>
+<tr>
+<td>kinetic</td>
+<td>interior</td>
+<td>18</td>
+<td>0.8996</td>
+<td>0.0070</td>
+<td>7.1400</td>
+</tr>
+<tr>
+<td>none</td>
+<td>exterior</td>
+<td>18</td>
+<td>0.7004</td>
+<td>0.0000</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>none</td>
+<td>interior</td>
+<td>18</td>
+<td>0.8960</td>
+<td>0.0000</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>short_gap</td>
+<td>exterior</td>
+<td>18</td>
+<td>0.7004</td>
+<td>0.0000</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>short_gap</td>
+<td>interior</td>
+<td>18</td>
+<td>0.8960</td>
+<td>0.0000</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>v1_milp</td>
+<td>exterior</td>
+<td>18</td>
+<td>0.8559</td>
+<td>1.0000</td>
+<td>797.2455</td>
+</tr>
+<tr>
+<td>v1_milp</td>
+<td>interior</td>
+<td>18</td>
+<td>0.8396</td>
+<td>1.0000</td>
+<td>844.6545</td>
+</tr>
+<tr>
+<td>v1_static</td>
+<td>exterior</td>
+<td>18</td>
+<td>0.8589</td>
+<td>1.0000</td>
+<td>823.2870</td>
+</tr>
+<tr>
+<td>v1_static</td>
+<td>interior</td>
+<td>18</td>
+<td>0.8432</td>
+<td>1.0000</td>
+<td>859.0185</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="外墙恢复与学习方法真实输出" src="../../figures/v2/exterior_recovery.png" /></p>
+<p>图 1：固定开发案例 4205 的外墙 L3 缺失，一层切片；标题 F1 为整栋建筑。该例用于检查机制，不代表总体平均。</p>
+<p><img alt="内部隔墙恢复失败诊断" src="../../figures/v2/interior_failure.png" /></p>
+<p>图 2：开发/验证池中 factor_graph 在内墙 L3 条件下最低空间 F1 的诊断案例（事后选择规则已记录）。同一建筑的空间数增加不保证拓扑正确；各楼层并非都在切片中显示。</p>
+<h3 id="33-m3-spatial-reconstruction-results">3.3 M3 Spatial Reconstruction Results</h3>
+<p>先报告统一 snap+short_gap 前处理后的几何替换结果。CCR baseline 的数据也可在 M2 short_gap 中定位；下表列出直接 CCR raw（只运行空间生成）、当前 BTG/VFG、polygonize、cell、watershed。</p>
+<table>
+<thead>
+<tr>
+<th>m3</th>
+<th>jobs</th>
+<th>successes</th>
+<th>buildings</th>
+<th>effective_space_f1</th>
+<th>effective_adjacency_f1</th>
+<th>boundary_1lsb_area_f1</th>
+<th>shared_2lsb_area_f1</th>
+<th>area_relative_error</th>
+<th>volume_relative_error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>btg</td>
+<td>35</td>
+<td>1</td>
+<td>12</td>
+<td>0.0417</td>
+<td>0.0417</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>0.0000</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>ccr_raw</td>
+<td>35</td>
+<td>35</td>
+<td>12</td>
+<td>0.6941</td>
+<td>0.5077</td>
+<td>0.6655</td>
+<td>0.5594</td>
+<td>0.3489</td>
+<td>0.3489</td>
+</tr>
+<tr>
+<td>cell</td>
+<td>35</td>
+<td>35</td>
+<td>12</td>
+<td>0.9357</td>
+<td>0.8566</td>
+<td>0.9391</td>
+<td>0.9032</td>
+<td>0.0078</td>
+<td>0.0078</td>
+</tr>
+<tr>
+<td>polygonize</td>
+<td>35</td>
+<td>35</td>
+<td>12</td>
+<td>0.7195</td>
+<td>0.5468</td>
+<td>0.6860</td>
+<td>0.5872</td>
+<td>0.3147</td>
+<td>0.3147</td>
+</tr>
+<tr>
+<td>vfg</td>
+<td>35</td>
+<td>34</td>
+<td>12</td>
+<td>0.6249</td>
+<td>0.4299</td>
+<td>0.6310</td>
+<td>0.5161</td>
+<td>0.3261</td>
+<td>0.3261</td>
+</tr>
+<tr>
+<td>watershed</td>
+<td>35</td>
+<td>35</td>
+<td>12</td>
+<td>0.0559</td>
+<td>0.0341</td>
+<td>0.0882</td>
+<td>0.1164</td>
+<td>0.1034</td>
+<td>0.1034</td>
+</tr>
+</tbody>
+</table>
+<p>再报告<strong>相同原始输入</strong>、identity+none 条件下的 CCR、polygonize、cell、CAGE、PolyRoom，避免将修复后几何方法直接当作学习模型的同输入对照。<code>none</code> location 对应 clean。</p>
+<table>
+<thead>
+<tr>
+<th>m3</th>
+<th>location</th>
+<th>jobs</th>
+<th>successes</th>
+<th>buildings</th>
+<th>effective_space_f1</th>
+<th>effective_adjacency_f1</th>
+<th>boundary_1lsb_area_f1</th>
+<th>shared_2lsb_area_f1</th>
+<th>area_relative_error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cage</td>
+<td>exterior</td>
+<td>12</td>
+<td>12</td>
+<td>12</td>
+<td>0.6404</td>
+<td>0.1549</td>
+<td>0.4643</td>
+<td>0.1857</td>
+<td>0.1851</td>
+</tr>
+<tr>
+<td>cage</td>
+<td>interior</td>
+<td>11</td>
+<td>11</td>
+<td>11</td>
+<td>0.5772</td>
+<td>0.0632</td>
+<td>0.4319</td>
+<td>0.0925</td>
+<td>0.2097</td>
+</tr>
+<tr>
+<td>cage</td>
+<td>none</td>
+<td>12</td>
+<td>12</td>
+<td>12</td>
+<td>0.7043</td>
+<td>0.1149</td>
+<td>0.4919</td>
+<td>0.1275</td>
+<td>0.1340</td>
+</tr>
+<tr>
+<td>ccr</td>
+<td>exterior</td>
+<td>12</td>
+<td>12</td>
+<td>12</td>
+<td>0.3920</td>
+<td>0.0999</td>
+<td>0.2666</td>
+<td>0.0850</td>
+<td>0.8478</td>
+</tr>
+<tr>
+<td>ccr</td>
+<td>interior</td>
+<td>11</td>
+<td>11</td>
+<td>11</td>
+<td>0.7836</td>
+<td>0.5506</td>
+<td>0.8140</td>
+<td>0.6986</td>
+<td>0.0540</td>
+</tr>
+<tr>
+<td>ccr</td>
+<td>none</td>
+<td>12</td>
+<td>12</td>
+<td>12</td>
+<td>0.9973</td>
+<td>0.9939</td>
+<td>0.9944</td>
+<td>0.9892</td>
+<td>0.0104</td>
+</tr>
+<tr>
+<td>cell</td>
+<td>exterior</td>
+<td>12</td>
+<td>12</td>
+<td>12</td>
+<td>0.9902</td>
+<td>0.9707</td>
+<td>0.9879</td>
+<td>0.9728</td>
+<td>0.0078</td>
+</tr>
+<tr>
+<td>cell</td>
+<td>interior</td>
+<td>11</td>
+<td>11</td>
+<td>11</td>
+<td>0.8047</td>
+<td>0.5743</td>
+<td>0.8211</td>
+<td>0.7178</td>
+<td>0.0086</td>
+</tr>
+<tr>
+<td>cell</td>
+<td>none</td>
+<td>12</td>
+<td>12</td>
+<td>12</td>
+<td>0.9958</td>
+<td>0.9894</td>
+<td>0.9933</td>
+<td>0.9850</td>
+<td>0.0078</td>
+</tr>
+<tr>
+<td>polygonize</td>
+<td>exterior</td>
+<td>12</td>
+<td>12</td>
+<td>12</td>
+<td>0.3920</td>
+<td>0.0999</td>
+<td>0.2666</td>
+<td>0.0850</td>
+<td>0.8478</td>
+</tr>
+<tr>
+<td>polygonize</td>
+<td>interior</td>
+<td>11</td>
+<td>11</td>
+<td>11</td>
+<td>0.7836</td>
+<td>0.5506</td>
+<td>0.8140</td>
+<td>0.7014</td>
+<td>0.0540</td>
+</tr>
+<tr>
+<td>polygonize</td>
+<td>none</td>
+<td>12</td>
+<td>12</td>
+<td>12</td>
+<td>0.9973</td>
+<td>0.9939</td>
+<td>0.9944</td>
+<td>0.9901</td>
+<td>0.0104</td>
+</tr>
+<tr>
+<td>polyroom</td>
+<td>exterior</td>
+<td>12</td>
+<td>12</td>
+<td>12</td>
+<td>0.6215</td>
+<td>0.1386</td>
+<td>0.4912</td>
+<td>0.1931</td>
+<td>0.2181</td>
+</tr>
+<tr>
+<td>polyroom</td>
+<td>interior</td>
+<td>11</td>
+<td>11</td>
+<td>11</td>
+<td>0.5042</td>
+<td>0.0509</td>
+<td>0.4281</td>
+<td>0.1021</td>
+<td>0.2527</td>
+</tr>
+<tr>
+<td>polyroom</td>
+<td>none</td>
+<td>12</td>
+<td>12</td>
+<td>12</td>
+<td>0.6270</td>
+<td>0.1398</td>
+<td>0.5019</td>
+<td>0.1926</td>
+<td>0.2077</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="学习输入与预测" src="../../figures/v2/density_and_learning.png" /></p>
+<p>图 3：真实密度图与官方预训练模型的像素预测。房间合并、相邻多边形不共边或重叠可能继续导致边界构建失败；模型推理成功并不保证可模拟。</p>
+<h3 id="34-m4-engineering-topology-results">3.4 M4 Engineering Topology Results</h3>
+<p>v1/projection/grc 使用独立参考空间作条件输入，用于隔离关系模块；native 读取官方 CCR 输出的 TTL 和共享 element，输入范围不同。所有 BEM 明确边界 patch 使用共同的投影分割与配对构造，因此不能把这些 patch 的指标差异归功于一个独立 native/GRC patch 算法。</p>
+<table>
+<thead>
+<tr>
+<th>method</th>
+<th>input_scope</th>
+<th>cases</th>
+<th>adjacency_f1</th>
+<th>boundary_1lsb_area_f1</th>
+<th>shared_2lsb_area_f1</th>
+<th>hosted_glazing_faces</th>
+<th>unhosted_glazing_faces</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>grc</td>
+<td>reference spaces</td>
+<td>24</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>350.7083</td>
+<td>1.1250</td>
+</tr>
+<tr>
+<td>native</td>
+<td>official CCR-predicted spaces</td>
+<td>24</td>
+<td>0.9964</td>
+<td>0.9965</td>
+<td>0.9886</td>
+<td>351.5000</td>
+<td>0.3333</td>
+</tr>
+<tr>
+<td>projection</td>
+<td>reference spaces</td>
+<td>24</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>0.9981</td>
+<td>350.7083</td>
+<td>1.1250</td>
+</tr>
+<tr>
+<td>v1</td>
+<td>reference spaces</td>
+<td>24</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>350.7083</td>
+<td>1.1250</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="边界与窗口宿主" src="../../figures/v2/boundary_and_hosts.png" /></p>
+<p>图 4：保存的三维边界 patch 与窗口宿主关系。一层切片中橙色是成对内部边界、蓝色是外/地面边界、绿色是窗口。</p>
+<h3 id="35-m5-knowledge-representation-and-reasoning-results">3.5 M5 Knowledge Representation and Reasoning Results</h3>
+<p>模块隔离实验在 24 栋建筑中遮蔽 adjacentZone、inStorey、hostedBy 的约 20% 关系，每类最多 24 条。邻接的反向边和确定性 paired-boundary 别名同时移除。ULTRA 只使用类型及可见图边，参考目标仅用于评价；全部候选原始分数留存。MRR/Hits 使用 filtered 排名，同分取平均名次；top-1 精确预测采用确定性字典序打破同分。下表为建筑宏平均，查询数另列。</p>
+<p>geometric_conditional 基线使用保留的参考空间几何，是模块条件上界；它与 graph-only ULTRA 的信息条件不同，不能解释为同信息量模型优劣。墙面/窗口宿主真值由 clean B-rep 与参考空间构造，并非独立人工标注。</p>
+<table>
+<thead>
+<tr>
+<th>method</th>
+<th>relation</th>
+<th>buildings</th>
+<th>queries</th>
+<th>mrr</th>
+<th>hits1</th>
+<th>hits10</th>
+<th>f1_top1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>geometry_conditional</td>
+<td>adjacentZone</td>
+<td>12</td>
+<td>72</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>1.0000</td>
+</tr>
+<tr>
+<td>geometry_conditional</td>
+<td>hostedBy</td>
+<td>12</td>
+<td>283</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>1.0000</td>
+</tr>
+<tr>
+<td>geometry_conditional</td>
+<td>inStorey</td>
+<td>12</td>
+<td>53</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>1.0000</td>
+<td>1.0000</td>
+</tr>
+<tr>
+<td>observed_relation_degree</td>
+<td>adjacentZone</td>
+<td>12</td>
+<td>72</td>
+<td>0.1498</td>
+<td>0.0452</td>
+<td>0.4359</td>
+<td>0.0452</td>
+</tr>
+<tr>
+<td>observed_relation_degree</td>
+<td>hostedBy</td>
+<td>12</td>
+<td>283</td>
+<td>0.0312</td>
+<td>0.0000</td>
+<td>0.0556</td>
+<td>0.0035</td>
+</tr>
+<tr>
+<td>observed_relation_degree</td>
+<td>inStorey</td>
+<td>12</td>
+<td>53</td>
+<td>0.2412</td>
+<td>0.0208</td>
+<td>1.0000</td>
+<td>0.0375</td>
+</tr>
+<tr>
+<td>ultra</td>
+<td>adjacentZone</td>
+<td>12</td>
+<td>72</td>
+<td>0.2935</td>
+<td>0.1109</td>
+<td>0.8182</td>
+<td>0.1109</td>
+</tr>
+<tr>
+<td>ultra</td>
+<td>hostedBy</td>
+<td>12</td>
+<td>283</td>
+<td>0.0341</td>
+<td>0.0035</td>
+<td>0.0556</td>
+<td>0.0035</td>
+</tr>
+<tr>
+<td>ultra</td>
+<td>inStorey</td>
+<td>12</td>
+<td>53</td>
+<td>0.5243</td>
+<td>0.2964</td>
+<td>1.0000</td>
+<td>0.2964</td>
+</tr>
+</tbody>
+</table>
+<p>共建立 826 条遮蔽查询，另注入 677 条类型正确但目标错误的宿主/楼层关系。仅类型/基数 SHACL 检出 0 条；基于保留 M4 赋值的一致性检查检出 677 条。另行执行、不读取存储 host/zone 目标 ID 的几何检查得到 TP=677、FP=0、FN=0，clean graph 误报 0 条。</p>
+<p>这些错误是随机选择的类型相容目标，并非近邻歧义或对抗性错误；几何检查的高分只说明该条件测试通过，不证明一般知识推理能力。<code>shacl_repair</code> 的作用是从保留几何重建关系；集成测试删除宿主边后，导出会阻塞，反馈恢复边后 IDF 与原始一致，证明 KG 被实际消费。</p>
+<p><img alt="ULTRA宿主关系错误" src="../../figures/v2/ultra_host_example.png" /></p>
+<p>图 5：固定案例的首条错误宿主查询，展示实际模型分数和参考目标排名。分数不是概率。</p>
+<h3 id="36-m6-information-transformation-results">3.6 M6 Information Transformation Results</h3>
+<p>direct 使用空间与观测窗生成统一模型；kg 的最终几何明确读取 KG <code>Boundary.vertices</code>、<code>bounds</code>、<code>pairedWith</code>、<code>hostedBy</code>，热工模板中的原几何会被移除。缺失宿主或非互反配对被拒绝。两者的字节一致性和关系删除/修复检查保存在 integration_checks.json。</p>
+<p>当前官方 MOOSAS 的 native TTL→IDF 最初在共用进程触发 eppy IDDAlreadySetError，错误记录保留；随后使用隔离进程执行，已记录 24 个独立结果。当前输出为 <strong>EnergyPlus 26.1 IDF</strong>，本轮统一引擎为 23.1，未把它们当作 23.1 仿真，也未声称已执行 26.1 能耗。</p>
+<p>历史论文包另外选取每个划分参考分区数最小/最大的 6 栋 clean 建筑，运行原始 CCR/BTG。只适配 Linux 路径及本地 23.1 引擎位置，原始归档不改动。历史 BTG 能执行，与当前快照 BTG 的失败必须分开记录。历史重建、KG roundtrip 与 native IDF 的实际结果如下。</p>
+<table>
+<thead>
+<tr>
+<th>case_id</th>
+<th>method</th>
+<th>reconstruction</th>
+<th>space_f1</th>
+<th>predicted_spaces</th>
+<th>native_export</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1082_33_71_166_497</td>
+<td>CCR</td>
+<td>ok</td>
+<td>1.0000</td>
+<td>33</td>
+<td>exported_after_KG_roundtrip</td>
+</tr>
+<tr>
+<td>4205_4_24_34_118</td>
+<td>CCR</td>
+<td>ok</td>
+<td>1.0000</td>
+<td>4</td>
+<td>exported_after_KG_roundtrip</td>
+</tr>
+<tr>
+<td>5497_36_52_169_472</td>
+<td>CCR</td>
+<td>ok</td>
+<td>1.0000</td>
+<td>36</td>
+<td>exported_after_KG_roundtrip</td>
+</tr>
+<tr>
+<td>6096_25_22_849_339</td>
+<td>CCR</td>
+<td>ok</td>
+<td>1.0000</td>
+<td>35</td>
+<td>"['wall_surface_298"</td>
+</tr>
+<tr>
+<td>6208_17_27_76_250</td>
+<td>CCR</td>
+<td>ok</td>
+<td>1.0000</td>
+<td>17</td>
+<td>exported_after_KG_roundtrip</td>
+</tr>
+<tr>
+<td>7067_8_9_32_96</td>
+<td>CCR</td>
+<td>ok</td>
+<td>1.0000</td>
+<td>8</td>
+<td>exported_after_KG_roundtrip</td>
+</tr>
+<tr>
+<td>1082_33_71_166_497</td>
+<td>BTG</td>
+<td>ok</td>
+<td>0.6667</td>
+<td>60</td>
+<td>list index out of range</td>
+</tr>
+<tr>
+<td>4205_4_24_34_118</td>
+<td>BTG</td>
+<td>ok</td>
+<td>0.2000</td>
+<td>16</td>
+<td>exported_after_KG_roundtrip</td>
+</tr>
+<tr>
+<td>5497_36_52_169_472</td>
+<td>BTG</td>
+<td>ok</td>
+<td>0.8780</td>
+<td>46</td>
+<td>list index out of range</td>
+</tr>
+<tr>
+<td>6096_25_22_849_339</td>
+<td>BTG</td>
+<td>ok</td>
+<td>0.3444</td>
+<td>116</td>
+<td>list index out of range</td>
+</tr>
+<tr>
+<td>6208_17_27_76_250</td>
+<td>BTG</td>
+<td>ok</td>
+<td>0.9189</td>
+<td>20</td>
+<td>list index out of range</td>
+</tr>
+<tr>
+<td>7067_8_9_32_96</td>
+<td>BTG</td>
+<td>ok</td>
+<td>1.0000</td>
+<td>8</td>
+<td>exported_after_KG_roundtrip</td>
+</tr>
+</tbody>
+</table>
+<p>当前隔离 native 导出状态：{'ok': 24}。</p>
+<table>
+<thead>
+<tr>
+<th>case_id</th>
+<th>method</th>
+<th>status</th>
+<th>hours</th>
+<th>severe_errors</th>
+<th>fatal_errors</th>
+<th>heating_kwh</th>
+<th>cooling_kwh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1082_33_71_166_497</td>
+<td>CCR</td>
+<td>failed</td>
+<td>—</td>
+<td>2</td>
+<td>1</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>4205_4_24_34_118</td>
+<td>BTG</td>
+<td>failed</td>
+<td>—</td>
+<td>38</td>
+<td>1</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>4205_4_24_34_118</td>
+<td>CCR</td>
+<td>ok</td>
+<td>8760.0000</td>
+<td>0</td>
+<td>0</td>
+<td>265615.2965</td>
+<td>393047.8465</td>
+</tr>
+<tr>
+<td>5497_36_52_169_472</td>
+<td>CCR</td>
+<td>ok</td>
+<td>8760.0000</td>
+<td>0</td>
+<td>0</td>
+<td>1360879.7049</td>
+<td>1709247.6759</td>
+</tr>
+<tr>
+<td>6208_17_27_76_250</td>
+<td>CCR</td>
+<td>failed</td>
+<td>—</td>
+<td>2</td>
+<td>1</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>7067_8_9_32_96</td>
+<td>BTG</td>
+<td>ok</td>
+<td>8760.0000</td>
+<td>0</td>
+<td>0</td>
+<td>244420.6357</td>
+<td>192970.2833</td>
+</tr>
+<tr>
+<td>7067_8_9_32_96</td>
+<td>CCR</td>
+<td>ok</td>
+<td>8760.0000</td>
+<td>0</td>
+<td>0</td>
+<td>245294.8042</td>
+<td>194248.7055</td>
+</tr>
+</tbody>
+</table>
+<p>参考空间条件下的 M6 直接/KG 转换：</p>
+<table>
+<thead>
+<tr>
+<th>method</th>
+<th>attempts</th>
+<th>successes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>direct</td>
+<td>24</td>
+<td>24</td>
+</tr>
+<tr>
+<td>kg</td>
+<td>24</td>
+<td>24</td>
+</tr>
+</tbody>
+</table>
+<p>历史 native 模拟保留上游运行参数，与统一热工结果单独存放；不能直接比较数值差异并全部归因于几何。具体 EnergyPlus 严重错误及对应 ERR 文件见 <a href="../../results/v2/failure_index.json">失败证据索引</a>。</p>
+<p>SHACL 的类型/基数约束作用于已经存在的节点，整类边界节点缺失时不一定违反这些规则；M6 另外执行“必须有热工边界”的导出检查。不能把 SHACL conforms 单独当作完整建筑模型可模拟的证明。</p>
+<p>IFC4 兼容试验导出 19 个 IfcSpace、326 个二级空间边界面，其中 184 个面具有对应边界，IfcOpenShell 语法验证错误为 0。材料层厚、热物性、HVAC/运行信息和窗口 opening 实体尚未完整表达，PythonOCC 不可用。因此这是互操作与前置依赖检查，<strong>没有完成 bim2sim 模拟，不报告其能耗结果</strong>。</p>
+<h3 id="37-m7-engineering-performance-results">3.7 M7 Engineering Performance Results</h3>
+<p>6 个参考建筑按历史 test 参考分区数的固定等间距排名选择，未查看模型或能耗误差再挑样本。每栋使用 clean、内/外墙缺失 L3、外墙位移 L3，保留原有不适用项。7 条流程共 161 条条件。完整 SQL、ERR、输入 IDF、逐时建筑和分区数据保存在各自仿真缓存内；相同 IDF+天气+引擎可复用真实计算。</p>
+<table>
+<thead>
+<tr>
+<th>pipeline_id</th>
+<th>jobs</th>
+<th>successes</th>
+<th>buildings</th>
+<th>compared_buildings</th>
+<th>heating_building_relative_error</th>
+<th>cooling_building_relative_error</th>
+<th>heating_crosswalk_annual_zone_nmae</th>
+<th>cooling_crosswalk_annual_zone_nmae</th>
+<th>unmatched_reference_count</th>
+<th>unmatched_prediction_count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A_common_thermal</td>
+<td>23</td>
+<td>23</td>
+<td>6</td>
+<td>6</td>
+<td>0.3240</td>
+<td>0.4018</td>
+<td>0.4878</td>
+<td>0.4267</td>
+<td>7.6806</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>B_v1_geometry</td>
+<td>23</td>
+<td>23</td>
+<td>6</td>
+<td>6</td>
+<td>0.2241</td>
+<td>0.2527</td>
+<td>0.3035</td>
+<td>0.2742</td>
+<td>5.6806</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>C_exterior_geometry</td>
+<td>23</td>
+<td>23</td>
+<td>6</td>
+<td>6</td>
+<td>0.0056</td>
+<td>0.0021</td>
+<td>0.0224</td>
+<td>0.0232</td>
+<td>1.3333</td>
+<td>0.1667</td>
+</tr>
+<tr>
+<td>D_cage</td>
+<td>23</td>
+<td>3</td>
+<td>6</td>
+<td>1</td>
+<td>0.3272</td>
+<td>0.6445</td>
+<td>0.3280</td>
+<td>0.6449</td>
+<td>0.0000</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>D_polyroom</td>
+<td>23</td>
+<td>3</td>
+<td>6</td>
+<td>1</td>
+<td>0.3166</td>
+<td>0.6551</td>
+<td>0.3167</td>
+<td>0.6552</td>
+<td>0.0000</td>
+<td>0.0000</td>
+</tr>
+<tr>
+<td>E_knowledge_feedback</td>
+<td>23</td>
+<td>23</td>
+<td>6</td>
+<td>6</td>
+<td>0.0056</td>
+<td>0.0021</td>
+<td>0.0224</td>
+<td>0.0232</td>
+<td>1.3333</td>
+<td>0.1667</td>
+</tr>
+<tr>
+<td>F_joint_factor</td>
+<td>23</td>
+<td>23</td>
+<td>6</td>
+<td>6</td>
+<td>0.0122</td>
+<td>0.0037</td>
+<td>0.0279</td>
+<td>0.0120</td>
+<td>0.6250</td>
+<td>5.8750</td>
+</tr>
+</tbody>
+</table>
+<p><code>D_cage</code> 的能耗误差实际来自 3 个成功条件、1 栋建筑；这些条件误差不能与覆盖全部建筑的路线直接当作总体优劣排名。</p>
+<p><code>D_polyroom</code> 的能耗误差实际来自 3 个成功条件、1 栋建筑；这些条件误差不能与覆盖全部建筑的路线直接当作总体优劣排名。</p>
+<p>误差列只对成功并有参考比较的条件计算，必须与 successes/jobs 一起阅读。建筑误差可能较小但分区误差较大；未匹配房间不从 crosswalk 总体统计中删除。完整逐时 MAE/RMSE、小时峰值、未映射能量和拆分/合并统计见 energy_cases.csv/json，每个 energy_comparison.json 保留权重矩阵与逐参考分区记录。</p>
+<p><code>severe_errors</code>/<code>warnings</code> 记录 ERR 中显式标记行的数量；EnergyPlus 可把多个退化面合并成一条消息，因此它们可能与引擎末尾的累计错误数量不同。原始 ERR 是错误细节的依据。</p>
+<p><img alt="分区能耗诊断" src="../../figures/v2/zone_energy_example.png" /></p>
+<p>图 6：成功的学习流程中供暖分区 NMAE 最大的条件，属于明确事后选择的失败诊断，不代表平均性能。</p>
+<h2 id="4">4. 逐模块替换实验</h2>
+<p>M1：固定 M2=none、M3=CCR、M4=v1；M2：固定 M1=snap、M3=CCR、M4=v1；M3 repaired：固定 M1=snap、M2=short_gap；M3 raw：固定 M1=identity、M2=none、M4=projection。每个条件的实际输入与参数均在 <code>configs/v2/*manifest.json</code> 及逐案例 <code>job.json</code>。</p>
+<p>M4 使用参考空间/原生空间分别标注输入；M5 使用独立遮蔽图与可见几何条件；M6 验证同一几何下 direct、KG 与原生路径，避免混合热工假设。这些条件输入实验是模块功能与误差定位工具，不等于端到端生成的最终性能。</p>
+<h2 id="5">5. 联合模块实验</h2>
+<p>regularize+exterior/kinetic/gestalt/factor_graph 与 cell/polygonize 的实际联合配置如下，历史 test 汇总与开发/验证结果一并保存在 joint 表。</p>
+<table>
+<thead>
+<tr>
+<th>m1</th>
+<th>m2</th>
+<th>m3</th>
+<th>jobs</th>
+<th>successes</th>
+<th>buildings</th>
+<th>effective_space_f1</th>
+<th>effective_adjacency_f1</th>
+<th>boundary_1lsb_area_f1</th>
+<th>shared_2lsb_area_f1</th>
+<th>area_relative_error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>regularize</td>
+<td>exterior</td>
+<td>cell</td>
+<td>35</td>
+<td>35</td>
+<td>12</td>
+<td>0.9357</td>
+<td>0.8566</td>
+<td>0.9391</td>
+<td>0.9032</td>
+<td>0.0078</td>
+</tr>
+<tr>
+<td>regularize</td>
+<td>factor_graph</td>
+<td>cell</td>
+<td>35</td>
+<td>35</td>
+<td>12</td>
+<td>0.8718</td>
+<td>0.7507</td>
+<td>0.8334</td>
+<td>0.7768</td>
+<td>0.0078</td>
+</tr>
+<tr>
+<td>regularize</td>
+<td>gestalt</td>
+<td>polygonize</td>
+<td>35</td>
+<td>35</td>
+<td>12</td>
+<td>0.9310</td>
+<td>0.8474</td>
+<td>0.9365</td>
+<td>0.8973</td>
+<td>0.0078</td>
+</tr>
+<tr>
+<td>regularize</td>
+<td>kinetic</td>
+<td>cell</td>
+<td>35</td>
+<td>35</td>
+<td>12</td>
+<td>0.9350</td>
+<td>0.8551</td>
+<td>0.9375</td>
+<td>0.8995</td>
+<td>0.0078</td>
+</tr>
+</tbody>
+</table>
+<p>CAGE/PolyRoom 在缺墙情况下直接生成空间，可视为 M2+M3 联合重建机制，结果列于原始输入 M3 表；factor_graph 同时使用 M2 候选结构与 M5 风格的闭合约束，但它没有训练工程知识图谱模型。SHACL feedback 是 M4→M5→M6 关系修复链。上述联合模块的称谓指实际数据与约束流，不增加未执行的算法步骤。</p>
+<h2 id="6">6. 完整流程实验</h2>
+<table>
+<thead>
+<tr>
+<th>pipeline_id</th>
+<th>m1</th>
+<th>m2</th>
+<th>m3</th>
+<th>m4</th>
+<th>m5</th>
+<th>m6</th>
+<th>m7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A_common_thermal</td>
+<td>identity</td>
+<td>none</td>
+<td>ccr</td>
+<td>native</td>
+<td>shacl</td>
+<td>kg</td>
+<td>energyplus</td>
+</tr>
+<tr>
+<td>B_v1_geometry</td>
+<td>snap</td>
+<td>short_gap</td>
+<td>ccr</td>
+<td>v1</td>
+<td>shacl</td>
+<td>direct</td>
+<td>energyplus</td>
+</tr>
+<tr>
+<td>C_exterior_geometry</td>
+<td>regularize</td>
+<td>exterior</td>
+<td>ccr</td>
+<td>projection</td>
+<td>shacl</td>
+<td>kg</td>
+<td>energyplus</td>
+</tr>
+<tr>
+<td>D_cage</td>
+<td>identity</td>
+<td>none</td>
+<td>cage</td>
+<td>projection</td>
+<td>shacl</td>
+<td>kg</td>
+<td>energyplus</td>
+</tr>
+<tr>
+<td>D_polyroom</td>
+<td>identity</td>
+<td>none</td>
+<td>polyroom</td>
+<td>projection</td>
+<td>shacl</td>
+<td>kg</td>
+<td>energyplus</td>
+</tr>
+<tr>
+<td>E_knowledge_feedback</td>
+<td>regularize</td>
+<td>exterior</td>
+<td>ccr</td>
+<td>grc</td>
+<td>shacl_repair</td>
+<td>kg</td>
+<td>energyplus</td>
+</tr>
+<tr>
+<td>F_joint_factor</td>
+<td>snap</td>
+<td>factor_graph</td>
+<td>cell</td>
+<td>projection</td>
+<td>shacl</td>
+<td>kg</td>
+<td>energyplus</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>pipeline_id</th>
+<th>jobs</th>
+<th>successes</th>
+<th>geometry_space_f1</th>
+<th>geometry_adjacency_f1</th>
+<th>geometry_boundary_1lsb_area_f1</th>
+<th>geometry_shared_2lsb_area_f1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A_common_thermal</td>
+<td>23</td>
+<td>23</td>
+<td>0.7237</td>
+<td>0.5276</td>
+<td>0.6616</td>
+<td>0.5295</td>
+</tr>
+<tr>
+<td>B_v1_geometry</td>
+<td>23</td>
+<td>23</td>
+<td>0.7863</td>
+<td>0.6645</td>
+<td>0.7649</td>
+<td>0.6935</td>
+</tr>
+<tr>
+<td>C_exterior_geometry</td>
+<td>23</td>
+<td>23</td>
+<td>0.9615</td>
+<td>0.9099</td>
+<td>0.9654</td>
+<td>0.9442</td>
+</tr>
+<tr>
+<td>D_cage</td>
+<td>23</td>
+<td>3</td>
+<td>0.7042</td>
+<td>0.2269</td>
+<td>0.4944</td>
+<td>0.2380</td>
+</tr>
+<tr>
+<td>D_polyroom</td>
+<td>23</td>
+<td>3</td>
+<td>0.6657</td>
+<td>0.1667</td>
+<td>0.5098</td>
+<td>0.1645</td>
+</tr>
+<tr>
+<td>E_knowledge_feedback</td>
+<td>23</td>
+<td>23</td>
+<td>0.9615</td>
+<td>0.9099</td>
+<td>0.9654</td>
+<td>0.9465</td>
+</tr>
+<tr>
+<td>F_joint_factor</td>
+<td>23</td>
+<td>23</td>
+<td>0.8737</td>
+<td>0.7371</td>
+<td>0.8184</td>
+<td>0.7434</td>
+</tr>
+</tbody>
+</table>
+<p>A_common_thermal 保留官方 CCR 与 native 拓扑来源，但转换使用统一 KG 热工模板；它不是上游原生热工模型。B_v1_geometry 采用 V1 几何链和 direct 导出。C/E 的几何相同，E 增加 GRC/SHACL 反馈；如果最终 IDF 相同，会命中同一真实模拟缓存。F 联合二元因子图与 cell 空间生成。完整链中的学习方法没有在输出后额外加入以参考数据为依据的修复。</p>
+<p>逐条条件状态、几何分数、失败阶段、墙面宿主审计与能耗对应关系见 <a href="../../results/v2/full_pipeline_results.json">full_pipeline_results.json</a>。</p>
+<p>实际 C/E 配对中，23/23 个条件的 IDF 字节哈希一致。该完整流程对照没有显示额外能耗改善；知识反馈修复能力由独立删除宿主边的干预测试验证，不能据此声称它在所有原始缺陷条件下改善性能。</p>
+<table>
+<thead>
+<tr>
+<th>pipeline</th>
+<th>conditions</th>
+<th>status_counts</th>
+<th>failure_summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A_common_thermal</td>
+<td>23</td>
+<td>{'ok': 23}</td>
+<td>{}</td>
+</tr>
+<tr>
+<td>B_v1_geometry</td>
+<td>23</td>
+<td>{'ok': 23}</td>
+<td>{}</td>
+</tr>
+<tr>
+<td>C_exterior_geometry</td>
+<td>23</td>
+<td>{'ok': 23}</td>
+<td>{}</td>
+</tr>
+<tr>
+<td>D_cage</td>
+<td>23</td>
+<td>{'failed': 17, 'ok': 3, 'simulation_failed': 3}</td>
+<td>{'Overlapping reconstructed spaces: space_0 and space_1': 5, 'Overlapping reconstructed spaces: space_15 and space_16': 1, 'Overlapping reconstructed spaces: space_1 and space_3': 1, 'Overlapping reconstructed spaces: space_4 and space_5': 1, 'Overlapping reconstructed spaces: space_8 and space_9': 3, 'Overlapping reconstructed spaces: space_3 and space_4': 1, 'Overlapping reconstructed spaces: space_1 and space_2': 4, 'Overlapping reconstructed spaces: space_6 and space_8': 1, 'failed': 3}</td>
+</tr>
+<tr>
+<td>D_polyroom</td>
+<td>23</td>
+<td>{'failed': 20, 'ok': 3}</td>
+<td>{'Overlapping reconstructed spaces: space_3 and space_4': 7, 'Overlapping reconstructed spaces: space_6 and space_7': 2, 'Overlapping reconstructed spaces: space_0 and space_1': 4, 'Overlapping reconstructed spaces: space_1 and space_2': 1, 'Overlapping reconstructed spaces: space_1 and space_3': 2, 'Overlapping reconstructed spaces: space_2 and space_3': 1, 'Overlapping reconstructed spaces: space_4 and space_5': 3}</td>
+</tr>
+<tr>
+<td>E_knowledge_feedback</td>
+<td>23</td>
+<td>{'ok': 23}</td>
+<td>{}</td>
+</tr>
+<tr>
+<td>F_joint_factor</td>
+<td>23</td>
+<td>{'ok': 23}</td>
+<td>{}</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7">7. 完成状态、失败与适用范围</h2>
+<p>已完成实际运行的部分包括：模块接口；V1 适配；新几何/结构/空间机制；CAGE、PolyRoom 和 ULTRA 官方预训练推理；明确边界和 KG；SHACL 与条件几何关系检验；direct/KG 导出；当前 native 导出；历史 CCR/BTG 与 native 路径；建筑及分区全年模拟。运行成功不等于科学假设成立，算法失败也属于本轮结果。</p>
+<p>部分完成：IFC/bim2sim 为互操作与依赖检查；当前原生 26.1 输出只完成导出；论文级 Gestalt、KELSE、FGNN、GRC 的完整原始任务未复现。暂缓方法包括 CGAL 专项实现、RulE 联合训练、VectorFloorSeg/FP-MAE 等语义或专用训练路线，以及异质运行场景扩展。完整候选登记和原因如下。</p>
+<table>
+<thead>
+<tr>
+<th>title</th>
+<th>doi</th>
+<th>url</th>
+<th>v2_usage</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Enhancement and validation of ifcOWL ontology based on Shapes Constraint Language (SHACL)</td>
+<td>10.1016/j.autcon.2024.105293</td>
+<td>https://doi.org/10.1016/j.autcon.2024.105293</td>
+<td>SHACL concept / own shapes</td>
+<td>adapted / probed</td>
+</tr>
+<tr>
+<td>BIM-based semantic enrichment and knowledge graph generation via geometric relation checking</td>
+<td>10.1016/j.autcon.2025.106081</td>
+<td>https://www.sciencedirect.com/science/article/pii/S0926580525001219</td>
+<td>independent spatial relation checking</td>
+<td>adapted / probed</td>
+</tr>
+<tr>
+<td>Open-source framework for automated generation of building energy performance simulation models and beyond from BIM Data</td>
+<td>10.1016/j.autcon.2025.106427</td>
+<td>https://www.sciencedirect.com/science/article/pii/S0926580525004674</td>
+<td>bim2sim compatibility probe</td>
+<td>adapted / probed</td>
+</tr>
+<tr>
+<td>Automated generation of building energy model geometry from BIM-derived space and opening volumes</td>
+<td>10.1016/j.autcon.2026.106840</td>
+<td>https://doi.org/10.1016/j.autcon.2026.106840</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>Evaluating simplified building models' sensitivity to climate data for energy retrofit optimization</td>
+<td>10.1016/j.buildenv.2025.113885</td>
+<td>https://doi.org/10.1016/j.buildenv.2025.113885</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>A knowledge graph-based framework to automate the generation of building energy models using geometric relation checking and HVAC topology establishment</td>
+<td>10.1016/j.enbuild.2024.115035</td>
+<td>https://doi.org/10.1016/j.enbuild.2024.115035</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>Percentage-based thermal zoning approach for enhanced stock-level building energy performance modelling</td>
+<td>10.1016/j.enbuild.2024.115231</td>
+<td>https://doi.org/10.1016/j.enbuild.2024.115231</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>Implications of geometry simplification in dynamic building energy modeling: Comparative analysis of detailed and simplified geometries</td>
+<td>10.1016/j.enbuild.2026.117839</td>
+<td>https://doi.org/10.1016/j.enbuild.2026.117839</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>Automated BIM-to-BEM reconstruction for EnergyPlus thermal load simulation using BIM-derived room boundary data</td>
+<td>10.1016/j.enbuild.2026.118264</td>
+<td>https://doi.org/10.1016/j.enbuild.2026.118264</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>Semantic-aware room-level indoor modeling from point clouds</td>
+<td>10.1016/j.jag.2024.103685</td>
+<td>https://doi.org/10.1016/j.jag.2024.103685</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>Floor plan reconstruction from indoor 3D point clouds using iterative RANSAC line segmentation</td>
+<td>10.1016/j.jobe.2024.109238</td>
+<td>https://doi.org/10.1016/j.jobe.2024.109238</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>BIM geometric error detection for building energy model generation</td>
+<td>10.1016/j.jobe.2026.115667</td>
+<td>https://doi.org/10.1016/j.jobe.2026.115667</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>Automatic 3D reconstruction of indoor building point clouds under occlusion based on gestalt rules</td>
+<td>10.1080/17538947.2025.2545582</td>
+<td>https://doi.org/10.1080/17538947.2025.2545582</td>
+<td>Gestalt-inspired adaptation</td>
+<td>adapted / probed</td>
+</tr>
+<tr>
+<td>Lightweight geometry-guided automated 3D indoor reconstruction from point clouds</td>
+<td>10.1080/17538947.2026.2741454</td>
+<td>https://doi.org/10.1080/17538947.2026.2741454</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>Kinetic Expansion of Linear Structural Elements: A Hybrid Method for Floorplan Reconstruction From Indoor Scene Point Cloud</td>
+<td>10.1109/JSTARS.2025.3615609</td>
+<td>https://doi.org/10.1109/JSTARS.2025.3615609</td>
+<td>kinetic adaptation</td>
+<td>adapted / probed</td>
+</tr>
+<tr>
+<td>Extraction of Line Segments from Indoor Point Clouds under Building Geometric Regularization Constraints</td>
+<td>10.13203/j.whugis20240384</td>
+<td>https://ch.whu.edu.cn/article/doi/10.13203/j.whugis20240384</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td></td>
+<td>10.24433/CO.2302305.v2</td>
+<td>https://doi.org/10.24433/CO.2302305.v2</td>
+<td>archived code execution</td>
+<td>adapted / probed</td>
+</tr>
+<tr>
+<td>A stable geometry transformation module from 3D geometry data to building energy model</td>
+<td>10.26868/25222708.2025.1299</td>
+<td>https://doi.org/10.26868/25222708.2025.1299</td>
+<td>MOOSAS existing framework</td>
+<td>adapted / probed</td>
+</tr>
+<tr>
+<td>FP-MAE: A Self-Supervised Model for Floorplan Generation with Incomplete Inputs</td>
+<td>10.3390/buildings16030558</td>
+<td>https://doi.org/10.3390/buildings16030558</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>A Semantic Scan-to-IFC Pipeline for Automated Generation of BEM-Ready Building Models from Mobile Indoor Scanning Data</td>
+<td>10.3390/buildings16153036</td>
+<td>https://doi.org/10.3390/buildings16153036</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>From Point Clouds to Coherent Rooms: A Topology-Driven Approach for Indoor Space Subdivision</td>
+<td>10.3390/ijgi15070300</td>
+<td>https://doi.org/10.3390/ijgi15070300</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>A New Framework for Generating Indoor 3D Digital Models from Point Clouds</td>
+<td>10.3390/rs16183462</td>
+<td>https://doi.org/10.3390/rs16183462</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>Space-Driven Knowledge: A Topological Framework for Semantic Inference in Buildings</td>
+<td>10.35490/EC3.2026.407</td>
+<td>https://doi.org/10.35490/EC3.2026.407</td>
+<td>literature candidate; no dedicated reproduction in this release</td>
+<td>deferred or background reference</td>
+</tr>
+<tr>
+<td>CAGE</td>
+<td>—</td>
+<td>https://github.com/ee-Liu/CAGE</td>
+<td>official pretrained inference</td>
+<td>implemented/adapted</td>
+</tr>
+<tr>
+<td>PolyRoom</td>
+<td>—</td>
+<td>https://github.com/3dv-casia/PolyRoom</td>
+<td>official pretrained inference</td>
+<td>implemented/adapted</td>
+</tr>
+<tr>
+<td>ULTRA</td>
+<td>—</td>
+<td>https://github.com/DeepGraphLearning/ULTRA</td>
+<td>official pretrained inference</td>
+<td>implemented/adapted</td>
+</tr>
+<tr>
+<td>Constrained Layout Generation with Factor Graphs</td>
+<td>—</td>
+<td>https://arxiv.org/abs/2404.00385</td>
+<td>binary constraint mechanism adapted; not learned FGNN</td>
+<td>implemented/adapted</td>
+</tr>
+<tr>
+<td>RulE</td>
+<td>—</td>
+<td>https://github.com/XiaojuanTang/RuLE</td>
+<td>deferred: rule mining / joint rule embedding training not implemented</td>
+<td>deferred/background</td>
+</tr>
+<tr>
+<td>VectorFloorSeg</td>
+<td>—</td>
+<td>https://openaccess.thecvf.com/content/CVPR2023/html/Yang_VectorFloorSeg_Two-Stream_Graph_Attention_Network_for_Vectorized_Roughcast_Floorplan_Segmentation_CVPR_2023_paper.html</td>
+<td>deferred: dedicated two-stream training and semantic inputs</td>
+<td>deferred/background</td>
+</tr>
+<tr>
+<td>SimpliCity</td>
+<td>—</td>
+<td>https://arxiv.org/abs/2404.08104</td>
+<td>deferred: building exterior partition model differs from interior B-rep experiment</td>
+<td>deferred/background</td>
+</tr>
+<tr>
+<td>CGAL Shape Regularization</td>
+<td>—</td>
+<td>https://doc.cgal.org/latest/Shape_regularization/index.html</td>
+<td>deferred: own weighted plane consensus used; no CGAL claim</td>
+<td>deferred/background</td>
+</tr>
+<tr>
+<td>Measuring Impact: Evaluating Thermal Zoning Simplification</td>
+<td>—</td>
+<td>https://www.pnnl.gov/publications/measuring-impact-evaluating-thermal-zoning-simplification-energy-efficiency-measures</td>
+<td>background for zone-level evaluation; no reproduction of its efficiency-measure study</td>
+<td>deferred/background</td>
+</tr>
+</tbody>
+</table>
+<p>正式几何矩阵失败汇总：</p>
+<table>
+<thead>
+<tr>
+<th>m3</th>
+<th>status</th>
+<th>jobs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>btg</td>
+<td>failed</td>
+<td>70</td>
+</tr>
+<tr>
+<td>vfg</td>
+<td>failed</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<p>主要限制：数据是合成 B-rep 缺陷而非真实扫描；空间和图谱参考并非全部独立人工标注；M2 内墙恢复存在不可辨识性；学习模型未做领域微调；原生软件版本与引擎版本不同；历史 test 已被观察；能源 crosswalk 是核算对应关系；统一运行假设未覆盖真实多用途、HVAC 和运行误差。因此这些结果可支持下一轮问题定位，尚不足以直接形成跨数据集或实测建筑泛化结论。</p>
+<h2 id="8">8. 资源与复现索引</h2>
+<table>
+<thead>
+<tr>
+<th>内容</th>
+<th>位置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>模块代码与数据契约</td>
+<td><code>src/fur_v2/</code>、<code>src/fur_v2/common/schema.py</code></td>
+</tr>
+<tr>
+<td>一键顺序运行</td>
+<td><code>scripts/v2/reproduce.sh</code>，环境安装 <code>scripts/v2/bootstrap.sh</code></td>
+</tr>
+<tr>
+<td>参数、矩阵、冻结哈希</td>
+<td><code>configs/v2/</code></td>
+</tr>
+<tr>
+<td>全部条件指标与汇总表</td>
+<td><code>results/v2/tables/</code>，同时提供 CSV 和 JSON</td>
+</tr>
+<tr>
+<td>执行数量与完成登记</td>
+<td><code>results/v2/summary.json</code>、<code>experiment_registry.json</code></td>
+</tr>
+<tr>
+<td>几何与学习逐案例文件</td>
+<td><code>experiments/v2/{development,historical,learning_benchmark,raw_m3_benchmark}/</code></td>
+</tr>
+<tr>
+<td>模块缓存/学习点云与权重加载审计</td>
+<td><code>experiments/v2/cache/</code></td>
+</tr>
+<tr>
+<td>知识图谱遮蔽输入、真值和错误注入</td>
+<td><code>data/v2/knowledge/</code></td>
+</tr>
+<tr>
+<td>ULTRA 候选分数</td>
+<td><code>experiments/v2/ultra/</code></td>
+</tr>
+<tr>
+<td>当前/历史原生输出</td>
+<td><code>experiments/v2/boundary_transform/</code>、<code>experiments/v2/legacy/</code></td>
+</tr>
+<tr>
+<td>统一全流程与参考模拟</td>
+<td><code>experiments/v2/full_pipeline/</code>、<code>reference_energy/</code>、<code>energy_cache/</code></td>
+</tr>
+<tr>
+<td>全部执行日志与失败 traceback</td>
+<td><code>logs/v2/</code>、每个实验的 <code>process.log</code>/<code>result.json</code></td>
+</tr>
+<tr>
+<td>定性图、SVG 和实际绘图数据</td>
+<td><code>figures/v2/</code></td>
+</tr>
+<tr>
+<td>来源、依赖、权重摘要与适配补丁</td>
+<td><code>references/v2/</code>，第三方原件 <code>third_party/v2/</code></td>
+</tr>
+<tr>
+<td>最终审计</td>
+<td><code>results/v2/final_audit.json</code></td>
+</tr>
+</tbody>
+</table>
+<p>Git 保存代码、配置、来源元信息、汇总/案例指标、报告和图像；大体量原始模拟、输入、第三方权重与虚拟环境不提交。完整实验输出交付归档及校验值见 <code>artifacts/</code> 与 <code>results/v2/delivery_manifest.json</code>；环境和公开权重通过固定版本脚本恢复。原始文件中的服务器绝对路径作为溯源保留，本机访问时将服务器项目根替换为本机项目根。</p>
+<p>所有科学结果以逐案例原始记录为准。表格生成脚本为 <code>scripts/v2/summarize.py</code>，报告生成脚本为 <code>scripts/v2/report.py</code>，诊断图生成脚本为 <code>scripts/v2/figures.py</code>。</p></body></html>

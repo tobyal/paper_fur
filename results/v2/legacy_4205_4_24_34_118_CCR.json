@@ -1,0 +1,58 @@
+{
+  "case": "4205_4_24_34_118",
+  "method": "CCR",
+  "source": "archived paper reproduction package, isolated copy",
+  "status": "ok",
+  "compatibility": "Windows path separators normalized at file-open boundary; geometry algorithm unchanged",
+  "all_spaces": 4,
+  "spaces": 4,
+  "metrics": {
+    "space_precision": 1.0,
+    "space_recall": 1.0,
+    "space_f1": 1.0,
+    "mean_matched_iou": 0.9999552296648243,
+    "adjacency_f1": 1.0,
+    "boundary_1lsb_area_f1": 0.9653809089387488,
+    "shared_2lsb_area_f1": 0.9999813928441258,
+    "aligned_graph_edit_count": 0,
+    "aligned_graph_similarity": 1.0,
+    "area_recovery_ratio": 0.9999575606882157,
+    "area_relative_error": 4.243931178421729e-05,
+    "volume_relative_error": 4.243931178421729e-05,
+    "envelope_relative_error": 3.337543773197272e-05,
+    "predicted_spaces": 4,
+    "reference_spaces": 4,
+    "predicted_adjacencies": 4,
+    "reference_adjacencies": 4,
+    "predicted_area_m2": 5767.991999999999,
+    "reference_area_m2": 5768.2368,
+    "predicted_volume_m3": 25955.963999999996,
+    "reference_volume_m3": 25957.065599999998,
+    "predicted_envelope_m2": 8413.091999999999,
+    "reference_envelope_m2": 8413.372800000001,
+    "matching": [
+      {
+        "prediction": "0xh200i6fa30e150",
+        "reference": "Room_2008_ea84f968",
+        "iou": 0.9999104593296486
+      },
+      {
+        "prediction": "0xe2002jgh305109",
+        "reference": "Room_2010_2d895fac",
+        "iou": 1.0
+      },
+      {
+        "prediction": "0xh220i6fa33e350",
+        "reference": "Room_2009_ef091bfa",
+        "iou": 0.9999104593296486
+      },
+      {
+        "prediction": "0xe2202jgh335109",
+        "reference": "Room_2011_3e7dd8e2",
+        "iou": 1.0
+      }
+    ]
+  },
+  "native_idf": "exported_after_KG_roundtrip",
+  "seconds": 25.759638575837016
+}
