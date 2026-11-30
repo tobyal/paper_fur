@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "split_integrity",
+      "passed": true,
+      "details": "495 variants inherit building split"
+    },
+    {
+      "check": "geometry_group_uniqueness",
+      "passed": true,
+      "details": "72 distinct geometry groups"
+    },
+    {
+      "check": "public_download_checksums",
+      "passed": true,
+      "details": {
+        "files": 120,
+        "bad": []
+      }
+    },
+    {
+      "check": "conversion_plan_complete",
+      "passed": true,
+      "details": {
+        "planned": 2922,
+        "missing": []
+      }
+    },
+    {
+      "check": "conversion_table_cardinality",
+      "passed": true,
+      "details": {
+        "csv_rows": 2922,
+        "planned": 2922
+      }
+    },
+    {
+      "check": "space_graph_well_formed",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "frozen_reconstruction_code",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "energy_plan_complete",
+      "passed": true,
+      "details": {
+        "planned": 99,
+        "missing": []
+      }
+    },
+    {
+      "check": "energy_table_cardinality",
+      "passed": true,
+      "details": {
+        "csv_rows": 99,
+        "planned": 99
+      }
+    },
+    {
+      "check": "annual_energy_outputs",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "exact_cache_provenance",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "nineteen_figures_three_formats",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "figures_use_final_tables",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "report_local_links",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "conversion_jobs": 2922,
+  "energy_conditions": 99,
+  "figures": 19
+}

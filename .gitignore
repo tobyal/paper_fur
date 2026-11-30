@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/third_party/
+/data/
+/experiments/
+/artifacts/
+/logs/*
+!/logs/tests_final.log
+/references/paper_*.html
+.env
+.env.*

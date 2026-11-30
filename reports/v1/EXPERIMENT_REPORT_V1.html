@@ -1,0 +1,1121 @@
+<!doctype html><html lang='zh-CN'><meta charset='utf-8'><title>DM–BIM–BEM V1 实验报告</title><style>body{max-width:1180px;margin:40px auto;padding:0 24px;font:16px/1.75 system-ui,'Microsoft YaHei',sans-serif;color:#203044;background:#fff}h1,h2,h3{line-height:1.3;color:#123c59}h2{margin-top:2.2em;border-bottom:1px solid #dbe4ec;padding-bottom:.4em}img{display:block;max-width:100%;height:auto;margin:24px auto}table{display:block;overflow-x:auto;border-collapse:collapse;font-size:13px;white-space:nowrap}th,td{padding:8px 11px;border:1px solid #d9e1e8}th{background:#edf3f7}code{background:#eef2f5;padding:2px 4px}a{color:#096e97}em{font-size:13px;color:#526779}</style><body><h1>工程知识约束的 DM–BIM–BEM 自动转换研究：V1.0 实验报告</h1>
+<p>记录时间：2026-11-30 01:41 CST。远程工作目录：<code>/mnt/sda/ubuntu/lkx/papers/paper_fur</code>。本机交付镜像：<code>E:\0-paper_projects\paper_fur</code>。</p>
+<p>本报告记录已执行的代码、数据、仿真与定量结果，供下一轮方法迭代使用。研究背景参考 <a href="https://arxiv.org/html/2601.16813v2">arXiv 论文 v2</a>，数据使用 <a href="https://doi.org/10.6084/m9.figshare.30693461.v1">Jun Xiao 的 TransformationTestingDataset v1</a>。所有表格和结果图均由本目录的实际运行文件生成。</p>
+<h2>1. 完成范围与结果口径</h2>
+<ul>
+<li>下载并校验公开资源 120 个文件，59,702,610 字节；其中 100 个参数化案例、15 个其他建筑案例及 5 个辅助文件。</li>
+<li>参数化数据按几何去重后得到 72 个建筑，完整几何基线覆盖全部建筑；核心缺陷实验采用 24 个建筑，生成 423 个缺陷模型，共 495 个输入模型。</li>
+<li>完成 2,922 次转换、对比和消融运行。状态分布：<code>{'ok': 2851, 'failed': 71}</code>。成功指标在本文特指“输出至少一个有效空间”，完整 BEM 与仿真成功率另行统计。</li>
+<li>EnergyPlus 评价涉及 6 个预先按空间数量选取的测试建筑、99 个模型条件。统一设置参考模型完成 6/6，预测模型完成 87/87，作者原始 IDF 完成 2/6。</li>
+<li>严格相同 IDF 字节、天气校验值及 EnergyPlus 版本允许复用仿真。44 个模型条件使用明确记录的缓存；<code>source_simulation_dir</code> 指向实际计算的原始输出。缓存命中不被当作一次新执行的求解器运行。</li>
+<li>形成 19 张科研图，每张含 PNG、PDF、SVG；7 组主表及补充表；逐案例 JSON/CSV、空间几何、图谱、修复审计、IDF、全年逐时输出和原始仿真日志。</li>
+</ul>
+<p><strong>软件版本口径：</strong> 实验运行官方 MOOSAS 提交 <code>a933c6f84d421d2efcfe32ec4be6995c33034ffe</code>。它是 2026 年 11 月的开发快照；论文数据随附的 <code>MoosasPy.zip</code> 原样保存作版本追溯。本报告数值属于本次固定版本实验，不能直接视为原论文表格的精确复现。</p>
+<p>安装时 setuptools-scm 自动改写了 <code>MoosasPy/_version.py</code> 的版本标记；功能代码保持上述固定提交，构建元信息差异保存在 <code>references/moosas_build_metadata.patch</code>。</p>
+<h2>2. 实验环境</h2>
+<table>
+<thead>
+<tr>
+  <th>项目</th>
+  <th>实际配置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>CPU</td>
+  <td>Intel Xeon Platinum 8352V，144 逻辑 CPU</td>
+</tr>
+<tr>
+  <td>内存</td>
+  <td>503.5 GiB</td>
+</tr>
+<tr>
+  <td>GPU</td>
+  <td>4 × NVIDIA RTX A6000；本实验以 CPU 几何计算和 EnergyPlus 为主</td>
+</tr>
+<tr>
+  <td>操作系统</td>
+  <td>Linux-5.15.0-119-generic-x86_64-with-glibc2.35</td>
+</tr>
+<tr>
+  <td>Python</td>
+  <td>3.10.12，项目独立 <code>.venv</code></td>
+</tr>
+<tr>
+  <td>几何与优化</td>
+  <td>Shapely 2.1.2、NumPy 2.2.6、SciPy 1.15.3 / HiGHS MILP</td>
+</tr>
+<tr>
+  <td>图与结果</td>
+  <td>NetworkX 3.4.2、RDFLib 7.6.0、pandas 2.3.3、Matplotlib 3.10.9</td>
+</tr>
+<tr>
+  <td>模拟器</td>
+  <td>EnergyPlus 23.1.0，官方构建 87ed9199d4；下载包通过官方 SHA-256 校验</td>
+</tr>
+<tr>
+  <td>执行限制</td>
+  <td>转换 12 个进程、仿真最多 6 个进程，BLAS/OMP 单线程，nice=10</td>
+</tr>
+</tbody>
+</table>
+<p>服务器由多个任务共享。运行时间是本次实际墙钟时间，包含首次导入 MOOSAS 的开销；不据此宣称专用机器吞吐量或理论复杂度。峰值 RSS 来自每次独立转换子进程。完整环境见 <a href="../../references/environment.json"><code>environment.json</code></a> 与 <a href="../../references/environment-lock.txt"><code>environment-lock.txt</code></a>。</p>
+<h2>3. 数据、真值与划分</h2>
+<p>公开参数化包实际包含 <code>in.geo</code>、<code>in.idf</code>、<code>nodes.json</code>、<code>edges.json</code>。<code>.geo</code> 是单表面建筑 B-rep 数据，保留不透明/透明属性、法向与三维顶点。参考 IDF 声明版本均为 23.1。参考空间由 IDF 的独立区域和地板几何读取，拓扑由参考空间的共享边界计算；原始节点和边文件也保留用于核查。</p>
+<p>同一几何的重复命名案例合并成一组，保留 <code>aliases</code>。全部变体继承原建筑划分。分组由固定盐值和几何摘要确定，再在各划分内按空间数量等距抽取核心建筑，选择过程不读取算法表现。</p>
+<table>
+<thead>
+<tr>
+  <th>split</th>
+  <th>unique_buildings</th>
+  <th>core_buildings</th>
+  <th>min_zones</th>
+  <th>max_zones</th>
+  <th>total_zones</th>
+  <th>total_input_faces</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>development</td>
+  <td>44</td>
+  <td>6</td>
+  <td>4</td>
+  <td>35</td>
+  <td>1000</td>
+  <td>24352</td>
+</tr>
+<tr>
+  <td>test</td>
+  <td>15</td>
+  <td>12</td>
+  <td>8</td>
+  <td>33</td>
+  <td>318</td>
+  <td>7885</td>
+</tr>
+<tr>
+  <td>validation</td>
+  <td>13</td>
+  <td>6</td>
+  <td>17</td>
+  <td>36</td>
+  <td>294</td>
+  <td>6550</td>
+</tr>
+</tbody>
+</table>
+<p>原始 <code>.geo</code> 标识符在输入阶段统一改为匿名表面编号。重建模块的函数入口只有观测几何及固定参数；参考 IDF、原始完整几何、缺陷标签均不作为修复输入。原始几何用于缺陷生成和评价，进入评价模块的时间点在推断完成之后。</p>
+<h3>3.1 缺陷设置</h3>
+<table>
+<thead>
+<tr>
+  <th>类型</th>
+  <th>级别 1 / 2 / 3</th>
+  <th>作用比例与操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Boundary gaps</td>
+  <td>0.10 / 0.30 / 0.60 m</td>
+  <td>选取 20% 合格墙面，沿墙面切向对称缩短两端；极短墙限制为自身长度的 20%</td>
+</tr>
+<tr>
+  <td>Surface missing</td>
+  <td>5% / 15% / 30%</td>
+  <td>随机移除合格墙面，保留其他可见表面的独立证据</td>
+</tr>
+<tr>
+  <td>Displacement</td>
+  <td>0.10 / 0.30 / 0.60 m</td>
+  <td>选取 20% 合格墙面，沿水平法向平移</td>
+</tr>
+</tbody>
+</table>
+<p>分别针对外部围护墙和内部隔墙生成，固定种子 31；同一条件跨严重程度使用嵌套的表面选择。缺陷记录包含改变前后顶点、楼层、受影响表面数量和来源编号。不存在内部隔墙的建筑，其对应条件记录为不适用；不人为补造受损构件。第一版缺陷集中在墙面，尚未覆盖整块楼板缺失、旋转噪声、曲面构件或厚墙双表面。</p>
+<p>全部位移级别处于 0.65 m 的固定吸附搜索范围内。这是当前基准的明确范围限制；范围之外的误差尚未作实测。</p>
+<p><img src="../../figures/v1/fig02_dataset_examples.png" alt="Fig. 2" /></p>
+<p><em>Fig. 2. Three actual public parametric buildings, selected by space count.</em></p>
+<p><img src="../../figures/v1/fig03_controlled_defects.png" alt="Fig. 3" /></p>
+<p><em>Fig. 3. Grey: original geometry. Red: observed geometry after deterministic corruption; zooms use logged affected surfaces.</em></p>
+<h2>4. 方法实现</h2>
+<h3>4.1 官方基线与统一接口</h3>
+<table>
+<thead>
+<tr>
+  <th>方法</th>
+  <th>本次执行定义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>CCR-Raw</td>
+  <td>官方 CCR 空间生成；关闭可选去重、冗余合并、重叠清理、三角化及水平/竖向墙面分割；保留流水线必需的分类、装配与拓扑阶段</td>
+</tr>
+<tr>
+  <td>CCR-Full</td>
+  <td>固定提交的默认 TransformOptions 与官方 CCR</td>
+</tr>
+<tr>
+  <td>BTG</td>
+  <td>同一提交的官方 BTG；实际异常和失败原样计入结果</td>
+</tr>
+<tr>
+  <td>VFG</td>
+  <td>官方 VFG，固定 NumPy / Python 随机种子 31，代码默认 12 条视因数采样射线</td>
+</tr>
+<tr>
+  <td>Geometry</td>
+  <td>观测楼板坐标吸附 + 长度 ≤1.30 m 的候选短缝修复，然后执行 CCR-Full</td>
+</tr>
+<tr>
+  <td>Knowledge-Static</td>
+  <td>与 Ours 共用几何证据及候选池，依据独立支持阈值接受候选，无联合闭合选择</td>
+</tr>
+<tr>
+  <td>Ours-NoHost</td>
+  <td>完整联合选择，将窗户宿主奖励权重设为 0</td>
+</tr>
+<tr>
+  <td>Ours-V1</td>
+  <td>工程证据筛选、候选图构建、二进制闭合优化，再经 CCR-Full 输出空间和拓扑</td>
+</tr>
+</tbody>
+</table>
+<p>CCR-Raw 是当前软件流程中的消融口径，并非从论文抽离的独立历史实现。官方 BTG 在该快照中对“楼板边界没有对应墙面”的情况抛出 <code>GeometryError</code>；其结果表示该固定实现的运行兼容性，不应外推为 BTG 方法本身在其他实现上的性能。</p>
+<h3>4.2 工程知识约束模块</h3>
+<ol>
+<li><strong>几何证据。</strong> 从观测几何提取水平面、竖向面、楼层、平面轮廓与窗面。墙顶点吸附到相邻观测水平面的近邻坐标，最大搜索距离 0.65 m。</li>
+<li><strong>候选生成。</strong> 以楼板/顶板边界的未覆盖线段形成候选墙。候选须得到至少一种附加证据：建筑外轮廓支持、窗面宿主支持、短距离共线延续，或其他楼层的重复墙线支持。一般楼板分片缝不直接等同于墙。</li>
+<li><strong>知识表达。</strong> 记录 Building、Storey、Space、共享 Interface，以及 Wall、Slab、Window、宿主和几何来源。空间图以 BOT 概念组织；候选、置信支持和派生来源保存在 JSON 审计与 RDF/Turtle 示例中。</li>
+<li><strong>联合优化。</strong> 每个候选墙设二进制变量 x，每个受上下水平面支持的闭合区域设二进制变量 y；区域成立需其所有缺失边界被选择，即 y≤x。共享边界使用同一候选变量。</li>
+</ol>
+<p>目标是最小化“补墙长度成本 + 弱证据成本 − 窗面宿主奖励 − 区域闭合奖励”。具体线性系数：长度 0.12、弱双面支持 2.0、宿主 0.8、闭合 1.4×区域面积平方根×双面支持。HiGHS 相对 MIP gap 为 0.001，时间限制 15 s；保存求解状态、目标值、候选、选择与闭合比例。</p>
+<p>这是一版有限候选集合上的离散选择方法。候选闭合比例反映所建候选约束的满足程度，不能替代空间正确率；推断出的封闭区域仍需与独立真值比较。修复后继续使用官方 CCR、1LSB/2LSB 装配，使比较共享后续流程。</p>
+<p>开发阶段使用一个 4 空间案例发现并修正了把楼板分片缝补成墙的问题；开发尝试保存在 <code>experiments/development_archive/</code>。正式测试开始前冻结了重建代码及参数，校验文件为 <a href="../../references/reconstruction_frozen_sha256.txt"><code>reconstruction_frozen_sha256.txt</code></a>。</p>
+<p><img src="../../figures/v1/fig01_framework.png" alt="Fig. 1" /></p>
+<p><em>Fig. 1. Inference reads observed geometry only; reference information is isolated in evaluation.</em></p>
+<p><img src="../../figures/v1/fig04_evidence_and_initial_spaces.png" alt="Fig. 4" /></p>
+<p><em>Fig. 4. Observed geometry, candidate support audit, and the initial full-CCR reconstruction at the lowest storey.</em></p>
+<p><img src="../../figures/v1/fig05_engineering_knowledge_graph.png" alt="Fig. 5" /></p>
+<p><em>Fig. 5. BOT-aligned spatial subgraph; geometric element and aperture information is also retained in MOOSAS RDF and repair evidence.</em></p>
+<p><img src="../../figures/v1/fig06_constraint_optimization.png" alt="Fig. 6" /></p>
+<p><em>Fig. 6. Candidate support and binary optimization audit for the fixed representative test case.</em></p>
+<p><img src="../../figures/v1/fig07_dm_bim_bem_example.png" alt="Fig. 7" /></p>
+<p><em>Fig. 7. Recorded DM input, inferred spaces, and the shared-boundary network used by the EnergyPlus exporter.</em></p>
+<h2>5. BEM 与 EnergyPlus 设置</h2>
+<p>统一模型由空间多边形挤出构建围护面，按邻接空间的水平/垂直交叠切分边界，并成对填写 <code>Outside Boundary Condition = Surface</code>。外部最低楼板为 Ground，其余外边界为 Outdoors。窗面由当前观测几何与重建墙面投影求交后挂接，裁剪边距为 5 mm；未挂接的窗面在审计中计数。重叠的空间体被明确拒绝导出。</p>
+<p>参考与预测共用此导出器，参考空间几何来自作者 IDF。另一方面，作者 IDF 只添加输出请求后单独运行，保留其原有热工、系统与几何设置。两类参考结果分别命名 Ground-Truth 与 Native-Reference，年度误差主表采用前者进行统一条件比较。</p>
+<p>统一参考的空间轮廓与楼层来自独立 IDF，窗面使用完整 DM 中的透明表面。本次缺陷仅改变不透明墙面，透明面在所有条件下保持不变；本版因此不评价窗尺寸或窗位置扰动造成的性能误差。</p>
+<table>
+<thead>
+<tr>
+  <th>设置</th>
+  <th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>气象</td>
+  <td>MOOSAS 随附北京南苑 TMYx，文件 SHA-256 固定；统一日历 2006 年</td>
+</tr>
+<tr>
+  <td>时间步长</td>
+  <td>每小时 6 步，输出完整 8,760 小时序列</td>
+</tr>
+<tr>
+  <td>墙 / 屋面 / 地板 / 内隔墙材料热阻</td>
+  <td>2.0 / 3.3 / 2.0 / 0.5 m²K/W，不含表面换热热阻</td>
+</tr>
+<tr>
+  <td>蓄热层</td>
+  <td>两层各 0.10 m 混凝土，导热率 1.4 W/mK，密度 2200 kg/m³，比热 900 J/kgK</td>
+</tr>
+<tr>
+  <td>窗 U / SHGC</td>
+  <td>2.7 W/m²K / 0.4</td>
+</tr>
+<tr>
+  <td>地温</td>
+  <td>全年固定 18°C，作为统一控制条件</td>
+</tr>
+<tr>
+  <td>供暖 / 制冷设定</td>
+  <td>20 / 26°C，HVACTemplate IdealLoads，容量不限，全天可用</td>
+</tr>
+<tr>
+  <td>渗透</td>
+  <td>0.3 次/h；机械新风关闭</td>
+</tr>
+<tr>
+  <td>照明 / 设备 / 人员</td>
+  <td>8 W/m² / 10 W/m² / 0.05 人/m²，人员活动 120 W/人</td>
+</tr>
+<tr>
+  <td>使用时刻</td>
+  <td>工作日 08:00–18:00，其余时段内部得热关闭</td>
+</tr>
+</tbody>
+</table>
+<p>这些热工设置是统一的受控实验假设，不能视为实际建筑经校准的运行参数。供暖、制冷输出是<strong>热需求</strong>，不是实际 HVAC 购电或燃料消耗。电耗报告只包括本模型的照明和设备等实际电表输出，不将热需求直接加成实际设备能耗。</p>
+<p>逐时模型误差和年度 EUI 均除以同一建筑的<strong>参考面积</strong>，避免以错误预测面积归一化掩盖空间丢失。完整设置见 <a href="../../configs/thermal_v1.json"><code>thermal_v1.json</code></a>。</p>
+<h2>6. 指标定义</h2>
+<table>
+<thead>
+<tr>
+  <th>指标</th>
+  <th>实际计算定义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Space precision / recall / F1</td>
+  <td>空间三维挤出体 IoU，Hungarian 一对一最大 IoU 匹配，IoU≥0.5 判定匹配</td>
+</tr>
+<tr>
+  <td>Adjacency F1</td>
+  <td>对齐后的无向空间邻接边，区分墙面与楼板共享关系</td>
+</tr>
+<tr>
+  <td>1LSB area F1</td>
+  <td>匹配空间的公共墙面及上下边界面积，2×公共面积/(预测边界面积+参考边界面积)</td>
+</tr>
+<tr>
+  <td>Shared 2LSB area F1</td>
+  <td>对齐空间对的共享边界面积加权 F1，限定为共享边界子集</td>
+</tr>
+<tr>
+  <td>Aligned graph similarity</td>
+  <td>1−固定几何匹配下节点和边的增删数/(两图节点数+边数)；不是精确最小 GED 求解</td>
+</tr>
+<tr>
+  <td>面积 / 体积 / 外围护误差</td>
+  <td>绝对总量差除以参考总量；外围护面积由空间完整表面积减去两倍共享面积得到</td>
+</tr>
+<tr>
+  <td>非空转换率</td>
+  <td>运行输出至少一个有效闭合空间的比例；不代表恢复全部建筑或仿真已成功</td>
+</tr>
+<tr>
+  <td>仿真成功</td>
+  <td>EnergyPlus 返回 0、完成标记存在，且 SQL 提取到完整 8,760 小时输出</td>
+</tr>
+<tr>
+  <td>性能误差</td>
+  <td>年度及逐时 MAE、RMSE、R²；失败模型保留状态，不伪设为零能耗</td>
+</tr>
+<tr>
+  <td>时间 / 内存</td>
+  <td>每个独立转换子进程的实际流水线墙钟秒数与 peak RSS MiB</td>
+</tr>
+</tbody>
+</table>
+<p>方法间比较先对每栋建筑的缺陷条件求平均，再对建筑求平均；95% 区间采用 2,000 次建筑级 bootstrap。各缺陷版本和方法结果之间存在重复测量关系。能耗误差相关图仅作描述性展示，没有把同一建筑的多行结果当独立样本进行显著性检验。</p>
+<p>完整 Entity F1、门构件识别、完整本体等价性、精确 GED、标准 IFC 边界合规性，以及真实 HVAC 系统能耗未在本版作为已验证指标。</p>
+<h2>7. Experiment 1：完整几何基础转换</h2>
+<p>全部 72 个去重建筑运行 CCR-Raw、CCR-Full、BTG、VFG。下面是完整输入下的实际结果。</p>
+<table>
+<thead>
+<tr>
+  <th>method</th>
+  <th>runs</th>
+  <th>successful_runs</th>
+  <th>space_f1</th>
+  <th>adjacency_f1</th>
+  <th>area_relative_error</th>
+  <th>pipeline_seconds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>BTG</td>
+  <td>72</td>
+  <td>1</td>
+  <td>0.0139</td>
+  <td>0.0139</td>
+  <td>0.9861</td>
+  <td>3.3512</td>
+</tr>
+<tr>
+  <td>CCR-Full</td>
+  <td>72</td>
+  <td>72</td>
+  <td>0.9968</td>
+  <td>0.9915</td>
+  <td>0.0065</td>
+  <td>10.3043</td>
+</tr>
+<tr>
+  <td>CCR-Raw</td>
+  <td>72</td>
+  <td>72</td>
+  <td>0.9631</td>
+  <td>0.9263</td>
+  <td>0.0819</td>
+  <td>8.9485</td>
+</tr>
+<tr>
+  <td>VFG</td>
+  <td>72</td>
+  <td>72</td>
+  <td>0.9181</td>
+  <td>0.8311</td>
+  <td>0.0645</td>
+  <td>33.1432</td>
+</tr>
+</tbody>
+</table>
+<p>所有官方 BTG 异常保留在失败记录中，不用其他算法结果填补。空间图、匹配、中间几何及成功清洁案例的 MOOSAS Turtle 文件位于逐案例实验目录。</p>
+<h2>8. Experiment 2：几何缺陷鲁棒性</h2>
+<p>核心 24 个建筑包含开发 6、验证 6、测试 12 个，正式方法比较使用测试划分。图中同时涵盖内外墙位置和三个严重程度；完整分组数值见 <a href="../../results/v1/tables/table04_robustness.csv"><code>table04_robustness.csv</code></a>。</p>
+<p><img src="../../figures/v1/fig12_defect_types.png" alt="Fig. 12" /></p>
+<p><em>Fig. 12. Building-macro comparison for each defect family, averaging severity and location within buildings.</em></p>
+<p><img src="../../figures/v1/fig13_robustness_curves.png" alt="Fig. 13" /></p>
+<p><em>Fig. 13. Gaps/displacements: 0.10, 0.30, 0.60 m on 20% of eligible walls. Missing surfaces: 5%, 15%, 30% of eligible walls.</em></p>
+<h2>9. Experiment 3：总体方法对比</h2>
+<table>
+<thead>
+<tr>
+  <th>method</th>
+  <th>buildings</th>
+  <th>runs</th>
+  <th>space_f1</th>
+  <th>adjacency_f1</th>
+  <th>boundary_1lsb_area_f1</th>
+  <th>shared_2lsb_area_f1</th>
+  <th>area_relative_error</th>
+  <th>conversion_success</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>CCR-Full</td>
+  <td>12</td>
+  <td>207</td>
+  <td>0.7594</td>
+  <td>0.5224</td>
+  <td>0.7023</td>
+  <td>0.5371</td>
+  <td>0.3395</td>
+  <td>1.0000</td>
+</tr>
+<tr>
+  <td>CCR-Raw</td>
+  <td>12</td>
+  <td>207</td>
+  <td>0.7000</td>
+  <td>0.4401</td>
+  <td>0.6504</td>
+  <td>0.4680</td>
+  <td>0.3995</td>
+  <td>1.0000</td>
+</tr>
+<tr>
+  <td>Geometry</td>
+  <td>12</td>
+  <td>207</td>
+  <td>0.9129</td>
+  <td>0.8397</td>
+  <td>0.8955</td>
+  <td>0.8435</td>
+  <td>0.1201</td>
+  <td>1.0000</td>
+</tr>
+<tr>
+  <td>Knowledge-Static</td>
+  <td>12</td>
+  <td>207</td>
+  <td>0.8657</td>
+  <td>0.7424</td>
+  <td>0.8306</td>
+  <td>0.7736</td>
+  <td>0.0101</td>
+  <td>1.0000</td>
+</tr>
+<tr>
+  <td>Ours-NoHost</td>
+  <td>12</td>
+  <td>207</td>
+  <td>0.8658</td>
+  <td>0.7427</td>
+  <td>0.8307</td>
+  <td>0.7737</td>
+  <td>0.0102</td>
+  <td>1.0000</td>
+</tr>
+<tr>
+  <td>Ours-V1</td>
+  <td>12</td>
+  <td>207</td>
+  <td>0.8658</td>
+  <td>0.7427</td>
+  <td>0.8307</td>
+  <td>0.7737</td>
+  <td>0.0102</td>
+  <td>1.0000</td>
+</tr>
+</tbody>
+</table>
+<p>测试缺陷条件下，CCR-Full 的建筑宏平均空间 F1 为 0.7594，Geometry 为 0.9129，Ours-V1 为 0.8658。这些是本次固定方法的实际结果；不同缺陷家族和建筑上的差异可由逐案例表追溯。</p>
+<p><img src="../../figures/v1/fig08_space_reconstruction_comparison.png" alt="Fig. 8" /></p>
+<p><em>Fig. 8. Fixed representative case. Unmatched predicted spaces are grey; scores are computed over all storeys.</em></p>
+<p><img src="../../figures/v1/fig09_topology_reconstruction.png" alt="Fig. 9" /></p>
+<p><em>Fig. 9. Spatial adjacency graphs from actual reference and reconstructed spaces; positions are geometric centroids with an elevation offset.</em></p>
+<p><img src="../../figures/v1/fig10_spatial_knowledge_recovery.png" alt="Fig. 10" /></p>
+<p><em>Fig. 10. Each dot is one held-out building averaged across its defect conditions; graph matching uses geometry, not source IDs.</em></p>
+<p><img src="../../figures/v1/fig11_overall_performance.png" alt="Fig. 11" /></p>
+<p><em>Fig. 11. Held-out defect experiments; 95% intervals from 2,000 building-level bootstrap draws. Failures remain in conversion and reconstruction denominators.</em></p>
+<h2>10. Experiment 4：模块消融</h2>
+<table>
+<thead>
+<tr>
+  <th>method</th>
+  <th>runs</th>
+  <th>space_f1</th>
+  <th>adjacency_f1</th>
+  <th>aligned_graph_similarity</th>
+  <th>area_relative_error</th>
+  <th>pipeline_seconds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>CCR-Full</td>
+  <td>207</td>
+  <td>0.7594</td>
+  <td>0.5224</td>
+  <td>0.6307</td>
+  <td>0.3395</td>
+  <td>5.1883</td>
+</tr>
+<tr>
+  <td>Geometry</td>
+  <td>207</td>
+  <td>0.9129</td>
+  <td>0.8397</td>
+  <td>0.8727</td>
+  <td>0.1201</td>
+  <td>6.2850</td>
+</tr>
+<tr>
+  <td>Knowledge-Static</td>
+  <td>207</td>
+  <td>0.8657</td>
+  <td>0.7424</td>
+  <td>0.7903</td>
+  <td>0.0101</td>
+  <td>7.0915</td>
+</tr>
+<tr>
+  <td>Ours-NoHost</td>
+  <td>207</td>
+  <td>0.8658</td>
+  <td>0.7427</td>
+  <td>0.7905</td>
+  <td>0.0102</td>
+  <td>7.1802</td>
+</tr>
+<tr>
+  <td>Ours-V1</td>
+  <td>207</td>
+  <td>0.8658</td>
+  <td>0.7427</td>
+  <td>0.7905</td>
+  <td>0.0102</td>
+  <td>7.1900</td>
+</tr>
+</tbody>
+</table>
+<p>在 207 个测试建筑–缺陷配对条件中，Ours-V1 与 Knowledge-Static 的空间 F1 有 205 个一致，与 Ours-NoHost 有 207 个一致。相同结果也按原值报告。该计数仅表示当前基准中的指标一致程度，不能据此声称联合优化或宿主奖励获得了独立增益。</p>
+<p><img src="../../figures/v1/fig14_module_ablation.png" alt="Fig. 14" /></p>
+<p><em>Fig. 14. Geometry: snapping and short-gap repair. Static: independently accepted supported candidates. NoHost: zero window-host reward in the joint objective.</em></p>
+<h2>11. Experiment 5：年度建筑性能计算</h2>
+<p>仿真子集按测试建筑空间数量排序后等距选取 6 个建筑，不按重建准确率挑选。预测条件为完整几何、三级外墙缝隙、三级外墙缺失、三级外墙偏移，以及存在内隔墙时的三级内墙缺失；方法为 CCR-Full、Geometry、Ours-V1。</p>
+<h3>11.1 参考模型状态</h3>
+<table>
+<thead>
+<tr>
+  <th>case_id</th>
+  <th>method</th>
+  <th>status</th>
+  <th>warnings</th>
+  <th>severe_errors</th>
+  <th>hours</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1196_26_63_131_358</td>
+  <td>Ground-Truth</td>
+  <td>ok</td>
+  <td>3</td>
+  <td>0</td>
+  <td>8760.0000</td>
+</tr>
+<tr>
+  <td>1196_26_63_131_358</td>
+  <td>Native-Reference</td>
+  <td>failed</td>
+  <td>4</td>
+  <td>12</td>
+  <td>—</td>
+</tr>
+<tr>
+  <td>2193_19_54_128_409</td>
+  <td>Ground-Truth</td>
+  <td>ok</td>
+  <td>3</td>
+  <td>0</td>
+  <td>8760.0000</td>
+</tr>
+<tr>
+  <td>2193_19_54_128_409</td>
+  <td>Native-Reference</td>
+  <td>failed</td>
+  <td>6</td>
+  <td>1</td>
+  <td>—</td>
+</tr>
+<tr>
+  <td>4260_25_94_147_519</td>
+  <td>Ground-Truth</td>
+  <td>ok</td>
+  <td>3</td>
+  <td>0</td>
+  <td>8760.0000</td>
+</tr>
+<tr>
+  <td>4260_25_94_147_519</td>
+  <td>Native-Reference</td>
+  <td>failed</td>
+  <td>4</td>
+  <td>8</td>
+  <td>—</td>
+</tr>
+<tr>
+  <td>5273_26_87_753_219</td>
+  <td>Ground-Truth</td>
+  <td>ok</td>
+  <td>3</td>
+  <td>0</td>
+  <td>8760.0000</td>
+</tr>
+<tr>
+  <td>5273_26_87_753_219</td>
+  <td>Native-Reference</td>
+  <td>failed</td>
+  <td>6</td>
+  <td>5</td>
+  <td>—</td>
+</tr>
+<tr>
+  <td>5914_33_53_142_380</td>
+  <td>Ground-Truth</td>
+  <td>ok</td>
+  <td>3</td>
+  <td>0</td>
+  <td>8760.0000</td>
+</tr>
+<tr>
+  <td>5914_33_53_142_380</td>
+  <td>Native-Reference</td>
+  <td>ok</td>
+  <td>29</td>
+  <td>0</td>
+  <td>8760.0000</td>
+</tr>
+<tr>
+  <td>7067_8_9_32_96</td>
+  <td>Ground-Truth</td>
+  <td>ok</td>
+  <td>2</td>
+  <td>0</td>
+  <td>8760.0000</td>
+</tr>
+<tr>
+  <td>7067_8_9_32_96</td>
+  <td>Native-Reference</td>
+  <td>ok</td>
+  <td>13</td>
+  <td>0</td>
+  <td>8760.0000</td>
+</tr>
+</tbody>
+</table>
+<h3>11.2 预测模型误差</h3>
+<table>
+<thead>
+<tr>
+  <th>method</th>
+  <th>defect</th>
+  <th>location</th>
+  <th>planned</th>
+  <th>successful</th>
+  <th>heating_kwh_relative_error</th>
+  <th>cooling_kwh_relative_error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>CCR-Full</td>
+  <td>clean</td>
+  <td>none</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.0071</td>
+  <td>0.0073</td>
+</tr>
+<tr>
+  <td>CCR-Full</td>
+  <td>displacement</td>
+  <td>exterior</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.3955</td>
+  <td>0.5782</td>
+</tr>
+<tr>
+  <td>CCR-Full</td>
+  <td>gaps</td>
+  <td>exterior</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.4722</td>
+  <td>0.6520</td>
+</tr>
+<tr>
+  <td>CCR-Full</td>
+  <td>missing</td>
+  <td>exterior</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.7898</td>
+  <td>0.8732</td>
+</tr>
+<tr>
+  <td>CCR-Full</td>
+  <td>missing</td>
+  <td>interior</td>
+  <td>5</td>
+  <td>5</td>
+  <td>0.0546</td>
+  <td>0.0879</td>
+</tr>
+<tr>
+  <td>Geometry</td>
+  <td>clean</td>
+  <td>none</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.0071</td>
+  <td>0.0073</td>
+</tr>
+<tr>
+  <td>Geometry</td>
+  <td>displacement</td>
+  <td>exterior</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.0071</td>
+  <td>0.0073</td>
+</tr>
+<tr>
+  <td>Geometry</td>
+  <td>gaps</td>
+  <td>exterior</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.0071</td>
+  <td>0.0073</td>
+</tr>
+<tr>
+  <td>Geometry</td>
+  <td>missing</td>
+  <td>exterior</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.7898</td>
+  <td>0.8732</td>
+</tr>
+<tr>
+  <td>Geometry</td>
+  <td>missing</td>
+  <td>interior</td>
+  <td>5</td>
+  <td>5</td>
+  <td>0.0546</td>
+  <td>0.0879</td>
+</tr>
+<tr>
+  <td>Ours-V1</td>
+  <td>clean</td>
+  <td>none</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.0101</td>
+  <td>0.0048</td>
+</tr>
+<tr>
+  <td>Ours-V1</td>
+  <td>displacement</td>
+  <td>exterior</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.0101</td>
+  <td>0.0048</td>
+</tr>
+<tr>
+  <td>Ours-V1</td>
+  <td>gaps</td>
+  <td>exterior</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.0101</td>
+  <td>0.0048</td>
+</tr>
+<tr>
+  <td>Ours-V1</td>
+  <td>missing</td>
+  <td>exterior</td>
+  <td>6</td>
+  <td>6</td>
+  <td>0.0067</td>
+  <td>0.0067</td>
+</tr>
+<tr>
+  <td>Ours-V1</td>
+  <td>missing</td>
+  <td>interior</td>
+  <td>5</td>
+  <td>5</td>
+  <td>0.0121</td>
+  <td>0.0058</td>
+</tr>
+</tbody>
+</table>
+<p>上表相对误差只统计可配对的成功全年结果，planned/successful 同时显示所有计划及成功数量。年度归一化数值的跨案例描述性 MAE、RMSE、R² 如下。</p>
+<table>
+<thead>
+<tr>
+  <th>method</th>
+  <th>quantity</th>
+  <th>paired_runs</th>
+  <th>mae_kwh_m2</th>
+  <th>rmse_kwh_m2</th>
+  <th>r2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>CCR-Full</td>
+  <td>heating_kwh</td>
+  <td>29</td>
+  <td>14.3913</td>
+  <td>19.3831</td>
+  <td>-7.6541</td>
+</tr>
+<tr>
+  <td>CCR-Full</td>
+  <td>cooling_kwh</td>
+  <td>29</td>
+  <td>26.3773</td>
+  <td>34.1293</td>
+  <td>-6.0291</td>
+</tr>
+<tr>
+  <td>Geometry</td>
+  <td>heating_kwh</td>
+  <td>29</td>
+  <td>7.3035</td>
+  <td>15.2325</td>
+  <td>-4.3446</td>
+</tr>
+<tr>
+  <td>Geometry</td>
+  <td>cooling_kwh</td>
+  <td>29</td>
+  <td>11.7757</td>
+  <td>24.5623</td>
+  <td>-2.6407</td>
+</tr>
+<tr>
+  <td>Ours-V1</td>
+  <td>heating_kwh</td>
+  <td>29</td>
+  <td>0.3910</td>
+  <td>0.5486</td>
+  <td>0.9931</td>
+</tr>
+<tr>
+  <td>Ours-V1</td>
+  <td>cooling_kwh</td>
+  <td>29</td>
+  <td>0.2911</td>
+  <td>0.4770</td>
+  <td>0.9986</td>
+</tr>
+</tbody>
+</table>
+<p><img src="../../figures/v1/fig15_heating_fidelity.png" alt="Fig. 15" /></p>
+<p><em>Fig. 15. Annual EnergyPlus ideal-load demand, normalized by the same reference floor area. Each point is one completed case/condition/method pair; failed simulations are reported separately.</em></p>
+<p><img src="../../figures/v1/fig16_cooling_fidelity.png" alt="Fig. 16" /></p>
+<p><em>Fig. 16. Annual EnergyPlus ideal-load demand, normalized by the same reference floor area. Each point is one completed case/condition/method pair; failed simulations are reported separately.</em></p>
+<p><img src="../../figures/v1/fig17_energy_time_series.png" alt="Fig. 17" /></p>
+<p><em>Fig. 17. Fixed lexicographically first simulated test building; severe exterior missing-surface condition. Curves are read from EnergyPlus SQL-derived hourly CSVs.</em></p>
+<h2>12. Experiment 6：工程误差与性能误差关联</h2>
+<p>每个成功预测条目均保存空间 F1、邻接 F1、面积/体积/外边界误差，以及供暖、制冷逐时与年度误差。合并热需求误差定义为 (|预测供暖−参考供暖|+|预测制冷−参考制冷|)/(参考供暖+参考制冷)。</p>
+<p><img src="../../figures/v1/fig18_geometry_energy_association.png" alt="Fig. 18" /></p>
+<p><em>Fig. 18. Descriptive association on successful paired runs. Repeated conditions from the same building are not independent; no significance claim is made.</em></p>
+<p>原始配对结果见 <a href="../../results/v1/energy_case_metrics.csv"><code>energy_case_metrics.csv</code></a>；月度数据见 <a href="../../results/v1/energy_monthly.csv"><code>energy_monthly.csv</code></a>。此图不对因果关系或跨数据分布泛化能力作结论。</p>
+<h2>13. Experiment 7：计算效率与规模</h2>
+<table>
+<thead>
+<tr>
+  <th>method</th>
+  <th>runs</th>
+  <th>successful_runs</th>
+  <th>pipeline_seconds</th>
+  <th>peak_rss_mb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>BTG</td>
+  <td>72</td>
+  <td>1</td>
+  <td>3.3512</td>
+  <td>98.1338</td>
+</tr>
+<tr>
+  <td>CCR-Full</td>
+  <td>72</td>
+  <td>72</td>
+  <td>10.3043</td>
+  <td>129.6064</td>
+</tr>
+<tr>
+  <td>CCR-Raw</td>
+  <td>72</td>
+  <td>72</td>
+  <td>8.9485</td>
+  <td>127.4265</td>
+</tr>
+<tr>
+  <td>Geometry</td>
+  <td>24</td>
+  <td>24</td>
+  <td>10.8313</td>
+  <td>129.6815</td>
+</tr>
+<tr>
+  <td>Knowledge-Static</td>
+  <td>24</td>
+  <td>24</td>
+  <td>11.3499</td>
+  <td>131.0947</td>
+</tr>
+<tr>
+  <td>Ours-NoHost</td>
+  <td>24</td>
+  <td>24</td>
+  <td>12.1090</td>
+  <td>134.4806</td>
+</tr>
+<tr>
+  <td>Ours-V1</td>
+  <td>24</td>
+  <td>24</td>
+  <td>11.4946</td>
+  <td>134.4574</td>
+</tr>
+<tr>
+  <td>VFG</td>
+  <td>72</td>
+  <td>72</td>
+  <td>33.1432</td>
+  <td>126.5618</td>
+</tr>
+</tbody>
+</table>
+<p><img src="../../figures/v1/fig19_runtime_scalability.png" alt="Fig. 19" /></p>
+<p><em>Fig. 19. Observed single-process wall times and peak resident memory on the shared server; this is an empirical scaling plot, not an asymptotic complexity claim.</em></p>
+<p>数据包含各方法几何修复、约束选择和 MOOSAS 转换时间。共同数据集覆盖 4–36 个参考空间；内存是每个独立子进程的峰值。能耗缓存命中记录 runtime_seconds=0，并给出原始求解耗时，不用于计算几何算法加速比。</p>
+<h2>14. 失败、警告与质量核查</h2>
+<h3>14.1 转换失败</h3>
+<table>
+<thead>
+<tr>
+  <th>method</th>
+  <th>status</th>
+  <th>runs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>BTG</td>
+  <td>failed</td>
+  <td>71</td>
+</tr>
+</tbody>
+</table>
+<h3>14.2 仿真失败</h3>
+<table>
+<thead>
+<tr>
+  <th>case_id</th>
+  <th>variant</th>
+  <th>method</th>
+  <th>status</th>
+  <th>first_cause</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1196_26_63_131_358</td>
+  <td>clean</td>
+  <td>Native-Reference</td>
+  <td>failed</td>
+  <td>FenestrationSurface:Detailed=&quot;APERTURE_B527191F 1&quot;, invalid blank Outside Boundary Condition Object</td>
+</tr>
+<tr>
+  <td>2193_19_54_128_409</td>
+  <td>clean</td>
+  <td>Native-Reference</td>
+  <td>failed</td>
+  <td>checkSubSurfAzTiltNorm: Outward facing angle of subsurface differs more than 90.0 degrees from base surface.</td>
+</tr>
+<tr>
+  <td>4260_25_94_147_519</td>
+  <td>clean</td>
+  <td>Native-Reference</td>
+  <td>failed</td>
+  <td>FenestrationSurface:Detailed=&quot;APERTURE_0221753B 1&quot;, invalid blank Outside Boundary Condition Object</td>
+</tr>
+<tr>
+  <td>5273_26_87_753_219</td>
+  <td>clean</td>
+  <td>Native-Reference</td>
+  <td>failed</td>
+  <td>checkSubSurfAzTiltNorm: Outward facing angle of subsurface differs more than 90.0 degrees from base surface.</td>
+</tr>
+</tbody>
+</table>
+<p>作者原始 IDF 的表面方向、窗面法向和楼板类别问题按原日志归档。统一导出器生成的参考模型与这些原始失败结果保持独立记录，不将修正后的模型标为作者原文件成功。</p>
+<p>EnergyPlus 的湿空气函数出现过温度迭代范围警告。附加诊断运行保持同一热工模型，只增加温湿度输出：4 空间开发案例的逐时平均室温约 20–26°C，湿度约 2.25–82.30%，全年序列完整。诊断文件为 <a href="../../results/v1/thermal_sanity_pilot.json"><code>thermal_sanity_pilot.json</code></a>，覆盖范围仅为该开发案例；低湿度和原始警告仍保留为后续物理审查信息。</p>
+<p>表中的 warnings 是 ERR 文件显式 Warning 消息块数，不包含汇总段中的重复发生次数；完整次数保留在原始 ERR 中。最终审计发现两条早期缓存记录指向中间缓存条目，已在逐跳验证 IDF 与逐时 CSV 的 SHA-256 一致后，直接关联到实际运行目录；修正未改变任何仿真数值，记录见 <a href="../../results/v1/cache_provenance_normalization.json"><code>cache_provenance_normalization.json</code></a>。</p>
+<p>测试覆盖楼板分片缝不被误补为墙、长距离共线分片保护、缺失外墙的证据补全、独立编号的空间匹配、失败计入分母、共享边界双向配对和重叠空间导出拒绝。最终完整性核查见 <a href="../../results/v1/audit.json"><code>audit.json</code></a>。</p>
+<h2>15. 模块完成状态与当前边界</h2>
+<table>
+<thead>
+<tr>
+  <th>模块</th>
+  <th>交付与范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>A 数据</td>
+  <td>公开资源校验、72 个唯一参数化模型、分组、真值、划分和逐案例统计</td>
+</tr>
+<tr>
+  <td>B 基线</td>
+  <td>固定官方 CCR/VFG/BTG 接口；BTG 失败公开记录；空间与边界输出</td>
+</tr>
+<tr>
+  <td>C 缺陷</td>
+  <td>三类墙面缺陷、三个级别、内外墙位置、固定种子与逐表面日志</td>
+</tr>
+<tr>
+  <td>D 知识方法</td>
+  <td>可执行几何证据、候选支持、BOT 空间图、MILP 选择、修复与约束审计</td>
+</tr>
+<tr>
+  <td>E 仿真</td>
+  <td>EnergyPlus 23.1、统一设置参考、预测 BEM、作者原始 IDF 尝试、逐时/逐月/年度结果</td>
+</tr>
+<tr>
+  <td>F 评价</td>
+  <td>七组实验，统一匹配与指标，按建筑统计、失败保留、独立测试划分</td>
+</tr>
+<tr>
+  <td>G 图表</td>
+  <td>19 张图 × 3 格式、7 组主表、补充表与原始绘图数据</td>
+</tr>
+<tr>
+  <td>H 归档</td>
+  <td>本报告、可执行脚本、环境版本、输入/代码校验、实验索引与原始日志</td>
+</tr>
+</tbody>
+</table>
+<p>当前数据主要是正交、楼层清晰的参数化单表面模型。吸附借助保持完整的水平面坐标，缺陷集中在墙面。模型无需从任意扫描噪声或全缺失楼板中恢复建筑。候选中的跨层重复假设可能造成过度分割；独立规则、联合选择和宿主奖励在部分条件下得到相同结果。本版将这些情况记录为方法的实测边界，留待后续研究分析。</p>
+<h2>16. 资源索引与复现</h2>
+<table>
+<thead>
+<tr>
+  <th>内容</th>
+  <th>位置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>用户研究任务</td>
+  <td><code>references/RESEARCH_BRIEF_V1.md</code></td>
+</tr>
+<tr>
+  <td>文献、数据元信息与来源许可</td>
+  <td><code>references/SOURCES.md</code>、<code>references/figshare_metadata.json</code></td>
+</tr>
+<tr>
+  <td>原始文件与校验清单</td>
+  <td><code>data/raw/figshare/</code>、<code>data/raw/download_manifest.json</code></td>
+</tr>
+<tr>
+  <td>数据划分、独立真值</td>
+  <td><code>data/processed/manifest.json</code>、<code>data/ground_truth/</code></td>
+</tr>
+<tr>
+  <td>缺陷几何与操作日志</td>
+  <td><code>data/corrupted/</code></td>
+</tr>
+<tr>
+  <td>模块代码</td>
+  <td><code>src/fur/</code></td>
+</tr>
+<tr>
+  <td>实验与热工配置</td>
+  <td><code>configs/experiment_v1.json</code>、<code>configs/thermal_v1.json</code></td>
+</tr>
+<tr>
+  <td>全部转换任务与逐案例结果</td>
+  <td><code>experiments/jobs_v1.json</code>、<code>experiments/v1/</code></td>
+</tr>
+<tr>
+  <td>元素级图谱示例</td>
+  <td><code>results/v1/graph_examples/</code>，JSON + RDF/Turtle</td>
+</tr>
+<tr>
+  <td>IDF、SQL、ERR、ESO、逐时结果</td>
+  <td><code>experiments/energy_v1/</code>；缓存结果通过 source_simulation_dir 追溯</td>
+</tr>
+<tr>
+  <td>定量结果与失败清单</td>
+  <td><code>results/v1/case_metrics.csv</code>、<code>results/v1/tables/</code></td>
+</tr>
+<tr>
+  <td>图片与原始绘图数据</td>
+  <td><code>figures/v1/</code>、<code>figures/v1/plot_data/</code></td>
+</tr>
+<tr>
+  <td>图表生成</td>
+  <td><code>scripts/summarize.py</code>、<code>scripts/figures.py</code></td>
+</tr>
+<tr>
+  <td>运行入口</td>
+  <td><code>scripts/bootstrap.sh</code>、<code>scripts/reproduce.sh</code></td>
+</tr>
+</tbody>
+</table>
+<p>在已建立 SSH 代理转发的服务器上进入项目目录，运行 <code>bash scripts/bootstrap.sh</code> 安装依赖/恢复源数据，再运行 <code>bash scripts/reproduce.sh</code>。已有逐案例结果可续跑；另开独立版本目录可重算完整矩阵，避免覆盖已归档版本。</p>
+<p>本机通过 <code>scripts/remote.ps1</code> 向约定远程目录执行命令。完整大体量原始输出保留在远程项目及交付归档中；本机报告、图表、表格和源代码可直接查看。</p>
+</body></html>

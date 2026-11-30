@@ -1,0 +1,13 @@
+{
+  "scope": "All 19 final-data PNG figures reviewed together; Figures 3 and 17 also inspected individually at full resolution.",
+  "status": "passed",
+  "checks": [
+    "Readable titles, axis labels and legends without observed clipping",
+    "Consistent method colours and common geometry bounds across comparison panels",
+    "Defect examples show actual logged geometry changes at three levels",
+    "Final energy plots contain the completed model results",
+    "Overlapping energy curves reflect identical or closely matching outputs"
+  ],
+  "formats": ["PNG", "PDF", "SVG"],
+  "note": "Visual inspection used PNG renders; existence and final data-source hashes for all formats were checked by scripts/audit.py."
+}

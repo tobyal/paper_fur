@@ -1,0 +1,122 @@
+[
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "clean",
+    "method": "CCR-Raw",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/clean/CCR-Raw/engineering_graph",
+    "nodes": 499,
+    "edges": 1451,
+    "triples": 4233,
+    "unhosted_windows": 0
+  },
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "clean",
+    "method": "CCR-Full",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/clean/CCR-Full/engineering_graph",
+    "nodes": 499,
+    "edges": 1451,
+    "triples": 4233,
+    "unhosted_windows": 0
+  },
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "clean",
+    "method": "Geometry",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/clean/Geometry/engineering_graph",
+    "nodes": 499,
+    "edges": 1451,
+    "triples": 4233,
+    "unhosted_windows": 0
+  },
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "clean",
+    "method": "Knowledge-Static",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/clean/Knowledge-Static/engineering_graph",
+    "nodes": 503,
+    "edges": 1462,
+    "triples": 4256,
+    "unhosted_windows": 0
+  },
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "clean",
+    "method": "Ours-V1",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/clean/Ours-V1/engineering_graph",
+    "nodes": 503,
+    "edges": 1462,
+    "triples": 4256,
+    "unhosted_windows": 0
+  },
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "clean",
+    "method": "Ours-NoHost",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/clean/Ours-NoHost/engineering_graph",
+    "nodes": 503,
+    "edges": 1462,
+    "triples": 4256,
+    "unhosted_windows": 0
+  },
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "missing_exterior_L3_S31",
+    "method": "CCR-Raw",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/missing_exterior_L3_S31/CCR-Raw/engineering_graph",
+    "nodes": 433,
+    "edges": 798,
+    "triples": 3348,
+    "unhosted_windows": 57
+  },
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "missing_exterior_L3_S31",
+    "method": "CCR-Full",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/missing_exterior_L3_S31/CCR-Full/engineering_graph",
+    "nodes": 433,
+    "edges": 798,
+    "triples": 3348,
+    "unhosted_windows": 57
+  },
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "missing_exterior_L3_S31",
+    "method": "Geometry",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/missing_exterior_L3_S31/Geometry/engineering_graph",
+    "nodes": 433,
+    "edges": 798,
+    "triples": 3348,
+    "unhosted_windows": 57
+  },
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "missing_exterior_L3_S31",
+    "method": "Knowledge-Static",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/missing_exterior_L3_S31/Knowledge-Static/engineering_graph",
+    "nodes": 515,
+    "edges": 1483,
+    "triples": 4349,
+    "unhosted_windows": 3
+  },
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "missing_exterior_L3_S31",
+    "method": "Ours-V1",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/missing_exterior_L3_S31/Ours-V1/engineering_graph",
+    "nodes": 515,
+    "edges": 1483,
+    "triples": 4349,
+    "unhosted_windows": 3
+  },
+  {
+    "case_id": "1072_18_27_468_184",
+    "variant": "missing_exterior_L3_S31",
+    "method": "Ours-NoHost",
+    "output": "results/v1/graph_examples/1072_18_27_468_184/missing_exterior_L3_S31/Ours-NoHost/engineering_graph",
+    "nodes": 515,
+    "edges": 1483,
+    "triples": 4349,
+    "unhosted_windows": 3
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "reason": "Early cache adoption could reference another cache entry; flattened after final audit.",
+  "verification": "IDF and hourly CSV SHA-256 identical at every hop; raw completion record verified.",
+  "numerical_outputs_changed": false,
+  "changes": [
+    {
+      "output": "experiments/energy_v1/4260_25_94_147_519/gaps_exterior_L3_S31/Geometry",
+      "previous_source": "experiments/energy_v1/4260_25_94_147_519/clean/Geometry",
+      "actual_source": "experiments/energy_v1/4260_25_94_147_519/clean/CCR-Full"
+    },
+    {
+      "output": "experiments/energy_v1/4260_25_94_147_519/displacement_exterior_L3_S31/Geometry",
+      "previous_source": "experiments/energy_v1/4260_25_94_147_519/clean/Geometry",
+      "actual_source": "experiments/energy_v1/4260_25_94_147_519/clean/CCR-Full"
+    }
+  ]
+}

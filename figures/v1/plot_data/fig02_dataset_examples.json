@@ -1,0 +1,74 @@
+[
+  {
+    "case_id": "7067_8_9_32_96",
+    "source_dir": "data/raw/extracted/7067_8_9_32_96/__temp",
+    "geometry_sha256": "fe3526f75b4bcd4de59bdf5a55b1ed3fd8d0769cf67d35a51003e73d43150370",
+    "group_id": "2abdafeab64f414d520e397cda832596b4c57021118a4c4485860e9628cfbce3",
+    "zones_idf": 8,
+    "faces": 137,
+    "node_types": {
+      "g": 96,
+      "w": 32,
+      "s": 8,
+      "f": 9
+    },
+    "idf_version": "23.1",
+    "split": "test",
+    "aliases": [
+      "7067_8_9_32_96"
+    ],
+    "core": true,
+    "clean_path": "data/processed/7067_8_9_32_96/clean.geo",
+    "truth_path": "data/ground_truth/7067_8_9_32_96/reference.json",
+    "floor_area": 2898.8927999999987,
+    "volume": 13045.017599999994
+  },
+  {
+    "case_id": "6630_24_60_119_332",
+    "source_dir": "data/raw/extracted/6630_24_60_119_332/__temp",
+    "geometry_sha256": "3ad65ba1a6ae0133ba5c12edfa7cf3b45171c3cb8b965395d7fa3897a2856845",
+    "group_id": "d5536e96b6d786f539d1b519ad7e7419d7b519a78f152f8a0632cb90a26175d9",
+    "zones_idf": 24,
+    "faces": 511,
+    "node_types": {
+      "w": 119,
+      "g": 332,
+      "f": 60,
+      "s": 24
+    },
+    "idf_version": "23.1",
+    "split": "test",
+    "aliases": [
+      "6630_24_60_119_332"
+    ],
+    "core": true,
+    "clean_path": "data/processed/6630_24_60_119_332/clean.geo",
+    "truth_path": "data/ground_truth/6630_24_60_119_332/reference.json",
+    "floor_area": 15435.94060800001,
+    "volume": 69461.73273600003
+  },
+  {
+    "case_id": "5914_33_53_142_380",
+    "source_dir": "data/raw/extracted/5914_33_53_142_380/__temp",
+    "geometry_sha256": "c4183cb88ba219577d37761856d978114ecec69e8be374b7ebbc8dd2cdd0233e",
+    "group_id": "98ce1669a95295d8e7a296ddfcf902cb9af1f46cdb25ac9fd387762a82076923",
+    "zones_idf": 33,
+    "faces": 575,
+    "node_types": {
+      "w": 142,
+      "g": 380,
+      "f": 53,
+      "s": 33
+    },
+    "idf_version": "23.1",
+    "split": "test",
+    "aliases": [
+      "5914_33_53_142_380"
+    ],
+    "core": true,
+    "clean_path": "data/processed/5914_33_53_142_380/clean.geo",
+    "truth_path": "data/ground_truth/5914_33_53_142_380/reference.json",
+    "floor_area": 19494.561600000012,
+    "volume": 87725.52719999997
+  }
+]

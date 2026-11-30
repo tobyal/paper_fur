@@ -1,0 +1,29 @@
+{
+  "returncode": 0,
+  "runtime_seconds": 47.2016761302948,
+  "warnings": 2,
+  "severe_errors": 0,
+  "fatal_errors": 0,
+  "native_reference": false,
+  "status": "ok",
+  "hours": 8760,
+  "heating_kwh": 245553.97354780292,
+  "cooling_kwh": 303221.6167881882,
+  "electricity_kwh": 269953.48224,
+  "simulation_executed": true,
+  "cache_key": "6efd2bc409a968adf5397cf337cdff4bcac679b2bc41d2fba0343641c14e0be8",
+  "source_simulation_dir": "experiments/energy_pilot_diagnostic",
+  "diagnostics": [
+    {
+      "variable": "Zone Air Relative Humidity",
+      "min": 2.251136014130324,
+      "max": 82.30039591184295
+    },
+    {
+      "variable": "Zone Mean Air Temperature",
+      "min": 19.999999999999996,
+      "max": 26.000000000000004
+    }
+  ],
+  "scope": "Four-space development pilot only; hourly state check, not proof for every batch case"
+}

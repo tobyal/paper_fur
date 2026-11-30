@@ -1,0 +1,1657 @@
+{
+  "ontology": {
+    "bot": "https://w3id.org/bot#",
+    "fur": "https://example.org/paper-fur/v1#"
+  },
+  "nodes": [
+    {
+      "id": "building",
+      "type": "Building"
+    },
+    {
+      "id": "storey_-0.0000",
+      "type": "Storey",
+      "elevation": -0.0
+    },
+    {
+      "id": "storey_4.5000",
+      "type": "Storey",
+      "elevation": 4.5
+    },
+    {
+      "id": "storey_9.0000",
+      "type": "Storey",
+      "elevation": 9.0
+    },
+    {
+      "id": "storey_13.5000",
+      "type": "Storey",
+      "elevation": 13.5
+    },
+    {
+      "id": "storey_18.0000",
+      "type": "Storey",
+      "elevation": 18.0
+    },
+    {
+      "id": "Room_1714_b0620e7b",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              -0.0
+            ],
+            [
+              72.0,
+              14.4
+            ],
+            [
+              93.6,
+              14.4
+            ],
+            [
+              93.6,
+              36.0
+            ],
+            [
+              106.2,
+              36.0
+            ],
+            [
+              106.2,
+              14.4
+            ],
+            [
+              106.2,
+              -0.0
+            ],
+            [
+              93.6,
+              -0.0
+            ],
+            [
+              72.0,
+              -0.0
+            ]
+          ]
+        ]
+      },
+      "z0": -0.0,
+      "z1": 4.5,
+      "area": 764.6400000000002,
+      "volume": 3440.880000000001,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1715_bf1cca89",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.4,
+              28.8
+            ],
+            [
+              50.4,
+              36.0
+            ],
+            [
+              14.4,
+              36.0
+            ],
+            [
+              14.4,
+              52.2
+            ],
+            [
+              50.4,
+              52.2
+            ],
+            [
+              50.4,
+              50.4
+            ],
+            [
+              72.0,
+              50.4
+            ],
+            [
+              72.0,
+              52.2
+            ],
+            [
+              72.0,
+              55.152
+            ],
+            [
+              93.6,
+              55.152
+            ],
+            [
+              93.6,
+              52.2
+            ],
+            [
+              93.6,
+              50.4
+            ],
+            [
+              93.6,
+              36.0
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              72.0,
+              28.8
+            ],
+            [
+              50.4,
+              28.8
+            ]
+          ]
+        ]
+      },
+      "z0": -0.0,
+      "z1": 4.5,
+      "area": 1463.4432,
+      "volume": 6585.4944,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1716_df9e786d",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.2,
+              14.4
+            ],
+            [
+              43.2,
+              -0.0
+            ],
+            [
+              28.8,
+              0.0
+            ],
+            [
+              28.8,
+              14.4
+            ],
+            [
+              43.2,
+              14.4
+            ]
+          ]
+        ]
+      },
+      "z0": -0.0,
+      "z1": 4.5,
+      "area": 207.36000000000004,
+      "volume": 933.1200000000002,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1717_09371d1a",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              -0.0
+            ],
+            [
+              72.0,
+              14.4
+            ],
+            [
+              93.6,
+              14.4
+            ],
+            [
+              93.6,
+              36.0
+            ],
+            [
+              106.2,
+              36.0
+            ],
+            [
+              106.2,
+              14.4
+            ],
+            [
+              106.2,
+              -0.0
+            ],
+            [
+              93.6,
+              -0.0
+            ],
+            [
+              72.0,
+              -0.0
+            ]
+          ]
+        ]
+      },
+      "z0": 4.5,
+      "z1": 9.0,
+      "area": 764.6400000000002,
+      "volume": 3440.880000000001,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1718_67e3a5d1",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.4,
+              28.8
+            ],
+            [
+              50.4,
+              36.0
+            ],
+            [
+              14.4,
+              36.0
+            ],
+            [
+              14.4,
+              52.2
+            ],
+            [
+              50.4,
+              52.2
+            ],
+            [
+              50.4,
+              50.4
+            ],
+            [
+              72.0,
+              50.4
+            ],
+            [
+              72.0,
+              52.2
+            ],
+            [
+              72.0,
+              55.152
+            ],
+            [
+              93.6,
+              55.152
+            ],
+            [
+              93.6,
+              52.2
+            ],
+            [
+              93.6,
+              50.4
+            ],
+            [
+              93.6,
+              36.0
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              72.0,
+              28.8
+            ],
+            [
+              50.4,
+              28.8
+            ]
+          ]
+        ]
+      },
+      "z0": 4.5,
+      "z1": 9.0,
+      "area": 1463.4432,
+      "volume": 6585.4944,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1719_21834ccd",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.2,
+              14.4
+            ],
+            [
+              43.2,
+              -0.0
+            ],
+            [
+              28.8,
+              -0.0
+            ],
+            [
+              28.8,
+              14.4
+            ],
+            [
+              43.2,
+              14.4
+            ]
+          ]
+        ]
+      },
+      "z0": 4.5,
+      "z1": 9.0,
+      "area": 207.36000000000004,
+      "volume": 933.1200000000002,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1720_8c60ab22",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              0.0
+            ],
+            [
+              72.0,
+              14.4
+            ],
+            [
+              93.6,
+              14.4
+            ],
+            [
+              93.6,
+              36.0
+            ],
+            [
+              106.2,
+              36.0
+            ],
+            [
+              106.2,
+              14.4
+            ],
+            [
+              106.2,
+              0.0
+            ],
+            [
+              93.6,
+              0.0
+            ],
+            [
+              72.0,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "z0": 9.0,
+      "z1": 13.5,
+      "area": 764.6400000000002,
+      "volume": 3440.880000000001,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1721_97e31abf",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.4,
+              28.8
+            ],
+            [
+              50.4,
+              36.0
+            ],
+            [
+              14.4,
+              36.0
+            ],
+            [
+              14.4,
+              52.2
+            ],
+            [
+              50.4,
+              52.2
+            ],
+            [
+              50.4,
+              50.4
+            ],
+            [
+              72.0,
+              50.4
+            ],
+            [
+              72.0,
+              52.2
+            ],
+            [
+              72.0,
+              55.152
+            ],
+            [
+              93.6,
+              55.152
+            ],
+            [
+              93.6,
+              52.2
+            ],
+            [
+              93.6,
+              50.4
+            ],
+            [
+              93.6,
+              36.0
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              72.0,
+              28.8
+            ],
+            [
+              50.4,
+              28.8
+            ]
+          ]
+        ]
+      },
+      "z0": 9.0,
+      "z1": 13.5,
+      "area": 1463.4432,
+      "volume": 6585.4944,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1722_fbd18203",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              0.0
+            ],
+            [
+              72.0,
+              14.4
+            ],
+            [
+              93.6,
+              14.4
+            ],
+            [
+              93.6,
+              36.0
+            ],
+            [
+              106.2,
+              36.0
+            ],
+            [
+              106.2,
+              14.4
+            ],
+            [
+              106.2,
+              -0.0
+            ],
+            [
+              93.6,
+              0.0
+            ],
+            [
+              72.0,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "z0": 13.5,
+      "z1": 18.0,
+      "area": 764.6400000000002,
+      "volume": 3440.880000000001,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1723_ae0cfce8",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.4,
+              28.8
+            ],
+            [
+              50.4,
+              36.0
+            ],
+            [
+              50.4,
+              50.4
+            ],
+            [
+              72.0,
+              50.4
+            ],
+            [
+              72.0,
+              55.152
+            ],
+            [
+              93.6,
+              55.152
+            ],
+            [
+              93.6,
+              50.4
+            ],
+            [
+              93.6,
+              36.0
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              72.0,
+              28.8
+            ],
+            [
+              50.4,
+              28.8
+            ]
+          ]
+        ]
+      },
+      "z0": 13.5,
+      "z1": 18.0,
+      "area": 880.2431999999999,
+      "volume": 3961.0943999999995,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1724_bfb461c1",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.4,
+              28.8
+            ],
+            [
+              50.4,
+              36.0
+            ],
+            [
+              50.4,
+              50.4
+            ],
+            [
+              72.0,
+              50.4
+            ],
+            [
+              72.0,
+              55.152
+            ],
+            [
+              93.6,
+              55.152
+            ],
+            [
+              93.6,
+              50.4
+            ],
+            [
+              93.6,
+              36.0
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              72.0,
+              28.8
+            ],
+            [
+              50.4,
+              28.8
+            ]
+          ]
+        ]
+      },
+      "z0": 18.0,
+      "z1": 22.5,
+      "area": 880.2431999999999,
+      "volume": 3961.0943999999995,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1725_93549168",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.2,
+              36.0
+            ],
+            [
+              43.2,
+              14.4
+            ],
+            [
+              28.8,
+              14.4
+            ],
+            [
+              28.8,
+              36.0
+            ],
+            [
+              43.2,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "z0": -0.0,
+      "z1": 4.5,
+      "area": 311.0400000000001,
+      "volume": 1399.6800000000003,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1726_c7990f2f",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              93.6,
+              36.0
+            ],
+            [
+              93.6,
+              14.4
+            ],
+            [
+              72.0,
+              14.4
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              93.6,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "z0": -0.0,
+      "z1": 4.5,
+      "area": 466.5599999999999,
+      "volume": 2099.5199999999995,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1727_d99d0a93",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.2,
+              36.0
+            ],
+            [
+              43.2,
+              14.4
+            ],
+            [
+              28.8,
+              14.4
+            ],
+            [
+              28.8,
+              36.0
+            ],
+            [
+              43.2,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "z0": 4.5,
+      "z1": 9.0,
+      "area": 311.0400000000001,
+      "volume": 1399.6800000000003,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1728_fd6c9314",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              93.6,
+              36.0
+            ],
+            [
+              93.6,
+              14.4
+            ],
+            [
+              72.0,
+              14.4
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              93.6,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "z0": 4.5,
+      "z1": 9.0,
+      "area": 466.5599999999999,
+      "volume": 2099.5199999999995,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1729_9166803f",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.2,
+              36.0
+            ],
+            [
+              43.2,
+              14.4
+            ],
+            [
+              28.8,
+              14.4
+            ],
+            [
+              28.8,
+              36.0
+            ],
+            [
+              43.2,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "z0": 9.0,
+      "z1": 13.5,
+      "area": 311.0400000000001,
+      "volume": 1399.6800000000003,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1730_21e07d78",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              93.6,
+              36.0
+            ],
+            [
+              93.6,
+              14.4
+            ],
+            [
+              72.0,
+              14.4
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              93.6,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "z0": 9.0,
+      "z1": 13.5,
+      "area": 466.5599999999999,
+      "volume": 2099.5199999999995,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1731_048be1f4",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              93.6,
+              36.0
+            ],
+            [
+              93.6,
+              14.4
+            ],
+            [
+              72.0,
+              14.4
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              93.6,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "z0": 13.5,
+      "z1": 18.0,
+      "area": 466.5599999999999,
+      "volume": 2099.5199999999995,
+      "type": "Space"
+    },
+    {
+      "id": "Room_1732_37c80fe6",
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              93.6,
+              36.0
+            ],
+            [
+              93.6,
+              14.4
+            ],
+            [
+              72.0,
+              14.4
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              93.6,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "z0": 18.0,
+      "z1": 22.5,
+      "area": 466.5599999999999,
+      "volume": 2099.5199999999995,
+      "type": "Space"
+    },
+    {
+      "id": "shared_0",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 764.6400000000002
+    },
+    {
+      "id": "shared_1",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 194.39999999999998
+    },
+    {
+      "id": "shared_2",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 1463.4432
+    },
+    {
+      "id": "shared_3",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 64.80000000000001
+    },
+    {
+      "id": "shared_4",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 129.59999999999997
+    },
+    {
+      "id": "shared_5",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 207.36000000000004
+    },
+    {
+      "id": "shared_6",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 64.80000000000001
+    },
+    {
+      "id": "shared_7",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 764.6400000000002
+    },
+    {
+      "id": "shared_8",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 194.39999999999998
+    },
+    {
+      "id": "shared_9",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 1463.4432
+    },
+    {
+      "id": "shared_10",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 64.80000000000001
+    },
+    {
+      "id": "shared_11",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 129.59999999999997
+    },
+    {
+      "id": "shared_12",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 64.80000000000001
+    },
+    {
+      "id": "shared_13",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 764.6400000000002
+    },
+    {
+      "id": "shared_14",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 194.39999999999998
+    },
+    {
+      "id": "shared_15",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 880.2431999999999
+    },
+    {
+      "id": "shared_16",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 64.80000000000001
+    },
+    {
+      "id": "shared_17",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 129.59999999999997
+    },
+    {
+      "id": "shared_18",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 194.39999999999998
+    },
+    {
+      "id": "shared_19",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 880.2431999999999
+    },
+    {
+      "id": "shared_20",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 129.59999999999997
+    },
+    {
+      "id": "shared_21",
+      "type": "SharedBoundary",
+      "surface_kind": "wall",
+      "area": 129.59999999999997
+    },
+    {
+      "id": "shared_22",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 311.0400000000001
+    },
+    {
+      "id": "shared_23",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 466.5599999999999
+    },
+    {
+      "id": "shared_24",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 311.0400000000001
+    },
+    {
+      "id": "shared_25",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 466.5599999999999
+    },
+    {
+      "id": "shared_26",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 466.5599999999999
+    },
+    {
+      "id": "shared_27",
+      "type": "SharedBoundary",
+      "surface_kind": "slab",
+      "area": 466.5599999999999
+    }
+  ],
+  "edges": [
+    {
+      "source": "building",
+      "relation": "hasStorey",
+      "target": "storey_-0.0000"
+    },
+    {
+      "source": "building",
+      "relation": "hasStorey",
+      "target": "storey_4.5000"
+    },
+    {
+      "source": "building",
+      "relation": "hasStorey",
+      "target": "storey_9.0000"
+    },
+    {
+      "source": "building",
+      "relation": "hasStorey",
+      "target": "storey_13.5000"
+    },
+    {
+      "source": "building",
+      "relation": "hasStorey",
+      "target": "storey_18.0000"
+    },
+    {
+      "source": "storey_-0.0000",
+      "relation": "hasSpace",
+      "target": "Room_1714_b0620e7b"
+    },
+    {
+      "source": "storey_-0.0000",
+      "relation": "hasSpace",
+      "target": "Room_1715_bf1cca89"
+    },
+    {
+      "source": "storey_-0.0000",
+      "relation": "hasSpace",
+      "target": "Room_1716_df9e786d"
+    },
+    {
+      "source": "storey_4.5000",
+      "relation": "hasSpace",
+      "target": "Room_1717_09371d1a"
+    },
+    {
+      "source": "storey_4.5000",
+      "relation": "hasSpace",
+      "target": "Room_1718_67e3a5d1"
+    },
+    {
+      "source": "storey_4.5000",
+      "relation": "hasSpace",
+      "target": "Room_1719_21834ccd"
+    },
+    {
+      "source": "storey_9.0000",
+      "relation": "hasSpace",
+      "target": "Room_1720_8c60ab22"
+    },
+    {
+      "source": "storey_9.0000",
+      "relation": "hasSpace",
+      "target": "Room_1721_97e31abf"
+    },
+    {
+      "source": "storey_13.5000",
+      "relation": "hasSpace",
+      "target": "Room_1722_fbd18203"
+    },
+    {
+      "source": "storey_13.5000",
+      "relation": "hasSpace",
+      "target": "Room_1723_ae0cfce8"
+    },
+    {
+      "source": "storey_18.0000",
+      "relation": "hasSpace",
+      "target": "Room_1724_bfb461c1"
+    },
+    {
+      "source": "storey_-0.0000",
+      "relation": "hasSpace",
+      "target": "Room_1725_93549168"
+    },
+    {
+      "source": "storey_-0.0000",
+      "relation": "hasSpace",
+      "target": "Room_1726_c7990f2f"
+    },
+    {
+      "source": "storey_4.5000",
+      "relation": "hasSpace",
+      "target": "Room_1727_d99d0a93"
+    },
+    {
+      "source": "storey_4.5000",
+      "relation": "hasSpace",
+      "target": "Room_1728_fd6c9314"
+    },
+    {
+      "source": "storey_9.0000",
+      "relation": "hasSpace",
+      "target": "Room_1729_9166803f"
+    },
+    {
+      "source": "storey_9.0000",
+      "relation": "hasSpace",
+      "target": "Room_1730_21e07d78"
+    },
+    {
+      "source": "storey_13.5000",
+      "relation": "hasSpace",
+      "target": "Room_1731_048be1f4"
+    },
+    {
+      "source": "storey_18.0000",
+      "relation": "hasSpace",
+      "target": "Room_1732_37c80fe6"
+    },
+    {
+      "source": "Room_1714_b0620e7b",
+      "relation": "boundedBy",
+      "target": "shared_0"
+    },
+    {
+      "source": "Room_1717_09371d1a",
+      "relation": "boundedBy",
+      "target": "shared_0"
+    },
+    {
+      "source": "Room_1714_b0620e7b",
+      "relation": "adjacentZone",
+      "target": "Room_1717_09371d1a"
+    },
+    {
+      "source": "Room_1714_b0620e7b",
+      "relation": "boundedBy",
+      "target": "shared_1"
+    },
+    {
+      "source": "Room_1726_c7990f2f",
+      "relation": "boundedBy",
+      "target": "shared_1"
+    },
+    {
+      "source": "Room_1714_b0620e7b",
+      "relation": "adjacentZone",
+      "target": "Room_1726_c7990f2f"
+    },
+    {
+      "source": "Room_1715_bf1cca89",
+      "relation": "boundedBy",
+      "target": "shared_2"
+    },
+    {
+      "source": "Room_1718_67e3a5d1",
+      "relation": "boundedBy",
+      "target": "shared_2"
+    },
+    {
+      "source": "Room_1715_bf1cca89",
+      "relation": "adjacentZone",
+      "target": "Room_1718_67e3a5d1"
+    },
+    {
+      "source": "Room_1715_bf1cca89",
+      "relation": "boundedBy",
+      "target": "shared_3"
+    },
+    {
+      "source": "Room_1725_93549168",
+      "relation": "boundedBy",
+      "target": "shared_3"
+    },
+    {
+      "source": "Room_1715_bf1cca89",
+      "relation": "adjacentZone",
+      "target": "Room_1725_93549168"
+    },
+    {
+      "source": "Room_1715_bf1cca89",
+      "relation": "boundedBy",
+      "target": "shared_4"
+    },
+    {
+      "source": "Room_1726_c7990f2f",
+      "relation": "boundedBy",
+      "target": "shared_4"
+    },
+    {
+      "source": "Room_1715_bf1cca89",
+      "relation": "adjacentZone",
+      "target": "Room_1726_c7990f2f"
+    },
+    {
+      "source": "Room_1716_df9e786d",
+      "relation": "boundedBy",
+      "target": "shared_5"
+    },
+    {
+      "source": "Room_1719_21834ccd",
+      "relation": "boundedBy",
+      "target": "shared_5"
+    },
+    {
+      "source": "Room_1716_df9e786d",
+      "relation": "adjacentZone",
+      "target": "Room_1719_21834ccd"
+    },
+    {
+      "source": "Room_1716_df9e786d",
+      "relation": "boundedBy",
+      "target": "shared_6"
+    },
+    {
+      "source": "Room_1725_93549168",
+      "relation": "boundedBy",
+      "target": "shared_6"
+    },
+    {
+      "source": "Room_1716_df9e786d",
+      "relation": "adjacentZone",
+      "target": "Room_1725_93549168"
+    },
+    {
+      "source": "Room_1717_09371d1a",
+      "relation": "boundedBy",
+      "target": "shared_7"
+    },
+    {
+      "source": "Room_1720_8c60ab22",
+      "relation": "boundedBy",
+      "target": "shared_7"
+    },
+    {
+      "source": "Room_1717_09371d1a",
+      "relation": "adjacentZone",
+      "target": "Room_1720_8c60ab22"
+    },
+    {
+      "source": "Room_1717_09371d1a",
+      "relation": "boundedBy",
+      "target": "shared_8"
+    },
+    {
+      "source": "Room_1728_fd6c9314",
+      "relation": "boundedBy",
+      "target": "shared_8"
+    },
+    {
+      "source": "Room_1717_09371d1a",
+      "relation": "adjacentZone",
+      "target": "Room_1728_fd6c9314"
+    },
+    {
+      "source": "Room_1718_67e3a5d1",
+      "relation": "boundedBy",
+      "target": "shared_9"
+    },
+    {
+      "source": "Room_1721_97e31abf",
+      "relation": "boundedBy",
+      "target": "shared_9"
+    },
+    {
+      "source": "Room_1718_67e3a5d1",
+      "relation": "adjacentZone",
+      "target": "Room_1721_97e31abf"
+    },
+    {
+      "source": "Room_1718_67e3a5d1",
+      "relation": "boundedBy",
+      "target": "shared_10"
+    },
+    {
+      "source": "Room_1727_d99d0a93",
+      "relation": "boundedBy",
+      "target": "shared_10"
+    },
+    {
+      "source": "Room_1718_67e3a5d1",
+      "relation": "adjacentZone",
+      "target": "Room_1727_d99d0a93"
+    },
+    {
+      "source": "Room_1718_67e3a5d1",
+      "relation": "boundedBy",
+      "target": "shared_11"
+    },
+    {
+      "source": "Room_1728_fd6c9314",
+      "relation": "boundedBy",
+      "target": "shared_11"
+    },
+    {
+      "source": "Room_1718_67e3a5d1",
+      "relation": "adjacentZone",
+      "target": "Room_1728_fd6c9314"
+    },
+    {
+      "source": "Room_1719_21834ccd",
+      "relation": "boundedBy",
+      "target": "shared_12"
+    },
+    {
+      "source": "Room_1727_d99d0a93",
+      "relation": "boundedBy",
+      "target": "shared_12"
+    },
+    {
+      "source": "Room_1719_21834ccd",
+      "relation": "adjacentZone",
+      "target": "Room_1727_d99d0a93"
+    },
+    {
+      "source": "Room_1720_8c60ab22",
+      "relation": "boundedBy",
+      "target": "shared_13"
+    },
+    {
+      "source": "Room_1722_fbd18203",
+      "relation": "boundedBy",
+      "target": "shared_13"
+    },
+    {
+      "source": "Room_1720_8c60ab22",
+      "relation": "adjacentZone",
+      "target": "Room_1722_fbd18203"
+    },
+    {
+      "source": "Room_1720_8c60ab22",
+      "relation": "boundedBy",
+      "target": "shared_14"
+    },
+    {
+      "source": "Room_1730_21e07d78",
+      "relation": "boundedBy",
+      "target": "shared_14"
+    },
+    {
+      "source": "Room_1720_8c60ab22",
+      "relation": "adjacentZone",
+      "target": "Room_1730_21e07d78"
+    },
+    {
+      "source": "Room_1721_97e31abf",
+      "relation": "boundedBy",
+      "target": "shared_15"
+    },
+    {
+      "source": "Room_1723_ae0cfce8",
+      "relation": "boundedBy",
+      "target": "shared_15"
+    },
+    {
+      "source": "Room_1721_97e31abf",
+      "relation": "adjacentZone",
+      "target": "Room_1723_ae0cfce8"
+    },
+    {
+      "source": "Room_1721_97e31abf",
+      "relation": "boundedBy",
+      "target": "shared_16"
+    },
+    {
+      "source": "Room_1729_9166803f",
+      "relation": "boundedBy",
+      "target": "shared_16"
+    },
+    {
+      "source": "Room_1721_97e31abf",
+      "relation": "adjacentZone",
+      "target": "Room_1729_9166803f"
+    },
+    {
+      "source": "Room_1721_97e31abf",
+      "relation": "boundedBy",
+      "target": "shared_17"
+    },
+    {
+      "source": "Room_1730_21e07d78",
+      "relation": "boundedBy",
+      "target": "shared_17"
+    },
+    {
+      "source": "Room_1721_97e31abf",
+      "relation": "adjacentZone",
+      "target": "Room_1730_21e07d78"
+    },
+    {
+      "source": "Room_1722_fbd18203",
+      "relation": "boundedBy",
+      "target": "shared_18"
+    },
+    {
+      "source": "Room_1731_048be1f4",
+      "relation": "boundedBy",
+      "target": "shared_18"
+    },
+    {
+      "source": "Room_1722_fbd18203",
+      "relation": "adjacentZone",
+      "target": "Room_1731_048be1f4"
+    },
+    {
+      "source": "Room_1723_ae0cfce8",
+      "relation": "boundedBy",
+      "target": "shared_19"
+    },
+    {
+      "source": "Room_1724_bfb461c1",
+      "relation": "boundedBy",
+      "target": "shared_19"
+    },
+    {
+      "source": "Room_1723_ae0cfce8",
+      "relation": "adjacentZone",
+      "target": "Room_1724_bfb461c1"
+    },
+    {
+      "source": "Room_1723_ae0cfce8",
+      "relation": "boundedBy",
+      "target": "shared_20"
+    },
+    {
+      "source": "Room_1731_048be1f4",
+      "relation": "boundedBy",
+      "target": "shared_20"
+    },
+    {
+      "source": "Room_1723_ae0cfce8",
+      "relation": "adjacentZone",
+      "target": "Room_1731_048be1f4"
+    },
+    {
+      "source": "Room_1724_bfb461c1",
+      "relation": "boundedBy",
+      "target": "shared_21"
+    },
+    {
+      "source": "Room_1732_37c80fe6",
+      "relation": "boundedBy",
+      "target": "shared_21"
+    },
+    {
+      "source": "Room_1724_bfb461c1",
+      "relation": "adjacentZone",
+      "target": "Room_1732_37c80fe6"
+    },
+    {
+      "source": "Room_1725_93549168",
+      "relation": "boundedBy",
+      "target": "shared_22"
+    },
+    {
+      "source": "Room_1727_d99d0a93",
+      "relation": "boundedBy",
+      "target": "shared_22"
+    },
+    {
+      "source": "Room_1725_93549168",
+      "relation": "adjacentZone",
+      "target": "Room_1727_d99d0a93"
+    },
+    {
+      "source": "Room_1726_c7990f2f",
+      "relation": "boundedBy",
+      "target": "shared_23"
+    },
+    {
+      "source": "Room_1728_fd6c9314",
+      "relation": "boundedBy",
+      "target": "shared_23"
+    },
+    {
+      "source": "Room_1726_c7990f2f",
+      "relation": "adjacentZone",
+      "target": "Room_1728_fd6c9314"
+    },
+    {
+      "source": "Room_1727_d99d0a93",
+      "relation": "boundedBy",
+      "target": "shared_24"
+    },
+    {
+      "source": "Room_1729_9166803f",
+      "relation": "boundedBy",
+      "target": "shared_24"
+    },
+    {
+      "source": "Room_1727_d99d0a93",
+      "relation": "adjacentZone",
+      "target": "Room_1729_9166803f"
+    },
+    {
+      "source": "Room_1728_fd6c9314",
+      "relation": "boundedBy",
+      "target": "shared_25"
+    },
+    {
+      "source": "Room_1730_21e07d78",
+      "relation": "boundedBy",
+      "target": "shared_25"
+    },
+    {
+      "source": "Room_1728_fd6c9314",
+      "relation": "adjacentZone",
+      "target": "Room_1730_21e07d78"
+    },
+    {
+      "source": "Room_1730_21e07d78",
+      "relation": "boundedBy",
+      "target": "shared_26"
+    },
+    {
+      "source": "Room_1731_048be1f4",
+      "relation": "boundedBy",
+      "target": "shared_26"
+    },
+    {
+      "source": "Room_1730_21e07d78",
+      "relation": "adjacentZone",
+      "target": "Room_1731_048be1f4"
+    },
+    {
+      "source": "Room_1731_048be1f4",
+      "relation": "boundedBy",
+      "target": "shared_27"
+    },
+    {
+      "source": "Room_1732_37c80fe6",
+      "relation": "boundedBy",
+      "target": "shared_27"
+    },
+    {
+      "source": "Room_1731_048be1f4",
+      "relation": "adjacentZone",
+      "target": "Room_1732_37c80fe6"
+    }
+  ],
+  "evidence": {}
+}

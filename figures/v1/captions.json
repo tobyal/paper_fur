@@ -1,0 +1,21 @@
+{
+  "fig01_framework": "Inference reads observed geometry only; reference information is isolated in evaluation.",
+  "fig02_dataset_examples": "Three actual public parametric buildings, selected by space count.",
+  "fig03_controlled_defects": "Grey: original geometry. Red: observed geometry after deterministic corruption; zooms use logged affected surfaces.",
+  "fig04_evidence_and_initial_spaces": "Observed geometry, candidate support audit, and the initial full-CCR reconstruction at the lowest storey.",
+  "fig05_engineering_knowledge_graph": "BOT-aligned spatial subgraph; geometric element and aperture information is also retained in MOOSAS RDF and repair evidence.",
+  "fig06_constraint_optimization": "Candidate support and binary optimization audit for the fixed representative test case.",
+  "fig07_dm_bim_bem_example": "Recorded DM input, inferred spaces, and the shared-boundary network used by the EnergyPlus exporter.",
+  "fig08_space_reconstruction_comparison": "Fixed representative case. Unmatched predicted spaces are grey; scores are computed over all storeys.",
+  "fig09_topology_reconstruction": "Spatial adjacency graphs from actual reference and reconstructed spaces; positions are geometric centroids with an elevation offset.",
+  "fig10_spatial_knowledge_recovery": "Each dot is one held-out building averaged across its defect conditions; graph matching uses geometry, not source IDs.",
+  "fig11_overall_performance": "Held-out defect experiments; 95% intervals from 2,000 building-level bootstrap draws. Failures remain in conversion and reconstruction denominators.",
+  "fig12_defect_types": "Building-macro comparison for each defect family, averaging severity and location within buildings.",
+  "fig13_robustness_curves": "Gaps/displacements: 0.10, 0.30, 0.60 m on 20% of eligible walls. Missing surfaces: 5%, 15%, 30% of eligible walls.",
+  "fig14_module_ablation": "Geometry: snapping and short-gap repair. Static: independently accepted supported candidates. NoHost: zero window-host reward in the joint objective.",
+  "fig19_runtime_scalability": "Observed single-process wall times and peak resident memory on the shared server; this is an empirical scaling plot, not an asymptotic complexity claim.",
+  "fig15_heating_fidelity": "Annual EnergyPlus ideal-load demand, normalized by the same reference floor area. Each point is one completed case/condition/method pair; failed simulations are reported separately.",
+  "fig16_cooling_fidelity": "Annual EnergyPlus ideal-load demand, normalized by the same reference floor area. Each point is one completed case/condition/method pair; failed simulations are reported separately.",
+  "fig17_energy_time_series": "Fixed lexicographically first simulated test building; severe exterior missing-surface condition. Curves are read from EnergyPlus SQL-derived hourly CSVs.",
+  "fig18_geometry_energy_association": "Descriptive association on successful paired runs. Repeated conditions from the same building are not independent; no significance claim is made."
+}
