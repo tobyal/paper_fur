@@ -1,0 +1,131 @@
+{
+  "grid": [
+    {
+      "nonseparating_weight": 0.0,
+      "preservation_weight": 0.0,
+      "near_tie_energy": 0.15
+    },
+    {
+      "nonseparating_weight": 0.0,
+      "preservation_weight": 0.5,
+      "near_tie_energy": 0.15
+    },
+    {
+      "nonseparating_weight": 0.0,
+      "preservation_weight": 2.0,
+      "near_tie_energy": 0.15
+    },
+    {
+      "nonseparating_weight": 0.3,
+      "preservation_weight": 0.0,
+      "near_tie_energy": 0.15
+    },
+    {
+      "nonseparating_weight": 0.3,
+      "preservation_weight": 0.5,
+      "near_tie_energy": 0.15
+    },
+    {
+      "nonseparating_weight": 0.3,
+      "preservation_weight": 2.0,
+      "near_tie_energy": 0.15
+    },
+    {
+      "nonseparating_weight": 1.0,
+      "preservation_weight": 0.0,
+      "near_tie_energy": 0.15
+    },
+    {
+      "nonseparating_weight": 1.0,
+      "preservation_weight": 0.5,
+      "near_tie_energy": 0.15
+    },
+    {
+      "nonseparating_weight": 1.0,
+      "preservation_weight": 2.0,
+      "near_tie_energy": 0.15
+    }
+  ],
+  "selected_config": {
+    "nonseparating_weight": 0.0,
+    "preservation_weight": 0.0,
+    "near_tie_energy": 0.15
+  },
+  "selected_method": "V4-grid-0",
+  "selection_split": "validation",
+  "criterion": "building-macro space F1, wall F1, false added area, then lower grid index",
+  "validation_means": [
+    {
+      "method": "Adapted-Classifier-Cell",
+      "space_f1": 0.9040688973577998,
+      "wall_surface_f1": 0.969581899668611,
+      "false_added_wall_area_m2": 626.4892446187499
+    },
+    {
+      "method": "Adapted-GEKR",
+      "space_f1": 0.9158776370953182,
+      "wall_surface_f1": 0.9696980646679254,
+      "false_added_wall_area_m2": 618.0751950562499
+    },
+    {
+      "method": "Frozen-GEKR",
+      "space_f1": 0.8550972171182093,
+      "wall_surface_f1": 0.9626958625207824,
+      "false_added_wall_area_m2": 596.889866775
+    },
+    {
+      "method": "V4-grid-0",
+      "space_f1": 0.9158776370953182,
+      "wall_surface_f1": 0.9696980646679254,
+      "false_added_wall_area_m2": 618.0751950562499
+    },
+    {
+      "method": "V4-grid-1",
+      "space_f1": 0.9158776370953182,
+      "wall_surface_f1": 0.9696980646679254,
+      "false_added_wall_area_m2": 618.0751950562499
+    },
+    {
+      "method": "V4-grid-2",
+      "space_f1": 0.9158776370953182,
+      "wall_surface_f1": 0.9696980646679254,
+      "false_added_wall_area_m2": 618.0751950562499
+    },
+    {
+      "method": "V4-grid-3",
+      "space_f1": 0.9158776370953182,
+      "wall_surface_f1": 0.969635924083446,
+      "false_added_wall_area_m2": 615.62020993125
+    },
+    {
+      "method": "V4-grid-4",
+      "space_f1": 0.9158776370953182,
+      "wall_surface_f1": 0.969635924083446,
+      "false_added_wall_area_m2": 615.62020993125
+    },
+    {
+      "method": "V4-grid-5",
+      "space_f1": 0.9158776370953182,
+      "wall_surface_f1": 0.969635924083446,
+      "false_added_wall_area_m2": 615.62020993125
+    },
+    {
+      "method": "V4-grid-6",
+      "space_f1": 0.9154549317813085,
+      "wall_surface_f1": 0.9694312490973229,
+      "false_added_wall_area_m2": 615.7694912437499
+    },
+    {
+      "method": "V4-grid-7",
+      "space_f1": 0.9154549317813085,
+      "wall_surface_f1": 0.9694312490973229,
+      "false_added_wall_area_m2": 615.7694912437499
+    },
+    {
+      "method": "V4-grid-8",
+      "space_f1": 0.9154549317813085,
+      "wall_surface_f1": 0.9694312490973229,
+      "false_added_wall_area_m2": 615.7694912437499
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "selected_adapted_model": "Horizontal-Robust",
+  "selection_split": "validation only",
+  "criterion": "condition/building-macro candidate area F1",
+  "candidates": {
+    "Horizontal-Robust": {
+      "C": 3.0,
+      "threshold": 0.5,
+      "condition_building_macro_f1": 0.8993304584632391,
+      "precision": 0.9544058978485566,
+      "recall": 0.9256976182187823,
+      "f1": 0.9398325771980776,
+      "brier": 0.019274881105953524,
+      "accuracy": 0.9798895501354049
+    },
+    "Multi-Evidence": {
+      "C": 3.0,
+      "threshold": 0.65,
+      "condition_building_macro_f1": 0.8972282932613378,
+      "precision": 0.9591402474279053,
+      "recall": 0.9199358785460497,
+      "f1": 0.9391290900565625,
+      "brier": 0.01973575933468229,
+      "accuracy": 0.979765905094752
+    }
+  }
+}

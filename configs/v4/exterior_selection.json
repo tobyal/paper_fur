@@ -1,0 +1,25 @@
+{
+  "selected_policy": "EvidenceAware",
+  "selection_split": "validation",
+  "criterion": "building-macro space F1, wall F1, false added wall area; ties prefer Original",
+  "validation_means": [
+    {
+      "policy": "EvidenceAware",
+      "space_f1": 0.9851605076354669,
+      "wall_surface_f1": 0.9879468818332993,
+      "false_added_wall_area_m2": 295.369875
+    },
+    {
+      "policy": "Original",
+      "space_f1": 0.9851605076354669,
+      "wall_surface_f1": 0.9867361866532076,
+      "false_added_wall_area_m2": 329.99399999999997
+    },
+    {
+      "policy": "StructurePreserving",
+      "space_f1": 0.9851605076354669,
+      "wall_surface_f1": 0.9879468818332993,
+      "false_added_wall_area_m2": 295.369875
+    }
+  ]
+}

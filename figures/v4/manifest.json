@@ -1,0 +1,91 @@
+[
+  {
+    "figure": "01_horizontal_information",
+    "source": {
+      "id": "4205_4_24_34_118__missing_interior_L3_S31",
+      "z": 0.0
+    },
+    "selection_rule": "fixed development building; elevation with most original internal seams"
+  },
+  {
+    "figure": "02_candidate_recoverability",
+    "source": {
+      "id": "1482_28_51_136_388__missing_interior_L3_S31",
+      "z0": 4.5
+    },
+    "selection_rule": "fixed development case and H0 storey with most candidates; same storey in all conditions"
+  },
+  {
+    "figure": "03_high_confidence_error",
+    "source": {
+      "id": "1072_18_27_468_184__clean__H0",
+      "candidate_id": 6,
+      "probability": 0.8949920032366269,
+      "reference_coverage": 0.0
+    },
+    "selection_rule": "first historical input with a V3 probability 0.8-0.9 negative candidate; candidate order breaks ties; diagnostic only"
+  },
+  {
+    "figure": "04_spatial_ambiguity",
+    "source": {
+      "id": "1196_26_63_131_358__missing_interior_L3_S31__H3",
+      "z0": 22.5
+    },
+    "selection_rule": "first predeclared ambiguity simulation case; actual alternatives from identical feedback pool"
+  },
+  {
+    "figure": "05_knowledge_feedback",
+    "source": [
+      {
+        "id": "1082_33_71_166_497__clean__H5",
+        "z0": 22.5,
+        "changed_candidates": [
+          107
+        ],
+        "space_f1_delta": 0.0
+      },
+      {
+        "id": "2156_9_60_64_259__missing_interior_L3_S31__H0",
+        "z0": 9.0,
+        "changed_candidates": [
+          122,
+          126,
+          130
+        ],
+        "space_f1_delta": 0.05882352941176472
+      }
+    ],
+    "selection_rule": "first sorted actual fixed-pool selection change, plus first sorted positive space-F1 change when different; diagnostic illustrations, not population estimates"
+  },
+  {
+    "figure": "06_structure_preservation",
+    "source": [
+      {
+        "id": "5497_36_52_169_472__clean__H0",
+        "z0": 9.0
+      },
+      {
+        "id": "1028_17_46_89_255__missing_exterior_L3_S31__H0",
+        "z0": 9.0
+      }
+    ],
+    "selection_rule": "all core H0: clean case with greatest Original fixed false area, and damaged case with greatest measured reduction; storey with most added exterior length; diagnostic selection, not tuning"
+  },
+  {
+    "figure": "07_engineering_boundaries",
+    "source": {
+      "id": "1196_26_63_131_358__missing_interior_L3_S31__H3",
+      "z0": 22.5
+    },
+    "selection_rule": "same actual hypotheses as ambiguity experiment; only ambiguous storey shown"
+  },
+  {
+    "figure": "08_information_failure",
+    "source": {
+      "id": "6630_24_60_119_332__missing_interior_L3_S31__H5",
+      "z0": -0.0,
+      "storey_f1": 0.5714285714285714
+    },
+    "selection_rule": "lowest historical H5 severe-internal Full-V4 building F1; then worst storey F1 and area error"
+  }
+]

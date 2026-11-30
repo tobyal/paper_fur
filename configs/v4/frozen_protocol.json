@@ -1,0 +1,262 @@
+{
+  "parent_commit": "30075f71d9c5b98a56723bfaf7dfb8368bd036fe",
+  "time_utc": "2026-11-30T12:22:52.325559+00:00",
+  "sha256": "93a0f4d704fefbfd1b1eae91890cc413304b3f8d24489e44542890095f6842e4",
+  "files": {
+    "configs/v3/evidence_model.json": "efc7565ccb8994358ef15cbd6c1477e369e17a4b0402a6b34bb0533c041e553c",
+    "configs/v3/protocol.json": "bbf7c01bf3b96e43c3352157c5456c14dd84e0c309fd5c56b3e52b2bf9fb4a14",
+    "configs/v4/data_protocol.json": "9270f3b3ea707631eb1d66a045ee9e9b46a37aeee7df4af84d81dc4320a68af4",
+    "configs/v4/energy_jobs.json": "f52806333f87dc4e5c239123b56ed34af511434a00cfa416cb7035512ed2c801",
+    "configs/v4/exterior_selection.json": "f58f39f45691fe4bdecc0b75f2d3768bb0deb53e78d57d60f86de86df07fb6c9",
+    "configs/v4/inputs.json": "8eac55111016c0f3cd561633aec886d849a787bcf0ae4fcb1abf2f7297e514a5",
+    "configs/v4/model_selection.json": "9661821f9434603a922b5957f1596cd90ca7a9c2c12b7472620c7fa075ad97f7",
+    "configs/v4/models/All-Evidence.json": "6da6e552d11fdedfe08b10a070fc017f05ac3ef352fdd64a9388a9bd815771fb",
+    "configs/v4/models/Cross-storey-only.json": "1db6357ffb4befb1610c55e8c19155adece52260d37b854c5136c3fd5187a73f",
+    "configs/v4/models/Horizontal-Robust.json": "beb886867c54cbcd65487d0bc01e340375cc30771c02ce9fce5d4df8def87f9f",
+    "configs/v4/models/Horizontal-only.json": "b0db0855cc08fef6a9d7e2f968c45cd8749e72ac260a0972859b6b44b1e5c897",
+    "configs/v4/models/Local-Geometry.json": "317e009fcda58c690fca6b44be638b25ae8b7b88aa6ec980cb10382b1576cae2",
+    "configs/v4/models/Multi-Evidence.json": "d6656dcff5c342d37ba9c5db65390e150fff94f5bfa95fc7091b682c3b72e4f0",
+    "configs/v4/models/Opening-only.json": "30f3d3dfeee176cd27a796533a5712da269c0f175da0b479d9692a7eadfe395b",
+    "configs/v4/models/Rule-Dual.json": "d5bf6d7360c325f57e466d551846a1462eac35149ee5b4f7a4acbd0faa3f991d",
+    "configs/v4/models/Rule-Horizontal-Cross.json": "d4beb39aa6863dc3c964611f136a63324933b16c709ea109677533b8f0685c12",
+    "configs/v4/models/Rule-Multi.json": "497973d943ec2bc195822335691671a7eae2d1ed5a24c2d2616a66b16e7b66ff",
+    "configs/v4/models/Rule-Wall-Split.json": "680d04dedb743e7939dd630d7178e4f525f74a47be3454c6cfba01e1a47a0d84",
+    "configs/v4/models/Spatial-only.json": "b56b2adab542d99285a96e88b2fbb959fae1776c8dc2b30baa27451767ebd657",
+    "configs/v4/models/V3-Frozen.json": "3dbaa4e93da5531705379e0ce8147483f3f24f785b1f732eca57e65f81c06895",
+    "configs/v4/models/Wall-only.json": "b514d076fc32159749a4296ea4496dac78a0cb3a9d68f14ac53f603de47bc727",
+    "configs/v4/models/Without-Cross-storey.json": "f553630a59ff23d9d4ebabac60e237e2bb14ee90e644f0f3da254b3e14096702",
+    "configs/v4/models/Without-Horizontal.json": "9aae46764e9840bf4efda2700b15e11468a5578340167fa430a9e24c1493f112",
+    "configs/v4/models/Without-Opening.json": "80f832e68131b0b1150f4981630ab9ee58d2f28aa96ebfd5dd12ab56c1573f37",
+    "configs/v4/models/Without-Spatial.json": "daf3855ec1b1f6a5f1e9470fc9fe3372c53e3832f4f11f99a3ef5afdada49726",
+    "configs/v4/reasoning_selection.json": "9a8e5bdd3cf375c171daff1172a444595e428bb51f6fa4f47c411cdeb4ecfd91",
+    "src/fur/__init__.py": "92dfbc7303fdd1db77b46598e8f207d71cc804ae02914f20d7b9a214e09c89cb",
+    "src/fur/baseline.py": "dbed09c2ef51899f9be47c4f89310e47f15ab9c619a0ca5485543d13e614b2e1",
+    "src/fur/corrupt.py": "c5562c65f60978de8eaeddbece04757a8f8d2f538f3c5fbded695686a56b0066",
+    "src/fur/dataset.py": "2180ed1a9b73dd564ac594afc1acc7ac104036fb52d93a61539ae299234dd29f",
+    "src/fur/evaluate.py": "32ee2a2a73bd3bb9d42e02d50a1a72364392cfcea4dea8a2cd906f8e4ebe712e",
+    "src/fur/io.py": "d2241bb39b6e331c2393c62c9d40bc7c0bfa500a5cc3c530b206f9cb1c8bf670",
+    "src/fur/knowledge.py": "ae413b1e857f07cb29bd053735464edd3f677b003b50a4ecc1e104d3d97ab84f",
+    "src/fur/knowledge_export.py": "c996280b1d472f9ea12cb69bf9d8e2f9fcf0d6d5a4b9192dd93623db03af2dbf",
+    "src/fur/simulation.py": "12cd3b868a60202d83c72a468ebc3a5d98bda8404f7c62e611af949be8faafa2",
+    "src/fur/topology.py": "2ca0fd5107c8b7e622e1d4eee14841772d581f1aaa4ffb8e8ab8dad00d0bbae0",
+    "src/fur_v2/__init__.py": "f56ea3d8dde147bf030751e3b408a8280839bbf24da5b601b62a56d7cec2f9ec",
+    "src/fur_v2/common/__init__.py": "d31731f80a9a464b3f6b60fe92544f7ef57d0a34ab8bfb88d59aaf6d37372a0a",
+    "src/fur_v2/common/density.py": "ba6d801de8964879bd58ef6208a4063a7bbae74fdfd6468da0e5baf18cb27098",
+    "src/fur_v2/common/geometry.py": "dcf5c1bfdbc000e7d1c3f8a38471f543462c9594cdd4f6f601e554656fee193c",
+    "src/fur_v2/common/schema.py": "129e73f3aaf5e22095ee41d61dd772121e849cf983b9a5e9ba5db8578a50fafc",
+    "src/fur_v2/evaluation/__init__.py": "3921855530535ee512ca2b485bfa0b0180e7e37bbe8a5654afd88597fa81bc8f",
+    "src/fur_v2/evaluation/energy.py": "f34640a886e6017de5072fe928d92d70c7ba6c1a28bfccf1e4d9756960c26d6b",
+    "src/fur_v2/evaluation/geometry.py": "5dd2912f5c03d1c6c11bbadf4798502a4de501ec3c9b4c492158bcbc58d47b9c",
+    "src/fur_v2/m1_geometry/__init__.py": "7ab0409bebb957176193c832fb8488d634cd71dfc24b205d3d84e89352be3968",
+    "src/fur_v2/m2_recovery/__init__.py": "0c542b209688316be910f3c8327eb400fd92898ec0fba49cf7759f8b5307eea2",
+    "src/fur_v2/m3_space/__init__.py": "d8fd2a96a7da5d6ab8027c9681d33fb61c290f66ed315e951b8b3c72573ead72",
+    "src/fur_v2/m3_space/learning.py": "0c5f15f05886da2ff397c7f763f9613e6fe68ec2d81c705566d0491a91c00fae",
+    "src/fur_v2/m3_space/native.py": "afb5246d5c00bd442a9f663cf1794d7ddc57f163c20fb7bde7a7ae6a1a61f1e2",
+    "src/fur_v2/m4_topology/__init__.py": "076d24a2556e63eecea9162a08fcc1440e0b6284f8c0ba814b13317ac5650f60",
+    "src/fur_v2/m5_knowledge/__init__.py": "89bca9d9584169273eae72d5032b527af4975c1593d3c4c3256ae6846fa06677",
+    "src/fur_v2/m6_transformation/__init__.py": "e7fce69141af6e2a6ed98f54d90c51d6963cf51f08f51acc8a677912a8525ba2",
+    "src/fur_v2/m7_simulation/__init__.py": "26c201f751042297d5233be4d1303db4f9802c98d0b45d73920358d00939f14c",
+    "src/fur_v2/pipelines/__init__.py": "6596974a492ff9dfe52d8b849e2b2846756d24ab5303b8e176e8c4209205c461",
+    "src/fur_v2/pipelines/runner.py": "02ad1c1d26df169edf2a133a108058c4cf5dbf85d927e6486423415500c78189",
+    "src/fur_v3/__init__.py": "09cd522f933c0c378693753c753721a4c27d6a87d5244a1c1f9405d4600c3009",
+    "src/fur_v3/candidates.py": "481a753cf5bd5f466f2c32af1eb64641f7a8cb99527df604b4cc4d01f20ad76f",
+    "src/fur_v3/evaluation.py": "0224f8e93f09a5855821bccd685659402f5436f329331174bf973dac9b8831ff",
+    "src/fur_v3/evidence.py": "6d76630fdeed0fcda60af5d1bc0a561680171a69b78946670ec35e8828cf7d40",
+    "src/fur_v3/joint_reconstruction.py": "5e65c87ea1489501a8a9fb4de2d1465a7f9ecdf2b3640f15a60a0736beb5f17b",
+    "src/fur_v3/knowledge_reasoning.py": "6c3ce02b64c0fbe4989765ed2c6898f90d4793a41c93311adc2a20d008d64fee",
+    "src/fur_v3/pipeline.py": "03f1ca75ec2481edb48332e6b698e1361ce36d07469ce06b6ca2126f5e647a75",
+    "src/fur_v3/simulation.py": "e7fcd749848e4b320d3441da924eb0fccac7ade0701a94081a44116720e5995a",
+    "src/fur_v3/spatial_hypotheses.py": "5e1b4a6b345a3731fd6a6d3bf4b1f01eb0cbd268e35cd963d36a69b6fc7d19a0",
+    "src/fur_v4/__init__.py": "571bad938ae642fcc2cd0617637732afe06efed5bff8b5ef7d4370b672538b31",
+    "src/fur_v4/evidence.py": "fadd79b693365c7e57426a4c6d7b350e64ac4e5164df1921628cd50a346aacc3",
+    "src/fur_v4/exterior.py": "64820e319d0c04e52b5fc69d7a3d790c94a65828de99f873026765f7ff10b96d",
+    "src/fur_v4/information.py": "3e69a5c39f4308d1e702e7d2e6e7b21151be40b5af08dafc1c878cae59c4ee09",
+    "src/fur_v4/reasoning.py": "e56065a19884fc41c71e39d9a46df26b096e1a47027a85de3473d64b59e5ec4e",
+    "src/fur_v4/recoverability.py": "02e6e851f5070f3c1e22d2548ae8a5e7bf033446f893185fb66fd4727ec41a68",
+    "src/fur_v4/simulation.py": "1d11a142f1ec421b0ddc699920f9187f48a4c280d1df2bc053e72eb16cf25859"
+  },
+  "adapted_model": {
+    "selected_adapted_model": "Horizontal-Robust",
+    "selection_split": "validation only",
+    "criterion": "condition/building-macro candidate area F1",
+    "candidates": {
+      "Horizontal-Robust": {
+        "C": 3.0,
+        "threshold": 0.5,
+        "condition_building_macro_f1": 0.8993304584632391,
+        "precision": 0.9544058978485566,
+        "recall": 0.9256976182187823,
+        "f1": 0.9398325771980776,
+        "brier": 0.019274881105953524,
+        "accuracy": 0.9798895501354049
+      },
+      "Multi-Evidence": {
+        "C": 3.0,
+        "threshold": 0.65,
+        "condition_building_macro_f1": 0.8972282932613378,
+        "precision": 0.9591402474279053,
+        "recall": 0.9199358785460497,
+        "f1": 0.9391290900565625,
+        "brier": 0.01973575933468229,
+        "accuracy": 0.979765905094752
+      }
+    }
+  },
+  "reasoning": {
+    "grid": [
+      {
+        "nonseparating_weight": 0.0,
+        "preservation_weight": 0.0,
+        "near_tie_energy": 0.15
+      },
+      {
+        "nonseparating_weight": 0.0,
+        "preservation_weight": 0.5,
+        "near_tie_energy": 0.15
+      },
+      {
+        "nonseparating_weight": 0.0,
+        "preservation_weight": 2.0,
+        "near_tie_energy": 0.15
+      },
+      {
+        "nonseparating_weight": 0.3,
+        "preservation_weight": 0.0,
+        "near_tie_energy": 0.15
+      },
+      {
+        "nonseparating_weight": 0.3,
+        "preservation_weight": 0.5,
+        "near_tie_energy": 0.15
+      },
+      {
+        "nonseparating_weight": 0.3,
+        "preservation_weight": 2.0,
+        "near_tie_energy": 0.15
+      },
+      {
+        "nonseparating_weight": 1.0,
+        "preservation_weight": 0.0,
+        "near_tie_energy": 0.15
+      },
+      {
+        "nonseparating_weight": 1.0,
+        "preservation_weight": 0.5,
+        "near_tie_energy": 0.15
+      },
+      {
+        "nonseparating_weight": 1.0,
+        "preservation_weight": 2.0,
+        "near_tie_energy": 0.15
+      }
+    ],
+    "selected_config": {
+      "nonseparating_weight": 0.0,
+      "preservation_weight": 0.0,
+      "near_tie_energy": 0.15
+    },
+    "selected_method": "V4-grid-0",
+    "selection_split": "validation",
+    "criterion": "building-macro space F1, wall F1, false added area, then lower grid index",
+    "validation_means": [
+      {
+        "method": "Adapted-Classifier-Cell",
+        "space_f1": 0.9040688973577998,
+        "wall_surface_f1": 0.969581899668611,
+        "false_added_wall_area_m2": 626.4892446187499
+      },
+      {
+        "method": "Adapted-GEKR",
+        "space_f1": 0.9158776370953182,
+        "wall_surface_f1": 0.9696980646679254,
+        "false_added_wall_area_m2": 618.0751950562499
+      },
+      {
+        "method": "Frozen-GEKR",
+        "space_f1": 0.8550972171182093,
+        "wall_surface_f1": 0.9626958625207824,
+        "false_added_wall_area_m2": 596.889866775
+      },
+      {
+        "method": "V4-grid-0",
+        "space_f1": 0.9158776370953182,
+        "wall_surface_f1": 0.9696980646679254,
+        "false_added_wall_area_m2": 618.0751950562499
+      },
+      {
+        "method": "V4-grid-1",
+        "space_f1": 0.9158776370953182,
+        "wall_surface_f1": 0.9696980646679254,
+        "false_added_wall_area_m2": 618.0751950562499
+      },
+      {
+        "method": "V4-grid-2",
+        "space_f1": 0.9158776370953182,
+        "wall_surface_f1": 0.9696980646679254,
+        "false_added_wall_area_m2": 618.0751950562499
+      },
+      {
+        "method": "V4-grid-3",
+        "space_f1": 0.9158776370953182,
+        "wall_surface_f1": 0.969635924083446,
+        "false_added_wall_area_m2": 615.62020993125
+      },
+      {
+        "method": "V4-grid-4",
+        "space_f1": 0.9158776370953182,
+        "wall_surface_f1": 0.969635924083446,
+        "false_added_wall_area_m2": 615.62020993125
+      },
+      {
+        "method": "V4-grid-5",
+        "space_f1": 0.9158776370953182,
+        "wall_surface_f1": 0.969635924083446,
+        "false_added_wall_area_m2": 615.62020993125
+      },
+      {
+        "method": "V4-grid-6",
+        "space_f1": 0.9154549317813085,
+        "wall_surface_f1": 0.9694312490973229,
+        "false_added_wall_area_m2": 615.7694912437499
+      },
+      {
+        "method": "V4-grid-7",
+        "space_f1": 0.9154549317813085,
+        "wall_surface_f1": 0.9694312490973229,
+        "false_added_wall_area_m2": 615.7694912437499
+      },
+      {
+        "method": "V4-grid-8",
+        "space_f1": 0.9154549317813085,
+        "wall_surface_f1": 0.9694312490973229,
+        "false_added_wall_area_m2": 615.7694912437499
+      }
+    ]
+  },
+  "exterior": {
+    "selected_policy": "EvidenceAware",
+    "selection_split": "validation",
+    "criterion": "building-macro space F1, wall F1, false added wall area; ties prefer Original",
+    "validation_means": [
+      {
+        "policy": "EvidenceAware",
+        "space_f1": 0.9851605076354669,
+        "wall_surface_f1": 0.9879468818332993,
+        "false_added_wall_area_m2": 295.369875
+      },
+      {
+        "policy": "Original",
+        "space_f1": 0.9851605076354669,
+        "wall_surface_f1": 0.9867361866532076,
+        "false_added_wall_area_m2": 329.99399999999997
+      },
+      {
+        "policy": "StructurePreserving",
+        "space_f1": 0.9851605076354669,
+        "wall_surface_f1": 0.9879468818332993,
+        "false_added_wall_area_m2": 295.369875
+      }
+    ]
+  },
+  "historical_scope": "12 previously used core historical buildings; exploratory paired comparisons, not new blind generalization"
+}

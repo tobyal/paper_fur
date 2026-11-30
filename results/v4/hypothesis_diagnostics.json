@@ -1,0 +1,885 @@
+[
+  {
+    "id": "1196_26_63_131_358__missing_interior_L3_S31__H3",
+    "case_id": "1196_26_63_131_358",
+    "rank": 0,
+    "storey": 5,
+    "z0": 22.5,
+    "energy_gap": 11.200452003844603,
+    "score": -67.7666748746538,
+    "selected": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "metrics": {
+      "space_precision": 1.0,
+      "space_recall": 0.9230769230769231,
+      "space_f1": 0.96,
+      "mean_matched_iou": 0.9754780860929024,
+      "adjacency_f1": 0.9295774647887324,
+      "boundary_1lsb_area_f1": 0.9538188765342169,
+      "shared_2lsb_area_f1": 0.9464286008483187,
+      "aligned_graph_edit_count": 7,
+      "aligned_graph_similarity": 0.9421487603305785,
+      "area_recovery_ratio": 0.990958408679927,
+      "area_relative_error": 0.009041591320072985,
+      "volume_relative_error": 0.009041591320071542,
+      "envelope_relative_error": 0.00019275929981002978,
+      "predicted_spaces": 24,
+      "reference_spaces": 26,
+      "predicted_adjacencies": 34,
+      "reference_adjacencies": 37,
+      "predicted_area_m2": 17044.992000000002,
+      "reference_area_m2": 17200.512000000013,
+      "predicted_volume_m3": 76702.464,
+      "reference_volume_m3": 77402.30399999995,
+      "predicted_envelope_m2": 18829.179647999994,
+      "reference_envelope_m2": 18825.550847999995,
+      "matching": [
+        {
+          "prediction": "v3_0_0_0",
+          "reference": "Room_1686_1e7eb3bd",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_1_0",
+          "reference": "Room_1700_c1ef994b",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_3_0",
+          "reference": "Room_1687_d685c558",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_13_0",
+          "reference": "Room_1701_6f650d2b",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_14_0",
+          "reference": "Room_1688_92613e97",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_0_0",
+          "reference": "Room_1689_4086e556",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_1_0",
+          "reference": "Room_1702_5ce3d0d5",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_1_3_0",
+          "reference": "Room_1690_bf181349",
+          "iou": 0.8657718120805372
+        },
+        {
+          "prediction": "v3_1_13_0",
+          "reference": "Room_1703_35852252",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_14_0",
+          "reference": "Room_1691_286817d9",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_0_0",
+          "reference": "Room_1692_4b2322f2",
+          "iou": 0.9999999999999997
+        },
+        {
+          "prediction": "v3_2_2_0",
+          "reference": "Room_1704_c6d516c3",
+          "iou": 0.9999999999999997
+        },
+        {
+          "prediction": "v3_2_34_0",
+          "reference": "Room_1705_5bf214fb",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_36_0",
+          "reference": "Room_1693_48faf901",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_3_0_0",
+          "reference": "Room_1695_487c4a90",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_3_2_0",
+          "reference": "Room_1706_11d21149",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_3_6_0",
+          "reference": "Room_1694_a1249bc1",
+          "iou": 1.0000000000000004
+        },
+        {
+          "prediction": "v3_3_25_0",
+          "reference": "Room_1707_d5b392bf",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_4_0_0",
+          "reference": "Room_1697_deee89eb",
+          "iou": 0.8181818181818181
+        },
+        {
+          "prediction": "v3_4_6_0",
+          "reference": "Room_1696_384dee70",
+          "iou": 1.0000000000000004
+        },
+        {
+          "prediction": "v3_4_21_0",
+          "reference": "Room_1709_89bf9f96",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_5_0_0",
+          "reference": "Room_1699_3b04f395",
+          "iou": 0.7275204359673025
+        },
+        {
+          "prediction": "v3_5_2_0",
+          "reference": "Room_1698_28da1774",
+          "iou": 1.0000000000000004
+        },
+        {
+          "prediction": "v3_5_13_0",
+          "reference": "Room_1711_a6c25c39",
+          "iou": 1.0
+        }
+      ],
+      "wall_precision": 1.0,
+      "wall_recall": 0.9958342905276054,
+      "wall_surface_f1": 0.997912749875302,
+      "wall_distance_mean_m": 0.0,
+      "wall_direction_error_deg": 1.0344827586206897,
+      "connected_endpoint_fraction": 0.9712643678160919,
+      "added_wall_area_m2": 324.396,
+      "missing_wall_area_m2": 373.356,
+      "recovered_missing_wall_area_m2": 324.396,
+      "missing_wall_recall": 0.8688651046186482,
+      "false_added_wall_area_m2": 0.0,
+      "new_wall_precision": 1.0,
+      "evaluation_tolerance_m": 0.03,
+      "split_reference_spaces": 0,
+      "merged_prediction_spaces": 2,
+      "omitted_reference_spaces": 0,
+      "unmatched_prediction_spaces": 0,
+      "boundary_coverage": 1.0,
+      "uncovered_boundaries": 0,
+      "unhosted_openings": 0,
+      "geometry_constraint_violation_rate": 0.0,
+      "node_count": 1923,
+      "edge_count": 3485,
+      "boundary_element_accuracy": 0.9607381667658828,
+      "opening_host_accuracy": 1.0,
+      "opening_host_reference_eligible": 358
+    }
+  },
+  {
+    "id": "1196_26_63_131_358__missing_interior_L3_S31__H3",
+    "case_id": "1196_26_63_131_358",
+    "rank": 1,
+    "storey": 5,
+    "z0": 22.5,
+    "energy_gap": 11.200452003844603,
+    "score": -56.5662228708092,
+    "selected": [
+      56,
+      57,
+      58,
+      59,
+      61,
+      62
+    ],
+    "metrics": {
+      "space_precision": 1.0,
+      "space_recall": 0.8846153846153846,
+      "space_f1": 0.9387755102040817,
+      "mean_matched_iou": 0.967638613288569,
+      "adjacency_f1": 0.8857142857142857,
+      "boundary_1lsb_area_f1": 0.9337065206926433,
+      "shared_2lsb_area_f1": 0.9232299218939133,
+      "aligned_graph_edit_count": 11,
+      "aligned_graph_similarity": 0.907563025210084,
+      "area_recovery_ratio": 0.990958408679927,
+      "area_relative_error": 0.009041591320072985,
+      "volume_relative_error": 0.009041591320071542,
+      "envelope_relative_error": 0.00019275929980983652,
+      "predicted_spaces": 23,
+      "reference_spaces": 26,
+      "predicted_adjacencies": 33,
+      "reference_adjacencies": 37,
+      "predicted_area_m2": 17044.992000000002,
+      "reference_area_m2": 17200.512000000013,
+      "predicted_volume_m3": 76702.464,
+      "reference_volume_m3": 77402.30399999995,
+      "predicted_envelope_m2": 18829.17964799999,
+      "reference_envelope_m2": 18825.550847999995,
+      "matching": [
+        {
+          "prediction": "v3_0_0_0",
+          "reference": "Room_1686_1e7eb3bd",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_1_0",
+          "reference": "Room_1700_c1ef994b",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_3_0",
+          "reference": "Room_1687_d685c558",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_13_0",
+          "reference": "Room_1701_6f650d2b",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_14_0",
+          "reference": "Room_1688_92613e97",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_0_0",
+          "reference": "Room_1689_4086e556",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_1_0",
+          "reference": "Room_1702_5ce3d0d5",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_1_3_0",
+          "reference": "Room_1690_bf181349",
+          "iou": 0.8657718120805372
+        },
+        {
+          "prediction": "v3_1_13_0",
+          "reference": "Room_1703_35852252",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_14_0",
+          "reference": "Room_1691_286817d9",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_0_0",
+          "reference": "Room_1692_4b2322f2",
+          "iou": 0.9999999999999997
+        },
+        {
+          "prediction": "v3_2_2_0",
+          "reference": "Room_1704_c6d516c3",
+          "iou": 0.9999999999999997
+        },
+        {
+          "prediction": "v3_2_34_0",
+          "reference": "Room_1705_5bf214fb",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_36_0",
+          "reference": "Room_1693_48faf901",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_3_0_0",
+          "reference": "Room_1695_487c4a90",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_3_2_0",
+          "reference": "Room_1706_11d21149",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_3_6_0",
+          "reference": "Room_1694_a1249bc1",
+          "iou": 1.0000000000000004
+        },
+        {
+          "prediction": "v3_3_25_0",
+          "reference": "Room_1707_d5b392bf",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_4_0_0",
+          "reference": "Room_1697_deee89eb",
+          "iou": 0.8181818181818181
+        },
+        {
+          "prediction": "v3_4_6_0",
+          "reference": "Room_1696_384dee70",
+          "iou": 1.0000000000000004
+        },
+        {
+          "prediction": "v3_4_21_0",
+          "reference": "Room_1709_89bf9f96",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_5_0_0",
+          "reference": "Room_1699_3b04f395",
+          "iou": 0.5717344753747323
+        },
+        {
+          "prediction": "v3_5_2_0",
+          "reference": "Room_1698_28da1774",
+          "iou": 1.0000000000000004
+        }
+      ],
+      "wall_precision": 1.0,
+      "wall_recall": 0.9958074890879853,
+      "wall_surface_f1": 0.9978992805755397,
+      "wall_distance_mean_m": 0.0,
+      "wall_direction_error_deg": 1.0404624277456647,
+      "connected_endpoint_fraction": 0.9682080924855492,
+      "added_wall_area_m2": 324.081,
+      "missing_wall_area_m2": 373.356,
+      "recovered_missing_wall_area_m2": 324.081,
+      "missing_wall_recall": 0.8680214058432167,
+      "false_added_wall_area_m2": 0.0,
+      "new_wall_precision": 1.0,
+      "evaluation_tolerance_m": 0.03,
+      "split_reference_spaces": 0,
+      "merged_prediction_spaces": 2,
+      "omitted_reference_spaces": 0,
+      "unmatched_prediction_spaces": 0,
+      "boundary_coverage": 1.0,
+      "uncovered_boundaries": 0,
+      "unhosted_openings": 0,
+      "geometry_constraint_violation_rate": 0.0,
+      "node_count": 1898,
+      "edge_count": 3417,
+      "boundary_element_accuracy": 0.9411365117214036,
+      "opening_host_accuracy": 1.0,
+      "opening_host_reference_eligible": 358
+    }
+  },
+  {
+    "id": "2193_19_54_128_409__missing_interior_L3_S31__H3",
+    "case_id": "2193_19_54_128_409",
+    "rank": 0,
+    "storey": 3,
+    "z0": 13.5,
+    "energy_gap": 10.733707394664918,
+    "score": -174.14472942716793,
+    "selected": [
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+    ],
+    "metrics": {
+      "space_precision": 1.0,
+      "space_recall": 1.0,
+      "space_f1": 1.0,
+      "mean_matched_iou": 1.0,
+      "adjacency_f1": 1.0,
+      "boundary_1lsb_area_f1": 1.0000000000000002,
+      "shared_2lsb_area_f1": 0.9999999999999997,
+      "aligned_graph_edit_count": 0,
+      "aligned_graph_similarity": 1.0,
+      "area_recovery_ratio": 0.9999999999999997,
+      "area_relative_error": 3.0550451526981524e-16,
+      "volume_relative_error": 2.7155956912872497e-16,
+      "envelope_relative_error": 1.02328133500674e-15,
+      "predicted_spaces": 19,
+      "reference_spaces": 19,
+      "predicted_adjacencies": 25,
+      "reference_adjacencies": 25,
+      "predicted_area_m2": 23816.203200000004,
+      "reference_area_m2": 23816.20320000001,
+      "predicted_volume_m3": 107172.91439999995,
+      "reference_volume_m3": 107172.91439999992,
+      "predicted_envelope_m2": 21331.252799999995,
+      "reference_envelope_m2": 21331.252800000017,
+      "matching": [
+        {
+          "prediction": "v3_0_0_0",
+          "reference": "Room_2105_f7158ced",
+          "iou": 0.9999999999999996
+        },
+        {
+          "prediction": "v3_0_3_0",
+          "reference": "Room_2116_1c2aa2e8",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_10_0",
+          "reference": "Room_2106_0bf914ab",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_0_14_0",
+          "reference": "Room_2117_784d1f5a",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_0_0",
+          "reference": "Room_2107_d473582a",
+          "iou": 0.9999999999999996
+        },
+        {
+          "prediction": "v3_1_3_0",
+          "reference": "Room_2118_5c5eeb4d",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_10_0",
+          "reference": "Room_2108_6c5b6d6c",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_1_14_0",
+          "reference": "Room_2119_b8907c1f",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_0_0",
+          "reference": "Room_2109_a5c1f206",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_3_0",
+          "reference": "Room_2120_8978f58a",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_22_0",
+          "reference": "Room_2121_e247cade",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_3_0_0",
+          "reference": "Room_2110_c2cea95f",
+          "iou": 0.9999999999999998
+        },
+        {
+          "prediction": "v3_3_2_0",
+          "reference": "Room_2111_8d50c499",
+          "iou": 0.9999999999999998
+        },
+        {
+          "prediction": "v3_3_11_0",
+          "reference": "Room_2122_ebaf6cae",
+          "iou": 0.9999999999999997
+        },
+        {
+          "prediction": "v3_4_0_0",
+          "reference": "Room_2112_31646810",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_4_2_0",
+          "reference": "Room_2113_0ee34db9",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_4_5_0",
+          "reference": "Room_2123_05c92659",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_5_0_0",
+          "reference": "Room_2114_92948040",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_6_0_0",
+          "reference": "Room_2115_f0b9ad00",
+          "iou": 1.0
+        }
+      ],
+      "wall_precision": 1.0,
+      "wall_recall": 1.0,
+      "wall_surface_f1": 1.0,
+      "wall_distance_mean_m": 0.0,
+      "wall_direction_error_deg": 0.0,
+      "connected_endpoint_fraction": 1.0,
+      "added_wall_area_m2": 564.8399999999998,
+      "missing_wall_area_m2": 564.8399999999999,
+      "recovered_missing_wall_area_m2": 564.8399999999999,
+      "missing_wall_recall": 1.0,
+      "false_added_wall_area_m2": 0.0,
+      "new_wall_precision": 1.0,
+      "evaluation_tolerance_m": 0.03,
+      "split_reference_spaces": 0,
+      "merged_prediction_spaces": 0,
+      "omitted_reference_spaces": 0,
+      "unmatched_prediction_spaces": 0,
+      "boundary_coverage": 1.0,
+      "uncovered_boundaries": 0,
+      "unhosted_openings": 0,
+      "geometry_constraint_violation_rate": 0.0,
+      "node_count": 2440,
+      "edge_count": 4538,
+      "boundary_element_accuracy": 0.9985787721530337,
+      "opening_host_accuracy": 1.0,
+      "opening_host_reference_eligible": 409
+    }
+  },
+  {
+    "id": "2193_19_54_128_409__missing_interior_L3_S31__H3",
+    "case_id": "2193_19_54_128_409",
+    "rank": 1,
+    "storey": 3,
+    "z0": 13.5,
+    "energy_gap": 10.733707394664918,
+    "score": -163.411022032503,
+    "selected": [
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+    ],
+    "metrics": {
+      "space_precision": 1.0,
+      "space_recall": 0.9473684210526315,
+      "space_f1": 0.972972972972973,
+      "mean_matched_iou": 0.9858156028368794,
+      "adjacency_f1": 0.8571428571428571,
+      "boundary_1lsb_area_f1": 0.9845010286646043,
+      "shared_2lsb_area_f1": 0.9609178671435935,
+      "aligned_graph_edit_count": 8,
+      "aligned_graph_similarity": 0.9069767441860466,
+      "area_recovery_ratio": 0.9999999999999997,
+      "area_relative_error": 3.0550451526981524e-16,
+      "volume_relative_error": 4.073393536930875e-16,
+      "envelope_relative_error": 1.02328133500674e-15,
+      "predicted_spaces": 18,
+      "reference_spaces": 19,
+      "predicted_adjacencies": 24,
+      "reference_adjacencies": 25,
+      "predicted_area_m2": 23816.203200000004,
+      "reference_area_m2": 23816.20320000001,
+      "predicted_volume_m3": 107172.91439999997,
+      "reference_volume_m3": 107172.91439999992,
+      "predicted_envelope_m2": 21331.252799999995,
+      "reference_envelope_m2": 21331.252800000017,
+      "matching": [
+        {
+          "prediction": "v3_0_0_0",
+          "reference": "Room_2105_f7158ced",
+          "iou": 0.9999999999999996
+        },
+        {
+          "prediction": "v3_0_3_0",
+          "reference": "Room_2116_1c2aa2e8",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_10_0",
+          "reference": "Room_2106_0bf914ab",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_0_14_0",
+          "reference": "Room_2117_784d1f5a",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_0_0",
+          "reference": "Room_2107_d473582a",
+          "iou": 0.9999999999999996
+        },
+        {
+          "prediction": "v3_1_3_0",
+          "reference": "Room_2118_5c5eeb4d",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_10_0",
+          "reference": "Room_2108_6c5b6d6c",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_1_14_0",
+          "reference": "Room_2119_b8907c1f",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_0_0",
+          "reference": "Room_2109_a5c1f206",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_3_0",
+          "reference": "Room_2120_8978f58a",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_22_0",
+          "reference": "Room_2121_e247cade",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_3_0_0",
+          "reference": "Room_2110_c2cea95f",
+          "iou": 0.9999999999999998
+        },
+        {
+          "prediction": "v3_3_2_0",
+          "reference": "Room_2111_8d50c499",
+          "iou": 0.7446808510638299
+        },
+        {
+          "prediction": "v3_4_0_0",
+          "reference": "Room_2112_31646810",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_4_2_0",
+          "reference": "Room_2113_0ee34db9",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_4_5_0",
+          "reference": "Room_2123_05c92659",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_5_0_0",
+          "reference": "Room_2114_92948040",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_6_0_0",
+          "reference": "Room_2115_f0b9ad00",
+          "iou": 1.0
+        }
+      ],
+      "wall_precision": 1.0,
+      "wall_recall": 0.9990250349773443,
+      "wall_surface_f1": 0.9995122769568512,
+      "wall_distance_mean_m": 0.0,
+      "wall_direction_error_deg": 0.0,
+      "connected_endpoint_fraction": 0.9974747474747475,
+      "added_wall_area_m2": 553.2749999999999,
+      "missing_wall_area_m2": 564.8399999999999,
+      "recovered_missing_wall_area_m2": 553.275,
+      "missing_wall_recall": 0.9795251752708732,
+      "false_added_wall_area_m2": 0.0,
+      "new_wall_precision": 1.0,
+      "evaluation_tolerance_m": 0.03,
+      "split_reference_spaces": 0,
+      "merged_prediction_spaces": 1,
+      "omitted_reference_spaces": 0,
+      "unmatched_prediction_spaces": 0,
+      "boundary_coverage": 1.0,
+      "uncovered_boundaries": 0,
+      "unhosted_openings": 0,
+      "geometry_constraint_violation_rate": 0.0,
+      "node_count": 2398,
+      "edge_count": 4426,
+      "boundary_element_accuracy": 0.9838740374903003,
+      "opening_host_accuracy": 1.0,
+      "opening_host_reference_eligible": 409
+    }
+  },
+  {
+    "id": "2193_19_54_128_409__missing_interior_L3_S31__H3",
+    "case_id": "2193_19_54_128_409",
+    "rank": 2,
+    "storey": 3,
+    "z0": 13.5,
+    "energy_gap": 10.733707394664918,
+    "score": -129.27353196872593,
+    "selected": [
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+    ],
+    "metrics": {
+      "space_precision": 1.0,
+      "space_recall": 0.8947368421052632,
+      "space_f1": 0.9444444444444444,
+      "mean_matched_iou": 0.9829075370488226,
+      "adjacency_f1": 0.8085106382978723,
+      "boundary_1lsb_area_f1": 0.9459041402215752,
+      "shared_2lsb_area_f1": 0.9025068269778588,
+      "aligned_graph_edit_count": 11,
+      "aligned_graph_similarity": 0.8674698795180723,
+      "area_recovery_ratio": 0.9999999999999997,
+      "area_relative_error": 3.0550451526981524e-16,
+      "volume_relative_error": 4.073393536930875e-16,
+      "envelope_relative_error": 1.36437511334232e-15,
+      "predicted_spaces": 17,
+      "reference_spaces": 19,
+      "predicted_adjacencies": 22,
+      "reference_adjacencies": 25,
+      "predicted_area_m2": 23816.203200000004,
+      "reference_area_m2": 23816.20320000001,
+      "predicted_volume_m3": 107172.91439999997,
+      "reference_volume_m3": 107172.91439999992,
+      "predicted_envelope_m2": 21331.252799999987,
+      "reference_envelope_m2": 21331.252800000017,
+      "matching": [
+        {
+          "prediction": "v3_0_0_0",
+          "reference": "Room_2105_f7158ced",
+          "iou": 0.9999999999999996
+        },
+        {
+          "prediction": "v3_0_3_0",
+          "reference": "Room_2116_1c2aa2e8",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_10_0",
+          "reference": "Room_2106_0bf914ab",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_0_14_0",
+          "reference": "Room_2117_784d1f5a",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_0_0",
+          "reference": "Room_2107_d473582a",
+          "iou": 0.9999999999999996
+        },
+        {
+          "prediction": "v3_1_3_0",
+          "reference": "Room_2118_5c5eeb4d",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_10_0",
+          "reference": "Room_2108_6c5b6d6c",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_1_14_0",
+          "reference": "Room_2119_b8907c1f",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_0_0",
+          "reference": "Room_2109_a5c1f206",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_3_0",
+          "reference": "Room_2120_8978f58a",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_22_0",
+          "reference": "Room_2121_e247cade",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_3_0_0",
+          "reference": "Room_2110_c2cea95f",
+          "iou": 0.7094281298299844
+        },
+        {
+          "prediction": "v3_4_0_0",
+          "reference": "Room_2112_31646810",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_4_2_0",
+          "reference": "Room_2113_0ee34db9",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_4_5_0",
+          "reference": "Room_2123_05c92659",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_5_0_0",
+          "reference": "Room_2114_92948040",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_6_0_0",
+          "reference": "Room_2115_f0b9ad00",
+          "iou": 1.0
+        }
+      ],
+      "wall_precision": 1.0,
+      "wall_recall": 0.9989984795098011,
+      "wall_surface_f1": 0.9994989831635569,
+      "wall_distance_mean_m": 0.0,
+      "wall_direction_error_deg": 0.0,
+      "connected_endpoint_fraction": 0.9923857868020305,
+      "added_wall_area_m2": 552.9599999999999,
+      "missing_wall_area_m2": 564.8399999999999,
+      "recovered_missing_wall_area_m2": 552.9599999999999,
+      "missing_wall_recall": 0.9789674952198852,
+      "false_added_wall_area_m2": 0.0,
+      "new_wall_precision": 1.0,
+      "evaluation_tolerance_m": 0.03,
+      "split_reference_spaces": 0,
+      "merged_prediction_spaces": 1,
+      "omitted_reference_spaces": 0,
+      "unmatched_prediction_spaces": 0,
+      "boundary_coverage": 1.0,
+      "uncovered_boundaries": 0,
+      "unhosted_openings": 0,
+      "geometry_constraint_violation_rate": 0.0,
+      "node_count": 2326,
+      "edge_count": 4226,
+      "boundary_element_accuracy": 0.9472973163385429,
+      "opening_host_accuracy": 1.0,
+      "opening_host_reference_eligible": 409
+    }
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "check": "All frozen V1-V4 inference, data protocol and model hashes unchanged",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "Mechanism and information-isolation checks passed",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "Every planned geometry method and invariant audited",
+    "passed": true,
+    "detail": {
+      "conditions": 664,
+      "method_results": 7922
+    }
+  },
+  {
+    "check": "All planned real energy conditions have recorded outcomes",
+    "passed": true,
+    "detail": {
+      "planned": 445,
+      "missing": [],
+      "status": {
+        "ok": 441,
+        "failed": 4
+      }
+    }
+  },
+  {
+    "check": "Real EnergyPlus SQL, 8760-hour series and energy conservation",
+    "passed": true,
+    "detail": {
+      "unique_successful_runs": 203
+    }
+  },
+  {
+    "check": "Prediction crosswalk, programme weights and IDF/geometry provenance",
+    "passed": true,
+    "detail": {
+      "comparisons": 432
+    }
+  },
+  {
+    "check": "All predeclared exterior trials have recorded outcomes",
+    "passed": true,
+    "detail": {
+      "conditions": 96
+    }
+  }
+]

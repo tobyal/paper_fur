@@ -1,0 +1,9 @@
+{
+  "conditions": 94,
+  "storey_method_results": 1296,
+  "evaluated_storeys": 1296,
+  "diagnostic_only": true,
+  "scope": "same top-six feedback pool, deduplicated by cell partition; independent per-storey reference-only upper bound, not a globally realizable Oracle or retraining input",
+  "objective_gap_is_thermal_energy": false,
+  "selection_note": "selected hypothesis follows the frozen near-tie/simplicity rule, so it need not minimize the numerical objective"
+}

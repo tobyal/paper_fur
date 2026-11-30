@@ -1,0 +1,71 @@
+{
+  "name": "Rule-Dual",
+  "rule": "Rule-Dual",
+  "threshold": 0.25,
+  "selected_validation": {
+    "threshold": 0.25,
+    "condition_building_macro_f1": 0.2643506673616725,
+    "precision": 0.2015360193218909,
+    "recall": 0.5721747612482625,
+    "f1": 0.2980799198725201,
+    "brier": 0.45703577617127866,
+    "accuracy": 0.5427798437746645
+  },
+  "validation_trials": [
+    {
+      "threshold": 0.25,
+      "condition_building_macro_f1": 0.2643506673616725,
+      "precision": 0.2015360193218909,
+      "recall": 0.5721747612482625,
+      "f1": 0.2980799198725201,
+      "brier": 0.45703577617127866,
+      "accuracy": 0.5427798437746645
+    },
+    {
+      "threshold": 0.35,
+      "condition_building_macro_f1": 0.2632424209824524,
+      "precision": 0.20134163188561766,
+      "recall": 0.5714837531034355,
+      "f1": 0.29777352990958744,
+      "brier": 0.45703577617127866,
+      "accuracy": 0.5426625986222535
+    },
+    {
+      "threshold": 0.5,
+      "condition_building_macro_f1": 0.2632424209824524,
+      "precision": 0.20134163188561766,
+      "recall": 0.5714837531034355,
+      "f1": 0.29777352990958744,
+      "brier": 0.45703577617127866,
+      "accuracy": 0.5426625986222535
+    },
+    {
+      "threshold": 0.65,
+      "condition_building_macro_f1": 0.2632424209824524,
+      "precision": 0.20134163188561766,
+      "recall": 0.5714837531034355,
+      "f1": 0.29777352990958744,
+      "brier": 0.45703577617127866,
+      "accuracy": 0.5426625986222535
+    },
+    {
+      "threshold": 0.8,
+      "condition_building_macro_f1": 0.2632424209824524,
+      "precision": 0.20134163188561766,
+      "recall": 0.5714837531034355,
+      "f1": 0.29777352990958744,
+      "brier": 0.45703577617127866,
+      "accuracy": 0.5426625986222535
+    },
+    {
+      "threshold": 0.95,
+      "condition_building_macro_f1": 0.2632424209824524,
+      "precision": 0.20134163188561766,
+      "recall": 0.5714837531034355,
+      "f1": 0.29777352990958744,
+      "brier": 0.45703577617127866,
+      "accuracy": 0.5426625986222535
+    }
+  ],
+  "score_semantics": "uncalibrated geometric rule score, not a probability"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Rule-Horizontal-Cross",
+  "rule": "Rule-Horizontal-Cross",
+  "threshold": 0.35,
+  "selected_validation": {
+    "threshold": 0.35,
+    "condition_building_macro_f1": 0.471213526500065,
+    "precision": 0.680744497571686,
+    "recall": 0.4929667572557429,
+    "f1": 0.5718346929150732,
+    "brier": 0.12614905608920435,
+    "accuracy": 0.8747434823355172
+  },
+  "validation_trials": [
+    {
+      "threshold": 0.25,
+      "condition_building_macro_f1": 0.4711868244677858,
+      "precision": 0.6806495872615369,
+      "recall": 0.49302696913889466,
+      "f1": 0.5718417075354847,
+      "brier": 0.12614905608920435,
+      "accuracy": 0.8747317722432894
+    },
+    {
+      "threshold": 0.35,
+      "condition_building_macro_f1": 0.471213526500065,
+      "precision": 0.680744497571686,
+      "recall": 0.4929667572557429,
+      "f1": 0.5718346929150732,
+      "brier": 0.12614905608920435,
+      "accuracy": 0.8747434823355172
+    },
+    {
+      "threshold": 0.5,
+      "condition_building_macro_f1": 0.4669908226708097,
+      "precision": 0.6793104377716381,
+      "recall": 0.4897284658196793,
+      "f1": 0.5691472841206648,
+      "brier": 0.12614905608920435,
+      "accuracy": 0.8741940329899275
+    },
+    {
+      "threshold": 0.65,
+      "condition_building_macro_f1": 0.4655517177327818,
+      "precision": 0.6789209901093403,
+      "recall": 0.48885403743455325,
+      "f1": 0.5684198741808433,
+      "brier": 0.12614905608920435,
+      "accuracy": 0.8740456664474289
+    },
+    {
+      "threshold": 0.8,
+      "condition_building_macro_f1": 0.4655517177327818,
+      "precision": 0.6789209901093403,
+      "recall": 0.48885403743455325,
+      "f1": 0.5684198741808433,
+      "brier": 0.12614905608920435,
+      "accuracy": 0.8740456664474289
+    },
+    {
+      "threshold": 0.95,
+      "condition_building_macro_f1": 0.4655517177327818,
+      "precision": 0.6789209901093403,
+      "recall": 0.48885403743455325,
+      "f1": 0.5684198741808433,
+      "brier": 0.12614905608920435,
+      "accuracy": 0.8740456664474289
+    }
+  ],
+  "score_semantics": "uncalibrated geometric rule score, not a probability"
+}

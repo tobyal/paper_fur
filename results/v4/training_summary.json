@@ -1,0 +1,762 @@
+[
+  {
+    "name": "Horizontal-Robust",
+    "active_features": [
+      "log_length",
+      "relative_length",
+      "floor_seam",
+      "ceiling_seam",
+      "dual_seam",
+      "endpoint_support",
+      "continuation",
+      "repetition",
+      "layout_similarity",
+      "opening_support",
+      "ccr_boundary",
+      "ccr_reliability",
+      "potential_split",
+      "axis_alignment"
+    ],
+    "training_rows": 25676,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3"
+    ],
+    "selected_validation": {
+      "C": 3.0,
+      "threshold": 0.5,
+      "condition_building_macro_f1": 0.8993304584632391,
+      "precision": 0.9544058978485566,
+      "recall": 0.9256976182187823,
+      "f1": 0.9398325771980776,
+      "brier": 0.019274881105953524,
+      "accuracy": 0.9798895501354049
+    }
+  },
+  {
+    "name": "Multi-Evidence",
+    "active_features": [
+      "log_length",
+      "relative_length",
+      "floor_seam",
+      "ceiling_seam",
+      "dual_seam",
+      "endpoint_support",
+      "continuation",
+      "repetition",
+      "layout_similarity",
+      "opening_support",
+      "ccr_boundary",
+      "ccr_reliability",
+      "potential_split",
+      "axis_alignment"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 3.0,
+      "threshold": 0.65,
+      "condition_building_macro_f1": 0.8972282932613378,
+      "precision": 0.9591402474279053,
+      "recall": 0.9199358785460497,
+      "f1": 0.9391290900565625,
+      "brier": 0.01973575933468229,
+      "accuracy": 0.979765905094752
+    }
+  },
+  {
+    "name": "Horizontal-only",
+    "active_features": [
+      "floor_seam",
+      "ceiling_seam",
+      "dual_seam"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 3.0,
+      "threshold": 0.8,
+      "condition_building_macro_f1": 0.0,
+      "precision": 1.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "brier": 0.13885878535199178,
+      "accuracy": 0.8303273944183475
+    }
+  },
+  {
+    "name": "Wall-only",
+    "active_features": [
+      "endpoint_support",
+      "continuation"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 0.1,
+      "threshold": 0.65,
+      "condition_building_macro_f1": 0.7385298138572217,
+      "precision": 0.6632865736710569,
+      "recall": 0.9128282476704603,
+      "f1": 0.7683028070659836,
+      "brier": 0.06771746349139779,
+      "accuracy": 0.9065844558174458
+    }
+  },
+  {
+    "name": "Cross-storey-only",
+    "active_features": [
+      "repetition",
+      "layout_similarity"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 3.0,
+      "threshold": 0.35,
+      "condition_building_macro_f1": 0.5063171820994381,
+      "precision": 0.41057120139685366,
+      "recall": 0.580087907228518,
+      "f1": 0.48082612255405965,
+      "brier": 0.11380116631109949,
+      "accuracy": 0.787450388632001
+    }
+  },
+  {
+    "name": "Opening-only",
+    "active_features": [
+      "opening_support"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 0.1,
+      "threshold": 0.8,
+      "condition_building_macro_f1": 0.37327234038927404,
+      "precision": 1.0,
+      "recall": 0.2338164506905713,
+      "f1": 0.37901334604462994,
+      "brier": 0.11337337474343598,
+      "accuracy": 0.8699996408348705
+    }
+  },
+  {
+    "name": "Spatial-only",
+    "active_features": [
+      "ccr_boundary",
+      "ccr_reliability",
+      "potential_split"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 3.0,
+      "threshold": 0.8,
+      "condition_building_macro_f1": 0.0,
+      "precision": 1.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "brier": 0.1286963176674387,
+      "accuracy": 0.8303273944183475
+    }
+  },
+  {
+    "name": "Local-Geometry",
+    "active_features": [
+      "log_length",
+      "relative_length",
+      "axis_alignment",
+      "endpoint_support",
+      "continuation"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 1.0,
+      "threshold": 0.8,
+      "condition_building_macro_f1": 0.9046892626573297,
+      "precision": 0.9809681561328591,
+      "recall": 0.9132605890685622,
+      "f1": 0.9459042984084097,
+      "brier": 0.02064588524615776,
+      "accuracy": 0.9822763975503653
+    }
+  },
+  {
+    "name": "All-Evidence",
+    "active_features": [
+      "log_length",
+      "relative_length",
+      "floor_seam",
+      "ceiling_seam",
+      "dual_seam",
+      "endpoint_support",
+      "continuation",
+      "repetition",
+      "layout_similarity",
+      "opening_support",
+      "ccr_boundary",
+      "ccr_reliability",
+      "potential_split",
+      "axis_alignment"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 3.0,
+      "threshold": 0.65,
+      "condition_building_macro_f1": 0.8972282932613378,
+      "precision": 0.9591402474279053,
+      "recall": 0.9199358785460497,
+      "f1": 0.9391290900565625,
+      "brier": 0.01973575933468229,
+      "accuracy": 0.979765905094752
+    }
+  },
+  {
+    "name": "Without-Horizontal",
+    "active_features": [
+      "log_length",
+      "relative_length",
+      "endpoint_support",
+      "continuation",
+      "repetition",
+      "layout_similarity",
+      "opening_support",
+      "ccr_boundary",
+      "ccr_reliability",
+      "potential_split",
+      "axis_alignment"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 1.0,
+      "threshold": 0.5,
+      "condition_building_macro_f1": 0.898182526363567,
+      "precision": 0.9534711714986543,
+      "recall": 0.9286623589378908,
+      "f1": 0.9409032600336716,
+      "brier": 0.019546312430820584,
+      "accuracy": 0.9802067040479542
+    }
+  },
+  {
+    "name": "Without-Cross-storey",
+    "active_features": [
+      "log_length",
+      "relative_length",
+      "floor_seam",
+      "ceiling_seam",
+      "dual_seam",
+      "endpoint_support",
+      "continuation",
+      "opening_support",
+      "ccr_boundary",
+      "ccr_reliability",
+      "potential_split",
+      "axis_alignment"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 1.0,
+      "threshold": 0.8,
+      "condition_building_macro_f1": 0.8983007248435697,
+      "precision": 0.9758467735206205,
+      "recall": 0.8986799601717628,
+      "f1": 0.9356750413837194,
+      "brier": 0.02115790241838718,
+      "accuracy": 0.979034691728179
+    }
+  },
+  {
+    "name": "Without-Opening",
+    "active_features": [
+      "log_length",
+      "relative_length",
+      "floor_seam",
+      "ceiling_seam",
+      "dual_seam",
+      "endpoint_support",
+      "continuation",
+      "repetition",
+      "layout_similarity",
+      "ccr_boundary",
+      "ccr_reliability",
+      "potential_split",
+      "axis_alignment"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 1.0,
+      "threshold": 0.65,
+      "condition_building_macro_f1": 0.8970990893846738,
+      "precision": 0.9604167265060527,
+      "recall": 0.9191998980062708,
+      "f1": 0.9393564044230893,
+      "brier": 0.0199125476776089,
+      "accuracy": 0.9798624684219953
+    }
+  },
+  {
+    "name": "Without-Spatial",
+    "active_features": [
+      "log_length",
+      "relative_length",
+      "floor_seam",
+      "ceiling_seam",
+      "dual_seam",
+      "endpoint_support",
+      "continuation",
+      "repetition",
+      "layout_similarity",
+      "opening_support",
+      "axis_alignment"
+    ],
+    "training_rows": 32807,
+    "validation_rows": 11482,
+    "training_conditions": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "I1",
+      "I2",
+      "I3",
+      "I4"
+    ],
+    "selected_validation": {
+      "C": 3.0,
+      "threshold": 0.65,
+      "condition_building_macro_f1": 0.8920444589364391,
+      "precision": 0.9533615624604171,
+      "recall": 0.9210523111321867,
+      "f1": 0.9369284796913644,
+      "brier": 0.02005391114014747,
+      "accuracy": 0.9789596538379137
+    }
+  },
+  {
+    "name": "Rule-Dual",
+    "rule": "Rule-Dual",
+    "threshold": 0.25,
+    "selected_validation": {
+      "threshold": 0.25,
+      "condition_building_macro_f1": 0.2643506673616725,
+      "precision": 0.2015360193218909,
+      "recall": 0.5721747612482625,
+      "f1": 0.2980799198725201,
+      "brier": 0.45703577617127866,
+      "accuracy": 0.5427798437746645
+    },
+    "validation_trials": [
+      {
+        "threshold": 0.25,
+        "condition_building_macro_f1": 0.2643506673616725,
+        "precision": 0.2015360193218909,
+        "recall": 0.5721747612482625,
+        "f1": 0.2980799198725201,
+        "brier": 0.45703577617127866,
+        "accuracy": 0.5427798437746645
+      },
+      {
+        "threshold": 0.35,
+        "condition_building_macro_f1": 0.2632424209824524,
+        "precision": 0.20134163188561766,
+        "recall": 0.5714837531034355,
+        "f1": 0.29777352990958744,
+        "brier": 0.45703577617127866,
+        "accuracy": 0.5426625986222535
+      },
+      {
+        "threshold": 0.5,
+        "condition_building_macro_f1": 0.2632424209824524,
+        "precision": 0.20134163188561766,
+        "recall": 0.5714837531034355,
+        "f1": 0.29777352990958744,
+        "brier": 0.45703577617127866,
+        "accuracy": 0.5426625986222535
+      },
+      {
+        "threshold": 0.65,
+        "condition_building_macro_f1": 0.2632424209824524,
+        "precision": 0.20134163188561766,
+        "recall": 0.5714837531034355,
+        "f1": 0.29777352990958744,
+        "brier": 0.45703577617127866,
+        "accuracy": 0.5426625986222535
+      },
+      {
+        "threshold": 0.8,
+        "condition_building_macro_f1": 0.2632424209824524,
+        "precision": 0.20134163188561766,
+        "recall": 0.5714837531034355,
+        "f1": 0.29777352990958744,
+        "brier": 0.45703577617127866,
+        "accuracy": 0.5426625986222535
+      },
+      {
+        "threshold": 0.95,
+        "condition_building_macro_f1": 0.2632424209824524,
+        "precision": 0.20134163188561766,
+        "recall": 0.5714837531034355,
+        "f1": 0.29777352990958744,
+        "brier": 0.45703577617127866,
+        "accuracy": 0.5426625986222535
+      }
+    ],
+    "score_semantics": "uncalibrated geometric rule score, not a probability"
+  },
+  {
+    "name": "Rule-Wall-Split",
+    "rule": "Rule-Wall-Split",
+    "threshold": 0.25,
+    "selected_validation": {
+      "threshold": 0.25,
+      "condition_building_macro_f1": 0.059382962399483416,
+      "precision": 0.019296529948161723,
+      "recall": 0.0871717523295396,
+      "f1": 0.03159837452948178,
+      "brier": 0.5187681188241974,
+      "accuracy": 0.09341554418255425
+    },
+    "validation_trials": [
+      {
+        "threshold": 0.25,
+        "condition_building_macro_f1": 0.059382962399483416,
+        "precision": 0.019296529948161723,
+        "recall": 0.0871717523295396,
+        "f1": 0.03159837452948178,
+        "brier": 0.5187681188241974,
+        "accuracy": 0.09341554418255425
+      },
+      {
+        "threshold": 0.35,
+        "condition_building_macro_f1": 0.011752173226819453,
+        "precision": 0.00414911271615898,
+        "recall": 0.01081491903382854,
+        "f1": 0.005997356706694399,
+        "brier": 0.5187681188241974,
+        "accuracy": 0.3917352399366648
+      },
+      {
+        "threshold": 0.5,
+        "condition_building_macro_f1": 0.011752173226819453,
+        "precision": 0.00414911271615898,
+        "recall": 0.01081491903382854,
+        "f1": 0.005997356706694399,
+        "brier": 0.5187681188241974,
+        "accuracy": 0.3917352399366648
+      },
+      {
+        "threshold": 0.65,
+        "condition_building_macro_f1": 0.002754167302652448,
+        "precision": 0.0007893646028248794,
+        "recall": 0.0014069556997181817,
+        "f1": 0.0010113288356113697,
+        "brier": 0.5187681188241974,
+        "accuracy": 0.5283820557039909
+      },
+      {
+        "threshold": 0.8,
+        "condition_building_macro_f1": 0.002754167302652448,
+        "precision": 0.0007893646028248794,
+        "recall": 0.0014069556997181817,
+        "f1": 0.0010113288356113697,
+        "brier": 0.5187681188241974,
+        "accuracy": 0.5283820557039909
+      },
+      {
+        "threshold": 0.95,
+        "condition_building_macro_f1": 0.002754167302652448,
+        "precision": 0.0007893646028248794,
+        "recall": 0.0014069556997181817,
+        "f1": 0.0010113288356113697,
+        "brier": 0.5187681188241974,
+        "accuracy": 0.5283820557039909
+      }
+    ],
+    "score_semantics": "uncalibrated geometric rule score, not a probability"
+  },
+  {
+    "name": "Rule-Horizontal-Cross",
+    "rule": "Rule-Horizontal-Cross",
+    "threshold": 0.35,
+    "selected_validation": {
+      "threshold": 0.35,
+      "condition_building_macro_f1": 0.471213526500065,
+      "precision": 0.680744497571686,
+      "recall": 0.4929667572557429,
+      "f1": 0.5718346929150732,
+      "brier": 0.12614905608920435,
+      "accuracy": 0.8747434823355172
+    },
+    "validation_trials": [
+      {
+        "threshold": 0.25,
+        "condition_building_macro_f1": 0.4711868244677858,
+        "precision": 0.6806495872615369,
+        "recall": 0.49302696913889466,
+        "f1": 0.5718417075354847,
+        "brier": 0.12614905608920435,
+        "accuracy": 0.8747317722432894
+      },
+      {
+        "threshold": 0.35,
+        "condition_building_macro_f1": 0.471213526500065,
+        "precision": 0.680744497571686,
+        "recall": 0.4929667572557429,
+        "f1": 0.5718346929150732,
+        "brier": 0.12614905608920435,
+        "accuracy": 0.8747434823355172
+      },
+      {
+        "threshold": 0.5,
+        "condition_building_macro_f1": 0.4669908226708097,
+        "precision": 0.6793104377716381,
+        "recall": 0.4897284658196793,
+        "f1": 0.5691472841206648,
+        "brier": 0.12614905608920435,
+        "accuracy": 0.8741940329899275
+      },
+      {
+        "threshold": 0.65,
+        "condition_building_macro_f1": 0.4655517177327818,
+        "precision": 0.6789209901093403,
+        "recall": 0.48885403743455325,
+        "f1": 0.5684198741808433,
+        "brier": 0.12614905608920435,
+        "accuracy": 0.8740456664474289
+      },
+      {
+        "threshold": 0.8,
+        "condition_building_macro_f1": 0.4655517177327818,
+        "precision": 0.6789209901093403,
+        "recall": 0.48885403743455325,
+        "f1": 0.5684198741808433,
+        "brier": 0.12614905608920435,
+        "accuracy": 0.8740456664474289
+      },
+      {
+        "threshold": 0.95,
+        "condition_building_macro_f1": 0.4655517177327818,
+        "precision": 0.6789209901093403,
+        "recall": 0.48885403743455325,
+        "f1": 0.5684198741808433,
+        "brier": 0.12614905608920435,
+        "accuracy": 0.8740456664474289
+      }
+    ],
+    "score_semantics": "uncalibrated geometric rule score, not a probability"
+  },
+  {
+    "name": "Rule-Multi",
+    "rule": "Rule-Multi",
+    "threshold": 0.35,
+    "selected_validation": {
+      "threshold": 0.35,
+      "condition_building_macro_f1": 0.3346988476118525,
+      "precision": 0.21170859697160735,
+      "recall": 0.6020426514067956,
+      "f1": 0.31325937822003824,
+      "brier": 0.21733508563794174,
+      "accuracy": 0.5521241552530664
+    },
+    "validation_trials": [
+      {
+        "threshold": 0.25,
+        "condition_building_macro_f1": 0.28457116063572874,
+        "precision": 0.14986039521539585,
+        "recall": 0.6395468697263017,
+        "f1": 0.24282205374188295,
+        "brier": 0.21733508563794174,
+        "accuracy": 0.3232567533300531
+      },
+      {
+        "threshold": 0.35,
+        "condition_building_macro_f1": 0.3346988476118525,
+        "precision": 0.21170859697160735,
+        "recall": 0.6020426514067956,
+        "f1": 0.31325937822003824,
+        "brier": 0.21733508563794174,
+        "accuracy": 0.5521241552530664
+      },
+      {
+        "threshold": 0.5,
+        "condition_building_macro_f1": 0.12000763296578072,
+        "precision": 0.08967784393585713,
+        "recall": 0.14856994603191373,
+        "f1": 0.11184517124470295,
+        "brier": 0.21733508563794174,
+        "accuracy": 0.5996460359717053
+      },
+      {
+        "threshold": 0.65,
+        "condition_building_macro_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "brier": 0.21733508563794174,
+        "accuracy": 0.8146260020084891
+      },
+      {
+        "threshold": 0.8,
+        "condition_building_macro_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "brier": 0.21733508563794174,
+        "accuracy": 0.8146260020084891
+      },
+      {
+        "threshold": 0.95,
+        "condition_building_macro_f1": 0.0,
+        "precision": 1.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "brier": 0.21733508563794174,
+        "accuracy": 0.8303273944183475
+      }
+    ],
+    "score_semantics": "uncalibrated geometric rule score, not a probability"
+  }
+]

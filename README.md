@@ -1,4 +1,17 @@
-# Engineering Knowledge-Constrained DM–BIM–BEM · V1 / V2 / V3
+# Engineering Knowledge-Constrained DM–BIM–BEM · V1 / V2 / V3 / V4
+
+## V4 建筑工程信息可用性与知识联合推断
+
+V4 在相同建筑与缺陷上构造 H0—H5、I1—I4 信息条件，检验水平面分片、多源候选覆盖、证据分类器适配及工程知识的独立增益。通过 Classifier-Cell 和相同假设池的约束/反馈对照，区分空间构造与知识推断；同时保存概率校准、竞争空间假设、结构保持、实际工程转换和全年 EnergyPlus 结果。所有失败条件与零增益结果保留，历史测试范围仍按探索性版本比较解释。
+
+本轮完成 664 个正式输入、7,922 条方法结果（7,903 条完成转换、19 条空间/边界失败），以及 445 个能耗条件（441 成功、4 个真实仿真失败）。203 组独立成功仿真输出通过全年 SQL 与守恒审计。H3 严重内墙缺失历史子集的主要收益来自分类器适配；新增两项推理惩罚最终选为零权重，未宣称其带来额外提升。
+
+- [V4 实验报告](reports/v4/EXPERIMENT_REPORT_V4.md) · [浏览器版](reports/v4/EXPERIMENT_REPORT_V4.html)
+- [方法与复现](reports/v4/METHODS_AND_REPRODUCIBILITY.md) · [完整研究任务](references/v4/RESEARCH_BRIEF_V4.md)
+- [逐条件与汇总表](results/v4/tables/) · [最终审计](results/v4/final_audit.json) · [原始材料索引](results/v4/server_inventory.json)
+- [真实几何定性图](figures/v4/) · [冻结协议](configs/v4/frozen_protocol.json) · [分类器与规则](configs/v4/models/)
+
+研究分支为 `research/v4`。V1—V3 原实现和历史结果保持不变；V4 原始观测、全部候选/假设、工程图、IDF、SQL 和逐时输出留在服务器。本机与 Git 仅同步关键源码、配置、轻量模型、紧凑统计、必要定性图和报告。
 
 ## V3 几何证据与工程约束联合推断
 

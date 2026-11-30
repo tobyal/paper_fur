@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "steps": [
+    "summarize",
+    "uncertainty",
+    "audit",
+    "figures",
+    "report"
+  ],
+  "resumed_from": "report",
+  "prior_completed_artifacts_reused": [
+    "results/v4/summary.json",
+    "results/v4/uncertainty_summary.json",
+    "results/v4/final_audit.json",
+    "figures/v4/manifest.json"
+  ],
+  "created_utc": "2026-11-30T13:33:32.794774+00:00"
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "check": "H3 removes a known internal seam without changing area",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "Horizontal merging preserves courtyard holes",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "H1 retains the unselected normal group",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "H0 is identity",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "All real H0-H3 interventions preserve horizontal coverage and nonhorizontal geometry",
+    "passed": true,
+    "detail": {
+      "conditions": 742
+    }
+  },
+  {
+    "check": "All prepared inputs match actual observed files",
+    "passed": true,
+    "detail": {
+      "inputs": 1024
+    }
+  },
+  {
+    "check": "H3 internal horizontal seams are removed",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "V3 frozen inference/model/protocol are unchanged",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "V1/V2 inference digest unchanged",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "Historical buildings never enter adaptation fitting or selection",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "All logistic models have finite parameters",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "Inference modules do not import reference evaluation or load ground truth",
+    "passed": true,
+    "detail": null
+  }
+]

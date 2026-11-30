@@ -1,0 +1,41 @@
+{
+  "parent_commit": "30075f71d9c5b98a56723bfaf7dfb8368bd036fe",
+  "seed": 31,
+  "core_variants": [
+    "clean",
+    "missing_interior_L1_S31",
+    "missing_interior_L3_S31",
+    "missing_exterior_L3_S31"
+  ],
+  "training_variants": [
+    "clean",
+    "missing_interior_L3_S31"
+  ],
+  "conditions": {
+    "H0": "Original observed geometry",
+    "H1": "Merge positive-normal horizontal patches at each height; shared-height scope retained",
+    "H2": "Merge negative-normal horizontal patches at each height; shared-height scope retained",
+    "H3": "Merge all coplanar horizontal patches, independent of normal sign",
+    "H4": "Remove a deterministic interior horizontal patch at every third height",
+    "H5": "H3 plus H4 plus deterministic 20% opaque wall deletion",
+    "I1": "Remove deterministic 50% of glazing faces; opaque wall holes retained",
+    "I2": "Remove deterministic 50% of opaque walls on odd-index observed storeys",
+    "I3": "Shorten deterministic 25% of opaque walls by 20% at each end",
+    "I4": "H3 plus I1, I2 and I3"
+  },
+  "selection": "All 24 original core buildings; clean and missing internal L1/L3 and exterior L3 for H0-H3; H4/H5/I1-I4 clean and internal L3; noncore development/validation training clean/internal L3 H0-H3; all 23 V3 energy inputs retained in H0.",
+  "counts": {
+    "H0": 190,
+    "H1": 184,
+    "H2": 184,
+    "H3": 184,
+    "H4": 47,
+    "H5": 47,
+    "I1": 47,
+    "I2": 47,
+    "I3": 47,
+    "I4": 47
+  },
+  "formal_count": 664,
+  "training_count": 600
+}
