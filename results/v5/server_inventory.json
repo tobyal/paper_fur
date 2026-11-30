@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-11-30T19:00:48.698395+00:00",
+  "host": "ubuntuA6000",
+  "root": "/mnt/sda/ubuntu/lkx/papers/paper_fur",
+  "locations": [
+    {
+      "path": "data/v5",
+      "files": 324,
+      "bytes": 5036198
+    },
+    {
+      "path": "experiments/v5",
+      "files": 211385,
+      "bytes": 94060741459
+    },
+    {
+      "path": "experiments/v5_r2",
+      "files": 237614,
+      "bytes": 111875151845
+    },
+    {
+      "path": "experiments/v5_r3",
+      "files": 228655,
+      "bytes": 108424849983
+    }
+  ],
+  "revision": "R3",
+  "frozen_protocol": "ea2494249921380ac814302601c0a5825bb053dc1575e040e357221c4793f4f2",
+  "raw_data_local_sync": false,
+  "python_version": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "logical_cpus": 144,
+  "resource_notes": "shared host; R3 main queue 64 workers descending R2 wall cost; after observing 50% host CPU idle, supplemental queue 32 workers at nice 10 ascending wall cost; case locks prevent duplicate work; OMP/OPENBLAS 1; later energy queue 24 workers; final RDF audit 64 workers after host CPU idle exceeded 90%; wall costs are not controlled isolated benchmarks",
+  "raw_policy": "all original R0, R2 and corrected R3 geometries, graphs, IDFs, SQL and hourly outputs remain on server",
+  "shared_pool_overlap_execution": {
+    "returncode": 0,
+    "seconds": 352.9524325262755,
+    "ready_inputs": 140,
+    "main_parent_pid": 3255554,
+    "execution_counts": {
+      "ok": 140
+    },
+    "policy": "immutable completed RAEK inputs; reconstruction continues; master prevented from launching duplicate shared controls"
+  }
+}

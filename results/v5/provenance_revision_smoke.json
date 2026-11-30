@@ -1,0 +1,247 @@
+{
+  "revision": "R1",
+  "status": "passed",
+  "graphs": 6,
+  "execution_nodes_before": 84,
+  "execution_nodes_after": 412,
+  "all_bem_geometry_unchanged": true,
+  "raw_originals_preserved": true,
+  "freeze_sha256": "7bb171dc6c281bf26313875b72db50008680e2a1dead23de7a86b8b363375e77",
+  "scope": "limited smoke check",
+  "records": [
+    {
+      "path": "experiments/v5/matrix/1072_18_27_468_184__clean__H0/Adaptive-Operations/final_graph_provenance_r1",
+      "revision": "R1 execution identifier disambiguation after storey graph union",
+      "original_rdf_sha256": "c92f966f96614de971fce17b397e2bffc5ecb703785d467b8f76dedd1e570410",
+      "revised_rdf_sha256": "89a02003caac5463ec39cc6ca75aae85c3202d8176334fec2bc654e90e7fe73e",
+      "geometry_registry_sha256": "74849e5d8fea145117497d6251a4b514179c5e3078b0a71a8b6118b787051831",
+      "local_sources": [
+        {
+          "storey": 0,
+          "rdf_sha256": "a5489889b1ad7635d6e5e70d499362e681ac07e0a9514c47e07dae73f9dacc2e",
+          "operations": 11
+        },
+        {
+          "storey": 1,
+          "rdf_sha256": "676174b9af21039d1f974d80c1231ae662d555d3b1ab538a687423ee0439a2eb",
+          "operations": 11
+        },
+        {
+          "storey": 2,
+          "rdf_sha256": "b77682ec52c70d53ae38c0aecbf756b9ec2b517e3f6fcd769d86f238c7088d97",
+          "operations": 11
+        },
+        {
+          "storey": 3,
+          "rdf_sha256": "398a2bc11f32ccdebb1488568dc5563b92d22fceaf70eb02111b5f89c4783991",
+          "operations": 11
+        },
+        {
+          "storey": 4,
+          "rdf_sha256": "010e56bec5a36b222c422ae8648b79e0c72717b7ce53d053b18519814e453839",
+          "operations": 11
+        }
+      ],
+      "collapsed_execution_nodes_before": 11,
+      "execution_nodes_after": 56,
+      "bem_geometry_unchanged": true,
+      "non_execution_triples_unchanged": true,
+      "frozen_inference_unchanged": true
+    },
+    {
+      "path": "experiments/v5/matrix/1072_18_27_468_184__clean__H0/Dependency-Reasoning/final_graph_provenance_r1",
+      "revision": "R1 execution identifier disambiguation after storey graph union",
+      "original_rdf_sha256": "aca0492adf88a528096f013f621ea98d9e1a6e4a29dd53b79fa4cafffae2a16a",
+      "revised_rdf_sha256": "62c051dc5ed0681883252a79c0ca5c408e7dfb73d4843447e7e12047b4fe6628",
+      "geometry_registry_sha256": "951d5ed63e258c3953ce9fd22600e37a1c3c0f0739fe31c15c58a0430167ea03",
+      "local_sources": [
+        {
+          "storey": 0,
+          "rdf_sha256": "2d0e874637e4dbae9445f070dac93a054d41a048b326be77ac2bce0acefe73fe",
+          "operations": 13
+        },
+        {
+          "storey": 1,
+          "rdf_sha256": "f07f6e10b0f81fe2a2218445422124ae0b5cc5a73c8d8127f5f202108f888f38",
+          "operations": 13
+        },
+        {
+          "storey": 2,
+          "rdf_sha256": "8b7e5bcad3d3c806392c5d790c155fe30296a2d946ebb495e616e701dcb83bc1",
+          "operations": 13
+        },
+        {
+          "storey": 3,
+          "rdf_sha256": "2b571303d5f0bfa58e0333e597a6319458ba573132f26d929d98a7673237246b",
+          "operations": 13
+        },
+        {
+          "storey": 4,
+          "rdf_sha256": "962f8ba7b46f5080c42212e09ba4b8fd77aece055c2de96f5b582c79340608bc",
+          "operations": 13
+        }
+      ],
+      "collapsed_execution_nodes_before": 13,
+      "execution_nodes_after": 66,
+      "bem_geometry_unchanged": true,
+      "non_execution_triples_unchanged": true,
+      "frozen_inference_unchanged": true
+    },
+    {
+      "path": "experiments/v5/matrix/1072_18_27_468_184__clean__H0/RAEK-V5/final_graph_provenance_r1",
+      "revision": "R1 execution identifier disambiguation after storey graph union",
+      "original_rdf_sha256": "f6920b3ae954783ddce4eeec57322ec87bba69bf8b976860701cbc5a2753b192",
+      "revised_rdf_sha256": "092895ba938e9fd5d0b4a80a1828010bcc866b478abef1ef3fa18a26c081f568",
+      "geometry_registry_sha256": "4ef2492e7a69116c2a28c771699e60bbe08e826d45e2fcf8cab6ba3398b5d3d0",
+      "local_sources": [
+        {
+          "storey": 0,
+          "rdf_sha256": "2217661ffa3a0aa2bebf2a072b7612cd4608db5e037606e685f65a627397ddc7",
+          "operations": 17
+        },
+        {
+          "storey": 1,
+          "rdf_sha256": "0e7cc7514c8c060956e955f2790e0965f52da632899014a9b49e3de21370db73",
+          "operations": 17
+        },
+        {
+          "storey": 2,
+          "rdf_sha256": "9650ff6496ae10c188ea6ec658e98fa42a172934e11e5ebe963a4c4bf3bc1bcb",
+          "operations": 17
+        },
+        {
+          "storey": 3,
+          "rdf_sha256": "c6faf35077f3e1ffa80cdc5ce41581dba8dd6dc860102fa98194db5ba38a9bc2",
+          "operations": 14
+        },
+        {
+          "storey": 4,
+          "rdf_sha256": "3c3f44e0fcc3fecba691fe0b9732d1d5702c1187249350d07dc50f37c274dea3",
+          "operations": 14
+        }
+      ],
+      "collapsed_execution_nodes_before": 17,
+      "execution_nodes_after": 80,
+      "bem_geometry_unchanged": true,
+      "non_execution_triples_unchanged": true,
+      "frozen_inference_unchanged": true
+    },
+    {
+      "path": "experiments/v5/matrix/1072_18_27_468_184__clean__H0/Without-Dependency/final_graph_provenance_r1",
+      "revision": "R1 execution identifier disambiguation after storey graph union",
+      "original_rdf_sha256": "d985cd1e5f5acf3cf2fb6f8a13568db08e592d0064c752744051281f4a9abaad",
+      "revised_rdf_sha256": "b4d144ca484e9de1c7f96aa048194bcabe354ff08ba5a6d8d14b74f48b362884",
+      "geometry_registry_sha256": "28219ebba88e205afa117885e4b87a4316ecd5b2bbb2d4dfa9c1a89a251fd553",
+      "local_sources": [
+        {
+          "storey": 0,
+          "rdf_sha256": "1d733589ae11b4dfa8f70bb783eab99237c8b340bb9579015d07844b132589cb",
+          "operations": 13
+        },
+        {
+          "storey": 1,
+          "rdf_sha256": "f604fc469a5359c2dd87a80d81b3081d0054dc4c7d1aa0681f91dde00c0eac18",
+          "operations": 13
+        },
+        {
+          "storey": 2,
+          "rdf_sha256": "90f35d26866ebd577564b8fd2c73050054d570ee5c8343ace54f8f5906933ce7",
+          "operations": 13
+        },
+        {
+          "storey": 3,
+          "rdf_sha256": "fc21032cb2812e73187b09a80d41afccf75556e341ccb98ec0c92c1df87acff0",
+          "operations": 12
+        },
+        {
+          "storey": 4,
+          "rdf_sha256": "696550fef019743ef919cf176c4036bbc0c8049b46e039ae3f94d9c94464761a",
+          "operations": 12
+        }
+      ],
+      "collapsed_execution_nodes_before": 13,
+      "execution_nodes_after": 64,
+      "bem_geometry_unchanged": true,
+      "non_execution_triples_unchanged": true,
+      "frozen_inference_unchanged": true
+    },
+    {
+      "path": "experiments/v5/matrix/1072_18_27_468_184__clean__H0/Without-Refinement/final_graph_provenance_r1",
+      "revision": "R1 execution identifier disambiguation after storey graph union",
+      "original_rdf_sha256": "8308d5b5e6a7575742158ed764bfcad1c48981987078460d039d7419d171a6f1",
+      "revised_rdf_sha256": "4d3964194626c0ca6bc143c0faf5f4dc3d7e875c339bca40a4927636ea2171d6",
+      "geometry_registry_sha256": "4ef2492e7a69116c2a28c771699e60bbe08e826d45e2fcf8cab6ba3398b5d3d0",
+      "local_sources": [
+        {
+          "storey": 0,
+          "rdf_sha256": "f1258fd8bb25869c2da258d51667d914387a713f3930399cff63883352199e9f",
+          "operations": 14
+        },
+        {
+          "storey": 1,
+          "rdf_sha256": "1adf847635634d2483b8557699d113229ab2cf0b70c681333bab85194a5ae45a",
+          "operations": 14
+        },
+        {
+          "storey": 2,
+          "rdf_sha256": "4b1d6b04ecfab0dc60a118701790fc6efea76d526a92f8844bf27570213dd15f",
+          "operations": 14
+        },
+        {
+          "storey": 3,
+          "rdf_sha256": "667ae0f1a556eb608f33d19dc507d975e54e6a218b70521cff0738b60d4f1726",
+          "operations": 14
+        },
+        {
+          "storey": 4,
+          "rdf_sha256": "a749660702eedbac65b1ec796464ba21158205ec5e9081533f69a9dfa39bbef3",
+          "operations": 14
+        }
+      ],
+      "collapsed_execution_nodes_before": 14,
+      "execution_nodes_after": 71,
+      "bem_geometry_unchanged": true,
+      "non_execution_triples_unchanged": true,
+      "frozen_inference_unchanged": true
+    },
+    {
+      "path": "experiments/v5/matrix/1072_18_27_468_184__clean__H0/Without-Topology/final_graph_provenance_r1",
+      "revision": "R1 execution identifier disambiguation after storey graph union",
+      "original_rdf_sha256": "c0b293934040d6e0f5f456dba87df0ee5b5bce7409653e9a90fd5d91ce40f10f",
+      "revised_rdf_sha256": "c4087f067d950a4d0fc258624cf95c3d9300609ec4f8e593c6869273831f448a",
+      "geometry_registry_sha256": "951d5ed63e258c3953ce9fd22600e37a1c3c0f0739fe31c15c58a0430167ea03",
+      "local_sources": [
+        {
+          "storey": 0,
+          "rdf_sha256": "f852c2c566c790af4848649934619a8fb112c7e90eac6711ac96200eb2f2019c",
+          "operations": 16
+        },
+        {
+          "storey": 1,
+          "rdf_sha256": "60fab3ef680ff0ea229916e3b0bd16fe4ec0c5fd19a270030ac41bb85fa2858d",
+          "operations": 16
+        },
+        {
+          "storey": 2,
+          "rdf_sha256": "04fc440b42625739a05360185081414d5e6e0a27dffb5a4bb32bd43486a4b98c",
+          "operations": 16
+        },
+        {
+          "storey": 3,
+          "rdf_sha256": "05261e80812997b60845bf9ff1c8f0adbc742e6cb695a0a28942d531b6e8b309",
+          "operations": 13
+        },
+        {
+          "storey": 4,
+          "rdf_sha256": "5097d63cded503c9f88b8f4f6394a47959eca624196deacedcf8d83aa01a6ef3",
+          "operations": 13
+        }
+      ],
+      "collapsed_execution_nodes_before": 16,
+      "execution_nodes_after": 75,
+      "bem_geometry_unchanged": true,
+      "non_execution_triples_unchanged": true,
+      "frozen_inference_unchanged": true
+    }
+  ]
+}

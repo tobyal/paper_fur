@@ -1,0 +1,32 @@
+{
+  "interpretation": "Display/index mapping only; executable methods and budgets are fixed in frozen_protocol.json. Aliases are not additional independent measurements.",
+  "E1_information_diagnosis": ["diagnosis_cases", "localization_cases", "bottleneck_cases"],
+  "E2_dependency_reasoning": {
+    "historical_fixed_reference": "Full-V4",
+    "shared_library_controls": ["Scheduler-Flat", "Scheduler-Forward", "Scheduler-Backward", "Scheduler-Full"],
+    "interventions": ["Intervention-Remove-Cross", "Intervention-Replace-Cross"]
+  },
+  "E3_structural_recovery": {
+    "fixed_candidates": "initial_coverage: original V4 multi-source preparation",
+    "information_aware": "Adaptive-Operations",
+    "dependency_driven": "Dependency-Reasoning",
+    "topology_guided": "Topology-Driven-Recovery",
+    "full": "RAEK-V5"
+  },
+  "E4_spatial_reconstruction": {
+    "inherited_routes": ["GeometryEvidence", "Classifier-Cell", "GEKR-Adapted"],
+    "initial_pool_controls": ["Independent-Selection", "Fixed-pool-GEKR", "Separator-set"],
+    "adaptive": "Local-Adaptive",
+    "final_pool_controls": ["FinalPool-Independent", "FinalPool-Joint", "FinalPool-Separator"],
+    "same_selected_walls": "SameWalls-CCR"
+  },
+  "E5_refinement": {
+    "without": "Without-Refinement",
+    "fixed_pool": "Fixed-pool-Refinement",
+    "repetition": "Repeated-Recovery",
+    "failure_only_without_topological_dependencies": "Without-Topology",
+    "full": "RAEK-V5"
+  },
+  "E6_overall": ["CCR-Full", "V2-C", "GeometryEvidence", "GEKR-V3", "Full-V4", "Building-Routing", "Local-Routing", "Oracle-Routing", "RAEK-V5", "Without-Dependency", "Without-Topology", "Without-Refinement"],
+  "E7_energy": ["Full-V4", "Local-Routing", "Without-Dependency", "Without-Topology", "Without-Refinement", "RAEK-V5", "SameWalls-CCR"]
+}

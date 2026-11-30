@@ -1,0 +1,13 @@
+cohort,method,baseline,metric,conditions,buildings,building_mean_delta,ci_low,ci_high,interval_note
+validation,FinalPool-Separator,FinalPool-Independent,space_f1,24,6,0.0015641205977340404,-0.003119429590017833,0.007811791383219954,"building-cluster bootstrap, 2000 samples, seed 51"
+validation,FinalPool-Separator,FinalPool-Joint,space_f1,24,6,0.0,0.0,0.0,"building-cluster bootstrap, 2000 samples, seed 51"
+validation,FinalPool-Separator,SameWalls-CCR,space_f1,24,6,0.04418930933071321,0.028593550749664465,0.058178389502920355,"building-cluster bootstrap, 2000 samples, seed 51"
+independent,FinalPool-Separator,FinalPool-Independent,space_f1,48,12,0.005210190562169367,-0.0012874376347379337,0.01267296155443165,"building-cluster bootstrap, 2000 samples, seed 51"
+independent,FinalPool-Separator,FinalPool-Joint,space_f1,48,12,0.00024196670538133985,0.0,0.0007259001161440196,"building-cluster bootstrap, 2000 samples, seed 51"
+independent,FinalPool-Separator,SameWalls-CCR,space_f1,48,12,-0.015238646060372002,-0.030905324874972967,-0.0013958137729280535,"building-cluster bootstrap, 2000 samples, seed 51"
+historical,FinalPool-Separator,FinalPool-Independent,space_f1,44,11,0.004143629255598144,0.0005968778696051411,0.008561944945413576,"building-cluster bootstrap, 2000 samples, seed 51"
+historical,FinalPool-Separator,FinalPool-Joint,space_f1,44,11,0.0,0.0,0.0,"building-cluster bootstrap, 2000 samples, seed 51"
+historical,FinalPool-Separator,SameWalls-CCR,space_f1,44,11,0.06448195023174172,0.047733454640362764,0.08302371100606493,"building-cluster bootstrap, 2000 samples, seed 51"
+development,FinalPool-Separator,FinalPool-Independent,space_f1,24,6,0.011174427612361731,0.00467218432450182,0.017676670900221642,"building-cluster bootstrap, 2000 samples, seed 51"
+development,FinalPool-Separator,FinalPool-Joint,space_f1,24,6,0.0026787794083391555,0.0,0.008036338225017467,"building-cluster bootstrap, 2000 samples, seed 51"
+development,FinalPool-Separator,SameWalls-CCR,space_f1,24,6,0.0811504989090263,0.053079333662125854,0.1082603490225326,"building-cluster bootstrap, 2000 samples, seed 51"

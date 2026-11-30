@@ -1,0 +1,88 @@
+{
+  "source": "experiments/v5_r2/matrix/independent_bsp_02__missing_interior_L3_S51__H3/Intervention-Remove-Cross/inference.json",
+  "source_sha256": "974b1224e03bbd5723b8f94c30a6b13f4e261bc735ce1670bacbfc0e59d31c1f",
+  "networkx_version": "3.4.2",
+  "source_cells": [
+    37,
+    44
+  ],
+  "checks": [
+    {
+      "mode": "original_float",
+      "returned_value": 13.318223255699468,
+      "partition_capacity": 1000000010.7785846,
+      "difference": 999999997.4603614,
+      "crossing_edges": [
+        [
+          37,
+          36,
+          1000000000.0
+        ],
+        [
+          37,
+          44,
+          0.021004516174993514
+        ],
+        [
+          38,
+          45,
+          10.75758
+        ]
+      ]
+    },
+    {
+      "mode": "fixed_integer",
+      "returned_value": 13318224,
+      "partition_capacity": 13318224,
+      "difference": 0,
+      "crossing_edges": [
+        [
+          25,
+          24,
+          126732
+        ],
+        [
+          26,
+          28,
+          1773485
+        ],
+        [
+          30,
+          31,
+          128457
+        ],
+        [
+          34,
+          33,
+          83817
+        ],
+        [
+          34,
+          41,
+          127280
+        ],
+        [
+          35,
+          42,
+          29077
+        ],
+        [
+          36,
+          43,
+          270791
+        ],
+        [
+          37,
+          44,
+          21005
+        ],
+        [
+          38,
+          45,
+          10757580
+        ]
+      ]
+    }
+  ],
+  "interpretation": "same saved graph and seed; integer capacity representation restores an exact valid cut certificate"
+}

@@ -1,0 +1,20 @@
+{
+  "validation_comparisons": [
+    {
+      "config": "uniform",
+      "space_f1": 0.917941645196115,
+      "cases": 72,
+      "failures": 0,
+      "mean_operations": 107.77777777777777
+    },
+    {
+      "config": "learned",
+      "space_f1": 0.9182500016561828,
+      "cases": 72,
+      "failures": 0,
+      "mean_operations": 110.79166666666667
+    }
+  ],
+  "selected": "learned",
+  "selection_rule": "maximum validation mean Space F1 over all six conditions and clean/severe variants; ties prefer trained operation estimates; no historical/independent observations used"
+}

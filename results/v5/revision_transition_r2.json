@@ -1,0 +1,393 @@
+{
+  "utc": "2026-11-30T16:36:48.891808+00:00",
+  "reason": "R2 separates operation/artifact nodes and execution identifiers; explicit post-freeze implementation correction, no parameter reselection",
+  "stopped_dispatchers": {
+    "2485076": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "scripts/v5/run_matrix.py",
+      "--phase",
+      "all",
+      "--workers",
+      "16"
+    ],
+    "2496246": [
+      ".venv_v2/bin/python",
+      "scripts/v5/run_matrix.py",
+      "--phase",
+      "historical",
+      "--workers",
+      "8"
+    ],
+    "2588781": [
+      ".venv_v2/bin/python",
+      "scripts/v5/run_matrix.py",
+      "--phase",
+      "independent",
+      "--workers",
+      "8"
+    ],
+    "2605472": [
+      ".venv_v2/bin/python",
+      "scripts/v5/parallel_tail.py"
+    ],
+    "2632633": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "1082_33_71_166_497__missing_interior_L3_S31__H5"
+    ],
+    "2637154": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "6096_25_22_849_339__missing_interior_L3_S31__H0"
+    ],
+    "2637317": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "6096_25_22_849_339__missing_interior_L3_S31__H3"
+    ],
+    "2644340": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "6096_25_22_849_339__missing_interior_L3_S31__H5"
+    ],
+    "2646030": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "6096_25_22_849_339__missing_interior_L3_S31__I4"
+    ],
+    "2652754": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "1082_33_71_166_497__missing_interior_L3_S31__H0"
+    ],
+    "2668010": [
+      ".venv_v2/bin/python",
+      "scripts/v5/finish_when_ready.py"
+    ],
+    "2677596": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "5273_26_87_753_219__missing_interior_L3_S31__H0"
+    ],
+    "2682749": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "5273_26_87_753_219__missing_interior_L3_S31__H0"
+    ],
+    "2682935": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "5273_26_87_753_219__missing_interior_L3_S31__H5"
+    ],
+    "2684932": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "9878_25_52_122_368__missing_interior_L3_S31__H5"
+    ],
+    "2687502": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "5273_26_87_753_219__missing_interior_L3_S31__H5"
+    ],
+    "2689482": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "9878_25_52_122_368__missing_interior_L3_S31__H3"
+    ],
+    "2690051": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "9878_25_52_122_368__missing_interior_L3_S31__H0"
+    ],
+    "2690168": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_10__missing_interior_L3_S51__H0"
+    ],
+    "2692142": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_04__clean__H4"
+    ],
+    "2700353": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_04__clean__I1"
+    ],
+    "2700790": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "1196_26_63_131_358__missing_interior_L3_S31__H0"
+    ],
+    "2701484": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "1196_26_63_131_358__missing_interior_L3_S31__H3"
+    ],
+    "2704527": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "1196_26_63_131_358__missing_interior_L3_S31__H5"
+    ],
+    "2704555": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "1196_26_63_131_358__missing_interior_L3_S31__H0"
+    ],
+    "2705217": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "1196_26_63_131_358__missing_interior_L3_S31__H3"
+    ],
+    "2705218": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "1196_26_63_131_358__missing_interior_L3_S31__I4"
+    ],
+    "2705245": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_10__clean__I1"
+    ],
+    "2705820": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "9878_25_52_122_368__clean__H5"
+    ],
+    "2708672": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_04__missing_interior_L3_S51__H0"
+    ],
+    "2709092": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "1196_26_63_131_358__missing_interior_L3_S31__H5"
+    ],
+    "2709480": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_10__clean__H4"
+    ],
+    "2711228": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_04__missing_interior_L3_S51__H3"
+    ],
+    "2720398": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_10__clean__H3"
+    ],
+    "2728823": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "9878_25_52_122_368__clean__H0"
+    ],
+    "2731607": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_10__clean__H0"
+    ],
+    "2731900": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_04__missing_interior_L3_S51__H4"
+    ],
+    "2732328": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_04__missing_interior_L3_S51__H5"
+    ],
+    "2732334": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "2156_9_60_64_259__clean__H4"
+    ],
+    "2732821": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "2156_9_60_64_259__clean__H5"
+    ],
+    "2733496": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "2156_9_60_64_259__clean__I1"
+    ],
+    "2733595": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "1196_26_63_131_358__missing_interior_L3_S31__I4"
+    ],
+    "2733600": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "2156_9_60_64_259__clean__I4"
+    ],
+    "2734976": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "5914_33_53_142_380__missing_interior_L3_S31__I4"
+    ],
+    "2735047": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_04__missing_interior_L3_S51__I1"
+    ],
+    "2735233": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "2156_9_60_64_259__clean__H4"
+    ],
+    "2735258": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "2156_9_60_64_259__missing_interior_L3_S31__H0"
+    ],
+    "2736237": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_04__missing_interior_L3_S51__I4"
+    ],
+    "2738339": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_09__missing_interior_L3_S51__I4"
+    ],
+    "2738601": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "5914_33_53_142_380__missing_interior_L3_S31__I1"
+    ],
+    "2739323": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "2156_9_60_64_259__clean__H5"
+    ],
+    "2739348": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "2156_9_60_64_259__missing_interior_L3_S31__H3"
+    ],
+    "2739660": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python",
+      "/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5/run_matrix.py",
+      "--one",
+      "independent_bsp_09__missing_interior_L3_S51__I1"
+    ]
+  },
+  "stopped_processes": [
+    2485076,
+    2496246,
+    2588781,
+    2605472,
+    2632633,
+    2637154,
+    2637317,
+    2644340,
+    2646030,
+    2652754,
+    2668010,
+    2677596,
+    2682749,
+    2682935,
+    2684932,
+    2687502,
+    2689482,
+    2690051,
+    2690168,
+    2692142,
+    2700353,
+    2700790,
+    2701484,
+    2704527,
+    2704555,
+    2705217,
+    2705218,
+    2705245,
+    2705820,
+    2708672,
+    2709092,
+    2709480,
+    2711228,
+    2720398,
+    2728823,
+    2731607,
+    2731900,
+    2732328,
+    2732334,
+    2732821,
+    2733496,
+    2733595,
+    2733600,
+    2734976,
+    2735047,
+    2735233,
+    2735258,
+    2736237,
+    2738339,
+    2738601,
+    2739323,
+    2739348,
+    2739660
+  ],
+  "preserved_results": 6113,
+  "statuses": {
+    "ok": 6090,
+    "empty_or_boundary_failed": 22,
+    "failed": 1
+  },
+  "original_freeze_sha256": "7bb171dc6c281bf26313875b72db50008680e2a1dead23de7a86b8b363375e77",
+  "original_raw_root": "experiments/v5",
+  "new_raw_root": "experiments/v5_r2",
+  "energy_error_summary_at_transition": {
+    "1": 160
+  }
+}

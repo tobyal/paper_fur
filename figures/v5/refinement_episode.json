@@ -1,0 +1,42 @@
+{
+  "case": "independent_bsp_01__clean__H5",
+  "cohort": "independent",
+  "source": "experiments/v5_r3/matrix/independent_bsp_01__clean__H5/RAEK-V5/evaluation.json",
+  "selection_rule": "most negative independent feedback episode, or most negative available episode if none independent",
+  "metrics": {
+    "storey": 2,
+    "iteration": 1,
+    "new_candidates": 1,
+    "before_space_f1": 0.7272727272727273,
+    "after_space_f1": 0.6666666666666666,
+    "delta_space_f1": -0.06060606060606066,
+    "changed_selection": true
+  },
+  "target": "L2:gap:1",
+  "trigger": {
+    "dangling_length": 1.840209999999999,
+    "unhosted_openings": [],
+    "space_overlap_m2": 0.0,
+    "empty": false,
+    "topology_gaps": 2,
+    "conflicting_assertions": [
+      42,
+      48,
+      49,
+      51,
+      52,
+      53,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ]
+  },
+  "new_candidates": 1,
+  "repeated_state": false
+}

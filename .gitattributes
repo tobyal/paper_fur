@@ -7,3 +7,8 @@
 *.gz binary
 figures/** -whitespace linguist-generated=true
 results/** -whitespace linguist-generated=true
+# Preserve the exact bytes used by the frozen V5 experiment fingerprints.
+src/fur_v5_r3/*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/v5_r[23]/run_matrix.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/v5_r[23]/shared_pool.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/v5_r[23]/run_energy.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

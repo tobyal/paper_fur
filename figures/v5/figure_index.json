@@ -1,0 +1,32 @@
+[
+  {
+    "figure": "case_01_geometry.png",
+    "case": "9454_21_61_117_388__missing_interior_L3_S31__H5",
+    "cohort": "validation",
+    "storey": 0,
+    "building_space_f1": 0.7804878048780488,
+    "new_correct_wall_area_m2": 188.64,
+    "source": "experiments/v5_r3/matrix/9454_21_61_117_388__missing_interior_L3_S31__H5/RAEK-V5/evaluation.json",
+    "selection_rule": "largest correct new coverage overall/independent/existing, plus an observed refinement degradation; illustrative extremes, not distribution estimates"
+  },
+  {
+    "figure": "case_02_geometry.png",
+    "case": "independent_bsp_11__missing_interior_L3_S51__H3",
+    "cohort": "independent",
+    "storey": 1,
+    "building_space_f1": 0.5517241379310345,
+    "new_correct_wall_area_m2": 151.04455551999996,
+    "source": "experiments/v5_r3/matrix/independent_bsp_11__missing_interior_L3_S51__H3/RAEK-V5/evaluation.json",
+    "selection_rule": "largest correct new coverage overall/independent/existing, plus an observed refinement degradation; illustrative extremes, not distribution estimates"
+  },
+  {
+    "figure": "case_03_geometry.png",
+    "case": "1028_17_46_89_255__clean__H4",
+    "cohort": "validation",
+    "storey": 2,
+    "building_space_f1": 0.9444444444444444,
+    "new_correct_wall_area_m2": 0.0,
+    "source": "experiments/v5_r3/matrix/1028_17_46_89_255__clean__H4/RAEK-V5/evaluation.json",
+    "selection_rule": "largest correct new coverage overall/independent/existing, plus an observed refinement degradation; illustrative extremes, not distribution estimates"
+  }
+]

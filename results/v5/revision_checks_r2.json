@@ -1,0 +1,75 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "id": "7321_21_71_118_391__missing_interior_L3_S31__I4",
+      "method": "RAEK-V5",
+      "operation_artifact_disjoint": true,
+      "execution_count": 144,
+      "executions_unique": true,
+      "rdf_bem_roundtrip": true,
+      "r0_geometry_identical": true,
+      "operations": 144
+    },
+    {
+      "id": "7321_21_71_118_391__missing_interior_L3_S31__I4",
+      "method": "Scheduler-Forward",
+      "operation_artifact_disjoint": true,
+      "execution_count": 156,
+      "executions_unique": true,
+      "rdf_bem_roundtrip": true,
+      "r0_geometry_identical": true,
+      "operations": 156
+    },
+    {
+      "id": "7321_21_71_118_391__missing_interior_L3_S31__I4",
+      "method": "Without-Topology",
+      "operation_artifact_disjoint": true,
+      "execution_count": 133,
+      "executions_unique": true,
+      "rdf_bem_roundtrip": true,
+      "r0_geometry_identical": true,
+      "operations": 133
+    },
+    {
+      "id": "independent_bsp_02__missing_interior_L3_S51__H0",
+      "method": "RAEK-V5",
+      "operation_artifact_disjoint": true,
+      "execution_count": 69,
+      "executions_unique": true,
+      "rdf_bem_roundtrip": true,
+      "r0_geometry_identical": true,
+      "operations": 69
+    },
+    {
+      "id": "independent_bsp_02__missing_interior_L3_S51__H0",
+      "method": "Repeated-Recovery",
+      "operation_artifact_disjoint": true,
+      "execution_count": 96,
+      "executions_unique": true,
+      "rdf_bem_roundtrip": true,
+      "r0_geometry_identical": null,
+      "operations": 96
+    }
+  ],
+  "old_failed_energy_cache_preserved": true,
+  "actual_failed_energy_rerun_in_new_cache": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/v5_r2/energy_cache/05e6ba02fef4eab7cb81fc5464fa96f4edb04cd96fcf833d4cb8ba0e0739b52b",
+  "implementation_files": {
+    "src/fur_v5_r2/spatial_search.py": "836fd68bd0e206ed328ed4f8db7ef2a29cc4343ec8a07352fc2fbf4c781cef1e",
+    "src/fur_v5_r2/dependency_reasoner.py": "59bf2f0852b904033cf9dbda5c94ed0cf83acd166a0d88653472d7352d2e0e27",
+    "src/fur_v5_r2/pipeline.py": "7a2831f6b72bdf6d2c98fd92c9c621f14c8e3b9cea0afc42fc1749d04d630e0a",
+    "src/fur_v5_r2/knowledge_graph.py": "dfc26f16aa7773f09eeb76900508cf52f83c64d2cd002420b90c753444006698",
+    "src/fur_v5_r2/operation_registry.py": "7843a199467782876557a12eebb51c8dcef0d1da0e89bcf07a0202b700119e37",
+    "src/fur_v5_r2/topology_separator.py": "c5eedb65b447fe6cb782974dc0839fd4b008a3b2d7561c3ff5cbfdedca3307c0",
+    "src/fur_v5_r2/__init__.py": "cbf745ba10097b62847bfdb50ed45ecd5a62f60fce9cc508abff625fe070f03a",
+    "src/fur_v5_r2/evaluation.py": "a8c53da0d815a05ced98535e2b32e975343ee5f6fb9dd6eb2f503df6653cf5c6",
+    "src/fur_v5_r2/knowledge_state.py": "5c144e6cc6cc50bc96dfa1216df7daa84f905afb755520f84ed841c802326464",
+    "src/fur_v5_r2/adaptive_recovery.py": "f4812145199ce71990416efdd9c5a426f31ab1cff82dcc525eb1b38fb9d1441b",
+    "src/fur_v5_r2/topology_control.py": "346075ab98db7c12f2a6f9e4fd42e94705ebdbedaf0d14dc7f5e696e42e50f00",
+    "src/fur_v5_r2/geometry.py": "acaf77c8206327966cbcfcb047e5ec6f90051da654c5995b6429e7bbee346159",
+    "src/fur_v5_r2/knowledge_refinement.py": "4e53fc9fed35f87fd2f84b056e4f52b682cf33eed087c86338de744f0e2e423d",
+    "src/fur_v5_r2/simulation.py": "60e0dd621751e767223788805f5f4e153b945cd0273a2aeece124c3926ac1f03",
+    "src/fur_v5_r2/blueprints.py": "f46e19a453243d598cf0dbcd6b8d629053a914198b3bec4bf051f53289177315",
+    "src/fur_v5_r2/cell_view.py": "ea1e0432d8e3fd167e10b1722a70dd39b99b51db8f20ff7dd5054e39eca876cb"
+  }
+}

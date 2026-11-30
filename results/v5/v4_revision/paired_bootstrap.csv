@@ -1,0 +1,49 @@
+scope,method,baseline,metric,paired_conditions,buildings,mean_building_delta,ci_low,ci_high
+V3 energy ablation differential,GEKR-V3,GeometryEvidence,heating_building_relative_error,6,3,0.00571020645495585,0.00423207693258935,0.00734964909128405
+V3 energy ablation differential,GEKR-V3,GeometryEvidence,cooling_building_relative_error,6,3,0.007615833203614683,0.0053858142576062,0.011050751115076451
+V3 energy ablation differential,GEKR-V3,GeometryEvidence,heating_crosswalk_annual_zone_nmae,6,3,0.007593477624043102,-0.00147070767861865,0.015159268302546304
+V3 energy ablation differential,GEKR-V3,GeometryEvidence,cooling_crosswalk_annual_zone_nmae,6,3,0.0021888211118018834,-0.0016445353113984495,0.00765335561634255
+V3 energy ablation differential,GEKR-V3,Classifier-Cell,heating_building_relative_error,6,3,2.8833310202165557e-06,0.0,8.649993060649667e-06
+V3 energy ablation differential,GEKR-V3,Classifier-Cell,cooling_building_relative_error,6,3,0.00021352422906991677,0.0,0.0006405726872097503
+V3 energy ablation differential,GEKR-V3,Classifier-Cell,heating_crosswalk_annual_zone_nmae,6,3,-0.0016144136872360503,-0.004843241061708151,0.0
+V3 energy ablation differential,GEKR-V3,Classifier-Cell,cooling_crosswalk_annual_zone_nmae,6,3,-0.002514473342860517,-0.0075434200285815515,0.0
+V3 energy ablation differential,GEKR-V3,NoFeedback,heating_building_relative_error,6,3,2.8833310202165557e-06,0.0,8.649993060649667e-06
+V3 energy ablation differential,GEKR-V3,NoFeedback,cooling_building_relative_error,6,3,0.00021352422906991677,0.0,0.0006405726872097503
+V3 energy ablation differential,GEKR-V3,NoFeedback,heating_crosswalk_annual_zone_nmae,6,3,-0.0016144136872360503,-0.004843241061708151,0.0
+V3 energy ablation differential,GEKR-V3,NoFeedback,cooling_crosswalk_annual_zone_nmae,6,3,-0.002514473342860517,-0.0075434200285815515,0.0
+V3 energy ablation uniform,GEKR-V3,GeometryEvidence,heating_building_relative_error,23,6,0.0023289534394700375,0.0005038792596938268,0.004387320423925401
+V3 energy ablation uniform,GEKR-V3,GeometryEvidence,cooling_building_relative_error,23,6,0.0038529059729200555,0.0012924757850665824,0.00697248078653508
+V3 energy ablation uniform,GEKR-V3,GeometryEvidence,heating_crosswalk_annual_zone_nmae,23,6,0.0019117239974161995,-0.0008379180735062584,0.005164601038957208
+V3 energy ablation uniform,GEKR-V3,GeometryEvidence,cooling_crosswalk_annual_zone_nmae,23,6,0.0014525337947785047,0.00018252540275635917,0.00279552817275795
+V3 energy ablation uniform,GEKR-V3,Classifier-Cell,heating_building_relative_error,23,6,-1.5110486859312523e-05,-4.533146057793757e-05,0.0
+V3 energy ablation uniform,GEKR-V3,Classifier-Cell,cooling_building_relative_error,23,6,5.057992273334585e-05,0.0,0.00015173976820003756
+V3 energy ablation uniform,GEKR-V3,Classifier-Cell,heating_crosswalk_annual_zone_nmae,23,6,-0.0005638047215171125,-0.0016914141645513376,0.0
+V3 energy ablation uniform,GEKR-V3,Classifier-Cell,cooling_crosswalk_annual_zone_nmae,23,6,-0.000547002600573175,-0.0016410078017195249,0.0
+V3 energy ablation uniform,GEKR-V3,NoFeedback,heating_building_relative_error,23,6,-1.5110486859312523e-05,-4.533146057793757e-05,0.0
+V3 energy ablation uniform,GEKR-V3,NoFeedback,cooling_building_relative_error,23,6,5.057992273334585e-05,0.0,0.00015173976820003756
+V3 energy ablation uniform,GEKR-V3,NoFeedback,heating_crosswalk_annual_zone_nmae,23,6,-0.0005638047215171125,-0.0016914141645513376,0.0
+V3 energy ablation uniform,GEKR-V3,NoFeedback,cooling_crosswalk_annual_zone_nmae,23,6,-0.000547002600573175,-0.0016410078017195249,0.0
+information availability differential,GEKR-V3,GeometryEvidence,heating_building_relative_error,22,3,0.009252849508463912,0.0034006205425809177,0.0169550008529767
+information availability differential,GEKR-V3,GeometryEvidence,cooling_building_relative_error,22,3,-0.007068515893329324,-0.04579278891169433,0.012544787887651046
+information availability differential,GEKR-V3,GeometryEvidence,heating_crosswalk_annual_zone_nmae,22,3,-0.021143577187099038,-0.08806496511058003,0.02145002893745214
+information availability differential,GEKR-V3,GeometryEvidence,cooling_crosswalk_annual_zone_nmae,22,3,-0.010762800840727414,-0.04851326290504713,0.009666788108266685
+information availability differential,Full-V4,GEKR-V3,heating_building_relative_error,22,3,-0.0024339245994806458,-0.008460501838651224,0.0008805438734664992
+information availability differential,Full-V4,GEKR-V3,cooling_building_relative_error,22,3,-0.0035503455044908435,-0.005322767653861097,-0.002507855667318959
+information availability differential,Full-V4,GEKR-V3,heating_crosswalk_annual_zone_nmae,22,3,-0.008533100334563363,-0.011812137548790805,-0.006085851949593775
+information availability differential,Full-V4,GEKR-V3,cooling_crosswalk_annual_zone_nmae,22,3,-0.017902411036512487,-0.022316678683019103,-0.015007867440671013
+information availability differential,Full-V4,V4-Evidence,heating_building_relative_error,24,3,0.0074180554212630685,0.004504978950290137,0.009740911824811651
+information availability differential,Full-V4,V4-Evidence,cooling_building_relative_error,24,3,-0.016213561111399277,-0.07790756172761006,0.018145576856123745
+information availability differential,Full-V4,V4-Evidence,heating_crosswalk_annual_zone_nmae,24,3,-0.03747705275600544,-0.14116754756044375,0.01964277957574149
+information availability differential,Full-V4,V4-Evidence,cooling_crosswalk_annual_zone_nmae,24,3,-0.022023071000330473,-0.08552370768940544,0.0131892101759305
+information availability uniform,GEKR-V3,GeometryEvidence,heating_building_relative_error,22,3,0.007855503897413147,0.0026333758570931524,0.01662586577306975
+information availability uniform,GEKR-V3,GeometryEvidence,cooling_building_relative_error,22,3,-0.007390927605057977,-0.040684028503068556,0.00979357073682195
+information availability uniform,GEKR-V3,GeometryEvidence,heating_crosswalk_annual_zone_nmae,22,3,-0.01736403834267144,-0.07523095291200449,0.019112179748412436
+information availability uniform,GEKR-V3,GeometryEvidence,cooling_crosswalk_annual_zone_nmae,22,3,-0.010487425040670748,-0.04308889434607727,0.005901451693472334
+information availability uniform,Full-V4,GEKR-V3,heating_building_relative_error,22,3,-0.002273082256658115,-0.007828043715118024,0.0007919812559743668
+information availability uniform,Full-V4,GEKR-V3,cooling_building_relative_error,22,3,0.00022830416595818968,-0.0003232027912627648,0.0010543810521634962
+information availability uniform,Full-V4,GEKR-V3,heating_crosswalk_annual_zone_nmae,22,3,-0.006077659581139257,-0.0073479556840188864,-0.004598441856543236
+information availability uniform,Full-V4,GEKR-V3,cooling_crosswalk_annual_zone_nmae,22,3,-0.010784226373266183,-0.013971497075117417,-0.006720167952044398
+information availability uniform,Full-V4,V4-Evidence,heating_building_relative_error,24,3,0.006193691220888163,0.0027262534701432994,0.00918154214062745
+information availability uniform,Full-V4,V4-Evidence,cooling_building_relative_error,24,3,-0.014173768584585416,-0.06842512047382099,0.01711360752192549
+information availability uniform,Full-V4,V4-Evidence,heating_crosswalk_annual_zone_nmae,24,3,-0.03282242052062576,-0.12331154228958467,0.017962913402296415
+information availability uniform,Full-V4,V4-Evidence,cooling_crosswalk_annual_zone_nmae,24,3,-0.01984878133024674,-0.07424384900905905,0.010316424189007571

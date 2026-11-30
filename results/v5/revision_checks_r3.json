@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "revision": "R3",
+  "correction": "fixed 1e-6 integer capacity resolution and exact cut-value/partition validation; no parameter or model reselection",
+  "r2_failure_source": "experiments/v5_r2/matrix/independent_bsp_02__missing_interior_L3_S51__H3/Intervention-Remove-Cross/inference.json",
+  "r2_failure_source_sha256": "974b1224e03bbd5723b8f94c30a6b13f4e261bc735ce1670bacbfc0e59d31c1f",
+  "r2_invalid_cut_examples": [
+    {
+      "storey": 2,
+      "gap": {
+        "goal": "L2:gap:5",
+        "separator": "L2:separator:4",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              20.8,
+              11.38331
+            ],
+            [
+              22.88648,
+              11.38331
+            ]
+          ]
+        },
+        "candidate_ids": [
+          73
+        ],
+        "importance": 0.9483216392025983,
+        "evidence": null
+      },
+      "group": {
+        "id": "L2:separator:4",
+        "candidate_ids": [
+          73
+        ],
+        "missing_edges": [
+          "L2:edge:64",
+          "L2:edge:68"
+        ],
+        "seed": "L2:edge:67",
+        "source_cells": [
+          37,
+          44
+        ],
+        "cut_cost": 13.318223255699468,
+        "topological_importance": 0.9483216392025983,
+        "separates_without_missing": false,
+        "critical_candidates": [],
+        "interpretation": "potential separator; open-space alternative remains admissible"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "independent_bsp_02__missing_interior_L3_S51__H3",
+      "method": "Intervention-Remove-Cross",
+      "accepted_cuts_checked": 11,
+      "supported_gap_goals": 9,
+      "typed_nodes_and_executions": true,
+      "rdf_bem_roundtrip": true,
+      "r2_geometry_identical": true
+    },
+    {
+      "id": "independent_bsp_02__missing_interior_L3_S51__H3",
+      "method": "RAEK-V5",
+      "accepted_cuts_checked": 11,
+      "supported_gap_goals": 11,
+      "typed_nodes_and_executions": true,
+      "rdf_bem_roundtrip": true,
+      "r2_geometry_identical": true
+    },
+    {
+      "id": "independent_bsp_02__missing_interior_L3_S51__H0",
+      "method": "Repeated-Recovery",
+      "accepted_cuts_checked": 27,
+      "supported_gap_goals": 5,
+      "typed_nodes_and_executions": true,
+      "rdf_bem_roundtrip": true,
+      "r2_geometry_identical": true
+    },
+    {
+      "id": "7321_21_71_118_391__missing_interior_L3_S31__I4",
+      "method": "Scheduler-Forward",
+      "accepted_cuts_checked": 5,
+      "supported_gap_goals": 1,
+      "typed_nodes_and_executions": true,
+      "rdf_bem_roundtrip": true,
+      "r2_geometry_identical": true
+    }
+  ],
+  "exact_hash_fatal_failure_reuse_preserves_raw_cache": true,
+  "implementation_files": {
+    "src/fur_v5_r3/spatial_search.py": "e73408ae5cf82ced4fc419fb92c7b2fb8e8ca94a275bfbb4f1547272e46a8378",
+    "src/fur_v5_r3/dependency_reasoner.py": "c28f8ae188cbb6e901d6fa22575f3e318820cd39688f11568b870c4513e73948",
+    "src/fur_v5_r3/pipeline.py": "10ec99f274c344aa612d0bdae3454641085cc0dae21304c763682eb4dc7757ef",
+    "src/fur_v5_r3/knowledge_graph.py": "532f1128d83d15f38017743645b6e4e2e9b29e17351d30584e9563da1ac91fae",
+    "src/fur_v5_r3/operation_registry.py": "cba9744efe1c5ca4d2370f5f6fbec259a4907724dd68b4ca00c75e61d2a7dd40",
+    "src/fur_v5_r3/topology_separator.py": "a1567048600494010b3c87dbc9e25d35383f7217029006e3dc49c709348baff3",
+    "src/fur_v5_r3/__init__.py": "c3c5927c5bedb46883459e523755d040bf91d6139c6f3247fa7534842ef3b364",
+    "src/fur_v5_r3/evaluation.py": "55ba388d20eee31ce323eb9ed268f379aae755312e55f18b4353d8e9bd7ae1c4",
+    "src/fur_v5_r3/knowledge_state.py": "8c1f22eae5e4a50f79076e73667efb124a7c1e421bc933a22d54a26e207f1757",
+    "src/fur_v5_r3/adaptive_recovery.py": "1afd12913e9bda81836180e13537ba06e88d698e31add02b24b1333439dec310",
+    "src/fur_v5_r3/topology_control.py": "60476494e0c9dc874ec38bbb882458a5693bb0fc84aeff3b93787c030c62580b",
+    "src/fur_v5_r3/geometry.py": "b43dbae54afe0e633a7c8c43c930a7469bd9a202d96bd5362037baa9203331fc",
+    "src/fur_v5_r3/knowledge_refinement.py": "168fc837c2d861e5c72ba81fbee8fbaa9c3067048ebb65dbf9737ac9ccf24340",
+    "src/fur_v5_r3/simulation.py": "cfab81fd3ef114a7f5488545ed8c798d5c215e10316b44ceef2c9af300d621bf",
+    "src/fur_v5_r3/blueprints.py": "ef09f94f6bcb8b3f0f92fe53278b4ec753b647a18ea366a722af6f2a7cf69568",
+    "src/fur_v5_r3/cell_view.py": "fbbe4d8ca108b59f311dee72ac265aa2345c4ff0319b067d4571583b93eec786"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "reconstruction_rows": 9062,
+  "reconstruction_statuses": {
+    "ok": 9038,
+    "empty_or_boundary_failed": 24
+  },
+  "buildings_by_cohort": {
+    "development": 6,
+    "historical": 12,
+    "independent": 12,
+    "validation": 6
+  },
+  "energy_conditions": 582,
+  "energy_statuses": {
+    "failed": 406,
+    "ok": 176
+  },
+  "feedback_outcomes": {
+    "improved": 22,
+    "worsened": 122,
+    "unchanged": 6676
+  },
+  "intervention_changed_execution": 266,
+  "intervention_changed_selection": 20,
+  "intervention_changed_geometry": 16,
+  "intervention_changed_partition": 22,
+  "energy_stage_counts": {
+    "EnergyPlus": 406,
+    "completed": 176
+  },
+  "energy_measurement_reuse_conditions": 582,
+  "new_engine_invocations": 0,
+  "raek_feedback_outcomes": {
+    "validation": {
+      "improved": 2,
+      "worsened": 6,
+      "unchanged": 232
+    },
+    "historical": {
+      "improved": 1,
+      "worsened": 10,
+      "unchanged": 520
+    },
+    "development": {
+      "improved": 0,
+      "worsened": 6,
+      "unchanged": 262
+    },
+    "independent": {
+      "improved": 1,
+      "worsened": 9,
+      "unchanged": 597
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "method": "RAEK-V5",
+  "seed": 51,
+  "operation_budget": 48,
+  "max_dependency_depth": 32,
+  "hypothesis_budget": 192,
+  "search_rounds": 3,
+  "beam_width": 6,
+  "near_tie": 0.15,
+  "threshold": 0.5,
+  "refinement_rounds": 2,
+  "cut_budget": 24,
+  "separator_seed_probability": 0.55,
+  "cut_min_probability": 0.15,
+  "gap_distance": 8.0,
+  "gap_cost": 2.0,
+  "extension_factor": 1.5,
+  "opening_extension": 2.0,
+  "cross_layout_min": 0.6,
+  "distant_support_weight": 0.85,
+  "adaptive_selection": true,
+  "operation_estimates": {
+    "continuity": {
+      "reliability": 0.008733624454148471,
+      "cost": 1.0916790162084773,
+      "median_seconds": 0.06433884054422379,
+      "training_executions": 227,
+      "target": "at least one novel candidate >=90% clean-wall coverage; development labels only"
+    },
+    "cross": {
+      "reliability": 0.021505376344086023,
+      "cost": 1.0,
+      "median_seconds": 0.05893567577004433,
+      "training_executions": 184,
+      "target": "at least one novel candidate >=90% clean-wall coverage; development labels only"
+    },
+    "topology": {
+      "reliability": 0.0273972602739726,
+      "cost": 1.8647921595026682,
+      "median_seconds": 0.10990278609097004,
+      "training_executions": 71,
+      "target": "at least one novel candidate >=90% clean-wall coverage; development labels only"
+    },
+    "opening": {
+      "reliability": 0.03361344537815126,
+      "cost": 1.9417869305028153,
+      "median_seconds": 0.11444052495062351,
+      "training_executions": 117,
+      "target": "at least one novel candidate >=90% clean-wall coverage; development labels only"
+    },
+    "horizontal": {
+      "reliability": 0.015384615384615385,
+      "cost": 1.1259775100858542,
+      "median_seconds": 0.06636024545878172,
+      "training_executions": 128,
+      "target": "at least one novel candidate >=90% clean-wall coverage; development labels only"
+    }
+  },
+  "status": "selected on validation; ready for freeze"
+}
