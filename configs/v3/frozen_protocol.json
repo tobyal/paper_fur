@@ -1,0 +1,30 @@
+{
+  "time_utc": "2026-11-30T05:53:50.523758+00:00",
+  "v3_sha256": "c2f4f3e33b707511e98281d2a643ec8dfc0b099502c82efcc965d0026b0cb793",
+  "files": {
+    "src/fur_v3/__init__.py": "09cd522f933c0c378693753c753721a4c27d6a87d5244a1c1f9405d4600c3009",
+    "src/fur_v3/candidates.py": "481a753cf5bd5f466f2c32af1eb64641f7a8cb99527df604b4cc4d01f20ad76f",
+    "src/fur_v3/evaluation.py": "0224f8e93f09a5855821bccd685659402f5436f329331174bf973dac9b8831ff",
+    "src/fur_v3/evidence.py": "6d76630fdeed0fcda60af5d1bc0a561680171a69b78946670ec35e8828cf7d40",
+    "src/fur_v3/joint_reconstruction.py": "5e65c87ea1489501a8a9fb4de2d1465a7f9ecdf2b3640f15a60a0736beb5f17b",
+    "src/fur_v3/knowledge_reasoning.py": "6c3ce02b64c0fbe4989765ed2c6898f90d4793a41c93311adc2a20d008d64fee",
+    "src/fur_v3/pipeline.py": "03f1ca75ec2481edb48332e6b698e1361ce36d07469ce06b6ca2126f5e647a75",
+    "src/fur_v3/simulation.py": "e7fcd749848e4b320d3441da924eb0fccac7ade0701a94081a44116720e5995a",
+    "src/fur_v3/spatial_hypotheses.py": "5e1b4a6b345a3731fd6a6d3bf4b1f01eb0cbd268e35cd963d36a69b6fc7d19a0",
+    "configs/v3/protocol.json": "bbf7c01bf3b96e43c3352157c5456c14dd84e0c309fd5c56b3e52b2bf9fb4a14",
+    "configs/v3/evidence_model.json": "efc7565ccb8994358ef15cbd6c1477e369e17a4b0402a6b34bb0533c041e553c"
+  },
+  "v2_sha256": "e83415df70c40a085089bc49b140446c5c0285308021b3dc68a7ae87b9f2744d",
+  "parent_commit": "f28ec47edc1e5716d10722c612808aebdef9f798",
+  "core_conditions": 447,
+  "training_conditions": 342,
+  "pilot_conditions": [
+    "4205_4_24_34_118__clean",
+    "4205_4_24_34_118__missing_exterior_L3_S31",
+    "4205_4_24_34_118__missing_interior_L3_S31",
+    "1482_28_51_136_388__clean",
+    "1482_28_51_136_388__missing_exterior_L3_S31",
+    "1482_28_51_136_388__missing_interior_L3_S31"
+  ],
+  "policy": "Pilot development only; classifier C/threshold selected on validation only; objective weights fixed before historical evaluation; historical test was examined in V1/V2."
+}

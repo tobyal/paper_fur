@@ -1,0 +1,242 @@
+[
+  {
+    "regime": "uniform",
+    "baseline": "Ours-V1",
+    "metric": "heating_building_relative_error",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": -0.0014363833,
+    "ci_low": -0.0057349604,
+    "ci_high": 0.0028619185
+  },
+  {
+    "regime": "uniform",
+    "baseline": "Ours-V1",
+    "metric": "heating_crosswalk_annual_zone_nmae",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": -0.0157813667,
+    "ci_low": -0.0288072037,
+    "ci_high": -0.0035235073
+  },
+  {
+    "regime": "uniform",
+    "baseline": "Ours-V1",
+    "metric": "cooling_building_relative_error",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": 0.0004599913,
+    "ci_low": -0.005788724,
+    "ci_high": 0.0058661877
+  },
+  {
+    "regime": "uniform",
+    "baseline": "Ours-V1",
+    "metric": "cooling_crosswalk_annual_zone_nmae",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": -0.0062860051,
+    "ci_low": -0.0108734588,
+    "ci_high": -0.0022900241
+  },
+  {
+    "regime": "uniform",
+    "baseline": "V2-C",
+    "metric": "heating_building_relative_error",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": 0.0022039514,
+    "ci_low": 0.0002146489,
+    "ci_high": 0.0045807912
+  },
+  {
+    "regime": "uniform",
+    "baseline": "V2-C",
+    "metric": "heating_crosswalk_annual_zone_nmae",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": -0.0071650262,
+    "ci_low": -0.0117969193,
+    "ci_high": -0.0027563953
+  },
+  {
+    "regime": "uniform",
+    "baseline": "V2-C",
+    "metric": "cooling_building_relative_error",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": 0.0036470035,
+    "ci_low": 0.0010872464,
+    "ci_high": 0.0066412882
+  },
+  {
+    "regime": "uniform",
+    "baseline": "V2-C",
+    "metric": "cooling_crosswalk_annual_zone_nmae",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": -0.0134903599,
+    "ci_low": -0.0205009097,
+    "ci_high": -0.0065572627
+  },
+  {
+    "regime": "uniform",
+    "baseline": "V2-F",
+    "metric": "heating_building_relative_error",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": -0.0043539707,
+    "ci_low": -0.0100943115,
+    "ci_high": 0.0002357975
+  },
+  {
+    "regime": "uniform",
+    "baseline": "V2-F",
+    "metric": "heating_crosswalk_annual_zone_nmae",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": -0.0126002215,
+    "ci_low": -0.0215751056,
+    "ci_high": -0.0042200636
+  },
+  {
+    "regime": "uniform",
+    "baseline": "V2-F",
+    "metric": "cooling_building_relative_error",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": 0.001978164,
+    "ci_low": 0.0007251898,
+    "ci_high": 0.0033869406
+  },
+  {
+    "regime": "uniform",
+    "baseline": "V2-F",
+    "metric": "cooling_crosswalk_annual_zone_nmae",
+    "paired_conditions": 23,
+    "buildings": 6,
+    "mean_building_delta": -0.0022986943,
+    "ci_low": -0.00508492,
+    "ci_high": -0.0002369217
+  },
+  {
+    "regime": "differential",
+    "baseline": "Ours-V1",
+    "metric": "heating_building_relative_error",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": 0.0003183172,
+    "ci_low": -0.0076936045,
+    "ci_high": 0.005391837
+  },
+  {
+    "regime": "differential",
+    "baseline": "Ours-V1",
+    "metric": "heating_crosswalk_annual_zone_nmae",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": -0.0170628457,
+    "ci_low": -0.0384987522,
+    "ci_high": -0.0058303911
+  },
+  {
+    "regime": "differential",
+    "baseline": "Ours-V1",
+    "metric": "cooling_building_relative_error",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": 0.0014159198,
+    "ci_low": -0.0005724798,
+    "ci_high": 0.0037577996
+  },
+  {
+    "regime": "differential",
+    "baseline": "Ours-V1",
+    "metric": "cooling_crosswalk_annual_zone_nmae",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": -0.015246629,
+    "ci_low": -0.0209112678,
+    "ci_high": -0.012028802
+  },
+  {
+    "regime": "differential",
+    "baseline": "V2-C",
+    "metric": "heating_building_relative_error",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": 0.0044509105,
+    "ci_low": 0.0009670799,
+    "ci_high": 0.007924513
+  },
+  {
+    "regime": "differential",
+    "baseline": "V2-C",
+    "metric": "heating_crosswalk_annual_zone_nmae",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": -0.0167889589,
+    "ci_low": -0.0186144983,
+    "ci_high": -0.0146062739
+  },
+  {
+    "regime": "differential",
+    "baseline": "V2-C",
+    "metric": "cooling_building_relative_error",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": 0.0027533638,
+    "ci_low": -0.0028262942,
+    "ci_high": 0.0092291501
+  },
+  {
+    "regime": "differential",
+    "baseline": "V2-C",
+    "metric": "cooling_crosswalk_annual_zone_nmae",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": -0.0467818564,
+    "ci_low": -0.0722288473,
+    "ci_high": -0.0286711445
+  },
+  {
+    "regime": "differential",
+    "baseline": "V2-F",
+    "metric": "heating_building_relative_error",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": -0.0038848009,
+    "ci_low": -0.0132160025,
+    "ci_high": 0.00080689
+  },
+  {
+    "regime": "differential",
+    "baseline": "V2-F",
+    "metric": "heating_crosswalk_annual_zone_nmae",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": -0.0192775237,
+    "ci_low": -0.0377119423,
+    "ci_high": -0.0078971595
+  },
+  {
+    "regime": "differential",
+    "baseline": "V2-F",
+    "metric": "cooling_building_relative_error",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": 0.0065613118,
+    "ci_low": 0.0036548574,
+    "ci_high": 0.0089123349
+  },
+  {
+    "regime": "differential",
+    "baseline": "V2-F",
+    "metric": "cooling_crosswalk_annual_zone_nmae",
+    "paired_conditions": 6,
+    "buildings": 3,
+    "mean_building_delta": -0.0135306866,
+    "ci_low": -0.0197602574,
+    "ci_high": -0.0101838418
+  }
+]

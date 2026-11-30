@@ -1,0 +1,1917 @@
+{
+  "created_utc": "2026-11-30T06:55:34.949541+00:00",
+  "host": "ubuntuA6000",
+  "root": "/mnt/sda/ubuntu/lkx/papers/paper_fur",
+  "raw_locations": [
+    "data/v3",
+    "experiments/v3/prepared",
+    "experiments/v3/matrix",
+    "experiments/v3/energy",
+    "experiments/v3/energy_cache"
+  ],
+  "raw_data_policy": "server only; key code, summaries, figures and reports in Git; no full V3 local mirror",
+  "freeze_sha256": "c2f4f3e33b707511e98281d2a643ec8dfc0b099502c82efcc965d0026b0cb793",
+  "input_conditions": [
+    {
+      "id": "4260_25_94_147_519__clean",
+      "sha256": "daeab672af44b81143026a5227eac83ccda241180268b33965bebab5775f74a9"
+    },
+    {
+      "id": "4260_25_94_147_519__gaps_exterior_L1_S31",
+      "sha256": "b60de4388fc2a08060abc260c607b2cbc93c372a774cec043ce865082d1ec33f"
+    },
+    {
+      "id": "4260_25_94_147_519__gaps_exterior_L2_S31",
+      "sha256": "4d335144d8300e8e718245438f2169435a6a8feed70cd8449d79c9560a463f1d"
+    },
+    {
+      "id": "4260_25_94_147_519__gaps_exterior_L3_S31",
+      "sha256": "41f1f8a54817b9304eececf8761c174f3928318fe37787ddd51c3253300f6801"
+    },
+    {
+      "id": "4260_25_94_147_519__gaps_interior_L1_S31",
+      "sha256": "a77af42bf2c11872130563259ef5645f619e313cb276c40a59d8fe01a9e46dcd"
+    },
+    {
+      "id": "4260_25_94_147_519__gaps_interior_L2_S31",
+      "sha256": "b4b9831b7f5d474b83223e5bca74e3970d13f2fafbe96d9b87f84259b3ec1403"
+    },
+    {
+      "id": "4260_25_94_147_519__gaps_interior_L3_S31",
+      "sha256": "5d13fc7316cc7cef5ab5d0fbd1c0898e1102e5ee3d0994cbe38aadc8fac895b3"
+    },
+    {
+      "id": "4260_25_94_147_519__missing_exterior_L1_S31",
+      "sha256": "431bb2ed8a7c6de5aa93e5c59ed22c27b136d0daac99248ddfd47d7338c44f36"
+    },
+    {
+      "id": "4260_25_94_147_519__missing_exterior_L2_S31",
+      "sha256": "e300fe177c7f52af627440e055bd59f6819fc6c3d22ffb9ab31bc78d48bbde9e"
+    },
+    {
+      "id": "4260_25_94_147_519__missing_exterior_L3_S31",
+      "sha256": "17b465fff67be2b2f2c06b6b834e34f75d433629373d5ddafe089c52a29b8cfb"
+    },
+    {
+      "id": "4260_25_94_147_519__missing_interior_L1_S31",
+      "sha256": "4a52738a43bc361d4d233a2921f8b14598cf66848f2e560a4377e67fb790a692"
+    },
+    {
+      "id": "4260_25_94_147_519__missing_interior_L2_S31",
+      "sha256": "62c7dd84a523e8e8d5b8549f3f9c96691e7a7c7cfc615c4ece22c7b8181ed993"
+    },
+    {
+      "id": "4260_25_94_147_519__missing_interior_L3_S31",
+      "sha256": "f67dd3d3b36eda47480f4cac9bcb5c5dea17dcbcc15cc15539cb183be8a41bd6"
+    },
+    {
+      "id": "4260_25_94_147_519__displacement_exterior_L1_S31",
+      "sha256": "7132462b4af54cff1faa21e883458ee60809fc41bb37164ea59e3630ed979467"
+    },
+    {
+      "id": "4260_25_94_147_519__displacement_exterior_L2_S31",
+      "sha256": "755d3a0a9fc521d19ae1af46eb9c7203bb9cee7ad1dab11997684f6d43128211"
+    },
+    {
+      "id": "4260_25_94_147_519__displacement_exterior_L3_S31",
+      "sha256": "3c908cd04aa0e1e5c3c3a7e4c7aec320d985259f380cf45c271824af489b57da"
+    },
+    {
+      "id": "4260_25_94_147_519__displacement_interior_L1_S31",
+      "sha256": "ff3bee7205a88a6b9131a1911ef80058903cc07b919efc4147c9492a215edd74"
+    },
+    {
+      "id": "4260_25_94_147_519__displacement_interior_L2_S31",
+      "sha256": "e4bdb3ed0131a6dbdaedb91d799272f5582c78e007b7e961c6b6fb0f5d58fbda"
+    },
+    {
+      "id": "4260_25_94_147_519__displacement_interior_L3_S31",
+      "sha256": "4fd94e79b2446ee384033d50969f01d6f7102050aea11d4db4f2545d5d5574c1"
+    },
+    {
+      "id": "9454_21_61_117_388__clean",
+      "sha256": "b2d1b11a6316895f508db81f3fd55d60c30fa865bba02968c3913734eae383ec"
+    },
+    {
+      "id": "9454_21_61_117_388__gaps_exterior_L1_S31",
+      "sha256": "14d21afbf6ee3658f240d5e33b67c3617fa6e9b3097005371025db62930bab0a"
+    },
+    {
+      "id": "9454_21_61_117_388__gaps_exterior_L2_S31",
+      "sha256": "cab32545debc6cfc758885215a3ca6d8fdfeb638cd01437b16d1858937c513fe"
+    },
+    {
+      "id": "9454_21_61_117_388__gaps_exterior_L3_S31",
+      "sha256": "8a8267c2e76f8141937bc5d1c7e6d4b09c477db9bbff6b084c3da0bfe421ca30"
+    },
+    {
+      "id": "9454_21_61_117_388__gaps_interior_L1_S31",
+      "sha256": "3364b73c04542a9d756a099000f5c1bb26d462998310e5c9f8d0c61aa6d90ba1"
+    },
+    {
+      "id": "9454_21_61_117_388__gaps_interior_L2_S31",
+      "sha256": "d75009bcfb4a332b1016153e654f109f59d0d066f21b4042610d614b321a6af2"
+    },
+    {
+      "id": "9454_21_61_117_388__gaps_interior_L3_S31",
+      "sha256": "cf1246982dbc4c4806a97073afc5a562d92d9b8ba3f86241a09649b20a0439d0"
+    },
+    {
+      "id": "9454_21_61_117_388__missing_exterior_L1_S31",
+      "sha256": "3de09ad0eb465bd842fda8e09aa71cb7db7e157835470169f220a4a3c873d945"
+    },
+    {
+      "id": "9454_21_61_117_388__missing_exterior_L2_S31",
+      "sha256": "09a785d769b2b86719b5c0d3e3f893b2d860dc7c732cd87ab11727dba65e425f"
+    },
+    {
+      "id": "9454_21_61_117_388__missing_exterior_L3_S31",
+      "sha256": "98d06ad1c6d8269ab381d642531cf9ea3b52c43d91e6486bbb698bf3694ef3c6"
+    },
+    {
+      "id": "9454_21_61_117_388__missing_interior_L1_S31",
+      "sha256": "528e2d0a8e9a71c3b6f159be1a7f4700387ce695d0ee5dc4c853a1ed2a7c03c6"
+    },
+    {
+      "id": "9454_21_61_117_388__missing_interior_L2_S31",
+      "sha256": "d1b38f90ae2455b31d1d72e33522e420736d15a7f86fb60a5361f8150c3a1a5c"
+    },
+    {
+      "id": "9454_21_61_117_388__missing_interior_L3_S31",
+      "sha256": "85a732fa2127c0436ba748f8c0963eb84fe5d88d00c10aa64f9fbc0b3b4b1d8e"
+    },
+    {
+      "id": "9454_21_61_117_388__displacement_exterior_L1_S31",
+      "sha256": "a16d77fd7d02f67e9e10e6453b99a6c99d0c7b79895cf54fc5dcb3c7d51ebdd7"
+    },
+    {
+      "id": "9454_21_61_117_388__displacement_exterior_L2_S31",
+      "sha256": "8255baebb3f451a08c22af06d208addf9d3ab61762fbb49dac920633ca56e38b"
+    },
+    {
+      "id": "9454_21_61_117_388__displacement_exterior_L3_S31",
+      "sha256": "01a64e7575bc23c02b70ea5625b1e7701d201dabc960d32f582303667116c820"
+    },
+    {
+      "id": "9454_21_61_117_388__displacement_interior_L1_S31",
+      "sha256": "7fb8b444c5f082ec51725731637238e0037417f014a4b364902e6bd949bc038e"
+    },
+    {
+      "id": "9454_21_61_117_388__displacement_interior_L2_S31",
+      "sha256": "9cab1f5ce899dc496c8f14a2cb265835a84a510a3a629fcf500b925a303d7b7c"
+    },
+    {
+      "id": "9454_21_61_117_388__displacement_interior_L3_S31",
+      "sha256": "d44d26719145d9b637ea5f8c1cb6705596bacb7c4ccc1ee6027df189b30821b6"
+    },
+    {
+      "id": "5497_36_52_169_472__clean",
+      "sha256": "860c0ed01a0ee3e20101017c09fde92e082a5c479c28b246e1756066157921e7"
+    },
+    {
+      "id": "5497_36_52_169_472__gaps_exterior_L1_S31",
+      "sha256": "50dcac48d4c2ffad1547f51a1e4b75907156d1cfc4ed94982c2ab00c412e9aa8"
+    },
+    {
+      "id": "5497_36_52_169_472__gaps_exterior_L2_S31",
+      "sha256": "dc1cc4e203523f0b369109d14e245b8b7cf6bfde01ae4ee8d996e5301cf085f2"
+    },
+    {
+      "id": "5497_36_52_169_472__gaps_exterior_L3_S31",
+      "sha256": "5357e602396d44382057bfc107dbb9843bab97d64e2bd377d3a8e15061ac6439"
+    },
+    {
+      "id": "5497_36_52_169_472__gaps_interior_L1_S31",
+      "sha256": "e3bd1671a894ce1e112e0279ad1e29ce1b9f0b6fec5c5dd3aa787cb35e452dcf"
+    },
+    {
+      "id": "5497_36_52_169_472__gaps_interior_L2_S31",
+      "sha256": "acfb4a2da6923848c45b9bcdf00c62c3c915c9be8b3fb051f0d80016ce0d10ee"
+    },
+    {
+      "id": "5497_36_52_169_472__gaps_interior_L3_S31",
+      "sha256": "bdea775ce979f079a185177983bc9fc7313ed820a7483bdfaa82c8b5acd789c6"
+    },
+    {
+      "id": "5497_36_52_169_472__missing_exterior_L1_S31",
+      "sha256": "f3bab823b9600fcb32fb0fff5bbac586dbe3d6fba19d4ce3bceffb3f7c6f1c05"
+    },
+    {
+      "id": "5497_36_52_169_472__missing_exterior_L2_S31",
+      "sha256": "ec5786b4ce7fa1b8b8453dfe85572072fd92ed762d63968bb3cf47984c98cf8d"
+    },
+    {
+      "id": "5497_36_52_169_472__missing_exterior_L3_S31",
+      "sha256": "d18dde1595c23487a25418c9235195216d087a741bc0901dd749bbd54cc4eb2c"
+    },
+    {
+      "id": "5497_36_52_169_472__missing_interior_L1_S31",
+      "sha256": "b17942669f0413018b75503d1b11d649807c8b9a36ecf0ce67f4b6e7df43b8ec"
+    },
+    {
+      "id": "5497_36_52_169_472__missing_interior_L2_S31",
+      "sha256": "9c28148734ba5bb26b5184e57573a0d88318a832f9d39e68c5139d7a786322f4"
+    },
+    {
+      "id": "5497_36_52_169_472__missing_interior_L3_S31",
+      "sha256": "2e1f26b61bb68cf6e274188e1c72dc148c1516ff24d4652b7def351768b21418"
+    },
+    {
+      "id": "5497_36_52_169_472__displacement_exterior_L1_S31",
+      "sha256": "0608f147bfd8c9efb9adcccb2a5942ef7e5b999491900d9af603ac236fc5f845"
+    },
+    {
+      "id": "5497_36_52_169_472__displacement_exterior_L2_S31",
+      "sha256": "c22a2c254c93a0716f0bf6d6649484ec46009893b4d3bbfc6a01a9d58040ceac"
+    },
+    {
+      "id": "5497_36_52_169_472__displacement_exterior_L3_S31",
+      "sha256": "a41f79a1651e0e416d7b4ee358d36b06b521a26933a374c896a35c5703600e0b"
+    },
+    {
+      "id": "5497_36_52_169_472__displacement_interior_L1_S31",
+      "sha256": "d74c5792c3d48bee3c06ea1213bc9174f94b40d19cdedc795f73b2944637cd59"
+    },
+    {
+      "id": "5497_36_52_169_472__displacement_interior_L2_S31",
+      "sha256": "8321e1b2631f5b831765918660286181a6f427ed7c7c0798d1e6a64fa270bfe7"
+    },
+    {
+      "id": "5497_36_52_169_472__displacement_interior_L3_S31",
+      "sha256": "757d55e988e6a2ad7c8b71deaab1735495db7339d09741f8bd0ad4d8721f6b64"
+    },
+    {
+      "id": "2193_19_54_128_409__clean",
+      "sha256": "e979387edc269016d1840bad39d089ec1151b8f07936e43232bdeca85d30d7f9"
+    },
+    {
+      "id": "2193_19_54_128_409__gaps_exterior_L1_S31",
+      "sha256": "a1a4e168d00579c5834d4e13b24829abbd47dcf060f968057a77f12af1a170f4"
+    },
+    {
+      "id": "2193_19_54_128_409__gaps_exterior_L2_S31",
+      "sha256": "c4aec38d7fb6530ad4283b732c3655bbf95246b17e303b18bccb23fbf7668783"
+    },
+    {
+      "id": "2193_19_54_128_409__gaps_exterior_L3_S31",
+      "sha256": "73dfcab699da3be263741c88074aa3e80c418c90c8c9c89a1089091e6b61951f"
+    },
+    {
+      "id": "2193_19_54_128_409__gaps_interior_L1_S31",
+      "sha256": "d5eb59774f8cd555085e422b97559f2cc81a4d4072a93b5bbe587c37b3f2406d"
+    },
+    {
+      "id": "2193_19_54_128_409__gaps_interior_L2_S31",
+      "sha256": "87696cf5ed09867aa03dc350833d9dc21f45e07d3e4b8c526e9175e49907941c"
+    },
+    {
+      "id": "2193_19_54_128_409__gaps_interior_L3_S31",
+      "sha256": "88d34500ed9ddabe25020d03fb894cc968cd9d1fd3219d8a24aa6992fe293e36"
+    },
+    {
+      "id": "2193_19_54_128_409__missing_exterior_L1_S31",
+      "sha256": "826801fd7db1aa4d9c80e5ce3983b458dc1bcaa81fe3589c7d42ae2a5fc6b93a"
+    },
+    {
+      "id": "2193_19_54_128_409__missing_exterior_L2_S31",
+      "sha256": "11d3c646079fea26d8e89b567ab021a0defb7ce56c97d0d7ec30eebd13f2016c"
+    },
+    {
+      "id": "2193_19_54_128_409__missing_exterior_L3_S31",
+      "sha256": "f92da70b81f56a25d49eff1d0c65ff78b583a74a8abf4929b44ac6080a5aac25"
+    },
+    {
+      "id": "2193_19_54_128_409__missing_interior_L1_S31",
+      "sha256": "aa6ef32566018daefcf00ffe442077fad21b20f09d92422a5eee08eacd2f1b2f"
+    },
+    {
+      "id": "2193_19_54_128_409__missing_interior_L2_S31",
+      "sha256": "1d3acc6405db187d4e1dc62205b75131ce9cb7e7dd4766719437a7f6f3af2cec"
+    },
+    {
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "sha256": "91ab407b210816528d0326b0660e004f9f6fe9a17776f59a6f240b7901987740"
+    },
+    {
+      "id": "2193_19_54_128_409__displacement_exterior_L1_S31",
+      "sha256": "304851e58ad2cae30d578328f9afe645f9a59d7d3ecdc4a94151d4a0de844df1"
+    },
+    {
+      "id": "2193_19_54_128_409__displacement_exterior_L2_S31",
+      "sha256": "c7cacc747a513f52c678f6e7a41910740db65ff2a625c99d725672bdd44bc774"
+    },
+    {
+      "id": "2193_19_54_128_409__displacement_exterior_L3_S31",
+      "sha256": "a1cd3d38cd62dc1986c3376aa6019a43cb8711229627bc9e861bc2f6ad77470f"
+    },
+    {
+      "id": "2193_19_54_128_409__displacement_interior_L1_S31",
+      "sha256": "83595638cf92f720a8db2932718a776f329a0e61c1ec88deccfc9fe06d699f15"
+    },
+    {
+      "id": "2193_19_54_128_409__displacement_interior_L2_S31",
+      "sha256": "d15ec5afc579ea66ac04663bd48c1d677850df2817ac623f95301156dd60a064"
+    },
+    {
+      "id": "2193_19_54_128_409__displacement_interior_L3_S31",
+      "sha256": "830f996bea4ff4cb2f68d0282e1ab53e270d4911e5333b98e0eb2b5f01296f79"
+    },
+    {
+      "id": "7321_21_71_118_391__clean",
+      "sha256": "eb4e329bdc925957e6e36f140a2cf9361dd332b2416b559e09353bbd5a784979"
+    },
+    {
+      "id": "7321_21_71_118_391__gaps_exterior_L1_S31",
+      "sha256": "361a33b9d6599a80c3d17378abe70fdadaf72651f02bf90af0ae56219e4670fd"
+    },
+    {
+      "id": "7321_21_71_118_391__gaps_exterior_L2_S31",
+      "sha256": "62af0647922138ab8b58dc2181a6b0b12a3c91375679860d5f61041e4c181a7d"
+    },
+    {
+      "id": "7321_21_71_118_391__gaps_exterior_L3_S31",
+      "sha256": "c3ccbbd033af46e4fbe4e33aa4a2d4439d0886137d6bb092f67f5bfd8da39a57"
+    },
+    {
+      "id": "7321_21_71_118_391__gaps_interior_L1_S31",
+      "sha256": "4fe428385032d0d47054500dde455717f64187a72334bf8885e31a658c281f91"
+    },
+    {
+      "id": "7321_21_71_118_391__gaps_interior_L2_S31",
+      "sha256": "294dd31c2e726d75b6e7451e6ba571fa9e94a2fc3238d5bc27d69fe07efe7a3f"
+    },
+    {
+      "id": "7321_21_71_118_391__gaps_interior_L3_S31",
+      "sha256": "e1fbe94d06f8ec9e52cffa41b4480a93f790822c2100e39107843137b424da7b"
+    },
+    {
+      "id": "7321_21_71_118_391__missing_exterior_L1_S31",
+      "sha256": "80e38b50c92ce31481a53fefe796c86d826341197002d07164d0b2374e554459"
+    },
+    {
+      "id": "7321_21_71_118_391__missing_exterior_L2_S31",
+      "sha256": "ab04a06ce754cd950e9b08dda780faae631f3078e772d9a54c5b77c4d2a6df31"
+    },
+    {
+      "id": "7321_21_71_118_391__missing_exterior_L3_S31",
+      "sha256": "ccaa8e1b4372d1dfb476a3c12a8f4617ea2c61b12d801c75fc765bf439f6e999"
+    },
+    {
+      "id": "7321_21_71_118_391__missing_interior_L1_S31",
+      "sha256": "9e253287296f8039e15fac046efeb9a07df03fc85a80e22d8396f1d131510186"
+    },
+    {
+      "id": "7321_21_71_118_391__missing_interior_L2_S31",
+      "sha256": "fdf6110ac6c05d6024dfab001792dfe6dc20f36a3f1728073155fde5fbdfbeea"
+    },
+    {
+      "id": "7321_21_71_118_391__missing_interior_L3_S31",
+      "sha256": "e894c9a0183054fd7abd2424867be42861e3857193627ce5d6c4625962c4363f"
+    },
+    {
+      "id": "7321_21_71_118_391__displacement_exterior_L1_S31",
+      "sha256": "b4e8756e8f07281b7c7a7147c73d9443a8591dfa48278326a4a85df4684e4975"
+    },
+    {
+      "id": "7321_21_71_118_391__displacement_exterior_L2_S31",
+      "sha256": "8edb21f207edf8985da055030ca1da642844fb42a5a0190d4518ed000ce8b6a3"
+    },
+    {
+      "id": "7321_21_71_118_391__displacement_exterior_L3_S31",
+      "sha256": "470254e05a763cb6e484ddd0411b4a29540d736f4f64aa1cbe8b7b6fe32d7fb8"
+    },
+    {
+      "id": "7321_21_71_118_391__displacement_interior_L1_S31",
+      "sha256": "f425ae301f7f810f326ab8553d3860f0b34fdfd38cb02525602f084b0790fe30"
+    },
+    {
+      "id": "7321_21_71_118_391__displacement_interior_L2_S31",
+      "sha256": "665ef2e63d85b62b3b98b1b8b87be08b6768a7592ed5c1d4213b67e6de6f6938"
+    },
+    {
+      "id": "7321_21_71_118_391__displacement_interior_L3_S31",
+      "sha256": "d12b049e00b418ced11e697050e95d8d2f13c956ea3740610020f109d9307774"
+    },
+    {
+      "id": "7067_8_9_32_96__clean",
+      "sha256": "67d9b1ca21dc6ced7a93815cd09d45bc3741db39fbd15f1572cb10b4fe4f92ab"
+    },
+    {
+      "id": "7067_8_9_32_96__gaps_exterior_L1_S31",
+      "sha256": "18c1150f2e57d06da7ed050a8b9931be57346fcb8e060e8731dfc2d008fe55a7"
+    },
+    {
+      "id": "7067_8_9_32_96__gaps_exterior_L2_S31",
+      "sha256": "67b7573d8935500f00c488d8b7134a72cda8229a75bba4d6ca47ffe327fcee6b"
+    },
+    {
+      "id": "7067_8_9_32_96__gaps_exterior_L3_S31",
+      "sha256": "e6ccbdb128845afd050bf8d2219bc491f43c19610e1184cc1648d31fd48b1e29"
+    },
+    {
+      "id": "7067_8_9_32_96__missing_exterior_L1_S31",
+      "sha256": "99d29543bc92d912f803271bfd620db7e9effee92d0dd0481440be77e6f85a03"
+    },
+    {
+      "id": "7067_8_9_32_96__missing_exterior_L2_S31",
+      "sha256": "f575338c678b80d77df4cf25dd3fdb9eef277babcd876692408024cc4c55d8dd"
+    },
+    {
+      "id": "7067_8_9_32_96__missing_exterior_L3_S31",
+      "sha256": "4bc1a87a753c57f1caedb44ef209fdfab17169b66f9191291dbd72641e2de9c9"
+    },
+    {
+      "id": "7067_8_9_32_96__displacement_exterior_L1_S31",
+      "sha256": "c4e39ed5c0d14bbcde4f80c0e2f4ba500f95525b3f7bc591fcf30499fa5769d6"
+    },
+    {
+      "id": "7067_8_9_32_96__displacement_exterior_L2_S31",
+      "sha256": "418b935f9f7b8059d664c0f2cba839d4ff68ab57bb725a2f9da538ff03ec56eb"
+    },
+    {
+      "id": "7067_8_9_32_96__displacement_exterior_L3_S31",
+      "sha256": "5e342b6c37ab43e8e851a378f42c5cdfcc82f682395e2f50f18d70e80edf7728"
+    },
+    {
+      "id": "1072_18_27_468_184__clean",
+      "sha256": "9aaf155ecaecc994406bb804d3702e36828659dc7aee5e2e850776471864ba50"
+    },
+    {
+      "id": "1072_18_27_468_184__gaps_exterior_L1_S31",
+      "sha256": "e1b8530913ec24a34323f4e0e28dd1abda23130c681e1ff5696ad58a4a3becd2"
+    },
+    {
+      "id": "1072_18_27_468_184__gaps_exterior_L2_S31",
+      "sha256": "897d5825c0f832a276ef93d2392c00bc49af81a3dc7ec72fd24ef9826d7e9e37"
+    },
+    {
+      "id": "1072_18_27_468_184__gaps_exterior_L3_S31",
+      "sha256": "28e8eb02a9336506a1fa94d9d69cb1e0c829209fa2ec84733d8685c9b6f88fa4"
+    },
+    {
+      "id": "1072_18_27_468_184__gaps_interior_L1_S31",
+      "sha256": "7d559acb9cc1b084888b6199690135f3972cededcff38bae70e6d476fd1a9c3a"
+    },
+    {
+      "id": "1072_18_27_468_184__gaps_interior_L2_S31",
+      "sha256": "d53f73e3cafd569903cabcd1221468c3171988b4aed109a07c076b95a079d6d9"
+    },
+    {
+      "id": "1072_18_27_468_184__gaps_interior_L3_S31",
+      "sha256": "06590802f4aa4e263485ca1cccb4a955897fae6277177d81461ad9c935e08fb7"
+    },
+    {
+      "id": "1072_18_27_468_184__missing_exterior_L1_S31",
+      "sha256": "3d6b87a96bad4d76a1dd91c39f1195eefce611fa94e93f81adf878e2e4a33e82"
+    },
+    {
+      "id": "1072_18_27_468_184__missing_exterior_L2_S31",
+      "sha256": "cc5dad9c729853e1deed5b030c34da4c0b0712ddb4d9b27bd6d56a0a9f7e5ef6"
+    },
+    {
+      "id": "1072_18_27_468_184__missing_exterior_L3_S31",
+      "sha256": "286a02682c89268d9698bcbf692ba7c531146abdd17e4c78626fec57375b923a"
+    },
+    {
+      "id": "1072_18_27_468_184__missing_interior_L1_S31",
+      "sha256": "20d116cba83f9ff3b9b70000d2d7b7e0e5ac0e7222c962257151083ccb3b6d4d"
+    },
+    {
+      "id": "1072_18_27_468_184__missing_interior_L2_S31",
+      "sha256": "54d7add324afb5c0f9fe0a66fa55e654e2e99c6659e083123995c0a8532e7969"
+    },
+    {
+      "id": "1072_18_27_468_184__missing_interior_L3_S31",
+      "sha256": "ebe2d5061440189522c4bf3682441743324c180744e7c90ec7c3bd2fd25f9e90"
+    },
+    {
+      "id": "1072_18_27_468_184__displacement_exterior_L1_S31",
+      "sha256": "84e2e9751c5220fa399b84b5c2446f2ef9457b48ce80b15ae08fef2652274068"
+    },
+    {
+      "id": "1072_18_27_468_184__displacement_exterior_L2_S31",
+      "sha256": "357320c0ad4abe8fcf4488569c718b860aa16d34aa6e4c3ecb4fdbe41281f240"
+    },
+    {
+      "id": "1072_18_27_468_184__displacement_exterior_L3_S31",
+      "sha256": "b6c0974ab277c1991cc3f5317537c572899b96e8c3995fe7a05aec000bfddc6f"
+    },
+    {
+      "id": "1072_18_27_468_184__displacement_interior_L1_S31",
+      "sha256": "acdc734560af05de45f2ab763d2ce1ac8d6dc6b7a777e5cfbf21d59141f33e01"
+    },
+    {
+      "id": "1072_18_27_468_184__displacement_interior_L2_S31",
+      "sha256": "c79bebfe0c1161543ec4f57b8a0f47301feb82b88b342333285487d9350467a7"
+    },
+    {
+      "id": "1072_18_27_468_184__displacement_interior_L3_S31",
+      "sha256": "4220c5d25ce414cb4f0092c1b618b68290dbbcfdfc9eec0b5eef3949f8b9abbc"
+    },
+    {
+      "id": "4205_4_24_34_118__clean",
+      "sha256": "a7a4761e27ee1e493f952476c8046476383fd2bffb5815784805b173c36f0ba8"
+    },
+    {
+      "id": "4205_4_24_34_118__gaps_exterior_L1_S31",
+      "sha256": "feeb6c8a46eac07b4d41a1e04337681cc25f6b7a5c392b06d0d575e373ec912e"
+    },
+    {
+      "id": "4205_4_24_34_118__gaps_exterior_L2_S31",
+      "sha256": "cc74cb5c0b624dab9ceef43bb4e77dc5b4d3feefe62bbaf8d01603c8944b6198"
+    },
+    {
+      "id": "4205_4_24_34_118__gaps_exterior_L3_S31",
+      "sha256": "345bff6d7a95e6ef553c03273016e973fe308be96e506ab450a382eb850acbbc"
+    },
+    {
+      "id": "4205_4_24_34_118__gaps_interior_L1_S31",
+      "sha256": "9aef4bdc32ef3b1379dafd895d03f48f0243929c6ee6a1d609ac5fdef6f048a4"
+    },
+    {
+      "id": "4205_4_24_34_118__gaps_interior_L2_S31",
+      "sha256": "750870f54aaf05d3b0e6ba1ff024f24ca4278d097f3fe01a3fa72411ddae53e7"
+    },
+    {
+      "id": "4205_4_24_34_118__gaps_interior_L3_S31",
+      "sha256": "3560fc7795b741a0f7af08e0d1f4577a8562ecf1fe06c4196e35384a2296dad5"
+    },
+    {
+      "id": "4205_4_24_34_118__missing_exterior_L1_S31",
+      "sha256": "de6924800135c1fee11efe7f247282517490e0dabce4e66479b51576a2d880fc"
+    },
+    {
+      "id": "4205_4_24_34_118__missing_exterior_L2_S31",
+      "sha256": "2e2312e487bb8cbe0d1ccb04edc05f61c2005d042f160c8ebbb8b63ac3d48ba0"
+    },
+    {
+      "id": "4205_4_24_34_118__missing_exterior_L3_S31",
+      "sha256": "2fb7ba42d448a58ac04f69841df66231f4a41217734b643dcfd0c17dd0899540"
+    },
+    {
+      "id": "4205_4_24_34_118__missing_interior_L1_S31",
+      "sha256": "8a28d41a073c7dea53ce569a6d0ae899636554c1abed620013910c78086e1550"
+    },
+    {
+      "id": "4205_4_24_34_118__missing_interior_L2_S31",
+      "sha256": "021cf70299bdf1436d663808a21caf17650f0cafb1c0fefe4f18fc9bc345501d"
+    },
+    {
+      "id": "4205_4_24_34_118__missing_interior_L3_S31",
+      "sha256": "b56c2e5cb1800de4901728d6f5292282f8b02075ec0878201b83409b34010859"
+    },
+    {
+      "id": "4205_4_24_34_118__displacement_exterior_L1_S31",
+      "sha256": "8f36a5b15171987bd3b9150643b1d0ffca810f6f9dfbb283fb4f2370723645f8"
+    },
+    {
+      "id": "4205_4_24_34_118__displacement_exterior_L2_S31",
+      "sha256": "28fe1e58557fa19e705f64a8c6a97b73b0057a0768a2206ee9e6135ceb696447"
+    },
+    {
+      "id": "4205_4_24_34_118__displacement_exterior_L3_S31",
+      "sha256": "cccb0b3d713e58b3fa45824118885cdfc36bfcccd0b636b60fe5e85379163553"
+    },
+    {
+      "id": "4205_4_24_34_118__displacement_interior_L1_S31",
+      "sha256": "d6e7c02313d0524ed5187d9e9df2090cea83b43aa6fbec1ee702109c3cf30e2a"
+    },
+    {
+      "id": "4205_4_24_34_118__displacement_interior_L2_S31",
+      "sha256": "d3f6f0f912552e7330138d3ebdb916254b68fa18aaf1c7b8079a72f75c48a165"
+    },
+    {
+      "id": "4205_4_24_34_118__displacement_interior_L3_S31",
+      "sha256": "db60cbc855140b072dee0fa333db9decaca0c6a9ed6876b26832df44ce585a00"
+    },
+    {
+      "id": "6096_25_22_849_339__clean",
+      "sha256": "05e453d2e1c04e6603c4ca0d4193da874655bcd5d0aaae000d0d10f7fb14ad47"
+    },
+    {
+      "id": "6096_25_22_849_339__gaps_exterior_L1_S31",
+      "sha256": "6ec0a34e45e70310594725fb6aad7558a35ce03609a818112acf3735f0e4cef7"
+    },
+    {
+      "id": "6096_25_22_849_339__gaps_exterior_L2_S31",
+      "sha256": "fc157f8006067264e546f774c0273bdf29c68cf8b3360a62a7f6ae4b89c459f1"
+    },
+    {
+      "id": "6096_25_22_849_339__gaps_exterior_L3_S31",
+      "sha256": "157a7629d810f288d37f664e89c638781fd34e950bd833af332286d13c57733c"
+    },
+    {
+      "id": "6096_25_22_849_339__gaps_interior_L1_S31",
+      "sha256": "90b6d8bd77e01abda1dc9a0472d42a1a31de938fb3f9d001f9f1ed47a814ba0e"
+    },
+    {
+      "id": "6096_25_22_849_339__gaps_interior_L2_S31",
+      "sha256": "2e4a371263f9e3a872f5f527fc4d228adc3fc0a50d7c035ed00082496487866c"
+    },
+    {
+      "id": "6096_25_22_849_339__gaps_interior_L3_S31",
+      "sha256": "5cf455aa8df4723a805fc5c761bc6615beb73ff2fb857333310c0a54a9c2ebba"
+    },
+    {
+      "id": "6096_25_22_849_339__missing_exterior_L1_S31",
+      "sha256": "350b4f4f0b051632a358466b91fa02194ac3fb5b61922e652a05ea7829410580"
+    },
+    {
+      "id": "6096_25_22_849_339__missing_exterior_L2_S31",
+      "sha256": "ce1b7011d710f8f6176fa6e01aa5c532a4937e3a4f48d3257bfed5660e885283"
+    },
+    {
+      "id": "6096_25_22_849_339__missing_exterior_L3_S31",
+      "sha256": "0ff3a8c58580395975f89a1a5279f32e6cc9224fcf442db672455a6acf46cfd2"
+    },
+    {
+      "id": "6096_25_22_849_339__missing_interior_L1_S31",
+      "sha256": "bf0def682f4da11d1acc56cf631123d1665059a60193fa69c9e6cba586ab986c"
+    },
+    {
+      "id": "6096_25_22_849_339__missing_interior_L2_S31",
+      "sha256": "3ef5f019d16fa552c4a99a598ae21190ca6b99f42dd25e7a7d7cf6f8efa2939b"
+    },
+    {
+      "id": "6096_25_22_849_339__missing_interior_L3_S31",
+      "sha256": "bb0c2943f8143af8465ac10e6260a25f149b00de33d3a7fd53d3d4fb7c393a8c"
+    },
+    {
+      "id": "6096_25_22_849_339__displacement_exterior_L1_S31",
+      "sha256": "f342eccedab264d7bc5f8e5912a7fffafff83944426fee53fbcbaeff247070df"
+    },
+    {
+      "id": "6096_25_22_849_339__displacement_exterior_L2_S31",
+      "sha256": "f914590895e5d019668d5db667bac6e98f3d3d67a59065d96c33b7a632730c36"
+    },
+    {
+      "id": "6096_25_22_849_339__displacement_exterior_L3_S31",
+      "sha256": "889a2887ef9032495e18af2efefdee1b5efa6f2944388e70073dd4f9634a483d"
+    },
+    {
+      "id": "6096_25_22_849_339__displacement_interior_L1_S31",
+      "sha256": "8818db51bb2a22849e278d9e95424bb868ff6eb062e1c3f8676d70fe27f01fb8"
+    },
+    {
+      "id": "6096_25_22_849_339__displacement_interior_L2_S31",
+      "sha256": "eb3464cdcf0fa38c6d7dceebab444fb2eb8896c7203c2028771ce09a438a9140"
+    },
+    {
+      "id": "6096_25_22_849_339__displacement_interior_L3_S31",
+      "sha256": "a645fec82be4b7eddea2b27e49ca7d8b76e16165b3a1d81cf6a87f751e591873"
+    },
+    {
+      "id": "2594_20_46_115_328__clean",
+      "sha256": "279ba414186a35b9dfb14e32c147503a1904244197eace7c61e954fca429a097"
+    },
+    {
+      "id": "2594_20_46_115_328__gaps_exterior_L1_S31",
+      "sha256": "f1a0dae8b4c03778914d927205539e1b024619ac2ccd5672394735023df0dab8"
+    },
+    {
+      "id": "2594_20_46_115_328__gaps_exterior_L2_S31",
+      "sha256": "786592d40b825394c106692e65aafc88cfa508ce174adea3dd249a4f523ca767"
+    },
+    {
+      "id": "2594_20_46_115_328__gaps_exterior_L3_S31",
+      "sha256": "b1c6d6b61d539624bbc55766b9a2a8d0387885680e5b3ff2dc84ea6e7433e818"
+    },
+    {
+      "id": "2594_20_46_115_328__gaps_interior_L1_S31",
+      "sha256": "d3a696054310af89412339862284cf5bae70299aa7b1489165f02e81e2fb670d"
+    },
+    {
+      "id": "2594_20_46_115_328__gaps_interior_L2_S31",
+      "sha256": "78d9d03abdfadd8e288712dca342bc628436eb4181bd984056e22bc756adc6f1"
+    },
+    {
+      "id": "2594_20_46_115_328__gaps_interior_L3_S31",
+      "sha256": "4064fe8008cd168bd7fde85e95620dc169f4add23173c064356d16538967fdf5"
+    },
+    {
+      "id": "2594_20_46_115_328__missing_exterior_L1_S31",
+      "sha256": "6524f523ffa1aab76bb5b2eb62d5408effd074efc25c7954b8754b5082f236b9"
+    },
+    {
+      "id": "2594_20_46_115_328__missing_exterior_L2_S31",
+      "sha256": "a64f84b57e4efcb96292eb3bc10663e1400e51e62e9c1e92bd5664b2c77522a9"
+    },
+    {
+      "id": "2594_20_46_115_328__missing_exterior_L3_S31",
+      "sha256": "f9dbb7c0263def4e4e07b8ddf76a2d6512fa614c721ed79e09de9d5a3ee4818a"
+    },
+    {
+      "id": "2594_20_46_115_328__missing_interior_L1_S31",
+      "sha256": "a3f2d8934e21f7a7383bc74a80558fc72fb4f19784a13ea0acc6ecd9b2723461"
+    },
+    {
+      "id": "2594_20_46_115_328__missing_interior_L2_S31",
+      "sha256": "772b43ea61524e977b3bb8de16040db1a3f92ae95878e61f86007c915af48132"
+    },
+    {
+      "id": "2594_20_46_115_328__missing_interior_L3_S31",
+      "sha256": "b7a7b37bf8e46afb9da04526714120811e2bf35da5a94755db7b53e5d20ef58f"
+    },
+    {
+      "id": "2594_20_46_115_328__displacement_exterior_L1_S31",
+      "sha256": "571a62d7348a847440cc842632245bb8d60b2910c9cf136ea22ead95b1a40729"
+    },
+    {
+      "id": "2594_20_46_115_328__displacement_exterior_L2_S31",
+      "sha256": "e644da81c6083a0dd8e12e80b52525d4c69b97b2cecd4198881b4acb5facdad1"
+    },
+    {
+      "id": "2594_20_46_115_328__displacement_exterior_L3_S31",
+      "sha256": "0c3eff85588ab4bf71d0c1f6be337d307f9c634c3102ec7e1cb8cf930f5e839e"
+    },
+    {
+      "id": "2594_20_46_115_328__displacement_interior_L1_S31",
+      "sha256": "eb146666d5eb72960c45565961677a0d5aacd528e601d6e4bf01c718ee64c9cd"
+    },
+    {
+      "id": "2594_20_46_115_328__displacement_interior_L2_S31",
+      "sha256": "70bba8ff119f6b0fcd587f55a23ff09e0c25cd7974ab4065971c42c3904dfaa6"
+    },
+    {
+      "id": "2594_20_46_115_328__displacement_interior_L3_S31",
+      "sha256": "3918d894f378d1b86dc1d8dd7585b13af16839c2d11ee0936066955a86429ddf"
+    },
+    {
+      "id": "5273_26_87_753_219__clean",
+      "sha256": "b1087012d9a2ef53183d775336adfcf0353a8f66682f8b58add0b29896306622"
+    },
+    {
+      "id": "5273_26_87_753_219__gaps_exterior_L1_S31",
+      "sha256": "3b5f33ec8f58260de9272c526e283e07b823db798180e0da37bbd865280d9e3e"
+    },
+    {
+      "id": "5273_26_87_753_219__gaps_exterior_L2_S31",
+      "sha256": "29df98e528651ee30325e5f861518f281c0e2648acab6e8d80d17143a4a21cd0"
+    },
+    {
+      "id": "5273_26_87_753_219__gaps_exterior_L3_S31",
+      "sha256": "5436c427509bae6910d063af5450ebad66f11fd13091e315a932bed9be7b0bf2"
+    },
+    {
+      "id": "5273_26_87_753_219__gaps_interior_L1_S31",
+      "sha256": "64f043a828cdfa7e7b8c692c7642ef2de409e7ae3e7d9ba5cb5f031a1dafb4a7"
+    },
+    {
+      "id": "5273_26_87_753_219__gaps_interior_L2_S31",
+      "sha256": "eea1dcc175155d8c5a860d0b82b6d882513d77d50111ff7dcb53133ae443b2ba"
+    },
+    {
+      "id": "5273_26_87_753_219__gaps_interior_L3_S31",
+      "sha256": "060bc7b63dbdcd3ecb0dd74f090cbb024220550d45249222ebad4b1415036127"
+    },
+    {
+      "id": "5273_26_87_753_219__missing_exterior_L1_S31",
+      "sha256": "b491f058df7b3dbc6c00cde03cb6a6fed6544f7bb12c913f4552fc40f8973421"
+    },
+    {
+      "id": "5273_26_87_753_219__missing_exterior_L2_S31",
+      "sha256": "c7195d46828aac759767f0b0644b918ec26b632a079b0017ee3874ed332a7b77"
+    },
+    {
+      "id": "5273_26_87_753_219__missing_exterior_L3_S31",
+      "sha256": "17dbaa15b723a3764818d956cde1ddf854b566e3ce9980b81239d386cefd026e"
+    },
+    {
+      "id": "5273_26_87_753_219__missing_interior_L1_S31",
+      "sha256": "17a6ada1bb1526cdd7b7d7a3a5c0ac0e8ad68e3f2d4017c2d453ff64a561f7c2"
+    },
+    {
+      "id": "5273_26_87_753_219__missing_interior_L2_S31",
+      "sha256": "8533e664704e03f6e4dcf35f1b7a6a8f517aa032f3a9a387ca4b72ba60077776"
+    },
+    {
+      "id": "5273_26_87_753_219__missing_interior_L3_S31",
+      "sha256": "b83cecc42dc7a18b7fdd96199d92057cc39a7f0c88b83d370d39d11ab415d5ff"
+    },
+    {
+      "id": "5273_26_87_753_219__displacement_exterior_L1_S31",
+      "sha256": "b15d8cf3f93ee48987f0bf5d0f2a0aab16488ac98985e5c6b3b58047aca3cfc9"
+    },
+    {
+      "id": "5273_26_87_753_219__displacement_exterior_L2_S31",
+      "sha256": "8c6f6a6575febd97e43759befbc67159aa45b5e4aa0a55cda487f02f8cd82135"
+    },
+    {
+      "id": "5273_26_87_753_219__displacement_exterior_L3_S31",
+      "sha256": "31a9274fc3c263af38e7bf58ee92c0e3176e06426eda7a65d36e16b2c67817fb"
+    },
+    {
+      "id": "5273_26_87_753_219__displacement_interior_L1_S31",
+      "sha256": "e8098c3a30fb2e8ac0eeca4766395968daafe0537e179bd6e77cff41decfa17c"
+    },
+    {
+      "id": "5273_26_87_753_219__displacement_interior_L2_S31",
+      "sha256": "76988d5e74d02d217451a195e95b6d9af01549922f3b1d5a445964a728ca1022"
+    },
+    {
+      "id": "5273_26_87_753_219__displacement_interior_L3_S31",
+      "sha256": "6af18b3fcbb66cc964d72bd2dd1f5788f5e5ef331757d91f4aaf9c4f607f05e2"
+    },
+    {
+      "id": "1196_26_63_131_358__clean",
+      "sha256": "dc96d9c4184fc858bbd6fd9d04ba808a205c52efbde14a2a5fa1a372e323f74a"
+    },
+    {
+      "id": "1196_26_63_131_358__gaps_exterior_L1_S31",
+      "sha256": "e7de4e2dff229d906989ccf81cad304721ffb1f508aa01236f3e9e1428500d78"
+    },
+    {
+      "id": "1196_26_63_131_358__gaps_exterior_L2_S31",
+      "sha256": "021208c130ab1999b87263c44cb591e3202142eb91cf9cef01a593626e123d28"
+    },
+    {
+      "id": "1196_26_63_131_358__gaps_exterior_L3_S31",
+      "sha256": "766a061ad9e167d2066e1bc9025fef71c97977df152b2517fff51f181f63eeea"
+    },
+    {
+      "id": "1196_26_63_131_358__gaps_interior_L1_S31",
+      "sha256": "ad1ac78cf95636d0b5e5fed55fb5add405be8ce5cda1f1d2e479f1331bdfd236"
+    },
+    {
+      "id": "1196_26_63_131_358__gaps_interior_L2_S31",
+      "sha256": "807153c4b311578ea4f76235dbaeb9376fb370d1c0cf84a344f2c6f1b9cc5461"
+    },
+    {
+      "id": "1196_26_63_131_358__gaps_interior_L3_S31",
+      "sha256": "283c15bd1ce2a12b61a1961347fd1306b810d8fa641f6293e63e4abd3355dc30"
+    },
+    {
+      "id": "1196_26_63_131_358__missing_exterior_L1_S31",
+      "sha256": "690839d853943bc54bfee40398c731128a2854d17180a5045c29311163013bf6"
+    },
+    {
+      "id": "1196_26_63_131_358__missing_exterior_L2_S31",
+      "sha256": "727f2a2fbc283cca221c8a5d290bc96768f13a29ac8d80dc2de82cda7e95437e"
+    },
+    {
+      "id": "1196_26_63_131_358__missing_exterior_L3_S31",
+      "sha256": "0736e36777bba254384f721a0e9f03f55e2c34c6e86f232e48c6014ad7f0a5f5"
+    },
+    {
+      "id": "1196_26_63_131_358__missing_interior_L1_S31",
+      "sha256": "09ab4a46d3a8ffe2f103048447dd69ab1dc028dafbbbe2a9f8c399c9986d36ed"
+    },
+    {
+      "id": "1196_26_63_131_358__missing_interior_L2_S31",
+      "sha256": "5d45aba751ea069fc85ae4417fab8cb5c4904370e6e133ba1df9cb2c126e1369"
+    },
+    {
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "sha256": "ec699bfe7666c263ebb7461360e285073c1376b8db93c01e64fd3c58e318d187"
+    },
+    {
+      "id": "1196_26_63_131_358__displacement_exterior_L1_S31",
+      "sha256": "9be21a2b47410d74e37e54029397b5e614cc87e747fefa94299bb6c26544b3de"
+    },
+    {
+      "id": "1196_26_63_131_358__displacement_exterior_L2_S31",
+      "sha256": "c247165370735e913854e540b2d12b20872b97c93df03ece18f06a9e33bdc7af"
+    },
+    {
+      "id": "1196_26_63_131_358__displacement_exterior_L3_S31",
+      "sha256": "10cf275a9e17c01bb2b26fcb6797498f3c6e83db5fe3425ac9938d26bfc6083e"
+    },
+    {
+      "id": "1196_26_63_131_358__displacement_interior_L1_S31",
+      "sha256": "adda2d110827d6d09a657617d0c55465f7e36ee36966f227616155f2d84aee20"
+    },
+    {
+      "id": "1196_26_63_131_358__displacement_interior_L2_S31",
+      "sha256": "f2e101ddcee5c32fcbbf68056eefc3c8d9af49e23491ec7166bf4401fad7524e"
+    },
+    {
+      "id": "1196_26_63_131_358__displacement_interior_L3_S31",
+      "sha256": "cadaac7837021ef6d40468015625fd41c047fc54fc916064fd41669e0fc815e0"
+    },
+    {
+      "id": "2156_9_60_64_259__clean",
+      "sha256": "ef9192200f5d535dd28bffbce723f61f31036afa8b47769c23a4c46485e0f781"
+    },
+    {
+      "id": "2156_9_60_64_259__gaps_exterior_L1_S31",
+      "sha256": "c22a27dffb278acbbb9e98318770133222ae005ecf535cbe1ed425b0ff14ab25"
+    },
+    {
+      "id": "2156_9_60_64_259__gaps_exterior_L2_S31",
+      "sha256": "8cc945c40b7ba09309597c738db1d0243ff9d7dfc37f752d2b1494b2735c86ba"
+    },
+    {
+      "id": "2156_9_60_64_259__gaps_exterior_L3_S31",
+      "sha256": "e50a14be7ba4586348bfb9f7d2ec724e67fd36dece9c7e5807871e878afc5a25"
+    },
+    {
+      "id": "2156_9_60_64_259__gaps_interior_L1_S31",
+      "sha256": "97dedfa55a0b5e8c3a34cfbff15bf27d8d5784de77cb9738e08122ebab0ea8f2"
+    },
+    {
+      "id": "2156_9_60_64_259__gaps_interior_L2_S31",
+      "sha256": "d93b0ee31e728b19b5d5618e378be752c6ac4ae9e605ba3eb40e939906fbd9ca"
+    },
+    {
+      "id": "2156_9_60_64_259__gaps_interior_L3_S31",
+      "sha256": "510720c76d70539e8a050955ceaca1aae2610883cae96acf0e805590007c2b25"
+    },
+    {
+      "id": "2156_9_60_64_259__missing_exterior_L1_S31",
+      "sha256": "4e7790c1c5d2b1bae0b8e7889055af03118e4085e49806f38c758c75da31ef3e"
+    },
+    {
+      "id": "2156_9_60_64_259__missing_exterior_L2_S31",
+      "sha256": "3cbf5251931d069e39cb946629f76231eddee3c4b2642b0c1336077d86baca2f"
+    },
+    {
+      "id": "2156_9_60_64_259__missing_exterior_L3_S31",
+      "sha256": "35f5ccdc88418281ead989635988e2c8f4beda5066a35872e035fd13677a6892"
+    },
+    {
+      "id": "2156_9_60_64_259__missing_interior_L1_S31",
+      "sha256": "d7b6a685b54e9702ceb08326d142e23508d40335e8009d9e4bf00d0c8db2d94d"
+    },
+    {
+      "id": "2156_9_60_64_259__missing_interior_L2_S31",
+      "sha256": "12d333b11cf40637275f28031b023a23d9bc4d349c52bafaca38515e82deb450"
+    },
+    {
+      "id": "2156_9_60_64_259__missing_interior_L3_S31",
+      "sha256": "cb9ab4b857a06ef64fc7bf70dd58327be5563cd37e13ff1d79289875c9b764c1"
+    },
+    {
+      "id": "2156_9_60_64_259__displacement_exterior_L1_S31",
+      "sha256": "dcf59f43d25c5fcd77ea3ba586a403623c7848d989e95db7b28921aeab161241"
+    },
+    {
+      "id": "2156_9_60_64_259__displacement_exterior_L2_S31",
+      "sha256": "f03911d7cd26f0d26ca1a58259c53a718867b843c6a0fa222f8177fdd1153576"
+    },
+    {
+      "id": "2156_9_60_64_259__displacement_exterior_L3_S31",
+      "sha256": "a2d804e2a782bca725909cd6dcafcf4b6d464d23b9785f2b75a0a92ff3dfb5f7"
+    },
+    {
+      "id": "2156_9_60_64_259__displacement_interior_L1_S31",
+      "sha256": "ad49f5ea95face16fb103b53f2c2a798402102907d952c3bf32050e2a33f02f5"
+    },
+    {
+      "id": "2156_9_60_64_259__displacement_interior_L2_S31",
+      "sha256": "abee1db3b6127d7a436db75986adbd059da959824e43838326063a3e09fd797b"
+    },
+    {
+      "id": "2156_9_60_64_259__displacement_interior_L3_S31",
+      "sha256": "80facabd6d9eec00749d37469eaa0190adc54a82910e4f41f9b466cadc92108a"
+    },
+    {
+      "id": "5241_26_29_108_668__clean",
+      "sha256": "7bddbdd19822c005a2ba8d56833d8e907959561ad8e685a10abc0cde7da71bfe"
+    },
+    {
+      "id": "5241_26_29_108_668__gaps_exterior_L1_S31",
+      "sha256": "3b8c421a1c99baab2c08b9ac481de2b4e434a9cded956c671944daf61da900c9"
+    },
+    {
+      "id": "5241_26_29_108_668__gaps_exterior_L2_S31",
+      "sha256": "2292da0f85c03ddca3290416b2a5313f04af9cf1516c83900b8ce9d9e21d0e33"
+    },
+    {
+      "id": "5241_26_29_108_668__gaps_exterior_L3_S31",
+      "sha256": "5d38305d626fbb9c2a15fcbd0e856eb080875b9040556078ac2ae4e94706be49"
+    },
+    {
+      "id": "5241_26_29_108_668__gaps_interior_L1_S31",
+      "sha256": "98a87877697407f4e4469ff11ed7a8bd0320eb166ff127a323ab63b71cfbe3e2"
+    },
+    {
+      "id": "5241_26_29_108_668__gaps_interior_L2_S31",
+      "sha256": "570738f8e02925a76e63642ae01cd58326c71ad341d1307cf307c39fe4e3889e"
+    },
+    {
+      "id": "5241_26_29_108_668__gaps_interior_L3_S31",
+      "sha256": "49d5238dcd80132004c9a5a0fdaab0f56117f860149891b9dee8ba0c493c3d63"
+    },
+    {
+      "id": "5241_26_29_108_668__missing_exterior_L1_S31",
+      "sha256": "be4cbb060d736ed6bb00ddfba386f818944a53823c67622f16cc091c41e9e74d"
+    },
+    {
+      "id": "5241_26_29_108_668__missing_exterior_L2_S31",
+      "sha256": "f7b88031044b2148fd17bc0c8f30dadf7bf8ac1e9c3243c4aec3eca167d03f4b"
+    },
+    {
+      "id": "5241_26_29_108_668__missing_exterior_L3_S31",
+      "sha256": "55af085a0edb0562673ecfd5afa6af56d6525b7f772fc5393d3c9c2abc60e2a8"
+    },
+    {
+      "id": "5241_26_29_108_668__missing_interior_L1_S31",
+      "sha256": "47575144b9281701345febdb8b264bf0fbdce1f31e7b5df40d7f7ab054a625ff"
+    },
+    {
+      "id": "5241_26_29_108_668__missing_interior_L2_S31",
+      "sha256": "d9423aa903cff17f13166743b17d9f2e922ee2951e00d4d33fdbe49fe60e80fb"
+    },
+    {
+      "id": "5241_26_29_108_668__missing_interior_L3_S31",
+      "sha256": "dd77f2e5134362916662558a817d23de485f1ead61850ae3c5f2af1e75bf2990"
+    },
+    {
+      "id": "5241_26_29_108_668__displacement_exterior_L1_S31",
+      "sha256": "18f0461b026317a4fc8ba2710300d85b7abdfb07f210297371d58f97b413a702"
+    },
+    {
+      "id": "5241_26_29_108_668__displacement_exterior_L2_S31",
+      "sha256": "2f2cf2ae7027c8ab5e7534f767fa26b57689c38e8c316ec6a7809634509bed3c"
+    },
+    {
+      "id": "5241_26_29_108_668__displacement_exterior_L3_S31",
+      "sha256": "dec87a217aad891ceb45f53f6d51219871402a6d515f9472d8e764d5d96ef253"
+    },
+    {
+      "id": "5241_26_29_108_668__displacement_interior_L1_S31",
+      "sha256": "47ea1600c999ab4cd932d316add8eba8999ccea25f15e81ba024c01b1ec500fb"
+    },
+    {
+      "id": "5241_26_29_108_668__displacement_interior_L2_S31",
+      "sha256": "c269b485db7c40d73fd4b746f82084adb8bd54cef0443cca5e99212df495ecb5"
+    },
+    {
+      "id": "5241_26_29_108_668__displacement_interior_L3_S31",
+      "sha256": "3521175e5c92087d3d3596a6f3b9edef92f80eef665b1b825a615f8f166a76ac"
+    },
+    {
+      "id": "5914_33_53_142_380__clean",
+      "sha256": "5c76c01553c8f3edbfadb160570420f595b846d7e001a1d42a5bdd686bebb535"
+    },
+    {
+      "id": "5914_33_53_142_380__gaps_exterior_L1_S31",
+      "sha256": "e95f4e2b5b60417937d82db82ca51944f62da248894f0744f348ace70dcbfb12"
+    },
+    {
+      "id": "5914_33_53_142_380__gaps_exterior_L2_S31",
+      "sha256": "d16c8e0cd92e52f1eb314744e02d2c38ad9d36ffb47d55a6c6990d6817d9c865"
+    },
+    {
+      "id": "5914_33_53_142_380__gaps_exterior_L3_S31",
+      "sha256": "95de6a411f78d8a888db536cd1f14f0e181303826a3bff17e91aa6e9e0baf303"
+    },
+    {
+      "id": "5914_33_53_142_380__gaps_interior_L1_S31",
+      "sha256": "f13a29873691ba3c052a748fc6c9d870ac4fd39039615d9b9305029842826b73"
+    },
+    {
+      "id": "5914_33_53_142_380__gaps_interior_L2_S31",
+      "sha256": "e2679b62f75a1ee186e9b55d0c1bdd7d8eb00d3240f020dcc34b1f4433e72261"
+    },
+    {
+      "id": "5914_33_53_142_380__gaps_interior_L3_S31",
+      "sha256": "abcec68c9a0957508c023889c4b69a27aff098538e9edf8a17cc7eab7c10475b"
+    },
+    {
+      "id": "5914_33_53_142_380__missing_exterior_L1_S31",
+      "sha256": "010e9925f44799f01baa72b225a8519cffa855af493fedce6884c88a51ce7a96"
+    },
+    {
+      "id": "5914_33_53_142_380__missing_exterior_L2_S31",
+      "sha256": "bb28b69d41e78d909d9f3c21b7054a9a6cff23d3ce5bb92b6d1714ad021ff053"
+    },
+    {
+      "id": "5914_33_53_142_380__missing_exterior_L3_S31",
+      "sha256": "642e320c6c78961d5c17941c127e2fe4804034a2c8a4a971fe84683bc3b04afc"
+    },
+    {
+      "id": "5914_33_53_142_380__missing_interior_L1_S31",
+      "sha256": "f9372c3af7804184b3b9a005c08be61d6a0017b5c677a0af2f79bfec0bdbc48a"
+    },
+    {
+      "id": "5914_33_53_142_380__missing_interior_L2_S31",
+      "sha256": "196f735138e225bdfcbc4e85f022e14d78245a9707738ec711c0879e0383cd0b"
+    },
+    {
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "sha256": "dc92549299525d4b30a017601d89c56ac646a02b5ece1a9fae353031b4a89539"
+    },
+    {
+      "id": "5914_33_53_142_380__displacement_exterior_L1_S31",
+      "sha256": "08045a66cfbdc5d0e32d2fb62bcc21fe3e50642efd005eebebd1bbbe28fce056"
+    },
+    {
+      "id": "5914_33_53_142_380__displacement_exterior_L2_S31",
+      "sha256": "2b1d51b557b88c3930bebf0d22743019dd853e59612a72e9e8ed031cc607301f"
+    },
+    {
+      "id": "5914_33_53_142_380__displacement_exterior_L3_S31",
+      "sha256": "d9e44328b1d42b46c0dca6d4372e502472d96842fd89417f66d450ac0fe83e3a"
+    },
+    {
+      "id": "5914_33_53_142_380__displacement_interior_L1_S31",
+      "sha256": "376748eb2ebcb6e6a20955b661936bf0309418ddfe0e661c317e537b25f30cd4"
+    },
+    {
+      "id": "5914_33_53_142_380__displacement_interior_L2_S31",
+      "sha256": "eb4a6a33e04375228750dd7485f74ad355aa027e1c8639371acb40c832e162b6"
+    },
+    {
+      "id": "5914_33_53_142_380__displacement_interior_L3_S31",
+      "sha256": "a7f89190084e1fc80617ae1fdf1f334e00f64009f938e5cd79aa47d031fb5cee"
+    },
+    {
+      "id": "9878_25_52_122_368__clean",
+      "sha256": "8c8ec99c8f41814e7f0df5a20f366601a18aba5417e12fa8b1000df22d7474b4"
+    },
+    {
+      "id": "9878_25_52_122_368__gaps_exterior_L1_S31",
+      "sha256": "35024419777fe5a14878039084ff3a35826720fd0fd26d79d9539470df5ebe75"
+    },
+    {
+      "id": "9878_25_52_122_368__gaps_exterior_L2_S31",
+      "sha256": "8d6357a2802311051611345bccf40279e1718454d7791d8798863f604f3e7bc6"
+    },
+    {
+      "id": "9878_25_52_122_368__gaps_exterior_L3_S31",
+      "sha256": "b9ddb4bc420be4d94812d076a7bdc759b645c87b85c39feda99af9b8c2b0acee"
+    },
+    {
+      "id": "9878_25_52_122_368__gaps_interior_L1_S31",
+      "sha256": "f80cccfc1122da3b6903d21014512da3992bbd63ee79736c4b8bb6b06e5f2f34"
+    },
+    {
+      "id": "9878_25_52_122_368__gaps_interior_L2_S31",
+      "sha256": "e5bf88f447e8ae1172705a482df79d5bb059bcaaa89cd7a6851c19c8568ab4b4"
+    },
+    {
+      "id": "9878_25_52_122_368__gaps_interior_L3_S31",
+      "sha256": "6eabb09eb6906e8386683b73c781bbdf63f0a4ad2c6a1ce6941c51e62d3f435e"
+    },
+    {
+      "id": "9878_25_52_122_368__missing_exterior_L1_S31",
+      "sha256": "79129682cd124b77d03798dc1b57a919b86bdf73ab23126dc256484e8d25959a"
+    },
+    {
+      "id": "9878_25_52_122_368__missing_exterior_L2_S31",
+      "sha256": "6d89605afcc9f54bfac56143c66e9e8b458d732489c5703572f75db17cb8f7ec"
+    },
+    {
+      "id": "9878_25_52_122_368__missing_exterior_L3_S31",
+      "sha256": "18be3d9033c7c2acd4e3eecc34367c1d924dc0aa456d693d81216358657a7e44"
+    },
+    {
+      "id": "9878_25_52_122_368__missing_interior_L1_S31",
+      "sha256": "a6132cb2a0de5bf04dc4075dd066befc75ab0e20d5c9e7452dbc380461fa036d"
+    },
+    {
+      "id": "9878_25_52_122_368__missing_interior_L2_S31",
+      "sha256": "dd702348c5d9905fb2df8c4077a3a998618015d7b16150a25959919f5861ce25"
+    },
+    {
+      "id": "9878_25_52_122_368__missing_interior_L3_S31",
+      "sha256": "89afe5d9e55f17ffd7e6f6b365045fb9db94c5507d81a0d2bf83343a688db1d3"
+    },
+    {
+      "id": "9878_25_52_122_368__displacement_exterior_L1_S31",
+      "sha256": "3c21c126b30507baf4b47ada421032694fc07f435824815557e875d17ef72824"
+    },
+    {
+      "id": "9878_25_52_122_368__displacement_exterior_L2_S31",
+      "sha256": "538e3a9ccbfb1b8fe3a88613ef8515c6993ff5abb50710d81313e61483bb8e9f"
+    },
+    {
+      "id": "9878_25_52_122_368__displacement_exterior_L3_S31",
+      "sha256": "f919b8d06d647f8ce611f13e25f30659a7a24f471dac40e383c8087551a96741"
+    },
+    {
+      "id": "9878_25_52_122_368__displacement_interior_L1_S31",
+      "sha256": "39ad961fb69214c00fba441fa081cbfcbde1f8ec5e6235219dca00bacd3a7e4b"
+    },
+    {
+      "id": "9878_25_52_122_368__displacement_interior_L2_S31",
+      "sha256": "e0d97fcf14de93703aeb1a64016e387ffe3d46e5d2ca74b48a4962c74646a0f9"
+    },
+    {
+      "id": "9878_25_52_122_368__displacement_interior_L3_S31",
+      "sha256": "a762df266fa15d2429a29bc9a75f06092cdc71fa3784cd850d5d7add79a7b583"
+    },
+    {
+      "id": "3178_25_49_127_383__clean",
+      "sha256": "9ea1753d33020ccdac6351abe7457d272f447059dbc21da6652d370250a5316c"
+    },
+    {
+      "id": "3178_25_49_127_383__gaps_exterior_L1_S31",
+      "sha256": "8e784ff9eaa9865633f754c47facd8e87f46d6952e07bae4ce8520d1fecf00d3"
+    },
+    {
+      "id": "3178_25_49_127_383__gaps_exterior_L2_S31",
+      "sha256": "6d1256e1bd9743b8e9bf6dc84c41b10f348d7ab2b7ca802b13fe61a6ef7d7111"
+    },
+    {
+      "id": "3178_25_49_127_383__gaps_exterior_L3_S31",
+      "sha256": "73ddec89f9c50ca128d5a24bb308644e4f8c0f63cdaf252a8726ed7ecb9ddc06"
+    },
+    {
+      "id": "3178_25_49_127_383__gaps_interior_L1_S31",
+      "sha256": "96aca671f2bcd163d45960926da10786ae7d5b2d14592a5789aaed8e1be85708"
+    },
+    {
+      "id": "3178_25_49_127_383__gaps_interior_L2_S31",
+      "sha256": "c5bf899603d966b8c42bfed1afa2fd0328a8a0cfe22f3f94ea8b111864e108a7"
+    },
+    {
+      "id": "3178_25_49_127_383__gaps_interior_L3_S31",
+      "sha256": "4e6a5ef6eda68d9ae58efd712e9013021f863bcb9597181e50061739ea71263b"
+    },
+    {
+      "id": "3178_25_49_127_383__missing_exterior_L1_S31",
+      "sha256": "ff05be35c0925412947a0aec5fa92141561cf42dd7b174a1df3e36f62ddea15a"
+    },
+    {
+      "id": "3178_25_49_127_383__missing_exterior_L2_S31",
+      "sha256": "6e00a72534f44df95a9f358f11ff78769b5af5f339aeaa93f75a4a1ed0aba1bd"
+    },
+    {
+      "id": "3178_25_49_127_383__missing_exterior_L3_S31",
+      "sha256": "a4215d63e7062aeaf08edf787591514c56d0caddf055df2c40bb89b3f9f89cc5"
+    },
+    {
+      "id": "3178_25_49_127_383__missing_interior_L1_S31",
+      "sha256": "a7ad1d44335431a6f7d3f381c64b1e156ed10dfe1bbf1b59a301234566d5b5c8"
+    },
+    {
+      "id": "3178_25_49_127_383__missing_interior_L2_S31",
+      "sha256": "e140f9f7e943bee5f5a83b76ba41f38e41ca8c06381698ef6e07c945ae834001"
+    },
+    {
+      "id": "3178_25_49_127_383__missing_interior_L3_S31",
+      "sha256": "5039e9fae3e2ec6be1acf0d2c54914f84cd27e5afdbd753abb9824e1e3746df0"
+    },
+    {
+      "id": "3178_25_49_127_383__displacement_exterior_L1_S31",
+      "sha256": "7ca2a9bbeb3137e635d11c74a7b4cebb50b315b245c22fe94d939f124043dd99"
+    },
+    {
+      "id": "3178_25_49_127_383__displacement_exterior_L2_S31",
+      "sha256": "52b9000fb25caa6a81e31fb04877666a66fd83ba7a021132fc44faa6069eaf01"
+    },
+    {
+      "id": "3178_25_49_127_383__displacement_exterior_L3_S31",
+      "sha256": "fa388d79531f745194024a64db96ce4a9bec55f54d855d373728d52d7d678047"
+    },
+    {
+      "id": "3178_25_49_127_383__displacement_interior_L1_S31",
+      "sha256": "f36817ef1f4a31d716514c724b67b1390f1dfd3555ada0bcd70f2bb0b90e1fb3"
+    },
+    {
+      "id": "3178_25_49_127_383__displacement_interior_L2_S31",
+      "sha256": "13c21c6f373ef73c8c41a2c96e5780a06b4d9285e0c35a35282e005ed6f04ee7"
+    },
+    {
+      "id": "3178_25_49_127_383__displacement_interior_L3_S31",
+      "sha256": "36fb51ee952e65522b8eb0de5f0399d97ac25a190504e9c9a8b0072201efc6ab"
+    },
+    {
+      "id": "5308_25_75_115_349__clean",
+      "sha256": "7bf8a9be3c769bddaaf5924912f1100780ac474c67b3109bb9dbfdcf2e084976"
+    },
+    {
+      "id": "5308_25_75_115_349__gaps_exterior_L1_S31",
+      "sha256": "63c04c9cc9fc35706ce5a3b3287bfe9425110b45307d8747ffb3c9e660e82058"
+    },
+    {
+      "id": "5308_25_75_115_349__gaps_exterior_L2_S31",
+      "sha256": "acbd45ced7a3f4f3fad0db1593f93a0ef1a38179eff2022104001a0dab93e405"
+    },
+    {
+      "id": "5308_25_75_115_349__gaps_exterior_L3_S31",
+      "sha256": "5ff15d292f87c4dcfed09277f31b690583715ee14a9815683471900a9e3ded41"
+    },
+    {
+      "id": "5308_25_75_115_349__gaps_interior_L1_S31",
+      "sha256": "b1c63c63f0126911744d7ead4c98d61aa6b2785f9fe31a580146cd4257e1f5a4"
+    },
+    {
+      "id": "5308_25_75_115_349__gaps_interior_L2_S31",
+      "sha256": "8a7c223ec82c48412001f702c8c8079592d9635ddb460ad18f9b056c19b0ac84"
+    },
+    {
+      "id": "5308_25_75_115_349__gaps_interior_L3_S31",
+      "sha256": "ca5a7a086cd4882e318c7c61f4539787d259b59d47338ab0472c4ef1d4e666ae"
+    },
+    {
+      "id": "5308_25_75_115_349__missing_exterior_L1_S31",
+      "sha256": "fae8f5f6784bbd694a7ee75093bf7a71b06c8b25cd464eecd3afba2fc0cb3acb"
+    },
+    {
+      "id": "5308_25_75_115_349__missing_exterior_L2_S31",
+      "sha256": "ed3bf4c77b097c17204e38946d80dd15759a35e9a2dfcdad823660f16a11655e"
+    },
+    {
+      "id": "5308_25_75_115_349__missing_exterior_L3_S31",
+      "sha256": "6b141acfae49c72993eef52da23d10afe940bfcee09b30641bc49cefd8ddecbe"
+    },
+    {
+      "id": "5308_25_75_115_349__missing_interior_L1_S31",
+      "sha256": "e1bfcb934e02f51adcaab2ab92292f34c05e10913ee152b6a19d6bf8ac081ad0"
+    },
+    {
+      "id": "5308_25_75_115_349__missing_interior_L2_S31",
+      "sha256": "5c6e57edebbacbaca0cba24b324a9ca9bb251c5fa8b3ab0c008e829c44cff35d"
+    },
+    {
+      "id": "5308_25_75_115_349__missing_interior_L3_S31",
+      "sha256": "7b9864e448d00e75ed3f5f46b0d5344b3925e34ed841e19423615cb556efaec0"
+    },
+    {
+      "id": "5308_25_75_115_349__displacement_exterior_L1_S31",
+      "sha256": "22a545e59fa3edcdb9e82189e0681b105829fbb9e9197f99609afc3f0e208929"
+    },
+    {
+      "id": "5308_25_75_115_349__displacement_exterior_L2_S31",
+      "sha256": "657c4b9b396d6c5ea5f792f99f546ddd3705d6a9aa57b52019c052162f464857"
+    },
+    {
+      "id": "5308_25_75_115_349__displacement_exterior_L3_S31",
+      "sha256": "d8bcc537408bad8bb42555d881bff71949d6952d0f4d5c10ad97e4f1b60364a7"
+    },
+    {
+      "id": "5308_25_75_115_349__displacement_interior_L1_S31",
+      "sha256": "c3d101e7b0d18c0289d2a6bda9100e1d901062866994faf3ff0cc86080fd2e40"
+    },
+    {
+      "id": "5308_25_75_115_349__displacement_interior_L2_S31",
+      "sha256": "4120567d68fcfa3bad0d9f94e507f7180141ec15082d4ad54d7d7a1ab133f0aa"
+    },
+    {
+      "id": "5308_25_75_115_349__displacement_interior_L3_S31",
+      "sha256": "86a9228ef4ae62da5512350d6097bd2d06990c99406e33d2b16877399bfb22af"
+    },
+    {
+      "id": "6398_24_53_844_762__clean",
+      "sha256": "c5c9927d674468ef1107e691c7dcdd47f35b3e03215b956b0b2781217d9acbeb"
+    },
+    {
+      "id": "6398_24_53_844_762__gaps_exterior_L1_S31",
+      "sha256": "421eccf63fb49fe06ceb5b46b9f9ea3830157fd1a1c2f659eab1512c82444921"
+    },
+    {
+      "id": "6398_24_53_844_762__gaps_exterior_L2_S31",
+      "sha256": "24460fbc696de8cf87d7fb0866cc58ccde303523fa7a56c9e5b50a0db34fe712"
+    },
+    {
+      "id": "6398_24_53_844_762__gaps_exterior_L3_S31",
+      "sha256": "c3abfc9b85550547fd461bb1f919cf35cf525cc3c7d1164d5e7d7eb61a6b4358"
+    },
+    {
+      "id": "6398_24_53_844_762__gaps_interior_L1_S31",
+      "sha256": "9bdf9001efaa55a8a253ad47f5156d6fe39ce18096ec92aafb67d9d37cfc1b32"
+    },
+    {
+      "id": "6398_24_53_844_762__gaps_interior_L2_S31",
+      "sha256": "626891affe311c21de19c5bd2ae4efe5e14b0a43cbd858fe1ad06c3044c9a700"
+    },
+    {
+      "id": "6398_24_53_844_762__gaps_interior_L3_S31",
+      "sha256": "80010336b6eaf36cd4eeb4c2bb1ccf0ad64e07e2f497ee750b7be10cc6d75f8c"
+    },
+    {
+      "id": "6398_24_53_844_762__missing_exterior_L1_S31",
+      "sha256": "a9a4ac0f57b6c84d1b5203d34f4b75fec60b310cecee1a9e6c2e67091bc13b4a"
+    },
+    {
+      "id": "6398_24_53_844_762__missing_exterior_L2_S31",
+      "sha256": "b564cb9e1eaf6815018ce4fbf35a35782153ebd1d9a1b2ebccc0d5206a698360"
+    },
+    {
+      "id": "6398_24_53_844_762__missing_exterior_L3_S31",
+      "sha256": "14112728c574e02d71eeb4b275efdfb636932b32cca6d85c9e598e635ce7ba03"
+    },
+    {
+      "id": "6398_24_53_844_762__missing_interior_L1_S31",
+      "sha256": "8b11867cad3a550105f55eef847dcc759c5f1396ec18e920d04957848848aa99"
+    },
+    {
+      "id": "6398_24_53_844_762__missing_interior_L2_S31",
+      "sha256": "3a334aeca8de64cd3ef844adc8e81c0213c1058e82d9f956e1f561cd406739d5"
+    },
+    {
+      "id": "6398_24_53_844_762__missing_interior_L3_S31",
+      "sha256": "e8c6cc8784cc5d71935486886a84505a04ef27afaefdc55986aea0b22590e3fa"
+    },
+    {
+      "id": "6398_24_53_844_762__displacement_exterior_L1_S31",
+      "sha256": "de6d5cd9567f9fa97ac1a4121ab10f5e986247592a12b028f281e35fa658ab3e"
+    },
+    {
+      "id": "6398_24_53_844_762__displacement_exterior_L2_S31",
+      "sha256": "f083932afab03f0c8228ec5fd4a96b7b75029ad9afd5e6171fe785f97269ffd7"
+    },
+    {
+      "id": "6398_24_53_844_762__displacement_exterior_L3_S31",
+      "sha256": "18dc67019f9aaafb84c98925851ef6525065602c465879d53d6edfe11cc3e8af"
+    },
+    {
+      "id": "6398_24_53_844_762__displacement_interior_L1_S31",
+      "sha256": "72a5ad8c195cdfe7893fb77b44242ade92ea252a14779a418485161f1e979e29"
+    },
+    {
+      "id": "6398_24_53_844_762__displacement_interior_L2_S31",
+      "sha256": "30d92187c107fd66c02b6cdfd64481cac8fb1127279891ee163d834aec4c4bde"
+    },
+    {
+      "id": "6398_24_53_844_762__displacement_interior_L3_S31",
+      "sha256": "7564ebd342d1183a5aebf9a51cef1e3497729f147a19dee997f00ae05406ec6a"
+    },
+    {
+      "id": "1082_33_71_166_497__clean",
+      "sha256": "edcac828eede027133df0d5ac4e0f4d792a7ee301e836c3a6476211802553e5a"
+    },
+    {
+      "id": "1082_33_71_166_497__gaps_exterior_L1_S31",
+      "sha256": "e687475d9017d7a3ad9a8280cce2dc7f0944d3087b198d8e0bdc389f8ef31fc5"
+    },
+    {
+      "id": "1082_33_71_166_497__gaps_exterior_L2_S31",
+      "sha256": "ddeba79f4a2b82837732d85000961ddb1e54413fdbe5e7543468fd753013d4a8"
+    },
+    {
+      "id": "1082_33_71_166_497__gaps_exterior_L3_S31",
+      "sha256": "a1ad80e92a58fac4d1bcb7e7ea90c062c5ec0c2a651c611c4a58edf4c418bec0"
+    },
+    {
+      "id": "1082_33_71_166_497__gaps_interior_L1_S31",
+      "sha256": "29e08d8909412c85552122dd181488738286e30c83806cc83e7fd1eedff591fc"
+    },
+    {
+      "id": "1082_33_71_166_497__gaps_interior_L2_S31",
+      "sha256": "aef1dd6ef4c9b58312151cb308ca1b5fd2cb7a4303fa0e0af9e70f919c26fd48"
+    },
+    {
+      "id": "1082_33_71_166_497__gaps_interior_L3_S31",
+      "sha256": "539cc8d44b79576011e0724ad2858ab13568fd76a7b58c05c053aa37c79cda78"
+    },
+    {
+      "id": "1082_33_71_166_497__missing_exterior_L1_S31",
+      "sha256": "7b4b0abe204d32640ad93b5f386fce02288c5967ef7424867911552c0fe207d9"
+    },
+    {
+      "id": "1082_33_71_166_497__missing_exterior_L2_S31",
+      "sha256": "b773b047dfc3a249074bbd71e0ff5bb76c75b2f087718c712de006ef62ab13dd"
+    },
+    {
+      "id": "1082_33_71_166_497__missing_exterior_L3_S31",
+      "sha256": "eb0e5bb786d521c53b3a6191271b34079f1d3d78670b9726445684390dba1d9b"
+    },
+    {
+      "id": "1082_33_71_166_497__missing_interior_L1_S31",
+      "sha256": "71cde8117a527b554cce178abeab3528b5e55debe4c20da09f701bea2ecc61d5"
+    },
+    {
+      "id": "1082_33_71_166_497__missing_interior_L2_S31",
+      "sha256": "49994989fa94c9d21af0e802bab6c8fb904a1ca5bb8910ce5de72dbf5dc0dda5"
+    },
+    {
+      "id": "1082_33_71_166_497__missing_interior_L3_S31",
+      "sha256": "cc1f291a479c35f9fd54dfb0ec56fd4af00c91fff2be20c79587e38bcaf5655f"
+    },
+    {
+      "id": "1082_33_71_166_497__displacement_exterior_L1_S31",
+      "sha256": "ce9c5217a34c3c71917f69761efdef1e1e171dcef8d731f170112415b4967933"
+    },
+    {
+      "id": "1082_33_71_166_497__displacement_exterior_L2_S31",
+      "sha256": "ed68c912ca2820277344d909466facf7fc0f0215a998a9257f78a864aecca155"
+    },
+    {
+      "id": "1082_33_71_166_497__displacement_exterior_L3_S31",
+      "sha256": "c8916dc33bf9e0ad6047e200178591708e1106d2107b38f84a55b2af8215c483"
+    },
+    {
+      "id": "1082_33_71_166_497__displacement_interior_L1_S31",
+      "sha256": "e2ac3eb55528dd1f60cb1e04c4e875afd689b3c8c449a31a5f85238dffb3f506"
+    },
+    {
+      "id": "1082_33_71_166_497__displacement_interior_L2_S31",
+      "sha256": "967f1f664f88821e1cdbbb15c2b083bc3f8488e1394b679aec04d982699f4666"
+    },
+    {
+      "id": "1082_33_71_166_497__displacement_interior_L3_S31",
+      "sha256": "d00d4f9c71a53ad1be7f4099d2232c21cd5215ab98129784de6afe82b17b17d1"
+    },
+    {
+      "id": "6630_24_60_119_332__clean",
+      "sha256": "9343f16ecaf7f63b38afd0dd63fe9fb542784fe9be43adb79230044d11c06cd1"
+    },
+    {
+      "id": "6630_24_60_119_332__gaps_exterior_L1_S31",
+      "sha256": "05a153767e934983d4f7204d89abc64dcb7c6d9506a1652f6b8742fcebe96a13"
+    },
+    {
+      "id": "6630_24_60_119_332__gaps_exterior_L2_S31",
+      "sha256": "6d5770d54153f3eaf02869db328aa1cfa4193d15d95cbf42b07b80517130bffe"
+    },
+    {
+      "id": "6630_24_60_119_332__gaps_exterior_L3_S31",
+      "sha256": "6a034fb55be64b12d3761511efa5b060150683155f95b787cfb62f78f4013426"
+    },
+    {
+      "id": "6630_24_60_119_332__gaps_interior_L1_S31",
+      "sha256": "7246f1d5255c4cdcf3441c9cf5374049b0e352f48ca23b41e3ae67e28b54c5b3"
+    },
+    {
+      "id": "6630_24_60_119_332__gaps_interior_L2_S31",
+      "sha256": "edde7bae28819154db171e67f9b5ec314be97a92f13ffd2f766833a77da4ee21"
+    },
+    {
+      "id": "6630_24_60_119_332__gaps_interior_L3_S31",
+      "sha256": "3da0a233d85cabf21b121f995616e617343c709cb658b6c554d9064d8aa27664"
+    },
+    {
+      "id": "6630_24_60_119_332__missing_exterior_L1_S31",
+      "sha256": "f92cfd763b067fa6858e75f10216d55838288c8323891cce14a913cd839e8d82"
+    },
+    {
+      "id": "6630_24_60_119_332__missing_exterior_L2_S31",
+      "sha256": "aa998d23efe52b4bfc71a8578c53590570fc504935b9df991578d847e8b6f23b"
+    },
+    {
+      "id": "6630_24_60_119_332__missing_exterior_L3_S31",
+      "sha256": "7f7864622c3fe157984c1f13ac7dc5f27206f63264aaff65826feadb3e0cf7ef"
+    },
+    {
+      "id": "6630_24_60_119_332__missing_interior_L1_S31",
+      "sha256": "51fffdbad85fb97e2898ff791d8c769afd3969ac8dbbcbd361814ccdd59b51cf"
+    },
+    {
+      "id": "6630_24_60_119_332__missing_interior_L2_S31",
+      "sha256": "88b9b7152c1c3081cfae1cca6e83f63398b3c8acb65abb3c5aef80ce8985caaf"
+    },
+    {
+      "id": "6630_24_60_119_332__missing_interior_L3_S31",
+      "sha256": "29373039240d3d51f90f4236b475e36ca453882e0d8e7560302d6ef34fd97f5f"
+    },
+    {
+      "id": "6630_24_60_119_332__displacement_exterior_L1_S31",
+      "sha256": "4609219a6a4d2652cd5ea87913e5549b0ca091364e85374ad1ca583624424a75"
+    },
+    {
+      "id": "6630_24_60_119_332__displacement_exterior_L2_S31",
+      "sha256": "54596d8236709a5a27ba05889addc762da6ff25069eac072583f565b7d5911a4"
+    },
+    {
+      "id": "6630_24_60_119_332__displacement_exterior_L3_S31",
+      "sha256": "09fb6e3d05c783763f47c1c55462bc4ccd0de589483e4151e62d41d69603c46a"
+    },
+    {
+      "id": "6630_24_60_119_332__displacement_interior_L1_S31",
+      "sha256": "45b31e61788715849884b7462441fa48405b403b7fe3913b17d42726fe35a99a"
+    },
+    {
+      "id": "6630_24_60_119_332__displacement_interior_L2_S31",
+      "sha256": "f4344d71d00c256a2dca8c3d690882284a51984766d9031425c4422acb8ef879"
+    },
+    {
+      "id": "6630_24_60_119_332__displacement_interior_L3_S31",
+      "sha256": "0f6f666c6c681a0b2fc66c2ddc21ea01b4a68fd79c31184dfb7cc6597ed9ce65"
+    },
+    {
+      "id": "6208_17_27_76_250__clean",
+      "sha256": "d0327706fbe13c60b238050329b519e56b946cb28d06fb71fa348ec6e666c3b2"
+    },
+    {
+      "id": "6208_17_27_76_250__gaps_exterior_L1_S31",
+      "sha256": "fc60e88f1c096932292571fb49505d5e8f991b3b22c4441fd29e468d656ebb74"
+    },
+    {
+      "id": "6208_17_27_76_250__gaps_exterior_L2_S31",
+      "sha256": "c533304da4886feedd0baa37c4a67ec584deeda697cbdae4312595e699b36b53"
+    },
+    {
+      "id": "6208_17_27_76_250__gaps_exterior_L3_S31",
+      "sha256": "1437cdab5dfdad654dfbad85619d7bc587d40a687dff9055dc245d42e5972d5e"
+    },
+    {
+      "id": "6208_17_27_76_250__gaps_interior_L1_S31",
+      "sha256": "157b2514913c68d05604eb08868f2bcb902060073810e81ae1df012231690d0a"
+    },
+    {
+      "id": "6208_17_27_76_250__gaps_interior_L2_S31",
+      "sha256": "e270cc14dc46ef96807c97dbc3fe313b4710c8855c208a325730bed5b9b82083"
+    },
+    {
+      "id": "6208_17_27_76_250__gaps_interior_L3_S31",
+      "sha256": "a2a894d6ce43932f03933280afb11c61dbe0ac3209684e4f384906363dda6b9f"
+    },
+    {
+      "id": "6208_17_27_76_250__missing_exterior_L1_S31",
+      "sha256": "8a6a6aa1895f81c53730509fd213eac2de1ca4b6ff9a34de225b1098c3d73323"
+    },
+    {
+      "id": "6208_17_27_76_250__missing_exterior_L2_S31",
+      "sha256": "f06274abeaa30bee7c8bff4cfe00c6b35ee17168a908655db9b939bb4d994e54"
+    },
+    {
+      "id": "6208_17_27_76_250__missing_exterior_L3_S31",
+      "sha256": "05f69d9615db38b72c0b5bc030d372afe22d984765f4753f2ae0fc9b5cd6c755"
+    },
+    {
+      "id": "6208_17_27_76_250__missing_interior_L1_S31",
+      "sha256": "917e59ff1be90750c5143e3d0a8a2f3a926e5ce678bce2c18585bac5f500eb2e"
+    },
+    {
+      "id": "6208_17_27_76_250__missing_interior_L2_S31",
+      "sha256": "f0a3d1155b23270256fcbc72ac2ff6b1ad2f1066b5237ad53d1bb4737c553dae"
+    },
+    {
+      "id": "6208_17_27_76_250__missing_interior_L3_S31",
+      "sha256": "7cccd43df9cf4cc96a763114e1e955a6cbcdb9e6bc5903e131a7cc8bc07491a7"
+    },
+    {
+      "id": "6208_17_27_76_250__displacement_exterior_L1_S31",
+      "sha256": "e1e337d3dea814061594d71313af9b399c708a106fef9126eebdfad5ff886efc"
+    },
+    {
+      "id": "6208_17_27_76_250__displacement_exterior_L2_S31",
+      "sha256": "3aecbd7e09242e34c01b97992cf0475f387bbf31bb33f67c3e899284f4e66b18"
+    },
+    {
+      "id": "6208_17_27_76_250__displacement_exterior_L3_S31",
+      "sha256": "06c6e054e0057408d447dfc11f589368095b67cfb7f04c0e4baa6ac5a665fdbe"
+    },
+    {
+      "id": "6208_17_27_76_250__displacement_interior_L1_S31",
+      "sha256": "e5764b97fc216dd4e2111628ace125bc0a8812b7f166007062d5f544d133bcd3"
+    },
+    {
+      "id": "6208_17_27_76_250__displacement_interior_L2_S31",
+      "sha256": "e0260bed3744a38979ae5be80d100bbed14a7bf3afed429a9bdc5cd45061a0ba"
+    },
+    {
+      "id": "6208_17_27_76_250__displacement_interior_L3_S31",
+      "sha256": "f711af613377bbe4b31b38eaad5871b27a37660e42fb68c9531c6cb904dc9937"
+    },
+    {
+      "id": "1482_28_51_136_388__clean",
+      "sha256": "67ef15c7c9dadc58c37c1e3ce3bb6fe423657d7e0f5ded67aab009adae954c51"
+    },
+    {
+      "id": "1482_28_51_136_388__gaps_exterior_L1_S31",
+      "sha256": "e3d4f5dfcfdbe374d7dc30fb84e48fbcec9cf44115257a6d58c246f9eee1a0ef"
+    },
+    {
+      "id": "1482_28_51_136_388__gaps_exterior_L2_S31",
+      "sha256": "ef44f300c959a345aa82ec613a34e39307da27b3b260e23bd0597ea3b28c76e4"
+    },
+    {
+      "id": "1482_28_51_136_388__gaps_exterior_L3_S31",
+      "sha256": "15ec59668d812cefcc3b0ee4d24aa90d5e9f62dfebbacf45ff46fb50d28b4b26"
+    },
+    {
+      "id": "1482_28_51_136_388__gaps_interior_L1_S31",
+      "sha256": "0c6d7a653334de0dc89342a273140962f2fa6d32ad623f93046946c48edcdf08"
+    },
+    {
+      "id": "1482_28_51_136_388__gaps_interior_L2_S31",
+      "sha256": "a849bd9a2b6d53336db99a21cdb23d50328be29d09bd4bc3ef87dd9ecaa11914"
+    },
+    {
+      "id": "1482_28_51_136_388__gaps_interior_L3_S31",
+      "sha256": "299fe2e00ea21fdd35ac9cedb51fd08810ca9176fa6ad0d97d73a13ca775ad26"
+    },
+    {
+      "id": "1482_28_51_136_388__missing_exterior_L1_S31",
+      "sha256": "e3c335db4b582953b5b61264ffd7d976e223c1dc92c5039947761cfefcae34ae"
+    },
+    {
+      "id": "1482_28_51_136_388__missing_exterior_L2_S31",
+      "sha256": "65f9aec9cbb60d60d91eb8d277dfad471ca53153c4220b1f9e39602a3eb84b40"
+    },
+    {
+      "id": "1482_28_51_136_388__missing_exterior_L3_S31",
+      "sha256": "744d3a87bcdb1c3d3f64cd8a57e0c31f7f87c57f1e89fb583c296ad438cafa9b"
+    },
+    {
+      "id": "1482_28_51_136_388__missing_interior_L1_S31",
+      "sha256": "245a0b946bdd2a90efc61e2ea0d4fe369316f3e101dfda8e5e0a488cd8af0600"
+    },
+    {
+      "id": "1482_28_51_136_388__missing_interior_L2_S31",
+      "sha256": "517ff23de49b59ad3c840bc9a1da8eb484ffb0fba2ec136a6902085ea96cf41e"
+    },
+    {
+      "id": "1482_28_51_136_388__missing_interior_L3_S31",
+      "sha256": "8e9ad339557a10d2b8e6eaff3d2a91cd300cf25c5193e0f3facc756460f1e64f"
+    },
+    {
+      "id": "1482_28_51_136_388__displacement_exterior_L1_S31",
+      "sha256": "cc33a51a6888fc317f3ec2ce43541bd4b3173a5374a0a24b4cc9126e2ac2a525"
+    },
+    {
+      "id": "1482_28_51_136_388__displacement_exterior_L2_S31",
+      "sha256": "aa9021ec1daa8584450d3e437d84ebfe6f9983609ae050091deca2faf5f1b57c"
+    },
+    {
+      "id": "1482_28_51_136_388__displacement_exterior_L3_S31",
+      "sha256": "4da90d2e200a56963603b3e3941be02404d455f3ed0d403a50bbde71942b8417"
+    },
+    {
+      "id": "1482_28_51_136_388__displacement_interior_L1_S31",
+      "sha256": "a343d4b58c8132345ccaefa5fc451c9a63e2face9989deec9a354cebad6071d6"
+    },
+    {
+      "id": "1482_28_51_136_388__displacement_interior_L2_S31",
+      "sha256": "8a49e33fad7607e26046b2aaa5c1436dd2cce40c282610e01137203e53cb1769"
+    },
+    {
+      "id": "1482_28_51_136_388__displacement_interior_L3_S31",
+      "sha256": "dd4908d0621ef4134e9ac66b492fc0e3e16872f7d17c8931b8bd5f71eef6a7aa"
+    },
+    {
+      "id": "1028_17_46_89_255__clean",
+      "sha256": "f1afb734aae8212839cc8040953ddc313a822d39030bcac45ca59182c2366ea7"
+    },
+    {
+      "id": "1028_17_46_89_255__gaps_exterior_L1_S31",
+      "sha256": "1a52d6f113965b097aaade582887eb2047cbfa8d1ddf7d8a862d438ba122ce41"
+    },
+    {
+      "id": "1028_17_46_89_255__gaps_exterior_L2_S31",
+      "sha256": "d6843f6bac5fe0dfa3f9e631785e906c138bc99654778eb75883f1cd0f4b85a9"
+    },
+    {
+      "id": "1028_17_46_89_255__gaps_exterior_L3_S31",
+      "sha256": "56787c195d75ae375e338a1f99f6bf315e966e42c3b42c145763868d8886a392"
+    },
+    {
+      "id": "1028_17_46_89_255__gaps_interior_L1_S31",
+      "sha256": "194a35fb5fe37b9173f3b5a698fd8127f703ebe2246425ddc221963ecae38d05"
+    },
+    {
+      "id": "1028_17_46_89_255__gaps_interior_L2_S31",
+      "sha256": "ae297f7a6b4bf347d3166637177487176faefd6a4e71e922643d10eb91f3d558"
+    },
+    {
+      "id": "1028_17_46_89_255__gaps_interior_L3_S31",
+      "sha256": "508650f7550887aaf6407279dd172c1b5c7d73109f481ae2afd3e68d5a077dc5"
+    },
+    {
+      "id": "1028_17_46_89_255__missing_exterior_L1_S31",
+      "sha256": "33e9c1e500a74924bd39328e6601ef5e88a6d22609aa4b9c0cb0bb949f7d64e0"
+    },
+    {
+      "id": "1028_17_46_89_255__missing_exterior_L2_S31",
+      "sha256": "bb509889b475b6b1a32dfef54eeb366c6cd5cb93b9764b60a80461f01fecbc88"
+    },
+    {
+      "id": "1028_17_46_89_255__missing_exterior_L3_S31",
+      "sha256": "9c029aac92403231da9c737758a2747ef79ef1b94e1bc5946b072c753292d652"
+    },
+    {
+      "id": "1028_17_46_89_255__missing_interior_L1_S31",
+      "sha256": "c587fcdc536c5d1a731c4f5d615efe396478f3ba3c5c9a4611259c618a8ec4d6"
+    },
+    {
+      "id": "1028_17_46_89_255__missing_interior_L2_S31",
+      "sha256": "edeaa33d6183ee7bf30f5da4632668cb674166991320928dc7eebb35dc6c0510"
+    },
+    {
+      "id": "1028_17_46_89_255__missing_interior_L3_S31",
+      "sha256": "54c812f4f43ef421a7f9103dcb1e45a181b60adf7790f5c390d57bdd72de8be3"
+    },
+    {
+      "id": "1028_17_46_89_255__displacement_exterior_L1_S31",
+      "sha256": "ba3fa2fcd741adbc1b71ad85ac5644920cefcb1fc2d56f5007236e20072426c4"
+    },
+    {
+      "id": "1028_17_46_89_255__displacement_exterior_L2_S31",
+      "sha256": "c473206430d61338aa9b1f021d495d07e50eed79a6eae6dd3efa4965030498ae"
+    },
+    {
+      "id": "1028_17_46_89_255__displacement_exterior_L3_S31",
+      "sha256": "ba51e23b886a62709911075c768ac6db255e58db2cde0e97b57afc851b26df07"
+    },
+    {
+      "id": "1028_17_46_89_255__displacement_interior_L1_S31",
+      "sha256": "8d417708e3d8625509e5bae72edd2c7f968b2e4056cb99d5155d8cb69e62709c"
+    },
+    {
+      "id": "1028_17_46_89_255__displacement_interior_L2_S31",
+      "sha256": "f263af07484ff0bdc8d4f6d89369468aeb1518946a9d7026fc91c530c7ab4dc1"
+    },
+    {
+      "id": "1028_17_46_89_255__displacement_interior_L3_S31",
+      "sha256": "3494495dfaed5a0027aa9948c5f32d1fd2cd4ad7907976319070ba69e24e2303"
+    }
+  ],
+  "geometry_status": {
+    "ok": 3484
+  },
+  "energy_status": {
+    "ok": 212
+  },
+  "python_version": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+  "dependencies": [
+    "alabaster==1.0.0",
+    "attrs==26.1.0",
+    "babel==2.19.0",
+    "beautifulsoup4==4.15.0",
+    "bleach==6.4.0",
+    "certifi==2026.11.20",
+    "charset-normalizer==3.5.3",
+    "cloudpickle==3.1.3",
+    "contourpy==1.3.2",
+    "cycler==0.12.1",
+    "decorator==5.3.2",
+    "defusedxml==0.7.1",
+    "docutils==0.21.2",
+    "eppy==0.5.69",
+    "exceptiongroup==1.3.2",
+    "fastjsonschema==2.22.3",
+    "filelock==4.1.0",
+    "fonttools==4.65.0",
+    "future==1.0.0",
+    "gdown==5.2.0",
+    "html5rdf==1.2.1",
+    "idna==3.20",
+    "ifcopenshell==0.8.5",
+    "ImageIO==2.38.0",
+    "imagesize==2.0.1",
+    "importlib_metadata==9.0.1",
+    "iniconfig==2.3.1",
+    "isodate==0.7.2",
+    "Jinja2==3.1.6",
+    "joblib==1.6.0",
+    "jsonschema==4.26.0",
+    "jsonschema-specifications==2025.9.1",
+    "jupyter_client==8.10.0",
+    "jupyter_core==5.9.1",
+    "jupyterlab_pygments==0.3.0",
+    "kiwisolver==1.5.1",
+    "lark==1.3.1",
+    "lazy-loader==0.6",
+    "lxml==6.2.1",
+    "Markdown==3.10",
+    "MarkupSafe==3.0.4",
+    "matplotlib==3.10.9",
+    "mistune==3.4.0",
+    "moosaspy==0.0.0.post1.dev1",
+    "munch==4.0.0",
+    "nbclient==0.11.0",
+    "nbconvert==7.17.2",
+    "nbformat==5.11.1",
+    "nbsphinx==0.9.8",
+    "networkx==3.4.2",
+    "numpy==2.2.6",
+    "nvidia-nccl-cu12==2.32.6",
+    "opencv-python-headless==4.11.0.86",
+    "owlrl==7.6.2",
+    "packaging==26.4",
+    "pandas==2.3.3",
+    "pandocfilters==1.5.1",
+    "pillow==12.3.0",
+    "platformdirs==4.12.4",
+    "pluggy==1.7.0",
+    "prettytable==3.18.0",
+    "psutil==7.2.2",
+    "pydot==4.0.1",
+    "Pygments==2.21.0",
+    "pyparsing==3.3.3",
+    "pyshacl==0.30.1",
+    "PySocks==1.7.1",
+    "pytest==9.2.0",
+    "python-dateutil==3.0.0",
+    "pytz==2026.6",
+    "pyzmq==27.3.0",
+    "rdflib==7.6.0",
+    "referencing==0.37.0",
+    "requests==2.34.2",
+    "rpds-py==0.30.0",
+    "scikit-image==0.25.2",
+    "scikit-learn==1.7.2",
+    "scipy==1.15.3",
+    "shapely==2.1.2",
+    "six==1.17.0",
+    "snowballstemmer==3.1.1",
+    "soupsieve==2.10",
+    "Sphinx==8.1.3",
+    "sphinxcontrib-applehelp==2.0.0",
+    "sphinxcontrib-devhelp==2.0.0",
+    "sphinxcontrib-htmlhelp==2.1.0",
+    "sphinxcontrib-jsmath==2.0.0",
+    "sphinxcontrib-qthelp==2.0.0",
+    "sphinxcontrib-serializinghtml==2.0.0",
+    "threadpoolctl==3.8.0",
+    "tifffile==2025.5.10",
+    "tinycss2==1.5.1",
+    "tinynumpy==1.2.1",
+    "tomli==2.5.0",
+    "tornado==6.5.10",
+    "tqdm==4.70.1",
+    "traitlets==5.16.1",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.6",
+    "urllib3==2.8.0",
+    "wcwidth==0.9.5",
+    "webencodings==0.6.1",
+    "xgboost==2.1.4",
+    "zipp==4.1.2"
+  ]
+}

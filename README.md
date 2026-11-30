@@ -1,4 +1,15 @@
-# Engineering Knowledge-Constrained DM–BIM–BEM · V1 / V2
+# Engineering Knowledge-Constrained DM–BIM–BEM · V1 / V2 / V3
+
+## V3 几何证据与工程约束联合推断
+
+GEKR-V3 在 V1/V2 基础上训练轻量候选可信度模型，通过竞争墙体假设与原子单元组合重建空间，并保存工程约束、保持项和反馈的实际作用。包含共同候选池对照、完整缺陷矩阵、消融、工程关系及统一／差异化运行工况实验。历史测试数据已在前两版分析，结果按探索性历史比较解释。
+
+- [V3 实验报告](reports/v3/EXPERIMENT_REPORT_V3.md) · [浏览器版](reports/v3/EXPERIMENT_REPORT_V3.html)
+- [方法与复现](reports/v3/METHODS_AND_REPRODUCIBILITY.md) · [来源与实现边界](references/v3/SOURCE_AUDIT.md)
+- [逐条件与汇总表](results/v3/tables/) · [最终审计](results/v3/final_audit.json) · [服务器原始材料索引](results/v3/server_inventory.json)
+- [科研图表](figures/v3/) · [冻结协议](configs/v3/frozen_protocol.json) · [轻量证据模型](configs/v3/evidence_model.json)
+
+V3 的原始几何、候选、全部假设、图谱、IDF、SQL 和逐时输出留在服务器。按用户要求，Git 和本机只同步关键代码、模型参数、必要统计、图表和报告，不再制作完整原始数据的本机镜像。全新环境需先准备或恢复 V1 数据及历史几何产物，再按 V3 方法说明运行。
 
 ## V2 多模块探索实验
 
@@ -39,7 +50,7 @@ bash scripts/reproduce.sh
 
 ## Git 归档范围
 
-本仓库保存研究代码、配置、测试、文献与数据来源元信息、中文实验报告、19 张图的 PNG/PDF/SVG、绘图数据、结果表和案例级评价记录。数据文件、第三方软件、虚拟环境和大体量逐案例仿真目录由 `.gitignore` 排除，可按上面的脚本恢复环境与数据。
+本仓库保存研究代码、配置、测试、文献与数据来源元信息、中文实验报告、科研图表的 PNG/SVG（部分版本含 PDF）、绘图数据、结果表和案例级评价记录。数据文件、第三方软件、虚拟环境和大体量逐案例仿真目录由 `.gitignore` 排除，可按上面的脚本恢复环境与数据。
 
 完整 V1 交付归档为 `artifacts/paper_fur_v1_full.tar.gz`，同时保存在上述服务器工作目录和本机目录中，大小 645,797,018 字节，SHA-256：`88cf6680d187d4f7638c85e86927169d2fae76a8e52d34035033452cc12951f9`。该归档包含 27,761 个已校验文件；Git 中后续增加的仓库说明和版本管理配置单独维护。
 

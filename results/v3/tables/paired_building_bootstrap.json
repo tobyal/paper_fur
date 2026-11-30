@@ -1,0 +1,362 @@
+[
+  {
+    "baseline": "CCR-Full",
+    "metric": "space_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.2223625721,
+    "ci_low": 0.2014977138,
+    "ci_high": 0.244583894
+  },
+  {
+    "baseline": "CCR-Full",
+    "metric": "wall_surface_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.0495377755,
+    "ci_low": 0.0419007074,
+    "ci_high": 0.0590554028
+  },
+  {
+    "baseline": "CCR-Full",
+    "metric": "adjacency_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.4392962144,
+    "ci_low": 0.4058422371,
+    "ci_high": 0.4793241513
+  },
+  {
+    "baseline": "CCR-Full",
+    "metric": "area_relative_error",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": -0.3124465184,
+    "ci_low": -0.348183728,
+    "ci_high": -0.2781118301
+  },
+  {
+    "baseline": "Geometry",
+    "metric": "space_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.0776710886,
+    "ci_low": 0.0676643841,
+    "ci_high": 0.0903831012
+  },
+  {
+    "baseline": "Geometry",
+    "metric": "wall_surface_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.0137774298,
+    "ci_low": 0.0096950115,
+    "ci_high": 0.017821114
+  },
+  {
+    "baseline": "Geometry",
+    "metric": "adjacency_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.1404124494,
+    "ci_low": 0.124794595,
+    "ci_high": 0.156575339
+  },
+  {
+    "baseline": "Geometry",
+    "metric": "area_relative_error",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": -0.1056798528,
+    "ci_low": -0.1240883872,
+    "ci_high": -0.0885503571
+  },
+  {
+    "baseline": "Ours-V1",
+    "metric": "space_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.1298195159,
+    "ci_low": 0.0768991496,
+    "ci_high": 0.1894239208
+  },
+  {
+    "baseline": "Ours-V1",
+    "metric": "wall_surface_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.0206690601,
+    "ci_low": 0.0136510529,
+    "ci_high": 0.0279803041
+  },
+  {
+    "baseline": "Ours-V1",
+    "metric": "adjacency_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.2464819843,
+    "ci_low": 0.162074485,
+    "ci_high": 0.3288990702
+  },
+  {
+    "baseline": "Ours-V1",
+    "metric": "area_relative_error",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": -0.0023788365,
+    "ci_low": -0.0070537895,
+    "ci_high": 4.793202881e-17
+  },
+  {
+    "baseline": "V2-C",
+    "metric": "space_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.0192519154,
+    "ci_low": 0.0138162734,
+    "ci_high": 0.0247243479
+  },
+  {
+    "baseline": "V2-C",
+    "metric": "wall_surface_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.0022485688,
+    "ci_low": 0.0014924518,
+    "ci_high": 0.0030198552
+  },
+  {
+    "baseline": "V2-C",
+    "metric": "adjacency_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.0472577605,
+    "ci_low": 0.0352404267,
+    "ci_high": 0.0584853235
+  },
+  {
+    "baseline": "V2-C",
+    "metric": "area_relative_error",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 6.6514e-06,
+    "ci_low": 2.158380423e-17,
+    "ci_high": 1.99543e-05
+  },
+  {
+    "baseline": "V2-F",
+    "metric": "space_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.1254854081,
+    "ci_low": 0.0761058625,
+    "ci_high": 0.181325619
+  },
+  {
+    "baseline": "V2-F",
+    "metric": "wall_surface_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.020734627,
+    "ci_low": 0.0139752356,
+    "ci_high": 0.0269442305
+  },
+  {
+    "baseline": "V2-F",
+    "metric": "adjacency_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.2412102292,
+    "ci_low": 0.1643162987,
+    "ci_high": 0.3215339191
+  },
+  {
+    "baseline": "V2-F",
+    "metric": "area_relative_error",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 2.547594034e-17,
+    "ci_low": -3.762371336e-17,
+    "ci_high": 9.514450047e-17
+  },
+  {
+    "baseline": "GeometryEvidence",
+    "metric": "space_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.0003493799,
+    "ci_low": 0.0,
+    "ci_high": 0.0009296
+  },
+  {
+    "baseline": "GeometryEvidence",
+    "metric": "wall_surface_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.0001044364,
+    "ci_low": 0.0,
+    "ci_high": 0.0003047873
+  },
+  {
+    "baseline": "GeometryEvidence",
+    "metric": "adjacency_f1",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 0.0011651937,
+    "ci_low": 0.0,
+    "ci_high": 0.0028690146
+  },
+  {
+    "baseline": "GeometryEvidence",
+    "metric": "area_relative_error",
+    "paired_conditions": 219,
+    "buildings": 12,
+    "mean_building_delta": 4.781801736e-17,
+    "ci_low": 1.123507431e-17,
+    "ci_high": 8.580848146e-17
+  },
+  {
+    "baseline": "GeometryCell",
+    "metric": "space_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0049410636,
+    "ci_low": 0.0018618619,
+    "ci_high": 0.0085732374
+  },
+  {
+    "baseline": "GeometryCell",
+    "metric": "wall_surface_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0002239619,
+    "ci_low": 3.1516e-06,
+    "ci_high": 0.0005486627
+  },
+  {
+    "baseline": "GeometryCell",
+    "metric": "adjacency_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0133290082,
+    "ci_low": 0.0045188247,
+    "ci_high": 0.0233769788
+  },
+  {
+    "baseline": "GeometryCell",
+    "metric": "area_relative_error",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": -5.878785113e-18,
+    "ci_low": -1.763635534e-17,
+    "ci_high": 0.0
+  },
+  {
+    "baseline": "GeometryRelations",
+    "metric": "space_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0023847377,
+    "ci_low": 0.0,
+    "ci_high": 0.0056527115
+  },
+  {
+    "baseline": "GeometryRelations",
+    "metric": "wall_surface_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0001697188,
+    "ci_low": 0.0,
+    "ci_high": 0.0004820605
+  },
+  {
+    "baseline": "GeometryRelations",
+    "metric": "adjacency_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0075914424,
+    "ci_low": 0.0,
+    "ci_high": 0.0188146998
+  },
+  {
+    "baseline": "GeometryRelations",
+    "metric": "area_relative_error",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "baseline": "NoPreservation",
+    "metric": "space_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "baseline": "NoPreservation",
+    "metric": "wall_surface_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "baseline": "NoPreservation",
+    "metric": "adjacency_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "baseline": "NoPreservation",
+    "metric": "area_relative_error",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "baseline": "NoFeedback",
+    "metric": "space_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0023847377,
+    "ci_low": 0.0,
+    "ci_high": 0.0056681682
+  },
+  {
+    "baseline": "NoFeedback",
+    "metric": "wall_surface_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0001697188,
+    "ci_low": 0.0,
+    "ci_high": 0.0004820605
+  },
+  {
+    "baseline": "NoFeedback",
+    "metric": "adjacency_f1",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0075914424,
+    "ci_low": 0.0,
+    "ci_high": 0.0191511387
+  },
+  {
+    "baseline": "NoFeedback",
+    "metric": "area_relative_error",
+    "paired_conditions": 35,
+    "buildings": 12,
+    "mean_building_delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  }
+]

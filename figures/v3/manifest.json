@@ -1,0 +1,52 @@
+[
+  {
+    "figure": "01_pipeline",
+    "source": "src/fur_v3 and frozen protocol"
+  },
+  {
+    "figure": "04_development_mechanism",
+    "source": {
+      "id": "4205_4_24_34_118__missing_interior_L3_S31",
+      "z0": 4.5,
+      "storey_selection": "most candidates",
+      "storey_space_f1": null
+    }
+  },
+  {
+    "figure": "05_historical_failure",
+    "source": {
+      "id": "5273_26_87_753_219__missing_interior_L3_S31",
+      "z0": 31.5,
+      "storey_selection": "lowest GEKR storey space F1; ties by largest area error, then height",
+      "storey_space_f1": 0.6666666666666666
+    }
+  },
+  {
+    "figure": "02_candidate_cells",
+    "source": "2156_9_60_64_259__missing_interior_L3_S31"
+  },
+  {
+    "figure": "03_hypothesis_scores",
+    "source": "2156_9_60_64_259__missing_interior_L3_S31 storey 2"
+  },
+  {
+    "figure": "06_engineering_graph",
+    "source": "2156_9_60_64_259__missing_interior_L3_S31"
+  },
+  {
+    "figure": "10_engineering_model_3d",
+    "source": "2156_9_60_64_259__missing_interior_L3_S31"
+  },
+  {
+    "figure": "07_historical_geometry_summary",
+    "source": "tables/case_metrics.csv; historical conditions, successful metrics"
+  },
+  {
+    "figure": "08_energy_comparison",
+    "source": "tables/energy_cases.csv; all successful condition-level comparisons"
+  },
+  {
+    "figure": "09_calibration",
+    "source": "tables/calibration.csv"
+  }
+]

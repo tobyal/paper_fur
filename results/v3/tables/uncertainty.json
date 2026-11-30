@@ -1,0 +1,26 @@
+[
+  {
+    "split": "development",
+    "candidates": 5347,
+    "uncertain_count": 48,
+    "uncertain_area_fraction": 0.0010505183,
+    "brier_area_weighted": 0.0002814808,
+    "confident_error_area_fraction": 8.01e-07
+  },
+  {
+    "split": "test",
+    "candidates": 10481,
+    "uncertain_count": 55,
+    "uncertain_area_fraction": 0.0022720874,
+    "brier_area_weighted": 0.0033183872,
+    "confident_error_area_fraction": 0.0028037589
+  },
+  {
+    "split": "validation",
+    "candidates": 3256,
+    "uncertain_count": 29,
+    "uncertain_area_fraction": 0.0030670677,
+    "brier_area_weighted": 0.0041156214,
+    "confident_error_area_fraction": 0.0064731706
+  }
+]

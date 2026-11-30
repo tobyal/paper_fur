@@ -1,0 +1,86 @@
+[
+  {
+    "feature": "log_length",
+    "coefficient_standardized": -3.4971100523,
+    "training_mean": 2.7829694224,
+    "training_scale": 0.5769002382
+  },
+  {
+    "feature": "relative_length",
+    "coefficient_standardized": 1.5326902652,
+    "training_mean": 0.3136710303,
+    "training_scale": 0.1709076027
+  },
+  {
+    "feature": "floor_seam",
+    "coefficient_standardized": 2.006558567,
+    "training_mean": 0.8193750084,
+    "training_scale": 0.3841958454
+  },
+  {
+    "feature": "ceiling_seam",
+    "coefficient_standardized": 0.6555681649,
+    "training_mean": 0.8495830612,
+    "training_scale": 0.3569736614
+  },
+  {
+    "feature": "dual_seam",
+    "coefficient_standardized": 2.212849118,
+    "training_mean": 0.7580513472,
+    "training_scale": 0.4276179921
+  },
+  {
+    "feature": "endpoint_support",
+    "coefficient_standardized": -4.1446562725,
+    "training_mean": 0.7486264643,
+    "training_scale": 0.3407218642
+  },
+  {
+    "feature": "continuation",
+    "coefficient_standardized": -1.5905872547,
+    "training_mean": 0.6243605227,
+    "training_scale": 0.4282030416
+  },
+  {
+    "feature": "repetition",
+    "coefficient_standardized": 1.6004119578,
+    "training_mean": 0.2466153005,
+    "training_scale": 0.4285871403
+  },
+  {
+    "feature": "layout_similarity",
+    "coefficient_standardized": 0.1182930187,
+    "training_mean": 0.9183463853,
+    "training_scale": 0.0797452113
+  },
+  {
+    "feature": "opening_support",
+    "coefficient_standardized": 1.2317101772,
+    "training_mean": 0.0170256267,
+    "training_scale": 0.1286487039
+  },
+  {
+    "feature": "ccr_boundary",
+    "coefficient_standardized": -0.0243034709,
+    "training_mean": 0.0023455143,
+    "training_scale": 0.005619329
+  },
+  {
+    "feature": "ccr_reliability",
+    "coefficient_standardized": -0.0,
+    "training_mean": 1.0,
+    "training_scale": 1.0
+  },
+  {
+    "feature": "potential_split",
+    "coefficient_standardized": 4.9781952628,
+    "training_mean": 0.5020798706,
+    "training_scale": 0.4999956741
+  },
+  {
+    "feature": "axis_alignment",
+    "coefficient_standardized": 0.0,
+    "training_mean": 1.0,
+    "training_scale": 1.0
+  }
+]

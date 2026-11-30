@@ -1,0 +1,20 @@
+{
+  "method": "GEKR-V3",
+  "parent_commit": "f28ec47edc1e5716d10722c612808aebdef9f798",
+  "seed": 31,
+  "training": "44 building-disjoint development buildings; observed-only features; clean and synthetic defects",
+  "validation": "13 validation buildings; logistic regularization and threshold selection only",
+  "test_scope": "15 historical test buildings; 12 belong to the 24-building core; not a fresh unseen benchmark",
+  "classifier_C": [0.03,0.1,0.3,1.0,3.0],
+  "classifier_thresholds": [0.35,0.5,0.65,0.8],
+  "hypothesis_budget_per_storey": 192,
+  "beam_width": 6,
+  "search_rounds": 3,
+  "near_tie_energy": 0.15,
+  "weights": {"partition": 2.0,"engineering": 2.0,"preservation": 0.5,"modification": 0.04,"feedback": 3.0},
+  "uncertainty_interval": [0.35,0.65],
+  "ablation_scope": "all 24 core clean and available severity-3 missing interior/exterior conditions",
+  "uniform_energy": "same 6 buildings and 23 observed conditions as V2",
+  "differential_energy": "3 fixed buildings: 2193_19_54_128_409,1196_26_63_131_358,5914_33_53_142_380; clean and missing interior L3",
+  "delivery": "raw experiments remain on server; key code, model, summaries, figures and reports in Git"
+}

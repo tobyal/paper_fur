@@ -1,0 +1,55 @@
+[
+  {
+    "check": "V1/V2 inference digest unchanged",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "V3 frozen inference/model/config hashes unchanged",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "All core methods, candidates and geometry invariants",
+    "passed": true,
+    "detail": {
+      "conditions": 447,
+      "methods": 3484
+    }
+  },
+  {
+    "check": "All planned energy conditions have measured status",
+    "passed": true,
+    "detail": {
+      "planned": 212,
+      "missing": []
+    }
+  },
+  {
+    "check": "C/E export identity comparison completed",
+    "passed": true,
+    "detail": {
+      "pairs": 29,
+      "identical": 29
+    }
+  },
+  {
+    "check": "Actual SQL annual outputs and conservation",
+    "passed": true,
+    "detail": {
+      "unique_successful_runs": 100
+    }
+  },
+  {
+    "check": "Energy crosswalk conservation and programme weights",
+    "passed": true,
+    "detail": {
+      "prediction_comparisons": 203
+    }
+  },
+  {
+    "check": "Building-disjoint training and historical evaluation",
+    "passed": true,
+    "detail": null
+  }
+]

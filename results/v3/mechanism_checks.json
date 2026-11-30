@@ -1,0 +1,74 @@
+[
+  {
+    "check": "Wall selection changes cell membership from one to two spaces",
+    "passed": true
+  },
+  {
+    "check": "Atomic cells conserve footprint area",
+    "passed": true
+  },
+  {
+    "check": "Auxiliary cuts never create an unsupported final boundary",
+    "passed": true
+  },
+  {
+    "check": "Competing evidence produces different selected hypotheses",
+    "passed": true
+  },
+  {
+    "check": "Engineering nonseparation penalty changes a geometric hypothesis",
+    "passed": true
+  },
+  {
+    "check": "Boundary-element validator rejects a noncoplanar host",
+    "passed": true
+  },
+  {
+    "check": "Boundary-element validator recognizes a planar partial patch",
+    "passed": true
+  },
+  {
+    "check": "Observed courtyard holes survive footprint construction",
+    "passed": true
+  },
+  {
+    "check": "Training, validation and historical test buildings are disjoint",
+    "passed": true
+  },
+  {
+    "check": "All development and validation buildings are represented",
+    "passed": true
+  },
+  {
+    "check": "Observed-only imports: pipeline.py",
+    "passed": true
+  },
+  {
+    "check": "Observed-only imports: joint_reconstruction.py",
+    "passed": true
+  },
+  {
+    "check": "Observed-only imports: __init__.py",
+    "passed": true
+  },
+  {
+    "check": "Observed-only imports: spatial_hypotheses.py",
+    "passed": true
+  },
+  {
+    "check": "Observed-only imports: candidates.py",
+    "passed": true
+  },
+  {
+    "check": "Observed-only imports: evidence.py",
+    "passed": true
+  },
+  {
+    "check": "Observed-only imports: knowledge_reasoning.py",
+    "passed": true
+  },
+  {
+    "check": "Observed-only imports: simulation.py",
+    "passed": true
+  }
+]

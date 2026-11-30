@@ -1,0 +1,4242 @@
+[
+  {
+    "id": "uniform__7067_8_9_32_96__reference",
+    "regime": "uniform",
+    "method": "Reference",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/7067_8_9_32_96/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__clean",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__reference",
+    "regime": "uniform",
+    "method": "Reference",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5273_26_87_753_219/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__clean",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__reference",
+    "regime": "uniform",
+    "method": "Reference",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__reference",
+    "regime": "uniform",
+    "method": "Reference",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/4260_25_94_147_519/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__clean",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__reference",
+    "regime": "uniform",
+    "method": "Reference",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__reference",
+    "regime": "uniform",
+    "method": "Reference",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__clean__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/4260_25_94_147_519/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__clean",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__clean__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/4260_25_94_147_519/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__clean",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__clean__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/4260_25_94_147_519/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__clean",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__clean__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/4260_25_94_147_519/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__clean",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__clean__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/4260_25_94_147_519/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__clean",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__clean__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/4260_25_94_147_519/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__clean",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__clean__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/4260_25_94_147_519/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__clean",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_interior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_interior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_interior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_interior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_interior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_interior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_interior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_interior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_interior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_interior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_interior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_interior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__missing_interior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__missing_interior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__displacement_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__displacement_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__displacement_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__displacement_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__displacement_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__displacement_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__displacement_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__displacement_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__displacement_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__displacement_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__displacement_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__displacement_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__4260_25_94_147_519__displacement_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "4260_25_94_147_519",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/4260_25_94_147_519/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "4260_25_94_147_519__displacement_exterior_L3_S31",
+      "clean": "data/processed/4260_25_94_147_519/clean.geo",
+      "reference": "data/ground_truth/4260_25_94_147_519/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__clean__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__clean__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__clean__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__clean__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__clean__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__clean__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__clean__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_interior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_interior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_interior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_interior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_interior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_interior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__missing_interior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__displacement_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__displacement_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__displacement_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__displacement_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__displacement_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__displacement_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__displacement_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__displacement_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__displacement_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__displacement_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__displacement_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__displacement_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__2193_19_54_128_409__displacement_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__displacement_exterior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__clean__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/7067_8_9_32_96/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__clean",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__clean__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/7067_8_9_32_96/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__clean",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__clean__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/7067_8_9_32_96/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__clean",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__clean__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/7067_8_9_32_96/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__clean",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__clean__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/7067_8_9_32_96/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__clean",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__clean__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/7067_8_9_32_96/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__clean",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__clean__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/7067_8_9_32_96/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__clean",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__missing_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__missing_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__missing_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__missing_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__missing_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__missing_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__missing_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__missing_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__missing_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__missing_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__missing_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__missing_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__missing_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__missing_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__displacement_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__displacement_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__displacement_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__displacement_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__displacement_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__displacement_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__displacement_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__displacement_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__displacement_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__displacement_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__displacement_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__displacement_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__7067_8_9_32_96__displacement_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "7067_8_9_32_96",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/7067_8_9_32_96/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "7067_8_9_32_96__displacement_exterior_L3_S31",
+      "clean": "data/processed/7067_8_9_32_96/clean.geo",
+      "reference": "data/ground_truth/7067_8_9_32_96/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__clean__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5273_26_87_753_219/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__clean",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__clean__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5273_26_87_753_219/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__clean",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__clean__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5273_26_87_753_219/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__clean",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__clean__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5273_26_87_753_219/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__clean",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__clean__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5273_26_87_753_219/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__clean",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__clean__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5273_26_87_753_219/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__clean",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__clean__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5273_26_87_753_219/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__clean",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_interior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_interior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_interior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_interior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_interior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_interior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_interior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_interior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_interior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_interior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_interior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_interior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__missing_interior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__missing_interior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__displacement_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__displacement_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__displacement_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__displacement_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__displacement_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__displacement_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__displacement_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__displacement_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__displacement_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__displacement_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__displacement_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__displacement_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5273_26_87_753_219__displacement_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "5273_26_87_753_219",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5273_26_87_753_219/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5273_26_87_753_219__displacement_exterior_L3_S31",
+      "clean": "data/processed/5273_26_87_753_219/clean.geo",
+      "reference": "data/ground_truth/5273_26_87_753_219/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__clean__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__clean__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__clean__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__clean__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__clean__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__clean__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__clean__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_interior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_interior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_interior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_interior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_interior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_interior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__missing_interior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__displacement_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__displacement_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__displacement_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__displacement_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__displacement_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__displacement_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__displacement_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__displacement_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__displacement_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__displacement_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__displacement_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__displacement_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__1196_26_63_131_358__displacement_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__displacement_exterior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__clean__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__clean__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__clean__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__clean__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__clean__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__clean__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__clean__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_exterior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_interior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_interior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_interior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_interior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_interior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_interior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__missing_interior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__displacement_exterior_L3_S31__CCR-Full",
+    "regime": "uniform",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__displacement_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__displacement_exterior_L3_S31__Geometry",
+    "regime": "uniform",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__displacement_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__displacement_exterior_L3_S31__Ours-V1",
+    "regime": "uniform",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__displacement_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__displacement_exterior_L3_S31__V2-C",
+    "regime": "uniform",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__displacement_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__displacement_exterior_L3_S31__V2-E",
+    "regime": "uniform",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__displacement_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__displacement_exterior_L3_S31__V2-F",
+    "regime": "uniform",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__displacement_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "uniform__5914_33_53_142_380__displacement_exterior_L3_S31__GEKR",
+    "regime": "uniform",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "displacement_exterior_L3_S31",
+      "defect": "displacement",
+      "severity": 3,
+      "location": "exterior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/displacement_exterior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__displacement_exterior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__reference",
+    "regime": "differential",
+    "method": "Reference",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__reference",
+    "regime": "differential",
+    "method": "Reference",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__reference",
+    "regime": "differential",
+    "method": "Reference",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__clean__CCR-Full",
+    "regime": "differential",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__clean__Geometry",
+    "regime": "differential",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__clean__Ours-V1",
+    "regime": "differential",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__clean__V2-C",
+    "regime": "differential",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__clean__V2-E",
+    "regime": "differential",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__clean__V2-F",
+    "regime": "differential",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__clean__GEKR",
+    "regime": "differential",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__clean",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__missing_interior_L3_S31__CCR-Full",
+    "regime": "differential",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__missing_interior_L3_S31__Geometry",
+    "regime": "differential",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__missing_interior_L3_S31__Ours-V1",
+    "regime": "differential",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__missing_interior_L3_S31__V2-C",
+    "regime": "differential",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__missing_interior_L3_S31__V2-E",
+    "regime": "differential",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__missing_interior_L3_S31__V2-F",
+    "regime": "differential",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__2193_19_54_128_409__missing_interior_L3_S31__GEKR",
+    "regime": "differential",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "2193_19_54_128_409",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "2193_19_54_128_409__missing_interior_L3_S31",
+      "clean": "data/processed/2193_19_54_128_409/clean.geo",
+      "reference": "data/ground_truth/2193_19_54_128_409/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__clean__CCR-Full",
+    "regime": "differential",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__clean__Geometry",
+    "regime": "differential",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__clean__Ours-V1",
+    "regime": "differential",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__clean__V2-C",
+    "regime": "differential",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__clean__V2-E",
+    "regime": "differential",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__clean__V2-F",
+    "regime": "differential",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__clean__GEKR",
+    "regime": "differential",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__clean",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__missing_interior_L3_S31__CCR-Full",
+    "regime": "differential",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__missing_interior_L3_S31__Geometry",
+    "regime": "differential",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__missing_interior_L3_S31__Ours-V1",
+    "regime": "differential",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__missing_interior_L3_S31__V2-C",
+    "regime": "differential",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__missing_interior_L3_S31__V2-E",
+    "regime": "differential",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__missing_interior_L3_S31__V2-F",
+    "regime": "differential",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__1196_26_63_131_358__missing_interior_L3_S31__GEKR",
+    "regime": "differential",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "1196_26_63_131_358",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "1196_26_63_131_358__missing_interior_L3_S31",
+      "clean": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/ground_truth/1196_26_63_131_358/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__clean__CCR-Full",
+    "regime": "differential",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__clean__Geometry",
+    "regime": "differential",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__clean__Ours-V1",
+    "regime": "differential",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__clean__V2-C",
+    "regime": "differential",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__clean__V2-E",
+    "regime": "differential",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__clean__V2-F",
+    "regime": "differential",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__clean__GEKR",
+    "regime": "differential",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "clean",
+      "defect": "clean",
+      "severity": 0,
+      "location": "none",
+      "seed": 0,
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__clean",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__missing_interior_L3_S31__CCR-Full",
+    "regime": "differential",
+    "method": "CCR-Full",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__missing_interior_L3_S31__Geometry",
+    "regime": "differential",
+    "method": "Geometry",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__missing_interior_L3_S31__Ours-V1",
+    "regime": "differential",
+    "method": "Ours-V1",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__missing_interior_L3_S31__V2-C",
+    "regime": "differential",
+    "method": "V2-C",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__missing_interior_L3_S31__V2-E",
+    "regime": "differential",
+    "method": "V2-E",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__missing_interior_L3_S31__V2-F",
+    "regime": "differential",
+    "method": "V2-F",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  },
+  {
+    "id": "differential__5914_33_53_142_380__missing_interior_L3_S31__GEKR",
+    "regime": "differential",
+    "method": "GEKR",
+    "input_job": {
+      "case_id": "5914_33_53_142_380",
+      "split": "test",
+      "variant": "missing_interior_L3_S31",
+      "defect": "missing",
+      "severity": 3,
+      "location": "interior",
+      "seed": 31,
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "core": true,
+      "training": false,
+      "id": "5914_33_53_142_380__missing_interior_L3_S31",
+      "clean": "data/processed/5914_33_53_142_380/clean.geo",
+      "reference": "data/ground_truth/5914_33_53_142_380/reference.json"
+    }
+  }
+]
