@@ -1,0 +1,81 @@
+{
+  "timestamp_utc": "2026-12-01T04:57:20.643495+00:00",
+  "parent_commit": "48d8534472efe9575c263c3a1d1f8fa8d80513f8",
+  "branch": "research/v5.1",
+  "files": {
+    "src/fur_v5_1/engineering.py": "0cc37926dff4418e22e3ef4432937cd37bf63e961d1e8f7776dd74e313a46a49",
+    "src/fur_v5_1/dependency_reasoner.py": "9da021b827d6f0400f16c9bddf1b46edf021481f81304b53ab82110e92d5e1b4",
+    "src/fur_v5_1/pipeline.py": "b863b7b17c3c75db13cf308661c78e978177f0109a2eaecfea4c9a4ebeb735ce",
+    "src/fur_v5_1/knowledge_goals.py": "ba1fb2f098ce5011aaba6ee878f146a23f503b0a25745f637ecc54e570f39f70",
+    "src/fur_v5_1/hypotheses.py": "e672af4885ce1a99cf2239103eafec340cc93d14f87c2e0b5c7514ef05d9d977",
+    "src/fur_v5_1/__init__.py": "dfba9151178a31dd490638a97258e6da7715b8849fbe44ca4eeae36e9f1e3aee",
+    "src/fur_v5_1/candidates.py": "53e58a240dd57e1fd0babc9cbaaba66709b3aef5490bf8d6d11056e7915d8ed9",
+    "src/fur_v5_1/evidence.py": "c9e740e176bb5bc9a060991468629bfbba2f88da0c1ad53f84a35d0393ca50bb",
+    "src/fur_v5_1/knowledge_transaction.py": "d6ebd0161ec0202467c731726de08dbaac6e148c079550adff57f3ecf2e21c7f",
+    "src/fur_v5_1/simulation.py": "abdd29d75a4aeea61aa11e4944e45421e62f45e64c6ca5b21e82fec6a9677099",
+    "src/fur_v5_1/baselines.py": "4775c13944e76f77de6ca81db93153804e35baa2bfd8ec3cc3dd7d26dc9351b0",
+    "src/fur_v5_1/canonical.py": "e0da91770ad5fb9b5987bc6f9fc361cf68283912776f8f6ad5f36a0bdd82beed",
+    "src/fur_v5_1/cell_view.py": "4e865649ce78d53bf33a2e4e609d32adf6e0fb173871141f472625cd07b07352",
+    "scripts/v5_1/data.py": "2ae7bb4f435e4b3bc1b26ef2415510019285f8cc3cf763892a59cde863bf09b7",
+    "scripts/v5_1/experiment.py": "a8ade4d9138f6cd105516356e591a121c557794b738ac516ec4a6f1b68b43170",
+    "scripts/v5_1/run_matrix.py": "b8ac33806ffd6c8bf88738280002a4f2df9d5006473ea44ea4397ff51df3791f",
+    "scripts/v5_1/shared_pool.py": "d45862665e344a4bad5cc06481630ea7064c2f25eea873a3353f2bfe3cdea071",
+    "scripts/v5_1/energy_matrix.py": "1a8749dfbf687b6586d2681e5101273cf2b7aa8bf0e01c922e96eedc24fbf52b",
+    "scripts/v5_1/select_method.py": "8e16f7b7dccfddc0b87360449e86be868918f8eb480bcb91e54484b35453a4ab",
+    "scripts/v5_1/identifiability.py": "1fd7ba9bf5bed6ab3195f4a4acb4ad9db0a918ece673f73f678d5ad9917557ae",
+    "configs/v5_1/evidence_model.json": "5f3c2f54d257b08ada56768e80bfdd22ded7943c76477d1b2d63e7480e989f66",
+    "configs/v5_1/protocol.json": "b9fe0e73311dcb5550f870322f286ba2d025c80488c276454e7c79c16f5f5cbb",
+    "configs/v5_1/foundation_freeze.json": "2a5bdd7efc401ef9d9d650edea6019dbef57e0965c9b68e54b540e9e1308e229"
+  },
+  "code_signature": "05d46dd9c6be6ad540a4d7283dbd0afdb9a52aa8ec22f570346cd6ba175543f7",
+  "python": "3.10.12",
+  "packages": {
+    "shapely": "2.1.2",
+    "numpy": "2.2.6",
+    "networkx": "3.4.2",
+    "rdflib": "7.6.0",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.3.3",
+    "eppy": "0.5.69",
+    "pyshacl": "0.30.1"
+  },
+  "development_buildings": 8,
+  "validation_buildings": 4,
+  "new_test_buildings": 12,
+  "new_test_generated": false,
+  "independent_test_seed_base": 5301001,
+  "seed_step": 101,
+  "grouping": "All corruptions stay with source building; geometric duplicates checked before evaluation",
+  "energy_specification": {
+    "primary_buildings": "all 12 fresh test buildings and six preselected historical/known diagnostic buildings",
+    "primary_inputs": [
+      "clean H0",
+      "missing H0",
+      "missing I4"
+    ],
+    "primary_methods": [
+      "Repaired-Full-V4",
+      "Adaptive-Routing",
+      "Repaired-RAEK-V5",
+      "RAEK-V5.1"
+    ],
+    "ablation_buildings": "fresh test 00,01,02 and known BSP 01,03,06",
+    "ablation_inputs": [
+      "missing H0",
+      "missing I4"
+    ],
+    "ablation_methods": [
+      "Without-Need",
+      "Without-Topology",
+      "Without-Transaction"
+    ],
+    "regimes": [
+      "uniform",
+      "differential"
+    ],
+    "inference_frozen_before_new_test_generation": true,
+    "failure_denominator": "all planned conversion/solver conditions; successful paired errors reported separately"
+  },
+  "validation_selection_result_sha256": "8c7652bfb933fb4d0ce7f00b477a7d5f80f9d65ee6f499bd535266474976fde4",
+  "status": "Method and numerical foundation frozen before fresh independent test generation"
+}

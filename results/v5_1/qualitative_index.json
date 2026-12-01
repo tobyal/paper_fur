@@ -1,25 +1,25 @@
 [
   {
     "file": "reports/v5_1/figures/case_clean.png",
-    "description": "v51_test_00__clean__H0：初始、最终与参考，红线为实际提交墙体。",
-    "source": "experiments/v5_1/matrix/v51_test_00__clean__H0/RAEK-V5.1/ec0aa03da2e5f28a"
+    "description": "v51_test_r1_00__clean__H0：初始、最终与参考，红线为实际提交墙体。",
+    "source": "experiments/v5_1/matrix/v51_test_r1_00__clean__H0/RAEK-V5.1/2ecb28eebb5142f8"
   },
   {
     "file": "reports/v5_1/figures/case_recovery.png",
-    "description": "v51_test_00__missing__H0：初始、最终与参考，红线为实际提交墙体。",
-    "source": "experiments/v5_1/matrix/v51_test_00__missing__H0/RAEK-V5.1/71857533db1c0544"
+    "description": "v51_test_r1_00__missing__H0：初始、最终与参考，红线为实际提交墙体。",
+    "source": "experiments/v5_1/matrix/v51_test_r1_00__missing__H0/RAEK-V5.1/c833c540cee4f931"
   },
   {
     "file": "reports/v5_1/figures/case_difficult.png",
-    "description": "v51_test_00__missing__I4：初始、最终与参考，红线为实际提交墙体。",
-    "source": "experiments/v5_1/matrix/v51_test_00__missing__I4/RAEK-V5.1/b9e7cf86ffea927d"
+    "description": "v51_test_r1_00__missing__I4：初始、最终与参考，红线为实际提交墙体。",
+    "source": "experiments/v5_1/matrix/v51_test_r1_00__missing__I4/RAEK-V5.1/34405fff9e269ec8"
   },
   {
     "file": "reports/v5_1/figures/transaction_case.png",
     "description": "橙色为实际目标；提案有益/有害判断仅来自参考侧评价。",
     "source": {
       "id": "1072_18_27_468_184__missing_interior_L3_S31__H4",
-      "folder": "experiments/v5_1/matrix/1072_18_27_468_184__missing_interior_L3_S31__H4/RAEK-V5.1/118205ec9d00ad9a",
+      "folder": "experiments/v5_1/matrix/1072_18_27_468_184__missing_interior_L3_S31__H4/RAEK-V5.1/1866f4d2967d4208",
       "decision": "Rollback",
       "quality": "harmful",
       "transaction": "L1:goal:365e682acaca:transaction:2"
@@ -27,13 +27,16 @@
   },
   {
     "file": "reports/v5_1/figures/identifiability_evidence.png",
-    "description": "同观测双真值采用同一预测；此图展示 stage 0/2/4 的实际证据和残留未恢复结构。",
+    "description": "stage 0/2/4 的底层墙体与空间投影；蓝色为预测、灰色为参考，重合处显示蓝色。水平分片、上层隔墙和开口证据未在墙体投影中显示；F1 为整栋建筑指标。",
     "source": "results/v5_1/identifiability_analysis.json"
   },
   {
-    "file": "reports/v5_1/figures/failed_scope_overlap.png",
-    "description": "冻结测试中的真实重叠失败；局部 proposed 合法，但与保留的 outside 空间组合后非法。",
-    "source": "experiments/v5_1/failure_diagnostics/v51_test_02__clean__H5"
+    "file": "reports/v5_1/figures/scope_revision_b0_r1.png",
+    "description": "B0 原始重叠失败与 R1 同输入诊断修订；该已接触案例不作为 R1 新独立测试。",
+    "source": [
+      "experiments/v5_1/failure_diagnostics/v51_test_02__clean__H5",
+      "experiments/v5_1/matrix/v51_test_02__clean__H5/RAEK-V5.1/ea1f1aa7d16baa56"
+    ]
   },
   {
     "file": "reports/v5_1/figures/canonical_geometry_change.png",

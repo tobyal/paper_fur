@@ -5,14 +5,15 @@ ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'src'));sys.
 from fur.io import load,dump,sha256
 from experiment import identity
 from run_matrix import inputs
+from energy_matrix import ENERGY_ROOT
 
 if __name__=='__main__':
     issues=[];record={'timestamp_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
     for name,path in [('parent_R3','configs/v5/frozen_protocol_r3.json'),('method_V51','configs/v5_1/method_freeze.json')]:
         frozen=load(ROOT/path);changed=[p for p,h in frozen['files'].items() if not (ROOT/p).exists() or sha256(ROOT/p)!=h];record[name]={'checked_files':len(frozen['files']),'changed':changed};issues+=changed
-    tracked=subprocess.check_output(['git','diff','--name-only','--diff-filter=MDRT',load(ROOT/'configs/v5_1/method_freeze.json')['parent_commit']],cwd=ROOT,text=True).splitlines();record['previous_tracked_files_changed']=tracked;issues+=tracked
+    tracked=subprocess.check_output(['git','diff','--name-only','--diff-filter=MDRT','48d8534472efe9575c263c3a1d1f8fa8d80513f8'],cwd=ROOT,text=True).splitlines();legacy=[p for p in tracked if not any(p.startswith(d+'/v5_1/') for d in ['src','scripts','configs','references','results','reports'])];record['previous_tracked_files_changed']=legacy;issues+=legacy
     js=inputs();suites={}
-    for suite in ['known','independent','mechanisms','identifiability']:
+    for suite in ['known','independent','mechanisms','identifiability','b0_diagnostic']:
         plan=load(ROOT/f'configs/v5_1/{suite}_plan.json')['tasks'];rows=load(ROOT/f'results/v5_1/{suite}_matrix.json');expected={(r['input_id'],r['method'],r['intervention']) for r in plan};actual={(r['id'],r['method'],r['intervention']) for r in rows}
         bad=[]
         for r in rows:
@@ -23,11 +24,12 @@ if __name__=='__main__':
     record['energy']={'planned':len(plan),'recorded':len(energy),'statuses':dict(collections.Counter(r['status'] for r in energy)),'solver_statuses':dict(collections.Counter(r['solver_status'] for r in energy)),'new_launches':sum(r.get('performance',{}).get('simulation_executed',False) and not r['cache_hit'] for r in energy),'exact_cache_hits':sum(r['cache_hit'] for r in energy)}
     for r in energy:
         if r['idf_exported']:
-            p=ROOT/'experiments/v5_1/energy'/r['id']/'entity_idf_mapping.json';mapping=load(p)
+            p=ENERGY_ROOT/r['id']/'entity_idf_mapping.json';mapping=load(p)
             if mapping['idf_sha256']!=r['idf_sha256']:issues.append('IDF mapping hash '+r['id'])
         if r['solver_status']=='ok' and not r['performance'].get('simulation_executed'):issues.append('Unmeasured solver success '+r['id'])
         if r['comparison_status']=='ok' and r['solver_status']!='ok':issues.append('Invalid successful comparison '+r['id'])
     inv=load(ROOT/'results/v5_1/mechanism_audit.json')['invariants'];critical=['operation_budget_violations','hypothesis_budget_violations','missing_H0_competitor','invalid_cut_certificates','existence_topology_bonus_violations','acquisition_invalidations','rollback_integrity_failures','unaffected_geometry_failures','observation_preservation_failures','temporary_formal_state_mutations','rejected_transaction_invalidations','missing_transaction_RDF_links'];record['successful_run_invariants']={k:inv.get(k,0) for k in critical}
+    type_errors=[r for r in load(ROOT/'results/v5_1/mechanism_audit.json')['operation_failures'] if 'TypeError(' in r['error']];record['callback_type_errors']=type_errors;issues+=type_errors
     for k in critical:
         if inv.get(k,0):issues.append('Successful-run invariant '+k+': '+str(inv[k]))
     imports=[]

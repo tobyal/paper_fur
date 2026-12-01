@@ -1,7 +1,7 @@
 {
   "case": {
     "id": "1072_18_27_468_184__missing_interior_L3_S31__H4",
-    "folder": "experiments/v5_1/matrix/1072_18_27_468_184__missing_interior_L3_S31__H4/RAEK-V5.1/118205ec9d00ad9a",
+    "folder": "experiments/v5_1/matrix/1072_18_27_468_184__missing_interior_L3_S31__H4/RAEK-V5.1/1866f4d2967d4208",
     "decision": "Rollback",
     "quality": "harmful",
     "transaction": "L1:goal:365e682acaca:transaction:2"
@@ -78,7 +78,7 @@
           "queried_geometries": 26,
           "formal_invalidation_on_acquisition": false
         },
-        "seconds": 0.7307026740163565,
+        "seconds": 0.7340298499912024,
         "cost": 1.0,
         "version": "306f9008ba11c82338c34de0f83e97ccbf18ac10e322702be7db3c477476d8de"
       }
@@ -106,6 +106,7 @@
     },
     "overlap_m2": 0.0,
     "canonical_error": null,
+    "preserved_spaces_in_validation": 0,
     "geometry_checks": {
       "valid": true,
       "paired_geometry_errors": [],

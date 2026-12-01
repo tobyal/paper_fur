@@ -1,14 +1,14 @@
 {
   "invariants": {
-    "successful_new_mechanism_runs": 1757,
+    "successful_new_mechanism_runs": 1794,
     "operation_budget_violations": 0,
     "hypothesis_budget_violations": 0,
-    "assessments": 33628,
+    "assessments": 34548,
     "missing_H0_competitor": 0,
-    "integer_cut_certificates": 23322,
+    "integer_cut_certificates": 22644,
     "invalid_cut_certificates": 0,
     "existence_topology_bonus_violations": 0,
-    "transactions": 7430,
+    "transactions": 7697,
     "rollback_integrity_failures": 0,
     "unaffected_geometry_failures": 0,
     "observation_preservation_failures": 0,
@@ -18,39 +18,22 @@
     "acquisition_invalidations": 0
   },
   "goal_types": {
-    "StructuralHypothesis": 6369,
-    "ComputationalAdmissibility": 1757,
-    "GeometricConnection": 3090,
-    "EngineeringRelation": 2789,
-    "SpatialSeparation": 1286,
-    "DomainCompatibility": 1071
+    "StructuralHypothesis": 6530,
+    "ComputationalAdmissibility": 1794,
+    "GeometricConnection": 3060,
+    "EngineeringRelation": 2890,
+    "SpatialSeparation": 1228,
+    "DomainCompatibility": 1165
   },
   "decisions": {
-    "Commit": 6296,
-    "Rollback": 1018,
-    "RetainAlternative": 116
+    "Commit": 6532,
+    "Rollback": 1000,
+    "RetainAlternative": 165
   },
   "operation_failures": [
     {
-      "method": "Without-Need",
-      "kind": "canonical",
-      "error": "TypeError('string indices must be integers')",
-      "count": 1002
-    },
-    {
-      "method": "Always-Recovery",
-      "kind": "canonical",
-      "error": "TypeError('string indices must be integers')",
-      "count": 159
-    },
-    {
-      "method": "Availability-aware",
-      "kind": "canonical",
-      "error": "TypeError('string indices must be integers')",
-      "count": 159
-    },
-    {
       "method": "RAEK-V5.1",
+      "intervention": "remove_dependency",
       "kind": "cross",
       "error": "required derived knowledge was not acquired",
       "count": 48

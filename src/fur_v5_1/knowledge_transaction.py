@@ -33,30 +33,33 @@ def goal_validation(goal,before,after,chosen,candidates,faces,engineering=None):
         return {'validator':'ComputationalAdmissibilityValidator','completed':ok and accepted,'prechecks_passed':ok,'residual':0. if ok and accepted else .5 if ok else 1.,'criterion':'prechecks plus actual acceptance by the specified solver; prechecks alone remain partial'}
     raise KeyError(typ)
 
-def validate(goal,before,proposed,candidates,chosen,probabilities,faces,config):
-    oldbounds=unary_union([shape(s['polygon']).boundary for s in before]);newbounds=unary_union([shape(s['polygon']).boundary for s in proposed]);selected=chosen.get('selected',[])
+def validate(goal,before,proposed,candidates,chosen,probabilities,faces,config,outside=()):
+    # Validate the proposed partition together with preserved spaces in the
+    # affected storey. Typed goal completion still uses its own local scope.
+    combined_before=list(outside)+before;combined_proposed=list(outside)+proposed
+    oldbounds=unary_union([shape(s['polygon']).boundary for s in combined_before]);newbounds=unary_union([shape(s['polygon']).boundary for s in combined_proposed]);selected=chosen.get('selected',[])
     observed=unary_union([wall_line(f) for f in faces if f['category']==0 and vertical(f) and min(v[2] for v in f['vertices'])>=min((s['z0'] for s in proposed),default=0)-.025 and max(v[2] for v in f['vertices'])<=max((s['z1'] for s in proposed),default=0)+.025])
     preservation=coverage(observed,newbounds)>=coverage(observed,oldbounds)-.002
-    overlap=sum(shape(a['polygon']).intersection(shape(b['polygon'])).area for i,a in enumerate(proposed) for b in proposed[i+1:] if min(a['z1'],b['z1'])>max(a['z0'],b['z0'])+.001)
+    overlap=sum(shape(a['polygon']).intersection(shape(b['polygon'])).area for i,a in enumerate(combined_proposed) for b in combined_proposed[i+1:] if min(a['z1'],b['z1'])>max(a['z0'],b['z0'])+.001)
     spatial=bool(proposed) and overlap<1e-6 and all(shape(s['polygon']).is_valid and s['area']>=config['minimum_space_area'] for s in proposed)
     relevance=not selected or all(coverage(line(candidates[i]),shape(goal['region']),.04)>=config['minimum_target_overlap'] for i in selected)
     evidence=not selected or (min(probabilities[i] for i in selected)>=config['minimum_piece_probability'] and
         np.average([probabilities[i] for i in selected],weights=[candidates[i]['length'] for i in selected])>=config['evidence_threshold'])
     engineering=None;error=None
-    try:_,engineering=finish(proposed,faces)
+    try:_,engineering=finish(combined_proposed,faces)
     except Exception as exc:error=repr(exc)
     semantic=bool(engineering and engineering['semantic']['conforms']);computational=bool(engineering and engineering['geometry']['valid'])
     typed=goal_validation(goal,before,proposed,chosen,candidates,faces,engineering)
     return {'TargetRelevance':relevance,'EvidenceConsistency':bool(evidence),'ObservationPreservation':bool(preservation),
         'SpatialConsistency':spatial,'EngineeringConsistency':semantic,'ComputationalAdmissibility':computational,
-        'typed_goal_validation':typed,'overlap_m2':overlap,'canonical_error':error,
+        'typed_goal_validation':typed,'overlap_m2':overlap,'canonical_error':error,'preserved_spaces_in_validation':len(outside),
         'geometry_checks':engineering['geometry'] if engineering else None,'semantic_checks':engineering['semantic'] if engineering else None}
 
-def decide(graph,goal,before,proposed,selected_before,candidates,search,probabilities,faces,config,index,policy='Transactional'):
+def decide(graph,goal,before,proposed,selected_before,candidates,search,probabilities,faces,config,index,policy='Transactional',outside=()):
     prefix=goal['id']+':transaction:'+str(index);snapshot={'spaces':before,'selected_walls':selected_before};before_hash=digest(snapshot)
     formal_names=[n for n in graph.names('KnowledgeAssertion') if n.startswith('formal:')]
     formal_state={n:{'state':graph.state(n),'geometryRef':graph.get(n,'geometryRef'),'geometryVersion':graph.get(n,'geometryVersion')} for n in formal_names}
-    chosen=search['chosen'];checks=validate(goal,before,proposed,candidates,chosen,probabilities,faces,config)
+    chosen=search['chosen'];checks=validate(goal,before,proposed,candidates,chosen,probabilities,faces,config,outside)
     hard=all(checks[k] for k in ['TargetRelevance','ObservationPreservation','SpatialConsistency','EngineeringConsistency','ComputationalAdmissibility'])
     supported=checks['EvidenceConsistency'] and search['evidence_gain_over_H0']>=config['acceptance_margin'] and search['competition_margin']>=config['competition_margin']
     domain=goal['type']=='DomainCompatibility' and checks['typed_goal_validation']['completed'] and bool(goal.get('domain_changes') or len(proposed)>len(before))

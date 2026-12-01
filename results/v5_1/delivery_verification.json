@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-01T05:35:19.318865+00:00",
+  "timestamp_utc": "2026-12-01T06:21:16.350561+00:00",
   "parent_R3": {
     "checked_files": 109,
     "changed": []
@@ -14,8 +14,8 @@
       "planned": 1620,
       "recorded": 1620,
       "statuses": {
-        "ok": 1581,
-        "failed": 39
+        "ok": 1614,
+        "failed": 6
       },
       "missing": [],
       "extra": [],
@@ -25,8 +25,8 @@
       "planned": 960,
       "recorded": 960,
       "statuses": {
-        "ok": 952,
-        "failed": 8
+        "ok": 954,
+        "failed": 6
       },
       "missing": [],
       "extra": [],
@@ -51,6 +51,16 @@
       "missing": [],
       "extra": [],
       "signature_mismatches": []
+    },
+    "b0_diagnostic": {
+      "planned": 192,
+      "recorded": 192,
+      "statuses": {
+        "ok": 192
+      },
+      "missing": [],
+      "extra": [],
+      "signature_mismatches": []
     }
   },
   "energy": {
@@ -62,8 +72,8 @@
     "solver_statuses": {
       "ok": 540
     },
-    "new_launches": 444,
-    "exact_cache_hits": 96
+    "new_launches": 271,
+    "exact_cache_hits": 269
   },
   "successful_run_invariants": {
     "operation_budget_violations": 0,
@@ -79,6 +89,7 @@
     "rejected_transaction_invalidations": 0,
     "missing_transaction_RDF_links": 0
   },
+  "callback_type_errors": [],
   "inference_reference_evaluator_imports": [],
   "shared_pool_inputs": 30,
   "shared_pool_mismatches": [],

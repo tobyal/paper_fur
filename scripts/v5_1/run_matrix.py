@@ -12,7 +12,7 @@ REPRESENTATIVE=['independent_bsp_01','independent_bsp_03','independent_bsp_06','
 
 def inputs():
     all=[]
-    for name in ['existing','development','validation','test','identifiability']:
+    for name in ['existing','development','validation','test','identifiability','b0']:
         p=ROOT/f'configs/v5_1/{name}_inputs.json'
         if p.exists():all+=load(p)
     return {j['id']:j for j in all}
@@ -21,6 +21,7 @@ def plan(suite):
     js=list(inputs().values())
     if suite=='known':js=[j for j in js if j['cohort'] in ['historical','independent'] and (j['variant']!='clean' or j['condition']=='H0')];methods=MAIN
     elif suite=='independent':js=[j for j in js if j['cohort']=='new_test'];methods=MAIN
+    elif suite=='b0_diagnostic':js=[j for j in js if j['cohort']=='new_test_b0'];methods=['RAEK-V5.1','Without-Need']
     elif suite=='mechanisms':js=[j for j in js if j['case_id'] in REPRESENTATIVE and ((j['variant']=='clean' and j['condition']=='H0') or (j['variant']!='clean' and j['condition'] in ['H0','H3','H5','I4']))];methods=MECHANISMS
     elif suite=='controls_probe':js=[j for j in js if j['case_id']=='v51_development_00' and ((j['variant']=='clean' and j['condition']=='H0') or (j['variant']!='clean' and j['condition'] in ['H0','H5','I4']))];methods=MECHANISMS
     elif suite=='identifiability':js=[j for j in js if j['cohort']=='identifiability'];methods=['RAEK-V5.1','Without-Need','Without-Transaction']

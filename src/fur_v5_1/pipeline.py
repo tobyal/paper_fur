@@ -86,7 +86,11 @@ def run(prepared,model,config,out,method='RAEK-V5.1',intervention=None):
         if kind=='initial_space' and any(shape(s['polygon']).intersection(region).area>.001 and shape(s['polygon']).difference(region).area>.001 for s in current):
             region=shape(l['footprint']);kind='storey';goal['actual_scope']={'kind':'storey','reason':'bounded initial-space interface no longer matches formal partition'}
         else:goal['actual_scope']=goal['scope']
-        before=[s for s in current if region.buffer(.001).covers(shape(s['polygon']).representative_point())];outside=[s for s in current if s not in before]
+        # A storey transaction replaces the complete storey, even when its
+        # observed domain has holes or an old space's representative point lies
+        # outside that domain. Retaining such a space caused B0 overlaps.
+        before=list(current) if kind=='storey' else [s for s in current if region.buffer(.001).covers(shape(s['polygon']).representative_point())]
+        outside=[s for s in current if s not in before]
         l['footprint']=mapping(region);lines=[shape(g) for g in l['observed_lines']]+[line(c) for c in selected[li]]
         if kind=='initial_space':lines.append(region.boundary)
         l['observed_lines']=[mapping(g) for w in lines for g in complete_segments(w.intersection(region))]
@@ -145,7 +149,7 @@ def run(prepared,model,config,out,method='RAEK-V5.1',intervention=None):
             if same:s.update(copy.deepcopy(same))
             else:s['id']='s51_'+digest([s['polygon'],s['z0'],s['z1']])[:20]
         extra=[cs[i] for i in chosen.get('selected',[])];proposed_faces=physical_faces(extra)
-        transaction=decide(graph,goal,before,proposed,selected[li],cs,result,probs,proposed_faces,config,len(transactions),policy)
+        transaction=decide(graph,goal,before,proposed,selected[li],cs,result,probs,proposed_faces,config,len(transactions),policy,outside=outside)
         transaction['full_before_spaces']=copy.deepcopy(all_spaces());transaction['full_proposed_spaces']=[copy.deepcopy(s) for k in formal for s in (outside+proposed if k==li else formal[k])]
         transaction['formal_walls_before']=[copy.deepcopy(c) for k in selected for c in selected[k]];transaction['formal_walls_proposed']=transaction['formal_walls_before']+copy.deepcopy(extra)
         transaction['affected_scope']=copy.deepcopy(goal['actual_scope'])
@@ -183,6 +187,15 @@ def run(prepared,model,config,out,method='RAEK-V5.1',intervention=None):
         ready=goal['id']+':ready:'+kind
         if not graph.get(ready,'geometryRef'):return {'execution_succeeded':False,'reason':'required derived knowledge was not acquired','new_candidates':0}
         data=graph.geom(ready)
+        if kind=='canonical':
+            # Broad controls intentionally allow this otherwise inapplicable
+            # operation. Execute its real check rather than treating the scope
+            # dictionary as a list of candidate geometries (B0 adapter error).
+            _,check=canonical_finish(all_spaces(),physical_faces())
+            valid=check['geometry']['valid'] and check['semantic']['conforms']
+            return {'execution_succeeded':True,'evidence_acquired':bool(valid),'new_candidates':0,
+                'computational_precheck':check['geometry'],'semantic_precheck':check['semantic'],
+                'actual_solver_executed':False,'formal_invalidation_on_acquisition':False}
         if kind=='domain':
             levels[li]=data['level'];levels[li]['domain_revision']=levels[li].get('domain_revision',0)+1;levels[li]['domain_version']=levels[li]['domain_revision'];goal['domain_changes']=data['changes'];goal['region']=levels[li]['footprint'];pools[li]=node_pool(levels[li],pools[li],faces,levels,target=goal)
             return {'execution_succeeded':True,'evidence_acquired':bool(data['changes']),'new_candidates':0,'domain_changes':data['changes'],'temporary_domain_only':True}

@@ -16,11 +16,12 @@ from fur_v5_1.engineering import assemble,digest
 from run_matrix import inputs,REPRESENTATIVE
 
 METHODS=['Independent-Selection','Fixed-pool-Joint','Separator-set-Reasoning','Full-Shared-Pool']
+RUN_ROOT=ROOT/'experiments/v5_1/shared_pool_r1'
 
 def one(j):
     p=load(ROOT/j['preparation']);config=load(ROOT/'configs/v5_1/protocol.json');model=load(ROOT/'configs/v5_1/evidence_model.json');config['evidence_threshold']=model['threshold'];cs=p['candidates'];probs=predict(cs,model);pool_sha=digest([cs,p['levels']]);rows=[]
     for method in METHODS:
-        out=ROOT/'experiments/v5_1/shared_pool'/j['id']/method;out.mkdir(parents=True,exist_ok=True);start=time.perf_counter()
+        out=RUN_ROOT/j['id']/method;out.mkdir(parents=True,exist_ok=True);start=time.perf_counter()
         try:
             graph=KnowledgeGraph(digest(p['normalized_faces'])[:16]);selected=[];ss=[];traces=[]
             for li,l in enumerate(p['levels']):
@@ -48,8 +49,8 @@ if __name__=='__main__':
     if a.one:one(next(j for j in js if j['id']==a.one))
     else:
         def launch(j):
-            out=ROOT/'experiments/v5_1/shared_pool'/j['id'];out.mkdir(parents=True,exist_ok=True)
+            out=RUN_ROOT/j['id'];out.mkdir(parents=True,exist_ok=True)
             with (out/'process.log').open('w') as log:return subprocess.run([sys.executable,__file__,'--one',j['id']],stdout=log,stderr=subprocess.STDOUT).returncode
         with concurrent.futures.ThreadPoolExecutor(max_workers=a.workers) as pool:
             for j,rc in zip(js,pool.map(launch,js)):print(j['id'],rc,flush=True)
-        dump(ROOT/'results/v5_1/shared_pool.json',[load(ROOT/'experiments/v5_1/shared_pool'/j['id']/m/'result.json') for j in js for m in METHODS])
+        dump(ROOT/'results/v5_1/shared_pool.json',[load(RUN_ROOT/j['id']/m/'result.json') for j in js for m in METHODS])

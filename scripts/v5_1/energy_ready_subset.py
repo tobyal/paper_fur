@@ -3,11 +3,12 @@ import sys,subprocess,concurrent.futures,fcntl,collections
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'src'));sys.path.insert(0,str(ROOT/'scripts/v5_1'))
 from fur.io import load
+from energy_matrix import ENERGY_ROOT
 
 if __name__=='__main__':
     tasks=[t for t in load(ROOT/'configs/v5_1/energy_plan.json')['tasks'] if t['cohort']=='new_test' and t['method']!='Reference'];counts=collections.Counter()
     def launch(t):
-        out=ROOT/'experiments/v5_1/energy'/t['id'];out.mkdir(parents=True,exist_ok=True)
+        out=ENERGY_ROOT/t['id'];out.mkdir(parents=True,exist_ok=True)
         with (out/'launch.lock').open('w') as lock:
             fcntl.flock(lock,fcntl.LOCK_EX)
             if not (out/'result.json').exists():

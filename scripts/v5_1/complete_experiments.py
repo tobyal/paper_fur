@@ -13,7 +13,7 @@ def run(script,*args):
 
 def split_audit():
     rows=[]
-    for split in ['development','validation','test','existing']:
+    for split in ['development','validation','test','existing','b0']:
         seen=set()
         for j in load(ROOT/f'configs/v5_1/{split}_inputs.json'):
             if j['case_id'] in seen:continue
@@ -36,6 +36,7 @@ def historical():
 def fresh():
     run('data.py','--split','test','--workers','20');split_audit()
     run('run_matrix.py','--suite','independent','--workers','28')
+    run('run_matrix.py','--suite','b0_diagnostic','--workers','24')
 
 if __name__=='__main__':
     frozen=load(ROOT/'configs/v5_1/method_freeze.json')

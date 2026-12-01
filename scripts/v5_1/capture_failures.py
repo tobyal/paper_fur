@@ -25,7 +25,7 @@ if __name__=='__main__':
         if path.exists():rows+=load(path)
     failures=[r for r in rows if r['status']=='failed' and r['method']=='RAEK-V5.1'];summaries=[]
     for r in failures:
-        out=ROOT/'experiments/v5_1/failure_diagnostics'/r['id'];out.mkdir(parents=True,exist_ok=True);snapshot={};captured=[]
+        out=ROOT/'experiments/v5_1/failure_diagnostics_r1'/r['id'];out.mkdir(parents=True,exist_ok=True);snapshot={};captured=[]
         if (out/'diagnosis.json').exists():
             old=load(out/'diagnosis.json')
             if old.get('source_code_signature')==freeze['code_signature'] and old.get('original_error')==r['error'] and 'full_formal_spaces_unchanged_at_halted_rejection' in old:

@@ -11,6 +11,7 @@ from experiment import identity
 from run_matrix import inputs,REPRESENTATIVE
 
 PRIMARY=['Repaired-Full-V4','Adaptive-Routing','Repaired-RAEK-V5','RAEK-V5.1']
+ENERGY_ROOT=ROOT/'experiments/v5_1/energy_r1'
 ABLATIONS=['Without-Need','Without-Topology','Without-Transaction']
 SPEC={'primary_buildings':'all 12 fresh test buildings and six preselected historical/known diagnostic buildings',
     'primary_inputs':['clean H0','missing H0','missing I4'],'primary_methods':PRIMARY,
@@ -19,7 +20,7 @@ SPEC={'primary_buildings':'all 12 fresh test buildings and six preselected histo
     'failure_denominator':'all planned conversion/solver conditions; successful paired errors reported separately'}
 
 def plan():
-    js=list(inputs().values());buildings=REPRESENTATIVE+[f'v51_test_{i:02}' for i in range(12)];ab=REPRESENTATIVE[:3]+[f'v51_test_{i:02}' for i in range(3)];tasks=[]
+    js=list(inputs().values());buildings=REPRESENTATIVE+[f'v51_test_r1_{i:02}' for i in range(12)];ab=REPRESENTATIVE[:3]+[f'v51_test_r1_{i:02}' for i in range(3)];tasks=[]
     for case in buildings:
         clean=next(j for j in js if j['case_id']==case and j['variant']=='clean' and j['condition']=='H0')
         for regime in SPEC['regimes']:
@@ -35,7 +36,7 @@ def load_graph(folder):
     meta=load(folder/'knowledge.json');g=KnowledgeGraph(meta['scope']);g.rdf.parse(folder/'knowledge.ttl',format='turtle');g.geometry=load(folder/'geometry_registry.json');g.updates=meta['updates'];return g
 
 def run(task):
-    out=ROOT/'experiments/v5_1/energy'/task['id'];out.mkdir(parents=True,exist_ok=True);j=inputs()[task['input_id']];r={**task,'inference_status':'not_checked','semantic_valid':False,'geometry_valid':False,'idf_exported':False,'solver_status':'not_run','comparison_status':'not_applicable','cache_hit':False};start=time.perf_counter();g=None;state=None
+    out=ENERGY_ROOT/task['id'];out.mkdir(parents=True,exist_ok=True);j=inputs()[task['input_id']];r={**task,'revision':'R1','raw_directory':str(out.relative_to(ROOT)),'inference_status':'not_checked','semantic_valid':False,'geometry_valid':False,'idf_exported':False,'solver_status':'not_run','comparison_status':'not_applicable','cache_hit':False};start=time.perf_counter();g=None;state=None
     try:
         if task['method']=='Reference':
             state,audit,g=assemble(load(ROOT/j['reference'])['spaces'],read_geo(ROOT/j['clean']));r['inference_status']='reference';g.save(out/'input_graph');r['source_sha256']=sha256(ROOT/j['reference'])
@@ -62,7 +63,7 @@ def run(task):
             for key in ['idf_surface','shared_interface','space']:g.link(failure,'affects','engineering:'+link[key])
         g.save(out/'solver_graph');r['solver_goal_count']=len(goal_names);r['status']='ok' if performance['status']=='ok' else 'solver_failed'
         if task['method']!='Reference':
-            refout=ROOT/'experiments/v5_1/energy'/(task['case_id']+'__Reference__'+task['regime']);ref=load(refout/'result.json')
+            refout=ENERGY_ROOT/(task['case_id']+'__Reference__'+task['regime']);ref=load(refout/'result.json')
             if performance['status']=='ok' and ref['solver_status']=='ok':
                 r['comparison_status']='running'
                 comparison=compare(state['spaces'],load(refout/'state.json')['spaces'],performance['source_directory'],ref['performance']['source_directory']);dump(out/'comparison.json',comparison);r['energy_comparison']=comparison['building_and_zone'];r['comparison_status']='ok'
@@ -77,7 +78,7 @@ if __name__=='__main__':
     if a.one:print(run(next(t for t in tasks if t['id']==a.one))['status'],flush=True)
     else:
         def launch(t):
-            out=ROOT/'experiments/v5_1/energy'/t['id'];out.mkdir(parents=True,exist_ok=True)
+            out=ENERGY_ROOT/t['id'];out.mkdir(parents=True,exist_ok=True)
             with (out/'launch.lock').open('w') as lock:
                 fcntl.flock(lock,fcntl.LOCK_EX)
                 if not (out/'result.json').exists():

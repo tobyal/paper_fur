@@ -17,7 +17,7 @@ COUNTS=['operation_count','hypothesis_count','seconds','inference_seconds','peak
 def write_csv(path,rows):
     keys=list(dict.fromkeys(k for r in rows for k in r))
     with path.open('w',newline='',encoding='utf-8-sig') as f:
-        w=csv.DictWriter(f,keys);w.writeheader();w.writerows([{k:json.dumps(v,ensure_ascii=False) if isinstance(v,(dict,list)) else v for k,v in r.items()} for r in rows])
+        w=csv.DictWriter(f,keys,lineterminator='\n');w.writeheader();w.writerows([{k:json.dumps(v,ensure_ascii=False) if isinstance(v,(dict,list)) else v for k,v in r.items()} for r in rows])
 
 def mean(values):
     a=[v for v in values if v is not None];return float(np.mean(a)) if a else None
@@ -47,11 +47,11 @@ def paired(rows):
             other={r['id']:r for r in rr if r['method']==method}
             for key in ['space_f1','wall_surface_f1','adjacency_f1','false_added_wall_area_m2','operation_count']:
                 grouped=collections.defaultdict(list);condition_pairs=0
-                for id in full.keys()&other.keys():
+                for id in sorted(full.keys()&other.keys()):
                     a,b=value(full[id],key),value(other[id],key)
                     if a is None or b is None:continue
                     grouped[full[id]['case_id']].append(a-b);condition_pairs+=1
-                x=np.array([np.mean(v) for v in grouped.values()]);n=len(x)
+                x=np.array([np.mean(grouped[b]) for b in sorted(grouped)]);n=len(x)
                 if not n:continue
                 boot=np.mean(x[rng.integers(0,n,size=(5000,n))],axis=1)
                 records.append({'cohort':cohort,'comparison':'RAEK-V5.1 minus '+method,'metric':key,'building_pairs':n,'condition_pairs':condition_pairs,'difference':float(x.mean()),'ci95_low':float(np.quantile(boot,.025)),'ci95_high':float(np.quantile(boot,.975)),'bootstrap_unit':'source building; all corruptions together','replicates':5000,'seed':5151,'missing_policy':'failed Space F1=0; other metrics require available pair'})
@@ -85,7 +85,7 @@ def audits(rows):
         graph=load(out/'final_graph/knowledge.json');edge={(e['source'],e['relation'],e['target']) for e in graph['edges']};nodes={n['id']:n for n in graph['nodes']}
         for op in reasoning['records']:
             result=op['result'];audit['acquisition_invalidations']+=bool(result.get('formal_invalidation_on_acquisition',False))
-            if not result.get('execution_succeeded',True):operation_errors[(r['method'],op['kind'],result.get('error',result.get('reason','unspecified')))]+=1
+            if not result.get('execution_succeeded',True):operation_errors[(r['method'],r.get('intervention'),op['kind'],result.get('error',result.get('reason','unspecified')))]+=1
         for t in inf['transactions']:
             decisions[t['decision']]+=1;audit['transactions']+=1;audit['rollback_integrity_failures']+=not t['rollback_exact'];audit['unaffected_geometry_failures']+=not t['unaffected_spaces_unchanged'];audit['observation_preservation_failures']+=not t['observed_faces_unchanged'];audit['temporary_formal_state_mutations']+=not t['formal_dependencies_unchanged_during_validation']
             audit['rejected_transaction_invalidations']+=t['decision']!='Commit' and bool(t.get('invalidated'))
@@ -102,7 +102,7 @@ def audits(rows):
             prep=load(ROOT/j['preparation']);clean=read_geo(ROOT/j['clean']);initial=next(x for x in pool_metrics(prep['candidates'],prep,clean) if x['pool']=='V3_all');final=next(x for x in pool_metrics(inf['candidates'],prep,clean) if x['pool']=='V3_all')
             dynamic.append({'id':r['id'],'case_id':r['case_id'],'method':r['method'],'initial_pool_sha256':digest(prep['candidates']),'initial':initial,'final':final,'new_covered_missing_area_m2':final['covered_missing_interior_area_m2']-initial['covered_missing_interior_area_m2'],'new_false_candidate_area_m2':final['false_candidate_area_m2']-initial['false_candidate_area_m2'],'note':'final is accumulated acquired evidence inventory; scoped views may retain unused alternatives'})
         if idx%100==0:print('audit',idx,len(unique),flush=True)
-    result={'invariants':dict(audit),'goal_types':dict(goaltypes),'decisions':dict(decisions),'operation_failures':[{'method':m,'kind':k,'error':e,'count':n} for (m,k,e),n in operation_errors.items()],'scope':'unique successful versioned runs across formal suites; failures retained separately'}
+    result={'invariants':dict(audit),'goal_types':dict(goaltypes),'decisions':dict(decisions),'operation_failures':[{'method':m,'intervention':it,'kind':k,'error':e,'count':n} for (m,it,k,e),n in operation_errors.items()],'scope':'unique successful versioned runs across formal suites; failures retained separately'}
     dump(OUT/'mechanism_audit.json',result);dump(OUT/'dynamic_acquisition.json',dynamic);dump(OUT/'proposal_replay.json',txrows);dump(OUT/'qualitative_candidates.json',qual);dump(OUT/'tolerant_boundary_metrics.json',supp);write_csv(OUT/'proposal_replay.csv',txrows)
     return result
 
@@ -146,7 +146,7 @@ def energy_summary():
     for (cohort,method,regime),rr in sorted(groups.items()):
         result={'cohort':cohort,'method':method,'regime':regime,'planned':len(rr),'idf_exported':sum(r['idf_exported'] for r in rr),'solver_success':sum(r['solver_status']=='ok' for r in rr),'paired_errors_available':sum(r['comparison_status']=='ok' for r in rr),'new_solver_launches':sum(r.get('performance',{}).get('simulation_executed',False) and not r['cache_hit'] for r in rr),'cache_hits':sum(r['cache_hit'] for r in rr)}
         for channel in ['heating','cooling']:
-            keys=set(k for r in rr for k in r.get('energy_comparison',{}).get(channel,{}))
+            keys=sorted(set(k for r in rr for k in r.get('energy_comparison',{}).get(channel,{})))
             for key in keys:result[channel+'_'+key]=mean([mean([r.get('energy_comparison',{}).get(channel,{}).get(key) for r in rr if r['case_id']==b]) for b in sorted({r['case_id'] for r in rr})])
         out.append(result)
     dump(OUT/'energy_summary.json',out);write_csv(OUT/'energy_summary.csv',out)

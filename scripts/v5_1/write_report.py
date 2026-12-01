@@ -8,21 +8,24 @@ from run_matrix import MAIN,MECHANISMS
 
 R=ROOT/'results/v5_1';D=ROOT/'reports/v5_1'
 def f(x,n=4):return '—' if x is None else f'{x:.{n}f}'
-def table(headers,rows):return ['|'+'|'.join(headers)+'|','|'+'|'.join(['---']*len(headers))+'|']+['|'+'|'.join(str(v) for v in row)+'|' for row in rows]
+def table(headers,rows):return ['','|'+'|'.join(headers)+'|','|'+'|'.join(['---']*len(headers))+'|']+['|'+'|'.join(str(v) for v in row)+'|' for row in rows]+['']
 
 if __name__=='__main__':
     main=load(R/'main_summary.json');conditions=load(R/'condition_summary.json');paired=load(R/'paired_building_bootstrap.json');mechanisms=load(R/'mechanism_summary.json');energy=load(R/'energy_matrix.json');es=load(R/'energy_summary.json');audit=load(R/'mechanism_audit.json');freeze=load(ROOT/'configs/v5_1/method_freeze.json');known=load(R/'known_matrix.json');fresh=load(R/'independent_matrix.json');mrows=load(R/'mechanisms_matrix.json');failure=load(R/'failures.json');shared=load(R/'shared_pool.json');replay=load(R/'proposal_replay.json');ident=load(R/'identifiability_analysis.json');dynamic=load(R/'dynamic_acquisition.json');dep=load(R/'dependency_interventions.json');foundation=load(R/'foundation_energy.json')
     get=lambda co,m:next(r for r in main if r['cohort']==co and r['method']==m)
     full=get('new_test','RAEK-V5.1');v4=get('new_test','Repaired-Full-V4');v5=get('new_test','Repaired-RAEK-V5');ci=next(r for r in paired if r['cohort']=='new_test' and r['comparison']=='RAEK-V5.1 minus Repaired-Full-V4' and r['metric']=='space_f1')
     total_solver=sum(r['solver_status']=='ok' for r in energy);launches=sum(r.get('performance',{}).get('simulation_executed',False) and not r['cache_hit'] for r in energy);hits=sum(r['cache_hit'] for r in energy)
-    lines=['# RAEK-V5.1 实验报告','','## 主要结果与结论边界','',
+    lines=['# RAEK-V5.1 R1 实验报告','','## 主要结果与结论边界','',
       f'本次完成基础修订、目标/依赖/证据/事务机制实现、冻结后独立评价和实际全年 EnergyPlus。V5.1 在 12 栋新测试建筑、96 个输入上的建筑平均 Space F1 为 **{f(full["space_f1"])}**；修订后 V4 为 **{f(v4["space_f1"])}**，修订后 V5 为 **{f(v5["space_f1"])}**。相对 V4 的配对差为 {f(ci["difference"])}，建筑 bootstrap 95% 区间为 [{f(ci["ci95_low"])}, {f(ci["ci95_high"])}]。不能据此宣称新方法已全面优于修订后的强基线。',
       f'基础边界修订在固定旧空间/墙体条件下，使原已知 BSP 的 RAEK 72 个条件从 0/72 提升为 72/72；扩展的公共基础实验为 {sum(r["status"]=="ok" for r in foundation)}/{len(foundation)}。这是下游数值兼容性收益，不是新知识推理恢复精度的收益。',
       f'新方法独立测试推断成功 {full["successes"]}/{full["conditions"]}；失败保留并在 Space F1 中计零。E8 预选 {len(energy)} 个参考/方法/工况组合，真实引擎成功 {total_solver}/{len(energy)}；本轮新启动 {launches} 次、精确内容缓存命中 {hits} 次。转换失败也计入预选总分母，热需求误差只对双方成功的配对计算。',
       '', '本报告只总结已测结果。事务并未消除有害更新，拓扑模块不预设有效，同观测不可辨识性也不被描述为已解决。实现、参数和限制见 [复现说明](METHODS_AND_REPRODUCIBILITY.md)。',
       '', '## 数据与执行记录','',
-      f'方法冻结：`{freeze["timestamp_utc"]}`，代码签名 `{freeze["code_signature"]}`。新开发 8 栋、验证 4 栋；模型与方法选定后才生成独立 12 栋。已知 12 栋 BSP 与历史 12 栋用于诊断比较，不重新称作盲测。新各划分及既有来源未发现精确几何重复；所有缺损版本按建筑分组。',
+      f'R1 方法冻结：`{freeze["timestamp_utc"]}`，代码签名 `{freeze["code_signature"]}`。新开发 8 栋、验证 4 栋；R1 仅修正确定性实现错误，保留 B0 选定模型与参数，重新冻结后以种子基数 5401001 生成独立 12 栋。已知 BSP、历史建筑及已查看的 B0 12 栋均是诊断数据，不重新称作盲测。新各划分及既有来源未发现精确几何重复；所有缺损版本按建筑分组。',
       f'主表共 {len(known)+len(fresh)} 条：历史/已知 {len(known)} 条，冻结后独立 {len(fresh)} 条。机制表 {len(mrows)} 条；同池选择 {len(shared)} 条；可辨识性 {len(load(R/"identifiability_matrix.json"))} 条。重叠表使用同一个内容寻址结果，不能相加宣称独立运行次数。',
+      '', '## B0 → R1 的科学修订','',
+      'B0 的完整源码、结果和初次报告保存在 [提交 ea9c45c](https://github.com/tobyal/paper_fur/tree/ea9c45cd026a75526ccd9ff6851110c98aee2841)。原始数据和版本化输出没有覆写。B0 已经看过的测试不再作为 R1 独立测试。最终审计发现整层替换漏纳入旧空间、回退比较范围不一致，以及 Always/Availability canonical 调用的类型错误。R1 修正这些确定性错误，并在另一次冻结后生成新的独立评价数据；没有使用测试分数调整模型、阈值或预算。详见 [修订记录](../../references/v5_1/SCIENTIFIC_REVISIONS.md)。',
+      'R1 回归门：7 个旧失败案例均完成、12 个开发控制条件通过、39 次 canonical 控制调用真实执行且无错误、固定参数验证集 32 条通过，另有 64 条机制开发检查通过。B0 的 E2 效率/Without-Need 结论因控制分支错误受混杂，不作为 R1 机制效果的证据。',
       '', '## E1：基础诊断和因果分离','',
       '完整 D1–D7、数值修订与模型同池对照见 [FOUNDATION_DIAGNOSTICS.md](FOUNDATION_DIAGNOSTICS.md)。最终 A1 完整墙体检查及加入未选候选的不变量通过；初版 A0 中的亚毫米重复候选问题已显式撤回、修订并归档。D4 使用真实完整墙体替换不完整墙体，只在评价侧构造；D5/D6 的支持阈值 Oracle 是候选池诊断，不是全局最优上界。',
       '共享界面先计算一次，再生成互反两侧边界；原建筑空间保持，热工数值空间单独记录。300 个基础工况包含真实模拟及可核对的精确缓存，原始失败开发轮没有删除。微小区可能被数值扩大，工程可计算性不等同于空间真实性。',
@@ -57,7 +60,8 @@ if __name__=='__main__':
     wo=get('new_test','Without-Topology');lines+=['',f'独立主表移除拓扑后 Space F1 为 {f(wo["space_f1"])}，完整方法为 {f(full["space_f1"])}。不能把实际计算了最小割解释为已经证明它改善结果。全部整数割证书、实际新增候选和未进入正式结构的备选均保留。',
       '', '## E5：事务式修订','', '以下是端到端实际轨迹，策略分叉后不再拥有相同提案集合：']
     lines+=table(['方法','Space F1','提交/输入','备选/输入','回退/输入','有益接受/提案','有害接受/提案'],[[m,f(gm(m)['space_f1']),f(gm(m)['committed_transactions'],2),f(gm(m)['alternative_transactions'],2),f(gm(m)['rollback_transactions'],2),str(sum(r.get('beneficial_accepted',0) for r in rr))+'/'+str(sum(r.get('beneficial_proposals',0) for r in rr)),str(sum(r.get('harmful_accepted',0) for r in rr))+'/'+str(sum(r.get('harmful_proposals',0) for r in rr))] for m in ['Without-Revision','Unconditional-Update','Validation-only','RAEK-V5.1'] for rr in [[r for r in mrows if r['method']==m and r.get('intervention') is None]]])
-    lines+=['','为单独分析验收，还对完整方法的每个实际提案复位到同一之前状态。下面仅列独立测试提案，不能当作完整策略性能：']
+    lines+=['','端到端 Without-Revision 关闭初始候选评估后的动态获取与反馈，仍可接受初始提案，因此其提交数不为零。Validation-only 记录检查但不据此回退，与 Unconditional-Update 的正式几何决策相同；两者在本实现中不能提供独立验收增益。',
+      '', '为单独分析验收，还对完整方法的每个实际提案复位到同一之前状态。下面仅列独立测试提案，不能当作完整策略性能；回放表中的 Without-Revision 表示对当前给定提案一律不更新，与上表保留初始评估的端到端控制定义不同：']
     lines+=table(['同提案验收策略','有益接受/提案','有害接受/提案','中性接受/提案'],[[p,*[str(sum(r['accepted'] for r in replay if r['cohort']=='new_test' and r['policy']==p and r['quality']==q))+'/'+str(sum(1 for r in replay if r['cohort']=='new_test' and r['policy']==p and r['quality']==q)) for q in ['beneficial','harmful','neutral']]] for p in ['Without-Revision','Unconditional-Update','Validation-only','Transactional']])
     lines+=['','有益/有害先按 Space F1 变化判断，空间不变时再按墙 F1；参考结构只在评价器中使用。验证通过不等于真结构正确，当前机制仍可能接受有害更新，也可能拒绝有益更新。Rollback 保证的是状态可恢复，不保证判别器无误。',
       '', '## E6：可辨识性与证据增量','']
@@ -70,23 +74,28 @@ if __name__=='__main__':
       f'全部 {len(energy)} 个预选组合中，IDF 成功导出 {sum(r["idf_exported"] for r in energy)}，引擎实际接受 {total_solver}，成功误差配对 {sum(r["comparison_status"]=="ok" for r in energy)}。其中参考模型 {sum(r["method"]=="Reference" for r in energy)} 个；参考也通过同一共享界面与 RDF 导出管线。主推断表范围大于能耗子集，不能用本子集的高成功率替代全推断域的失败记录。']
     lines+=table(['方法','工况','引擎成功/预选','成功配对','供暖建筑相对误差','制冷建筑相对误差'],[[m,reg,str(sum(r['solver_status']=='ok' for r in rr))+'/'+str(len(rr)),str(sum(r['comparison_status']=='ok' for r in rr)),f(mean([mean([r.get('energy_comparison',{}).get('heating',{}).get('building_relative_error') for r in rr if r['case_id']==b]) for b in sorted({r['case_id'] for r in rr})])),f(mean([mean([r.get('energy_comparison',{}).get('cooling',{}).get('building_relative_error') for r in rr if r['case_id']==b]) for b in sorted({r['case_id'] for r in rr})]))] for m in ['Reference','Repaired-Full-V4','Adaptive-Routing','Repaired-RAEK-V5','RAEK-V5.1','Without-Need','Without-Topology','Without-Transaction'] for reg in ['uniform','differential'] for rr in [[r for r in energy if r['method']==m and r['regime']==reg]]])
     lines+=['','误差为成功配对的建筑宏平均。空间级按体积重叠分配进行守恒核算，不是将预测空间物理重切后再模拟。逐时 RMSE/MAE、空间热需求、峰值误差、未映射能量及不同 cohort 完整见 [energy_summary.csv](../../results/v5_1/energy_summary.csv) 和 [energy_matrix.json](../../results/v5_1/energy_matrix.json)。IdealLoads 结果为热需求，非真实 HVAC 用电。',
-      '', '## 失败、审计与尚未解决的问题','']
+      '', '差异化工况的空间级与逐时误差（四个主要方法采用相同预选输入）：']
+    def e_macro(rr,channel,key):return mean([mean([r.get('energy_comparison',{}).get(channel,{}).get(key) for r in rr if r['case_id']==b]) for b in sorted({r['case_id'] for r in rr})])
+    lines+=table(['方法','供暖空间 NMAE','制冷空间 NMAE','供暖逐时 RMSE kWh','制冷逐时 RMSE kWh','供暖峰值相对误差','制冷峰值相对误差'],[[m,*[f(e_macro(rr,ch,key)) for key in ['crosswalk_annual_zone_nmae','building_hourly_rmse_kwh','building_peak_hourly_kw_relative_error'] for ch in ['heating','cooling']]] for m in ['Repaired-Full-V4','Adaptive-Routing','Repaired-RAEK-V5','RAEK-V5.1'] for rr in [[r for r in energy if r['method']==m and r['regime']=='differential']]])
+    lines+=['','## 失败、审计与尚未解决的问题','']
     counts=collections.Counter((r['method'],r['error']) for r in failure);lines+=table(['方法','错误（保留原异常）','记录数'],[[m,error.replace('|','/'),str(n)] for (m,error),n in counts.most_common()])
-    lines+=['','上述包含机制消融，存在同输入多方法相同失败，不能当作独立建筑数。完整逐案例异常见 [failures.json](../../results/v5_1/failures.json)。对完整方法另用冻结代码进行只增加观测的诊断回放，保存失败正式几何、事务和依赖状态，见 [failure_diagnostics.json](../../results/v5_1/failure_diagnostics.json)；回放不替换原失败分数。',
-      '', '**独立测试的具体实现缺陷：** `v51_test_02__clean__H5` 的楼层域修订中，`pipeline.scope` 即使作用域是整层，仍用空间代表点是否在域内划分 `before/outside`。一个面积 344.620864 m² 的原空间因代表点判定被放入 outside，域重建又覆盖了它的部分范围。局部验证只检查 proposed，未检查 proposed 与 outside 的组合；提交 `outside + proposed` 后，两个实际重叠面积分别达到 164.505600 和 141.365264 m²。最终统一边界检查拒绝了模型。这不是求解器短边噪声，而是整层替换集合与事务验证作用域不一致。冻结后的诊断确认相同错误可复现；本轮保留原失败，不把事后修正混入独立成绩。后续修订需要整层范围纳入全部原空间，并在提交前验证组合后的完整受影响状态。']
+    lines+=['','失败汇总覆盖主表与机制表；本轮这些失败均来自 CCR-Full 或 GeometryEvidence 的空空间输出。同输入多方法失败不能当作独立建筑数。完整逐案例异常见 [failures.json](../../results/v5_1/failures.json)。R1 完整方法没有推断失败，因此 [failure_diagnostics.json](../../results/v5_1/failure_diagnostics.json) 为空；B0 的实际失败状态、事务和依赖诊断仍在归档中保留，未用修订后的成功替换原失败分数。',
+      '', '**已修复的 B0 失败仍保留：** `v51_test_02__clean__H5` 曾因整层代表点筛选漏纳入一个 344.620864 m² 的旧空间，产生 164.505600 和 141.365264 m² 的重叠。另有 6 个 H4 反例的实际正式空间未变，但 before/after 比较范围不同导致中止断言。R1 纳入整层全部旧空间、验证 proposed 与保留空间的组合，7 个已知反例通过回归检查。B0 原失败分数不被替换，见 [B0 诊断](../../results/v5_1/revisions/b0/failure_diagnostics.json) 和 [R1 回归](../../results/v5_1/regression_r1.json)。']
+    oldrows=load(R/'revisions/b0/independent_matrix.json');diagnostic=load(R/'b0_diagnostic_matrix.json');lines+=['','同一批 B0 已接触建筑上的修订前后比较，仅用于诊断修订，不能与新的独立评价混合：']
+    lines+=table(['方法','B0 成功/96','R1 诊断成功/96','B0 Space F1','R1 同输入 Space F1'],[[m,str(sum(r['status']=='ok' for r in oldrows if r['method']==m))+'/96',str(sum(r['status']=='ok' for r in diagnostic if r['method']==m))+'/96',f(macro([r for r in oldrows if r['method']==m],'space_f1')),f(macro([r for r in diagnostic if r['method']==m],'space_f1'))] for m in ['RAEK-V5.1','Without-Need']])
     diagnoses=load(R/'failure_diagnostics.json');halted=[r for r in diagnoses if r.get('halted_transaction',{}).get('id')]
     if halted:
         lines+=['','历史/已知 H4 的中止断言另行核查：']
         lines+=table(['输入','停止时决策','局部哈希检查','完整正式空间实际未变'],[[r['id'],r['halted_transaction']['decision'],str(r['halted_transaction']['rollback_exact']),str(r['full_formal_spaces_unchanged_at_halted_rejection'])] for r in halted])
         lines+=['','若完整正式空间未变而局部哈希检查失败，说明 before/after 比较集合不一致，属于回退审计的作用域错误，不能称为实际几何被回退破坏。它仍导致程序无法交付结果，因此主表继续计失败。']
     invariants=audit['invariants'];lines+=table(['执行证据/不变量','实际计数'],[[k,str(v)] for k,v in invariants.items()]);lines+=['','目标类型实际计数：`'+str(audit['goal_types'])+'`。以上审计针对成功保存的推断记录；失败状态的诊断回放单列，不用成功样本覆盖失败。','', '成功结束的整次推断中，仍可能有单个操作执行失败：']
-    lines+=table(['方法','操作','错误','次数'],[[r['method'],r['kind'],r['error'].replace('|','/'),str(r['count'])] for r in audit['operation_failures']])
+    lines+=table(['方法','干预','操作','错误','次数'],[[r['method'],str(r.get('intervention')),r['kind'],r['error'].replace('|','/'),str(r['count'])] for r in audit['operation_failures']])
     lines += [
       '', '主要限制：', '',
       '- 修订后的 V4 是强基线，新增机制的总体优势尚未建立；需要按条件和配对区间区分局部收益。',
       '- 最小割及知识依赖有真实计算记录，但计算参与不等于独立精度贡献；部分消融可能无效。',
-      '- Without-Goal 是获取范围与完成规则的消融，保留了目标相关性验收；不能把它解释为完全移除所有目标语义。Always/Availability 中不适用调用的失败也需与实质性恢复收益分开。',
-      '- 事务验收仍依赖不完美的候选概率与局部检查。局部通过不保证整栋建筑的最终热区无重叠；该失败不能被数值成功样本抵消。',
+      '- Without-Goal 是获取范围与完成规则的消融，保留了目标相关性验收；不能把它解释为完全移除所有目标语义。R1 的 Always/Availability 没有操作异常，但仍存在不适用调用，其计算开销与实质性恢复收益分开报告。',
+      '- 事务验收仍依赖不完美的候选概率。R1 修复了 B0 的作用域实现错误，仍不意味着通过验收的墙体必然真实或所有分布下均可计算。',
       '- 不可辨识观测无法确定唯一真结构；即使增加真实证据，当前获取与验收规则仍有未恢复情况。',
       '- 1LSB 的旧精确相交指标对微小坐标偏移敏感。补充容差指标单独提供，不覆写或选择性替代旧指标。',
       '- 12 栋新 BSP 测试仍属于有限程序化分布；历史案例不等于新的真实外部验证集。',

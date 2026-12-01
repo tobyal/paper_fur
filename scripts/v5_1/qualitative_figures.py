@@ -50,7 +50,7 @@ if __name__=='__main__':
             c=inf['candidates'][i]
             if abs(c['z0']-z)<.01:lines(axes[1],line(c),'#d32f2f',2.1)
         axes[1].set_title('V5.1 final + committed walls')
-        spaces(axes[2],load(ROOT/j['reference'])['spaces'],z,'#111111');axes[2].set_title('Reference (evaluation only)');fig.suptitle(r['id']+' | Space F1 = '+f'{r["metrics"]["space_f1"]:.3f}')
+        spaces(axes[2],load(ROOT/j['reference'])['spaces'],z,'#111111');axes[2].set_title('Reference (evaluation only)');fig.suptitle(r['id']+' | Building F1 = '+f'{r["metrics"]["space_f1"]:.3f}')
         save(fig,'case_'+tag,r['id']+'：初始、最终与参考，红线为实际提交墙体。',r['inference_directory'])
     # Targeted local proposal with an actual retained/rejected or harmful decision.
     qs=load(ROOT/'results/v5_1/qualitative_candidates.json');q=next((q for q in qs if q['quality']=='harmful' and q['decision']!='Commit'),qs[0] if qs else None)
@@ -75,17 +75,21 @@ if __name__=='__main__':
     # Same observed geometry with two truths, followed by the strongest evidence stage.
     rows=load(ROOT/'results/v5_1/identifiability_matrix.json');rr=[r for r in rows if r['case_id']=='identifiability_00' and r['method']=='RAEK-V5.1'];fig,axes=plt.subplots(2,3,figsize=(12,7))
     for col,stage in enumerate([0,2,4]):
-        r=next(r for r in rr if jobs[r['id']]['stage']==stage and r['variant']=='partitioned');inf=load(ROOT/r['inference_directory']/'inference.json');j=jobs[r['id']];z=0.;z1=min(s['z1'] for s in inf['state']['architectural_spaces']);walls(axes[0,col],read_geo(ROOT/j['path']),z,z1);axes[0,col].set_title('Observed evidence stage '+str(stage));axes[0,col].set_aspect('equal');spaces(axes[1,col],inf['state']['architectural_spaces'],z,'#1565c0');spaces(axes[1,col],load(ROOT/j['reference'])['spaces'],z,'#aaaaaa');axes[1,col].set_title('Prediction / reference | F1 '+f'{r["metrics"]["space_f1"]:.3f}')
-    save(fig,'identifiability_evidence','同观测双真值采用同一预测；此图展示 stage 0/2/4 的实际证据和残留未恢复结构。','results/v5_1/identifiability_analysis.json')
-    failed=load(ROOT/'results/v5_1/failure_diagnostics.json')
+        r=next(r for r in rr if jobs[r['id']]['stage']==stage and r['variant']=='partitioned');inf=load(ROOT/r['inference_directory']/'inference.json');j=jobs[r['id']];z=0.;z1=min(s['z1'] for s in inf['state']['architectural_spaces']);walls(axes[0,col],read_geo(ROOT/j['path']),z,z1);axes[0,col].set_title('Ground-floor observed walls | stage '+str(stage));axes[0,col].set_aspect('equal');spaces(axes[1,col],load(ROOT/j['reference'])['spaces'],z,'#aaaaaa');spaces(axes[1,col],inf['state']['architectural_spaces'],z,'#1565c0');axes[1,col].set_title('Blue: prediction, grey: reference\nBuilding F1 '+f'{r["metrics"]["space_f1"]:.3f}')
+    save(fig,'identifiability_evidence','stage 0/2/4 的底层墙体与空间投影；蓝色为预测、灰色为参考，重合处显示蓝色。水平分片、上层隔墙和开口证据未在墙体投影中显示；F1 为整栋建筑指标。','results/v5_1/identifiability_analysis.json')
+    failed=load(ROOT/'results/v5_1/revisions/b0/failure_diagnostics.json')
     item=next((r for r in failed if r['id']=='v51_test_02__clean__H5'),None)
     if item:
-        ss=load(ROOT/item['raw_directory']/'failed_state.json')['formal']['1'];by={s['id']:s for s in ss};fig,ax=plt.subplots(figsize=(7,5));spaces(ax,ss,3.2,'#555555')
+        ss=load(ROOT/item['raw_directory']/'failed_state.json')['formal']['1'];by={s['id']:s for s in ss};fig,axes=plt.subplots(1,2,figsize=(11,5));ax=axes[0];spaces(ax,ss,3.2,'#555555')
         for pair in item['formal_overlaps']:
             overlap=shape(by[pair['space_a']]['polygon']).intersection(shape(by[pair['space_b']]['polygon']));lines(ax,overlap,'#d32f2f',3)
             if overlap.geom_type=='Polygon':
                 xy=list(overlap.exterior.coords);ax.fill([v[0] for v in xy],[v[1] for v in xy],color='#d32f2f',alpha=.25)
-        ax.set_title('Frozen independent failure: incompatible scope replacement\nRed = actual overlapping architectural spaces');save(fig,'failed_scope_overlap','冻结测试中的真实重叠失败；局部 proposed 合法，但与保留的 outside 空间组合后非法。',item['raw_directory'])
+        ax.set_title('B0 rejected model\nRed = overlapping architectural spaces')
+        corrected=next(r for r in load(ROOT/'results/v5_1/b0_diagnostic_matrix.json') if r['id']==item['id'] and r['method']=='RAEK-V5.1')
+        if corrected['status']=='ok':
+            inf=load(ROOT/corrected['inference_directory']/'inference.json');spaces(axes[1],inf['state']['architectural_spaces'],3.2,'#1565c0');axes[1].set_title('R1 same-input diagnostic reconstruction\nSpace F1 = '+f'{corrected["metrics"]["space_f1"]:.3f}')
+        save(fig,'scope_revision_b0_r1','B0 原始重叠失败与 R1 同输入诊断修订；该已接触案例不作为 R1 新独立测试。',[item['raw_directory'],corrected['inference_directory']])
     # Most extreme absolute numerical area change among the old fixed models.
     candidates=[]
     for p in (ROOT/'experiments/v5_1/boundary_preflight').glob('*/state.json'):

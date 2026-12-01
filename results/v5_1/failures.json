@@ -1,115 +1,5 @@
 [
   {
-    "id": "1072_18_27_468_184__missing_interior_L3_S31__H4",
-    "case_id": "1072_18_27_468_184",
-    "cohort": "historical",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0x220078h630g49b/s51_a6edfd440c2e135a5c16')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0x220078h630g49b/s51_a6edfd440c2e135a5c16\n",
-    "inference_directory": "experiments/v5_1/matrix/1072_18_27_468_184__missing_interior_L3_S31__H4/Without-Need/10b2e54950fad71f"
-  },
-  {
-    "id": "1082_33_71_166_497__missing_interior_L3_S31__H4",
-    "case_id": "1082_33_71_166_497",
-    "cohort": "historical",
-    "method": "RAEK-V5.1",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/1082_33_71_166_497__missing_interior_L3_S31__H4/RAEK-V5.1/6bada16f15ecdc23"
-  },
-  {
-    "id": "1082_33_71_166_497__missing_interior_L3_S31__H4",
-    "case_id": "1082_33_71_166_497",
-    "cohort": "historical",
-    "method": "Without-Goal",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/1082_33_71_166_497__missing_interior_L3_S31__H4/Without-Goal/f8354833c90e9f32"
-  },
-  {
-    "id": "1082_33_71_166_497__missing_interior_L3_S31__H4",
-    "case_id": "1082_33_71_166_497",
-    "cohort": "historical",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0xk2006efi30a58g/s51_3f1f5382a87733e90d64')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0xk2006efi30a58g/s51_3f1f5382a87733e90d64\n",
-    "inference_directory": "experiments/v5_1/matrix/1082_33_71_166_497__missing_interior_L3_S31__H4/Without-Need/00d130dd787df5d1"
-  },
-  {
-    "id": "1082_33_71_166_497__missing_interior_L3_S31__H4",
-    "case_id": "1082_33_71_166_497",
-    "cohort": "historical",
-    "method": "Without-Topology",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/1082_33_71_166_497__missing_interior_L3_S31__H4/Without-Topology/e35d7ee4cb80c20b"
-  },
-  {
-    "id": "1196_26_63_131_358__missing_interior_L3_S31__H4",
-    "case_id": "1196_26_63_131_358",
-    "cohort": "historical",
-    "method": "RAEK-V5.1",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/1196_26_63_131_358__missing_interior_L3_S31__H4/RAEK-V5.1/2c26513b3374b85e"
-  },
-  {
-    "id": "1196_26_63_131_358__missing_interior_L3_S31__H4",
-    "case_id": "1196_26_63_131_358",
-    "cohort": "historical",
-    "method": "Without-Goal",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/1196_26_63_131_358__missing_interior_L3_S31__H4/Without-Goal/ccdb67ecdabf5b28"
-  },
-  {
-    "id": "1196_26_63_131_358__missing_interior_L3_S31__H4",
-    "case_id": "1196_26_63_131_358",
-    "cohort": "historical",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0x5200fjdg3075c1/s51_48f891c986137a7ef544')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0x5200fjdg3075c1/s51_48f891c986137a7ef544\n",
-    "inference_directory": "experiments/v5_1/matrix/1196_26_63_131_358__missing_interior_L3_S31__H4/Without-Need/afc0571e85397eb6"
-  },
-  {
-    "id": "1196_26_63_131_358__missing_interior_L3_S31__H4",
-    "case_id": "1196_26_63_131_358",
-    "cohort": "historical",
-    "method": "Without-Topology",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/1196_26_63_131_358__missing_interior_L3_S31__H4/Without-Topology/e0a645a5732eaf71"
-  },
-  {
-    "id": "2156_9_60_64_259__missing_interior_L3_S31__H4",
-    "case_id": "2156_9_60_64_259",
-    "cohort": "historical",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0xg22009ke33ff02/s51_fa8d0aec51bbf564bd7b')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0xg22009ke33ff02/s51_fa8d0aec51bbf564bd7b\n",
-    "inference_directory": "experiments/v5_1/matrix/2156_9_60_64_259__missing_interior_L3_S31__H4/Without-Need/fdd90042fdbe48a0"
-  },
-  {
     "id": "2156_9_60_64_259__missing_interior_L3_S31__I4",
     "case_id": "2156_9_60_64_259",
     "cohort": "historical",
@@ -118,84 +8,7 @@
     "status": "failed",
     "error": "ValueError('min() arg is an empty sequence')",
     "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
-    "inference_directory": "experiments/v5_1/matrix/2156_9_60_64_259__missing_interior_L3_S31__I4/CCR-Full/9469ae441f4d7346"
-  },
-  {
-    "id": "2193_19_54_128_409__missing_interior_L3_S31__H4",
-    "case_id": "2193_19_54_128_409",
-    "cohort": "historical",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0xe2801jhh3c6c03/s51_0b27134293f90a406bdf')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0xe2801jhh3c6c03/s51_0b27134293f90a406bdf\n",
-    "inference_directory": "experiments/v5_1/matrix/2193_19_54_128_409__missing_interior_L3_S31__H4/Without-Need/3cbce89e665612be"
-  },
-  {
-    "id": "2594_20_46_115_328__missing_interior_L3_S31__H4",
-    "case_id": "2594_20_46_115_328",
-    "cohort": "historical",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0x7200bjg930cdkk/s51_d80cf95b77dbbe6c62a8')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0x7200bjg930cdkk/s51_d80cf95b77dbbe6c62a8\n",
-    "inference_directory": "experiments/v5_1/matrix/2594_20_46_115_328__missing_interior_L3_S31__H4/Without-Need/4dcf9716ddc7e74b"
-  },
-  {
-    "id": "4260_25_94_147_519__missing_interior_L3_S31__H4",
-    "case_id": "4260_25_94_147_519",
-    "cohort": "historical",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0xj201b6ki3007ck/s51_630a93c5bd6b52565298')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0xj201b6ki3007ck/s51_630a93c5bd6b52565298\n",
-    "inference_directory": "experiments/v5_1/matrix/4260_25_94_147_519__missing_interior_L3_S31__H4/Without-Need/a330e5df79d82171"
-  },
-  {
-    "id": "5273_26_87_753_219__missing_interior_L3_S31__H4",
-    "case_id": "5273_26_87_753_219",
-    "cohort": "historical",
-    "method": "RAEK-V5.1",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/5273_26_87_753_219__missing_interior_L3_S31__H4/RAEK-V5.1/fe476a6c73d1a3cc"
-  },
-  {
-    "id": "5273_26_87_753_219__missing_interior_L3_S31__H4",
-    "case_id": "5273_26_87_753_219",
-    "cohort": "historical",
-    "method": "Without-Goal",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/5273_26_87_753_219__missing_interior_L3_S31__H4/Without-Goal/b21c9f5b21a31595"
-  },
-  {
-    "id": "5273_26_87_753_219__missing_interior_L3_S31__H4",
-    "case_id": "5273_26_87_753_219",
-    "cohort": "historical",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0xh200i89a30dhed/s51_a54d3535c700dba73fb0')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0xh200i89a30dhed/s51_a54d3535c700dba73fb0\n",
-    "inference_directory": "experiments/v5_1/matrix/5273_26_87_753_219__missing_interior_L3_S31__H4/Without-Need/8714afb791d112bb"
-  },
-  {
-    "id": "5273_26_87_753_219__missing_interior_L3_S31__H4",
-    "case_id": "5273_26_87_753_219",
-    "cohort": "historical",
-    "method": "Without-Topology",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/5273_26_87_753_219__missing_interior_L3_S31__H4/Without-Topology/994fbbe5ebe7deed"
+    "inference_directory": "experiments/v5_1/matrix/2156_9_60_64_259__missing_interior_L3_S31__I4/CCR-Full/0585d467b30499cc"
   },
   {
     "id": "5273_26_87_753_219__missing_interior_L3_S31__H5",
@@ -206,7 +19,7 @@
     "status": "failed",
     "error": "ValueError('min() arg is an empty sequence')",
     "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
-    "inference_directory": "experiments/v5_1/matrix/5273_26_87_753_219__missing_interior_L3_S31__H5/CCR-Full/097fa5efce7fde1d"
+    "inference_directory": "experiments/v5_1/matrix/5273_26_87_753_219__missing_interior_L3_S31__H5/CCR-Full/17c86f16b6f24b67"
   },
   {
     "id": "5273_26_87_753_219__missing_interior_L3_S31__H5",
@@ -217,106 +30,7 @@
     "status": "failed",
     "error": "ValueError('min() arg is an empty sequence')",
     "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
-    "inference_directory": "experiments/v5_1/matrix/5273_26_87_753_219__missing_interior_L3_S31__H5/GeometryEvidence/00bdab7083143f0c"
-  },
-  {
-    "id": "5914_33_53_142_380__missing_interior_L3_S31__H4",
-    "case_id": "5914_33_53_142_380",
-    "cohort": "historical",
-    "method": "RAEK-V5.1",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/5914_33_53_142_380__missing_interior_L3_S31__H4/RAEK-V5.1/68832f99bfb805d0"
-  },
-  {
-    "id": "5914_33_53_142_380__missing_interior_L3_S31__H4",
-    "case_id": "5914_33_53_142_380",
-    "cohort": "historical",
-    "method": "Without-Goal",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/5914_33_53_142_380__missing_interior_L3_S31__H4/Without-Goal/743119b133840ae0"
-  },
-  {
-    "id": "5914_33_53_142_380__missing_interior_L3_S31__H4",
-    "case_id": "5914_33_53_142_380",
-    "cohort": "historical",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0x820017eb3081b7/s51_a898fae764f63affe4d7')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0x820017eb3081b7/s51_a898fae764f63affe4d7\n",
-    "inference_directory": "experiments/v5_1/matrix/5914_33_53_142_380__missing_interior_L3_S31__H4/Without-Need/75970e7210dbfd31"
-  },
-  {
-    "id": "5914_33_53_142_380__missing_interior_L3_S31__H4",
-    "case_id": "5914_33_53_142_380",
-    "cohort": "historical",
-    "method": "Without-Topology",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/5914_33_53_142_380__missing_interior_L3_S31__H4/Without-Topology/070a16b905c28922"
-  },
-  {
-    "id": "6630_24_60_119_332__missing_interior_L3_S31__H4",
-    "case_id": "6630_24_60_119_332",
-    "cohort": "historical",
-    "method": "RAEK-V5.1",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/6630_24_60_119_332__missing_interior_L3_S31__H4/RAEK-V5.1/1028208b51a3bfa6"
-  },
-  {
-    "id": "6630_24_60_119_332__missing_interior_L3_S31__H4",
-    "case_id": "6630_24_60_119_332",
-    "cohort": "historical",
-    "method": "Without-Goal",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/6630_24_60_119_332__missing_interior_L3_S31__H4/Without-Goal/24b6bea6e3bc772c"
-  },
-  {
-    "id": "6630_24_60_119_332__missing_interior_L3_S31__H4",
-    "case_id": "6630_24_60_119_332",
-    "cohort": "historical",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0xf20065gb30ig18/s51_45f557e6dd0f45c4769d')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0xf20065gb30ig18/s51_45f557e6dd0f45c4769d\n",
-    "inference_directory": "experiments/v5_1/matrix/6630_24_60_119_332__missing_interior_L3_S31__H4/Without-Need/bfea389c9c1547bb"
-  },
-  {
-    "id": "6630_24_60_119_332__missing_interior_L3_S31__H4",
-    "case_id": "6630_24_60_119_332",
-    "cohort": "historical",
-    "method": "Without-Topology",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/6630_24_60_119_332__missing_interior_L3_S31__H4/Without-Topology/a608ded88e29b6cb"
-  },
-  {
-    "id": "9878_25_52_122_368__missing_interior_L3_S31__H4",
-    "case_id": "9878_25_52_122_368",
-    "cohort": "historical",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0x12800db43c5b0d/s51_a31c84f6686331b28316')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0x12800db43c5b0d/s51_a31c84f6686331b28316\n",
-    "inference_directory": "experiments/v5_1/matrix/9878_25_52_122_368__missing_interior_L3_S31__H4/Without-Need/65e424b3374a90a9"
+    "inference_directory": "experiments/v5_1/matrix/5273_26_87_753_219__missing_interior_L3_S31__H5/GeometryEvidence/d2060e0615c0e313"
   },
   {
     "id": "independent_bsp_01__missing_interior_L3_S51__H5",
@@ -327,7 +41,7 @@
     "status": "failed",
     "error": "ValueError('min() arg is an empty sequence')",
     "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
-    "inference_directory": "experiments/v5_1/matrix/independent_bsp_01__missing_interior_L3_S51__H5/CCR-Full/9821e4e69e0ea7b6"
+    "inference_directory": "experiments/v5_1/matrix/independent_bsp_01__missing_interior_L3_S51__H5/CCR-Full/efe2088cea2aa61d"
   },
   {
     "id": "independent_bsp_01__missing_interior_L3_S51__H5",
@@ -338,84 +52,7 @@
     "status": "failed",
     "error": "ValueError('min() arg is an empty sequence')",
     "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
-    "inference_directory": "experiments/v5_1/matrix/independent_bsp_01__missing_interior_L3_S51__H5/GeometryEvidence/0ae5163f3510cd33"
-  },
-  {
-    "id": "independent_bsp_03__missing_interior_L3_S51__H4",
-    "case_id": "independent_bsp_03",
-    "cohort": "independent",
-    "method": "RAEK-V5.1",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/independent_bsp_03__missing_interior_L3_S51__H4/RAEK-V5.1/b33c608c97f5b0a2"
-  },
-  {
-    "id": "independent_bsp_03__missing_interior_L3_S51__H4",
-    "case_id": "independent_bsp_03",
-    "cohort": "independent",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0x0100555db0be5j/s51_707bfc5efd6a0011a557')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0x0100555db0be5j/s51_707bfc5efd6a0011a557\n",
-    "inference_directory": "experiments/v5_1/matrix/independent_bsp_03__missing_interior_L3_S51__H4/Without-Need/255fe2cf25b86f30"
-  },
-  {
-    "id": "independent_bsp_03__missing_interior_L3_S51__H4",
-    "case_id": "independent_bsp_03",
-    "cohort": "independent",
-    "method": "Without-Topology",
-    "intervention": null,
-    "status": "failed",
-    "error": "AssertionError()",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 204, in run\n    evaluate_goal(goal,execution,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 169, in evaluate_goal\n    assert transaction['rollback_exact'] and transaction['unaffected_spaces_unchanged'] and transaction['observed_faces_unchanged']\nAssertionError\n",
-    "inference_directory": "experiments/v5_1/matrix/independent_bsp_03__missing_interior_L3_S51__H4/Without-Topology/a186d65eb94f97aa"
-  },
-  {
-    "id": "independent_bsp_07__missing_interior_L3_S51__H4",
-    "case_id": "independent_bsp_07",
-    "cohort": "independent",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0x21103446bb8f1a/s51_3dfa2d9b1769a9e95c13')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0x21103446bb8f1a/s51_3dfa2d9b1769a9e95c13\n",
-    "inference_directory": "experiments/v5_1/matrix/independent_bsp_07__missing_interior_L3_S51__H4/Without-Need/37c50f2dcc3dd16c"
-  },
-  {
-    "id": "independent_bsp_09__missing_interior_L3_S51__H4",
-    "case_id": "independent_bsp_09",
-    "cohort": "independent",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0x9100543ga0cdid/s51_bb29cb18edf8dd9097fd')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0x9100543ga0cdid/s51_bb29cb18edf8dd9097fd\n",
-    "inference_directory": "experiments/v5_1/matrix/independent_bsp_09__missing_interior_L3_S51__H4/Without-Need/2eef6a0f99c26e9e"
-  },
-  {
-    "id": "independent_bsp_10__missing_interior_L3_S51__H4",
-    "case_id": "independent_bsp_10",
-    "cohort": "independent",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0x11000d5cb0407c/s51_3aba1c12a8d4d53c7bd2')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0x11000d5cb0407c/s51_3aba1c12a8d4d53c7bd2\n",
-    "inference_directory": "experiments/v5_1/matrix/independent_bsp_10__missing_interior_L3_S51__H4/Without-Need/bef71ffce720fc61"
-  },
-  {
-    "id": "independent_bsp_11__missing_interior_L3_S51__H4",
-    "case_id": "independent_bsp_11",
-    "cohort": "independent",
-    "method": "Without-Need",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0x6100586cb0e342/s51_5284d7568cfedf04e1ee')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0x6100586cb0e342/s51_5284d7568cfedf04e1ee\n",
-    "inference_directory": "experiments/v5_1/matrix/independent_bsp_11__missing_interior_L3_S51__H4/Without-Need/a82837b7c62cd994"
+    "inference_directory": "experiments/v5_1/matrix/independent_bsp_01__missing_interior_L3_S51__H5/GeometryEvidence/9f82796e0640e94f"
   },
   {
     "id": "independent_bsp_11__missing_interior_L3_S51__I4",
@@ -426,94 +63,72 @@
     "status": "failed",
     "error": "ValueError('min() arg is an empty sequence')",
     "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
-    "inference_directory": "experiments/v5_1/matrix/independent_bsp_11__missing_interior_L3_S51__I4/CCR-Full/3a23a9f91b1ad1a3"
+    "inference_directory": "experiments/v5_1/matrix/independent_bsp_11__missing_interior_L3_S51__I4/CCR-Full/aafe5b98c8e7163e"
   },
   {
-    "id": "v51_test_00__missing__I4",
-    "case_id": "v51_test_00",
+    "id": "v51_test_r1_00__missing__I4",
+    "case_id": "v51_test_r1_00",
     "cohort": "new_test",
     "method": "CCR-Full",
     "intervention": null,
     "status": "failed",
     "error": "ValueError('min() arg is an empty sequence')",
     "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
-    "inference_directory": "experiments/v5_1/matrix/v51_test_00__missing__I4/CCR-Full/81fccc3cddae9498"
+    "inference_directory": "experiments/v5_1/matrix/v51_test_r1_00__missing__I4/CCR-Full/382c944b41251702"
   },
   {
-    "id": "v51_test_02__clean__H5",
-    "case_id": "v51_test_02",
-    "cohort": "new_test",
-    "method": "RAEK-V5.1",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0xg1102758abdadh/s51_2a05a7ad3f9ea51ac06c')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0xg1102758abdadh/s51_2a05a7ad3f9ea51ac06c\n",
-    "inference_directory": "experiments/v5_1/matrix/v51_test_02__clean__H5/RAEK-V5.1/21f4d854adfd68e8"
-  },
-  {
-    "id": "v51_test_02__clean__H5",
-    "case_id": "v51_test_02",
-    "cohort": "new_test",
-    "method": "Without-Goal",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0xg1102758abdadh/s51_2a05a7ad3f9ea51ac06c')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0xg1102758abdadh/s51_2a05a7ad3f9ea51ac06c\n",
-    "inference_directory": "experiments/v5_1/matrix/v51_test_02__clean__H5/Without-Goal/3788f26b25e4d6cb"
-  },
-  {
-    "id": "v51_test_02__clean__H5",
-    "case_id": "v51_test_02",
-    "cohort": "new_test",
-    "method": "Without-Topology",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0xg1102758abdadh/s51_2a05a7ad3f9ea51ac06c')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0xg1102758abdadh/s51_2a05a7ad3f9ea51ac06c\n",
-    "inference_directory": "experiments/v5_1/matrix/v51_test_02__clean__H5/Without-Topology/4632be391e4e0262"
-  },
-  {
-    "id": "v51_test_02__clean__H5",
-    "case_id": "v51_test_02",
-    "cohort": "new_test",
-    "method": "Without-Transaction",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('Overlapping thermal volumes: 0xg1102758abdadh/s51_2a05a7ad3f9ea51ac06c')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/pipeline.py\", line 211, in run\n    final_spaces=all_spaces();final_faces=physical_faces();state,audit,graph=assemble(final_spaces,final_faces,graph)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 103, in surfaces\n    raise ValueError('Overlapping thermal volumes: '+a['id']+'/'+b['id'])\nValueError: Overlapping thermal volumes: 0xg1102758abdadh/s51_2a05a7ad3f9ea51ac06c\n",
-    "inference_directory": "experiments/v5_1/matrix/v51_test_02__clean__H5/Without-Transaction/ca91fffca859c21f"
-  },
-  {
-    "id": "v51_test_06__missing__I4",
-    "case_id": "v51_test_06",
-    "cohort": "new_test",
-    "method": "CCR-Full",
-    "intervention": null,
-    "status": "failed",
-    "error": "ValueError('min() arg is an empty sequence')",
-    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
-    "inference_directory": "experiments/v5_1/matrix/v51_test_06__missing__I4/CCR-Full/48f2befb7d2e296a"
-  },
-  {
-    "id": "v51_test_06__missing__I4",
-    "case_id": "v51_test_06",
+    "id": "v51_test_r1_00__missing__I4",
+    "case_id": "v51_test_r1_00",
     "cohort": "new_test",
     "method": "GeometryEvidence",
     "intervention": null,
     "status": "failed",
     "error": "ValueError('min() arg is an empty sequence')",
     "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
-    "inference_directory": "experiments/v5_1/matrix/v51_test_06__missing__I4/GeometryEvidence/90c86ea1d87f119d"
+    "inference_directory": "experiments/v5_1/matrix/v51_test_r1_00__missing__I4/GeometryEvidence/c6106c7da52645b6"
   },
   {
-    "id": "v51_test_09__missing__I4",
-    "case_id": "v51_test_09",
+    "id": "v51_test_r1_04__missing__I4",
+    "case_id": "v51_test_r1_04",
     "cohort": "new_test",
     "method": "CCR-Full",
     "intervention": null,
     "status": "failed",
     "error": "ValueError('min() arg is an empty sequence')",
     "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
-    "inference_directory": "experiments/v5_1/matrix/v51_test_09__missing__I4/CCR-Full/4bb4fce1df3d0ed0"
+    "inference_directory": "experiments/v5_1/matrix/v51_test_r1_04__missing__I4/CCR-Full/3fcbb014c1bad708"
+  },
+  {
+    "id": "v51_test_r1_06__missing__I4",
+    "case_id": "v51_test_r1_06",
+    "cohort": "new_test",
+    "method": "CCR-Full",
+    "intervention": null,
+    "status": "failed",
+    "error": "ValueError('min() arg is an empty sequence')",
+    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
+    "inference_directory": "experiments/v5_1/matrix/v51_test_r1_06__missing__I4/CCR-Full/7d372d18c3fce5e8"
+  },
+  {
+    "id": "v51_test_r1_06__missing__I4",
+    "case_id": "v51_test_r1_06",
+    "cohort": "new_test",
+    "method": "GeometryEvidence",
+    "intervention": null,
+    "status": "failed",
+    "error": "ValueError('min() arg is an empty sequence')",
+    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
+    "inference_directory": "experiments/v5_1/matrix/v51_test_r1_06__missing__I4/GeometryEvidence/133db67ca7ab3fe0"
+  },
+  {
+    "id": "v51_test_r1_08__missing__I4",
+    "case_id": "v51_test_r1_08",
+    "cohort": "new_test",
+    "method": "CCR-Full",
+    "intervention": null,
+    "status": "failed",
+    "error": "ValueError('min() arg is an empty sequence')",
+    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/v5_1/experiment.py\", line 32, in execute\n    result=run(prepared,model,config,out,method,**({'intervention':intervention} if method not in BASELINES else {}))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/baselines.py\", line 99, in run\n    state,audit,g=assemble(ss,faces);details={'levels':traces}\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py\", line 10, in assemble\n    state,audit=canonical_finish(spaces,faces);canonical_kg=state['knowledge'];kg,ka=enrich(state,faces,None)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 165, in finish\n    thermal,change=thermal_spaces(architecture);interfaces,boundaries=surfaces(thermal);windows,windowaudit=make_windows(boundaries,faces)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py\", line 104, in surfaces\n    lowest=min(s['z0'] for s in spaces)\nValueError: min() arg is an empty sequence\n",
+    "inference_directory": "experiments/v5_1/matrix/v51_test_r1_08__missing__I4/CCR-Full/b1d0458012d5f059"
   }
 ]

@@ -10,9 +10,9 @@ from fur_v5_1.candidates import prepare
 def generate(split):
     freeze=ROOT/'configs/v5_1/method_freeze.json'
     if split=='test':assert freeze.exists(),'No independent evaluation generation before method freeze'
-    n={'development':8,'validation':4,'test':12}[split];seedbase={'development':5101001,'validation':5201001,'test':5301001}[split];jobs=[];inventory=[]
+    n={'development':8,'validation':4,'test':12}[split];seedbase={'development':5101001,'validation':5201001,'test':5401001}[split];jobs=[];inventory=[]
     for i in range(n):
-        case=f'v51_{split}_{i:02}';out=ROOT/'data/v5_1'/split/case;out.mkdir(parents=True,exist_ok=True)
+        case=f'v51_{split}_r1_{i:02}' if split=='test' else f'v51_{split}_{i:02}';folder='test_r1' if split=='test' else split;out=ROOT/'data/v5_1'/folder/case;out.mkdir(parents=True,exist_ok=True)
         faces,truth,meta=build(seedbase+i*101,i);write_geo(out/'clean.geo',faces);dump(out/'reference.json',truth);dump(out/'generation.json',meta)
         inventory.append({'case_id':case,'seed':meta['seed'],'clean_sha256':sha256(out/'clean.geo'),'reference_sha256':sha256(out/'reference.json')})
         for variant in ['clean','missing']:
