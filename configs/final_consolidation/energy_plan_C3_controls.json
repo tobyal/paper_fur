@@ -1,0 +1,90 @@
+[
+  {
+    "id": "C3_control__2193_19_54_128_409__missing_interior_L3_S31__H0__uniform",
+    "case_id": "2193_19_54_128_409",
+    "condition": "H0",
+    "role": "FixedEnvelope-InternalRecovery",
+    "regime": "uniform",
+    "study": "C3_controls",
+    "directory": "experiments/final_consolidation/envelope_controls/2193_19_54_128_409__missing_interior_L3_S31__H0",
+    "observation_path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+    "reference_id": "2193_19_54_128_409__Reference__uniform"
+  },
+  {
+    "id": "C3_control__2193_19_54_128_409__missing_interior_L3_S31__H0__differential",
+    "case_id": "2193_19_54_128_409",
+    "condition": "H0",
+    "role": "FixedEnvelope-InternalRecovery",
+    "regime": "differential",
+    "study": "C3_controls",
+    "directory": "experiments/final_consolidation/envelope_controls/2193_19_54_128_409__missing_interior_L3_S31__H0",
+    "observation_path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+    "reference_id": "2193_19_54_128_409__Reference__differential"
+  },
+  {
+    "id": "C3_control__2193_19_54_128_409__missing_interior_L3_S31__H3__uniform",
+    "case_id": "2193_19_54_128_409",
+    "condition": "H3",
+    "role": "FixedEnvelope-InternalRecovery",
+    "regime": "uniform",
+    "study": "C3_controls",
+    "directory": "experiments/final_consolidation/X5/2193_19_54_128_409__missing_interior_L3_S31__H3/K3",
+    "observation_path": "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+    "reference_id": "2193_19_54_128_409__Reference__uniform"
+  },
+  {
+    "id": "C3_control__2193_19_54_128_409__missing_interior_L3_S31__H3__differential",
+    "case_id": "2193_19_54_128_409",
+    "condition": "H3",
+    "role": "FixedEnvelope-InternalRecovery",
+    "regime": "differential",
+    "study": "C3_controls",
+    "directory": "experiments/final_consolidation/X5/2193_19_54_128_409__missing_interior_L3_S31__H3/K3",
+    "observation_path": "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+    "reference_id": "2193_19_54_128_409__Reference__differential"
+  },
+  {
+    "id": "C3_control__1196_26_63_131_358__missing_interior_L3_S31__H0__uniform",
+    "case_id": "1196_26_63_131_358",
+    "condition": "H0",
+    "role": "FixedEnvelope-InternalRecovery",
+    "regime": "uniform",
+    "study": "C3_controls",
+    "directory": "experiments/final_consolidation/envelope_controls/1196_26_63_131_358__missing_interior_L3_S31__H0",
+    "observation_path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+    "reference_id": "1196_26_63_131_358__Reference__uniform"
+  },
+  {
+    "id": "C3_control__1196_26_63_131_358__missing_interior_L3_S31__H0__differential",
+    "case_id": "1196_26_63_131_358",
+    "condition": "H0",
+    "role": "FixedEnvelope-InternalRecovery",
+    "regime": "differential",
+    "study": "C3_controls",
+    "directory": "experiments/final_consolidation/envelope_controls/1196_26_63_131_358__missing_interior_L3_S31__H0",
+    "observation_path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+    "reference_id": "1196_26_63_131_358__Reference__differential"
+  },
+  {
+    "id": "C3_control__1196_26_63_131_358__missing_interior_L3_S31__H3__uniform",
+    "case_id": "1196_26_63_131_358",
+    "condition": "H3",
+    "role": "FixedEnvelope-InternalRecovery",
+    "regime": "uniform",
+    "study": "C3_controls",
+    "directory": "experiments/final_consolidation/X5/1196_26_63_131_358__missing_interior_L3_S31__H3/K3",
+    "observation_path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+    "reference_id": "1196_26_63_131_358__Reference__uniform"
+  },
+  {
+    "id": "C3_control__1196_26_63_131_358__missing_interior_L3_S31__H3__differential",
+    "case_id": "1196_26_63_131_358",
+    "condition": "H3",
+    "role": "FixedEnvelope-InternalRecovery",
+    "regime": "differential",
+    "study": "C3_controls",
+    "directory": "experiments/final_consolidation/X5/1196_26_63_131_358__missing_interior_L3_S31__H3/K3",
+    "observation_path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+    "reference_id": "1196_26_63_131_358__Reference__differential"
+  }
+]

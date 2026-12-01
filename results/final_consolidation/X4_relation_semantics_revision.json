@@ -1,0 +1,8 @@
+{
+  "before_predicate": "intersectsCandidate",
+  "after_predicate": "containsCandidateMidpoint",
+  "reason": "the actual frozen ranking predicate uses midpoint-side assignment, not full segment/region intersection",
+  "selection_geometry_energy_unchanged": true,
+  "prior_graphs_and_queries_preserved": "experiments/final_consolidation/task_query_semantics_revision",
+  "actual_query_replays": 4
+}

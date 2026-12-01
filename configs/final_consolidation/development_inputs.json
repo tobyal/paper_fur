@@ -1,0 +1,40 @@
+[
+  {
+    "case_id": "4205_4_24_34_118",
+    "split": "development",
+    "variant": "missing_interior_L3_S31",
+    "defect": "missing",
+    "severity": 3,
+    "location": "interior",
+    "seed": 31,
+    "path": "data/corrupted/4205_4_24_34_118/missing_interior_L3_S31/observed.geo",
+    "core": true,
+    "training": true,
+    "id": "4205_4_24_34_118__missing_interior_L3_S31__H0",
+    "clean": "data/processed/4205_4_24_34_118/clean.geo",
+    "reference": "data/ground_truth/4205_4_24_34_118/reference.json",
+    "source_id": "4205_4_24_34_118__missing_interior_L3_S31",
+    "source_path": "data/corrupted/4205_4_24_34_118/missing_interior_L3_S31/observed.geo",
+    "condition": "H0",
+    "formal": true
+  },
+  {
+    "case_id": "4205_4_24_34_118",
+    "split": "development",
+    "variant": "missing_interior_L3_S31",
+    "defect": "missing",
+    "severity": 3,
+    "location": "interior",
+    "seed": 31,
+    "path": "data/v4/observations/4205_4_24_34_118__missing_interior_L3_S31__H3/observed.geo",
+    "core": true,
+    "training": true,
+    "id": "4205_4_24_34_118__missing_interior_L3_S31__H3",
+    "clean": "data/processed/4205_4_24_34_118/clean.geo",
+    "reference": "data/ground_truth/4205_4_24_34_118/reference.json",
+    "source_id": "4205_4_24_34_118__missing_interior_L3_S31",
+    "source_path": "data/corrupted/4205_4_24_34_118/missing_interior_L3_S31/observed.geo",
+    "condition": "H3",
+    "formal": true
+  }
+]

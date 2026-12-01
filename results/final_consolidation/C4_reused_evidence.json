@@ -1,0 +1,1877 @@
+{
+  "source_sha256": {
+    "results/paper_validation/task_comparisons.json": "ab94e19ba8359fa5032a9c0fa603cc07470a52ad34254051236280d804a45e5b",
+    "results/paper_validation/e1_independent.json": "5007eee6fb4d27a7f04daebd6d8298ea74bd5cbd8abf47332a00affa8adf7074",
+    "results/paper_validation/energy_execution.json": "3faa3cc2c5734247f43ff185f3e47ec0e6dc08da0d77f385c0d695e640a633bc"
+  },
+  "identifiability": [
+    {
+      "case_id": "identifiability_00",
+      "observation_hashes": {
+        "data/v5_1/identifiability/identifiability_00/observed_3.geo": "f223fe950b35e0300d99878dc29547e9ec0f2c7961b020c57128d6ef2fa2eb57",
+        "data/v5_1/identifiability/identifiability_00/observed_4.geo": "616f3be2e7e4434f6e82cc1c04c18675cd33acb04e2e0d4b0da1f11d506ea4b4",
+        "data/v5_1/identifiability/identifiability_00/observed_0.geo": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2",
+        "data/v5_1/identifiability/identifiability_00/observed_2.geo": "7fba79daebe5a96a57aa2e7fa279c808d36628bba48d3a947d5dbb8208b51c91",
+        "data/v5_1/identifiability/identifiability_00/observed_1.geo": "a48d1eaabeb5b934102b036fc0d05bdd0909f1720f04680764a6062adb7aaa89"
+      },
+      "identical": false,
+      "hypotheses": [
+        "Reference-Open",
+        "Reference-Partitioned"
+      ],
+      "scope": "fixed finite physical alternatives; not a confidence interval or exhaustive truth coverage"
+    },
+    {
+      "case_id": "identifiability_01",
+      "observation_hashes": {
+        "data/v5_1/identifiability/identifiability_01/observed_3.geo": "3d457a35da33965d17f270204311b0b05563eac5870615367128bc3460c9b543",
+        "data/v5_1/identifiability/identifiability_01/observed_4.geo": "b3ba1b9c699f0397a3bffee76f2f531cf4f5590c65585f3d64e3e78b7ef09af2",
+        "data/v5_1/identifiability/identifiability_01/observed_0.geo": "26d5501afcc38ea17a0aa7814203468823aa14dfd7cfdd07de8f9b64fd49ad78",
+        "data/v5_1/identifiability/identifiability_01/observed_2.geo": "2077f23c37f871f47669f5f0200f821dafc1677daa41fe5edce7c438486e75e3",
+        "data/v5_1/identifiability/identifiability_01/observed_1.geo": "d43a5703533304f03df28a291b3cdad7b23d31f0d846128e95144e084b1e1648"
+      },
+      "identical": false,
+      "hypotheses": [
+        "Reference-Open",
+        "Reference-Partitioned"
+      ],
+      "scope": "fixed finite physical alternatives; not a confidence interval or exhaustive truth coverage"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "identifiability_00__Reconstructed__uniform__Base",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "reference_role": "Reference-Open",
+      "status": "ok",
+      "metrics": {
+        "heating": {
+          "reference_kwh": 23655.064871022063,
+          "predicted_kwh": 23655.064871023365,
+          "building_relative_error": 5.5057824615577164e-14,
+          "building_hourly_mae_kwh": 3.5347081232404585e-12,
+          "building_hourly_rmse_kwh": 7.79312267952812e-12,
+          "building_peak_hourly_kw_relative_error": 8.17599692579643e-13,
+          "crosswalk_annual_zone_mae_kwh": 8.931237971410155e-10,
+          "crosswalk_annual_zone_nmae": 7.551226783868265e-14,
+          "crosswalk_hourly_zone_mae_kwh": 2.0647472657105247e-12,
+          "crosswalk_hourly_zone_rmse_kwh": 4.64164341920471e-12,
+          "crosswalk_peak_zone_mae_kw": 1.1801226662555564e-11,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 8.931237971410155e-10
+        },
+        "cooling": {
+          "reference_kwh": 23191.471730108642,
+          "predicted_kwh": 23191.471730087036,
+          "building_relative_error": 9.316336792575116e-13,
+          "building_hourly_mae_kwh": 4.842784226871733e-12,
+          "building_hourly_rmse_kwh": 1.1156863258195066e-11,
+          "building_peak_hourly_kw_relative_error": 7.447302965470348e-14,
+          "crosswalk_annual_zone_mae_kwh": 1.0802068572957069e-08,
+          "crosswalk_annual_zone_nmae": 9.315552457098389e-13,
+          "crosswalk_hourly_zone_mae_kwh": 2.822409752236453e-12,
+          "crosswalk_hourly_zone_rmse_kwh": 6.7746438532181495e-12,
+          "crosswalk_peak_zone_mae_kw": 5.881517495254229e-12,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 1.0802068572957069e-08
+        }
+      },
+      "sufficiency": {
+        "heating": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 4.64164341920471e-12,
+          "peak_zone_mae_kw": 1.1801226662555564e-11
+        },
+        "cooling": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 6.7746438532181495e-12,
+          "peak_zone_mae_kw": 5.881517495254229e-12
+        }
+      },
+      "zone_metrics": [
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "heating",
+          "reference_kwh": 9969.566720351891,
+          "crosswalk_predicted_kwh": 9969.56672035165,
+          "hourly_mae_kwh": 1.7688392576612414e-12,
+          "hourly_rmse_kwh": 4.210485991189271e-12,
+          "reference_peak_hourly_kw": 8.369613675738476,
+          "predicted_peak_hourly_kw": 8.36961367574242,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "heating",
+          "reference_kwh": 13685.498150670173,
+          "crosswalk_predicted_kwh": 13685.498150671718,
+          "hourly_mae_kwh": 2.360655273759808e-12,
+          "hourly_rmse_kwh": 5.036021741423649e-12,
+          "reference_peak_hourly_kw": 10.853981266455548,
+          "predicted_peak_hourly_kw": 10.85398126643589,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "cooling",
+          "reference_kwh": 9265.793191168867,
+          "crosswalk_predicted_kwh": 9265.793191157525,
+          "hourly_mae_kwh": 2.4924517202693518e-12,
+          "hourly_rmse_kwh": 6.557365528127266e-12,
+          "reference_peak_hourly_kw": 14.165795578612697,
+          "predicted_peak_hourly_kw": 14.165795578619644,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "cooling",
+          "reference_kwh": 13925.678538939774,
+          "crosswalk_predicted_kwh": 13925.678538929511,
+          "hourly_mae_kwh": 3.1523677842035538e-12,
+          "hourly_rmse_kwh": 6.985166856018627e-12,
+          "reference_peak_hourly_kw": 14.45702555762496,
+          "predicted_peak_hourly_kw": 14.457025557620144,
+          "overlap_coverage": 1.0
+        }
+      ],
+      "crosswalk": {
+        "prediction_ids": [
+          "paper_0_0_0",
+          "paper_1_0_0"
+        ],
+        "reference_ids": [
+          "reference_0_0",
+          "reference_1_0"
+        ],
+        "split_reference_zones": 0,
+        "merged_prediction_zones": 0,
+        "uncovered_reference_zones": 0,
+        "unmatched_prediction_zones": 0
+      }
+    },
+    {
+      "id": "identifiability_00__Reconstructed__uniform__Base",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "reference_role": "Reference-Partitioned",
+      "status": "ok",
+      "metrics": {
+        "heating": {
+          "reference_kwh": 23614.808138717366,
+          "predicted_kwh": 23655.064871023365,
+          "building_relative_error": 0.0017047240896273426,
+          "building_hourly_mae_kwh": 0.019383397016926006,
+          "building_hourly_rmse_kwh": 0.06513369246084268,
+          "building_peak_hourly_kw_relative_error": 0.0008632218380541239,
+          "crosswalk_annual_zone_mae_kwh": 92.74274440991849,
+          "crosswalk_annual_zone_nmae": 0.01570925223954935,
+          "crosswalk_hourly_zone_mae_kwh": 0.013261927382661885,
+          "crosswalk_hourly_zone_rmse_kwh": 0.029492792007699106,
+          "crosswalk_peak_zone_mae_kw": 0.0512317252375909,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 5306.921199111559
+        },
+        "cooling": {
+          "reference_kwh": 23166.13793444096,
+          "predicted_kwh": 23191.471730087036,
+          "building_relative_error": 0.0010935700943233602,
+          "building_hourly_mae_kwh": 0.027556053309005783,
+          "building_hourly_rmse_kwh": 0.10553079152933682,
+          "building_peak_hourly_kw_relative_error": 0.0011638495899621735,
+          "crosswalk_annual_zone_mae_kwh": 74.54619021641679,
+          "crosswalk_annual_zone_nmae": 0.012871578409379908,
+          "crosswalk_hourly_zone_mae_kwh": 0.013896117180572492,
+          "crosswalk_hourly_zone_rmse_kwh": 0.0364720175410086,
+          "crosswalk_peak_zone_mae_kw": 0.023600396966859227,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 5183.003419747085
+        }
+      },
+      "sufficiency": {
+        "heating": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 0.029492792007699106,
+          "peak_zone_mae_kw": 0.0512317252375909
+        },
+        "cooling": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 0.0364720175410086,
+          "peak_zone_mae_kw": 0.023600396966859227
+        }
+      },
+      "zone_metrics": [
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "heating",
+          "reference_kwh": 4413.023713234287,
+          "crosswalk_predicted_kwh": 4386.6093569547265,
+          "hourly_mae_kwh": 0.009092305206600676,
+          "hourly_rmse_kwh": 0.023480100295634694,
+          "reference_peak_hourly_kw": 3.716811617461408,
+          "predicted_peak_hourly_kw": 3.682630017326665,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_1",
+          "channel": "heating",
+          "reference_kwh": 5457.625140755972,
+          "crosswalk_predicted_kwh": 5582.957363396923,
+          "hourly_mae_kwh": 0.014352991658570121,
+          "hourly_rmse_kwh": 0.030061751437626023,
+          "reference_peak_hourly_kw": 4.623822217786289,
+          "predicted_peak_hourly_kw": 4.6869836584157545,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "heating",
+          "reference_kwh": 6160.561952682832,
+          "crosswalk_predicted_kwh": 6021.619186295557,
+          "hourly_mae_kwh": 0.020344025041822256,
+          "hourly_rmse_kwh": 0.03966106303725491,
+          "reference_peak_hourly_kw": 4.852337889489728,
+          "predicted_peak_hourly_kw": 4.775751757231792,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_1",
+          "channel": "heating",
+          "reference_kwh": 7583.597332044276,
+          "crosswalk_predicted_kwh": 7663.878964376163,
+          "hourly_mae_kwh": 0.009258387623654484,
+          "hourly_rmse_kwh": 0.021243238712630872,
+          "reference_peak_hourly_kw": 6.04723178127588,
+          "predicted_peak_hourly_kw": 6.078229509204098,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "cooling",
+          "reference_kwh": 4082.0820724994287,
+          "crosswalk_predicted_kwh": 4076.949004109311,
+          "hourly_mae_kwh": 0.01091328494342546,
+          "hourly_rmse_kwh": 0.03427386282675683,
+          "reference_peak_hourly_kw": 6.21476178404946,
+          "predicted_peak_hourly_kw": 6.232950054592644,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_1",
+          "channel": "cooling",
+          "reference_kwh": 5073.927705511043,
+          "crosswalk_predicted_kwh": 5188.844187048213,
+          "hourly_mae_kwh": 0.014565243627995234,
+          "hourly_rmse_kwh": 0.03912220198415799,
+          "reference_peak_hourly_kw": 7.955086650756863,
+          "predicted_peak_hourly_kw": 7.932845524027,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "cooling",
+          "reference_kwh": 6258.590971348663,
+          "crosswalk_predicted_kwh": 6127.298557128985,
+          "hourly_mae_kwh": 0.02152838451081119,
+          "hourly_rmse_kwh": 0.043673868578950094,
+          "reference_peak_hourly_kw": 6.402726649928309,
+          "predicted_peak_hourly_kw": 6.361091245352864,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_1",
+          "channel": "cooling",
+          "reference_kwh": 7751.537185081824,
+          "crosswalk_predicted_kwh": 7798.3799818005255,
+          "hourly_mae_kwh": 0.008577555640058078,
+          "hourly_rmse_kwh": 0.02661167218042779,
+          "reference_peak_hourly_kw": 8.083597526248335,
+          "predicted_peak_hourly_kw": 8.09593431226728,
+          "overlap_coverage": 1.0
+        }
+      ],
+      "crosswalk": {
+        "prediction_ids": [
+          "paper_0_0_0",
+          "paper_1_0_0"
+        ],
+        "reference_ids": [
+          "reference_0_0",
+          "reference_0_1",
+          "reference_1_0",
+          "reference_1_1"
+        ],
+        "split_reference_zones": 0,
+        "merged_prediction_zones": 2,
+        "uncovered_reference_zones": 0,
+        "unmatched_prediction_zones": 0
+      }
+    },
+    {
+      "id": "identifiability_00__Reconstructed__differential__Base",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "reference_role": "Reference-Open",
+      "status": "ok",
+      "metrics": {
+        "heating": {
+          "reference_kwh": 15288.193305686567,
+          "predicted_kwh": 15288.19330569166,
+          "building_relative_error": 3.3314403004270964e-13,
+          "building_hourly_mae_kwh": 2.4734202754607064e-12,
+          "building_hourly_rmse_kwh": 5.4516253385520174e-12,
+          "building_peak_hourly_kw_relative_error": 5.60562779892331e-13,
+          "crosswalk_annual_zone_mae_kwh": 2.5470399123150855e-09,
+          "crosswalk_annual_zone_nmae": 3.3320352004807443e-13,
+          "crosswalk_hourly_zone_mae_kwh": 1.5951258441444778e-12,
+          "crosswalk_hourly_zone_rmse_kwh": 3.680829652248497e-12,
+          "crosswalk_peak_zone_mae_kw": 4.560796185160143e-12,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 2.5470399123150855e-09
+        },
+        "cooling": {
+          "reference_kwh": 12366.407329117625,
+          "predicted_kwh": 12366.407329123307,
+          "building_relative_error": 4.595128354940511e-13,
+          "building_hourly_mae_kwh": 3.4222132659260614e-12,
+          "building_hourly_rmse_kwh": 9.665246991889817e-12,
+          "building_peak_hourly_kw_relative_error": 1.1111244304983305e-12,
+          "crosswalk_annual_zone_mae_kwh": 2.840351953636855e-09,
+          "crosswalk_annual_zone_nmae": 4.593657443175165e-13,
+          "crosswalk_hourly_zone_mae_kwh": 1.9888579902622276e-12,
+          "crosswalk_hourly_zone_rmse_kwh": 6.18802053465508e-12,
+          "crosswalk_peak_zone_mae_kw": 1.525002346625115e-11,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 2.840351953636855e-09
+        }
+      },
+      "sufficiency": {
+        "heating": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 3.680829652248497e-12,
+          "peak_zone_mae_kw": 4.560796185160143e-12
+        },
+        "cooling": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 6.18802053465508e-12,
+          "peak_zone_mae_kw": 1.525002346625115e-11
+        }
+      },
+      "zone_metrics": [
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "heating",
+          "reference_kwh": 5547.942779272214,
+          "crosswalk_predicted_kwh": 5547.942779273833,
+          "hourly_mae_kwh": 1.425335134019796e-12,
+          "hourly_rmse_kwh": 3.377442499962885e-12,
+          "reference_peak_hourly_kw": 5.895330546031323,
+          "predicted_peak_hourly_kw": 5.895330546022606,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "heating",
+          "reference_kwh": 9740.250526414353,
+          "crosswalk_predicted_kwh": 9740.250526417827,
+          "hourly_mae_kwh": 1.7649165542691599e-12,
+          "hourly_rmse_kwh": 3.9610473384179645e-12,
+          "reference_peak_hourly_kw": 8.931864461725347,
+          "predicted_peak_hourly_kw": 8.931864461725752,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "cooling",
+          "reference_kwh": 4531.560589695814,
+          "crosswalk_predicted_kwh": 4531.560589697888,
+          "hourly_mae_kwh": 1.3481902816304624e-12,
+          "hourly_rmse_kwh": 4.752467585498418e-12,
+          "reference_peak_hourly_kw": 12.116204876256129,
+          "predicted_peak_hourly_kw": 12.11620487626412,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "cooling",
+          "reference_kwh": 7834.846739421811,
+          "crosswalk_predicted_kwh": 7834.8467394254185,
+          "hourly_mae_kwh": 2.629525698893993e-12,
+          "hourly_rmse_kwh": 7.348281984478597e-12,
+          "reference_peak_hourly_kw": 15.33350831097284,
+          "predicted_peak_hourly_kw": 15.333508310995349,
+          "overlap_coverage": 1.0
+        }
+      ],
+      "crosswalk": {
+        "prediction_ids": [
+          "paper_0_0_0",
+          "paper_1_0_0"
+        ],
+        "reference_ids": [
+          "reference_0_0",
+          "reference_1_0"
+        ],
+        "split_reference_zones": 0,
+        "merged_prediction_zones": 0,
+        "uncovered_reference_zones": 0,
+        "unmatched_prediction_zones": 0
+      }
+    },
+    {
+      "id": "identifiability_00__Reconstructed__differential__Base",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "reference_role": "Reference-Partitioned",
+      "status": "ok",
+      "metrics": {
+        "heating": {
+          "reference_kwh": 15673.40712383969,
+          "predicted_kwh": 15288.19330569166,
+          "building_relative_error": 0.024577541762576215,
+          "building_hourly_mae_kwh": 0.15373780638358323,
+          "building_hourly_rmse_kwh": 0.3883874939498576,
+          "building_peak_hourly_kw_relative_error": 0.1947762986260147,
+          "crosswalk_annual_zone_mae_kwh": 210.9754600908451,
+          "crosswalk_annual_zone_nmae": 0.05384290943861097,
+          "crosswalk_hourly_zone_mae_kwh": 0.09620702832118284,
+          "crosswalk_hourly_zone_rmse_kwh": 0.2329239526673164,
+          "crosswalk_peak_zone_mae_kw": 1.6507825946550847,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 3056.1236126243134
+        },
+        "cooling": {
+          "reference_kwh": 14577.1876459458,
+          "predicted_kwh": 12366.407329123307,
+          "building_relative_error": 0.1516602770382361,
+          "building_hourly_mae_kwh": 0.3553466738806212,
+          "building_hourly_rmse_kwh": 0.9793375551958324,
+          "building_peak_hourly_kw_relative_error": 0.07202834220820889,
+          "crosswalk_annual_zone_mae_kwh": 2308.8956197301504,
+          "crosswalk_annual_zone_nmae": 0.6335640799334292,
+          "crosswalk_hourly_zone_mae_kwh": 0.357726710854396,
+          "crosswalk_hourly_zone_rmse_kwh": 0.9789731587292945,
+          "crosswalk_peak_zone_mae_kw": 3.9584565567046375,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 4476.810152931655
+        }
+      },
+      "sufficiency": {
+        "heating": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": false,
+            "0.02": false,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": false,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 0.2329239526673164,
+          "peak_zone_mae_kw": 1.6507825946550847
+        },
+        "cooling": {
+          "building_sufficient": false,
+          "zone_sufficient": false,
+          "building_sensitivity": {
+            "0.01": false,
+            "0.02": false,
+            "0.05": false,
+            "0.1": false
+          },
+          "zone_sensitivity": {
+            "0.05": false,
+            "0.1": false,
+            "0.2": false,
+            "0.3": false
+          },
+          "hourly_zone_rmse_kwh": 0.9789731587292945,
+          "peak_zone_mae_kw": 3.9584565567046375
+        }
+      },
+      "zone_metrics": [
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "heating",
+          "reference_kwh": 2347.0456731437416,
+          "crosswalk_predicted_kwh": 2441.094822880487,
+          "hourly_mae_kwh": 0.10017253301209543,
+          "hourly_rmse_kwh": 0.2476400345121912,
+          "reference_peak_hourly_kw": 5.1517161664166125,
+          "predicted_peak_hourly_kw": 2.593945440249947,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_1",
+          "channel": "heating",
+          "reference_kwh": 3336.4214072649784,
+          "crosswalk_predicted_kwh": 3106.847956393346,
+          "hourly_mae_kwh": 0.06082757336931998,
+          "hourly_rmse_kwh": 0.14496511054093522,
+          "reference_peak_hourly_kw": 2.8058340957297223,
+          "predicted_peak_hourly_kw": 3.3013851057726593,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "heating",
+          "reference_kwh": 4150.415370252915,
+          "crosswalk_predicted_kwh": 4285.710231623845,
+          "hourly_mae_kwh": 0.1311210197022716,
+          "hourly_rmse_kwh": 0.30040774312760776,
+          "reference_peak_hourly_kw": 6.679478447638429,
+          "predicted_peak_hourly_kw": 3.9300203631593313,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_1",
+          "channel": "heating",
+          "reference_kwh": 5839.524673178055,
+          "crosswalk_predicted_kwh": 5454.540294793983,
+          "hourly_mae_kwh": 0.09270698720104441,
+          "hourly_rmse_kwh": 0.2107818512260896,
+          "reference_peak_hourly_kw": 4.2014935406347815,
+          "predicted_peak_hourly_kw": 5.00184409856642,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "cooling",
+          "reference_kwh": 4860.272516984889,
+          "crosswalk_predicted_kwh": 1993.886659467071,
+          "hourly_mae_kwh": 0.33772991964775834,
+          "hourly_rmse_kwh": 0.9682477694560352,
+          "reference_peak_hourly_kw": 10.206647576021792,
+          "predicted_peak_hourly_kw": 5.331130145556214,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_1",
+          "channel": "cooling",
+          "reference_kwh": 901.5771631467584,
+          "crosswalk_predicted_kwh": 2537.673930230817,
+          "hourly_mae_kwh": 0.2872510334681009,
+          "hourly_rmse_kwh": 0.857899448800867,
+          "reference_peak_hourly_kw": 3.8705313831205976,
+          "predicted_peak_hourly_kw": 6.7850747307079065,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "cooling",
+          "reference_kwh": 6304.128105700915,
+          "crosswalk_predicted_kwh": 3447.3325653471848,
+          "hourly_mae_kwh": 0.4175359423795401,
+          "hourly_rmse_kwh": 1.0820501042929074,
+          "reference_peak_hourly_kw": 11.514859877582762,
+          "predicted_peak_hourly_kw": 6.746743656837954,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_1",
+          "channel": "cooling",
+          "reference_kwh": 2511.209860113238,
+          "crosswalk_predicted_kwh": 4387.514174078234,
+          "hourly_mae_kwh": 0.38838994792218484,
+          "hourly_rmse_kwh": 0.994598485088299,
+          "reference_peak_hourly_kw": 5.3111154261365385,
+          "predicted_peak_hourly_kw": 8.586764654157394,
+          "overlap_coverage": 1.0
+        }
+      ],
+      "crosswalk": {
+        "prediction_ids": [
+          "paper_0_0_0",
+          "paper_1_0_0"
+        ],
+        "reference_ids": [
+          "reference_0_0",
+          "reference_0_1",
+          "reference_1_0",
+          "reference_1_1"
+        ],
+        "split_reference_zones": 0,
+        "merged_prediction_zones": 2,
+        "uncovered_reference_zones": 0,
+        "unmatched_prediction_zones": 0
+      }
+    },
+    {
+      "id": "identifiability_01__Reconstructed__uniform__Base",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "reference_role": "Reference-Open",
+      "status": "ok",
+      "metrics": {
+        "heating": {
+          "reference_kwh": 29032.655099134754,
+          "predicted_kwh": 29032.65509913412,
+          "building_relative_error": 2.1803321476196066e-14,
+          "building_hourly_mae_kwh": 3.511512059435212e-12,
+          "building_hourly_rmse_kwh": 7.710524255938246e-12,
+          "building_peak_hourly_kw_relative_error": 4.197516231710109e-13,
+          "crosswalk_annual_zone_mae_kwh": 2.55931809078902e-09,
+          "crosswalk_annual_zone_nmae": 1.7630616848855097e-13,
+          "crosswalk_hourly_zone_mae_kwh": 2.2627257812725227e-12,
+          "crosswalk_hourly_zone_rmse_kwh": 5.138368078905659e-12,
+          "crosswalk_peak_zone_mae_kw": 5.040412531798211e-12,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 2.55931809078902e-09
+        },
+        "cooling": {
+          "reference_kwh": 29708.925153148688,
+          "predicted_kwh": 29708.925153150965,
+          "building_relative_error": 7.665624796250986e-14,
+          "building_hourly_mae_kwh": 5.395520450232077e-12,
+          "building_hourly_rmse_kwh": 1.2579091642002655e-11,
+          "building_peak_hourly_kw_relative_error": 3.375792175491213e-13,
+          "crosswalk_annual_zone_mae_kwh": 1.9090293790213764e-09,
+          "crosswalk_annual_zone_nmae": 1.285155467039203e-13,
+          "crosswalk_hourly_zone_mae_kwh": 3.269097454456686e-12,
+          "crosswalk_hourly_zone_rmse_kwh": 7.831569727807875e-12,
+          "crosswalk_peak_zone_mae_kw": 6.261657858885883e-12,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 1.9090293790213764e-09
+        }
+      },
+      "sufficiency": {
+        "heating": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 5.138368078905659e-12,
+          "peak_zone_mae_kw": 5.040412531798211e-12
+        },
+        "cooling": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 7.831569727807875e-12,
+          "peak_zone_mae_kw": 6.261657858885883e-12
+        }
+      },
+      "zone_metrics": [
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "heating",
+          "reference_kwh": 12212.802575948765,
+          "crosswalk_predicted_kwh": 12212.802575945887,
+          "hourly_mae_kwh": 1.9937853697854145e-12,
+          "hourly_rmse_kwh": 4.659850207806957e-12,
+          "reference_peak_hourly_kw": 10.415189335196755,
+          "predicted_peak_hourly_kw": 10.415189335198065,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "heating",
+          "reference_kwh": 16819.85252318599,
+          "crosswalk_predicted_kwh": 16819.85252318823,
+          "hourly_mae_kwh": 2.531666192759631e-12,
+          "hourly_rmse_kwh": 5.575970684054455e-12,
+          "reference_peak_hourly_kw": 13.605209547997251,
+          "predicted_peak_hourly_kw": 13.605209548006023,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "cooling",
+          "reference_kwh": 11883.597428807787,
+          "crosswalk_predicted_kwh": 11883.597428807014,
+          "hourly_mae_kwh": 2.589245977390949e-12,
+          "hourly_rmse_kwh": 6.667651222274292e-12,
+          "reference_peak_hourly_kw": 18.413804594446887,
+          "predicted_peak_hourly_kw": 18.41380459444364,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "cooling",
+          "reference_kwh": 17825.327724340903,
+          "crosswalk_predicted_kwh": 17825.327724343948,
+          "hourly_mae_kwh": 3.948948931522423e-12,
+          "hourly_rmse_kwh": 8.843607633830075e-12,
+          "reference_peak_hourly_kw": 18.67308450669042,
+          "predicted_peak_hourly_kw": 18.673084506681143,
+          "overlap_coverage": 1.0
+        }
+      ],
+      "crosswalk": {
+        "prediction_ids": [
+          "paper_0_0_0",
+          "paper_1_0_0"
+        ],
+        "reference_ids": [
+          "reference_0_0",
+          "reference_1_0"
+        ],
+        "split_reference_zones": 0,
+        "merged_prediction_zones": 0,
+        "uncovered_reference_zones": 0,
+        "unmatched_prediction_zones": 0
+      }
+    },
+    {
+      "id": "identifiability_01__Reconstructed__uniform__Base",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "reference_role": "Reference-Partitioned",
+      "status": "ok",
+      "metrics": {
+        "heating": {
+          "reference_kwh": 28977.443476893786,
+          "predicted_kwh": 29032.65509913412,
+          "building_relative_error": 0.0019053310304740884,
+          "building_hourly_mae_kwh": 0.022197260564653702,
+          "building_hourly_rmse_kwh": 0.08105664177189122,
+          "building_peak_hourly_kw_relative_error": 0.0004876051610431836,
+          "crosswalk_annual_zone_mae_kwh": 114.27653369118775,
+          "crosswalk_annual_zone_nmae": 0.015774550129974065,
+          "crosswalk_hourly_zone_mae_kwh": 0.01482959824825295,
+          "crosswalk_hourly_zone_rmse_kwh": 0.03449220523347989,
+          "crosswalk_peak_zone_mae_kw": 0.0675419542240232,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 6950.7533875477875
+        },
+        "cooling": {
+          "reference_kwh": 29680.90720407772,
+          "predicted_kwh": 29708.925153150965,
+          "building_relative_error": 0.0009439721259394365,
+          "building_hourly_mae_kwh": 0.03266139092304695,
+          "building_hourly_rmse_kwh": 0.136131043171979,
+          "building_peak_hourly_kw_relative_error": 0.0008450289984101426,
+          "crosswalk_annual_zone_mae_kwh": 56.26936470324449,
+          "crosswalk_annual_zone_nmae": 0.007583240541315248,
+          "crosswalk_hourly_zone_mae_kwh": 0.011647355420228279,
+          "crosswalk_hourly_zone_rmse_kwh": 0.03953276858953504,
+          "crosswalk_peak_zone_mae_kw": 0.012082079420984382,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 6971.981361029702
+        }
+      },
+      "sufficiency": {
+        "heating": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 0.03449220523347989,
+          "peak_zone_mae_kw": 0.0675419542240232
+        },
+        "cooling": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 0.03953276858953504,
+          "peak_zone_mae_kw": 0.012082079420984382
+        }
+      },
+      "zone_metrics": [
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "heating",
+          "reference_kwh": 6312.091069806803,
+          "crosswalk_predicted_kwh": 6472.78536525132,
+          "hourly_mae_kwh": 0.019031579228695895,
+          "hourly_rmse_kwh": 0.0421700886753985,
+          "reference_peak_hourly_kw": 5.435171278857172,
+          "predicted_peak_hourly_kw": 5.5200503476549745,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_1",
+          "channel": "heating",
+          "reference_kwh": 5784.255135783384,
+          "crosswalk_predicted_kwh": 5740.0172106945665,
+          "hourly_mae_kwh": 0.008569020169361442,
+          "hourly_rmse_kwh": 0.024270469673181614,
+          "reference_peak_hourly_kw": 4.941468147541928,
+          "predicted_peak_hourly_kw": 4.895138987543091,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "heating",
+          "reference_kwh": 8819.057254231739,
+          "crosswalk_predicted_kwh": 8914.521837289763,
+          "hourly_mae_kwh": 0.011289350938136721,
+          "hourly_rmse_kwh": 0.02851502180428906,
+          "reference_peak_hourly_kw": 7.166415312949406,
+          "predicted_peak_hourly_kw": 7.210761060443192,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_1",
+          "channel": "heating",
+          "reference_kwh": 8062.040017071862,
+          "crosswalk_predicted_kwh": 7905.330685898471,
+          "hourly_mae_kwh": 0.02042844265681774,
+          "hourly_rmse_kwh": 0.03972870929097883,
+          "reference_peak_hourly_kw": 6.489062328168498,
+          "predicted_peak_hourly_kw": 6.394448487562832,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "cooling",
+          "reference_kwh": 6252.025100700318,
+          "crosswalk_predicted_kwh": 6298.3066372677185,
+          "hourly_mae_kwh": 0.008889818602157875,
+          "hourly_rmse_kwh": 0.04019879542296001,
+          "reference_peak_hourly_kw": 9.750835277179396,
+          "predicted_peak_hourly_kw": 9.75931643505513,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_1",
+          "channel": "cooling",
+          "reference_kwh": 5505.0246241635905,
+          "crosswalk_predicted_kwh": 5585.290791539297,
+          "hourly_mae_kwh": 0.011761747735357372,
+          "hourly_rmse_kwh": 0.04380232887785327,
+          "reference_peak_hourly_kw": 8.664597320212312,
+          "predicted_peak_hourly_kw": 8.654488159388512,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "cooling",
+          "reference_kwh": 9512.93733039124,
+          "crosswalk_predicted_kwh": 9447.423693902292,
+          "hourly_mae_kwh": 0.012657657597465012,
+          "hourly_rmse_kwh": 0.03628943579088574,
+          "reference_peak_hourly_kw": 9.91893860818553,
+          "predicted_peak_hourly_kw": 9.896734788541005,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_1",
+          "channel": "cooling",
+          "reference_kwh": 8410.920148822579,
+          "crosswalk_predicted_kwh": 8377.904030441656,
+          "hourly_mae_kwh": 0.013280197745932858,
+          "hourly_rmse_kwh": 0.03741455399725468,
+          "reference_peak_hourly_kw": 8.783883897480017,
+          "predicted_peak_hourly_kw": 8.776349718140137,
+          "overlap_coverage": 1.0
+        }
+      ],
+      "crosswalk": {
+        "prediction_ids": [
+          "paper_0_0_0",
+          "paper_1_0_0"
+        ],
+        "reference_ids": [
+          "reference_0_0",
+          "reference_0_1",
+          "reference_1_0",
+          "reference_1_1"
+        ],
+        "split_reference_zones": 0,
+        "merged_prediction_zones": 2,
+        "uncovered_reference_zones": 0,
+        "unmatched_prediction_zones": 0
+      }
+    },
+    {
+      "id": "identifiability_01__Reconstructed__differential__Base",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "reference_role": "Reference-Open",
+      "status": "ok",
+      "metrics": {
+        "heating": {
+          "reference_kwh": 18555.169211549626,
+          "predicted_kwh": 18555.16921155058,
+          "building_relative_error": 5.136845892328173e-14,
+          "building_hourly_mae_kwh": 2.9215533879011844e-12,
+          "building_hourly_rmse_kwh": 6.6755243230575734e-12,
+          "building_peak_hourly_kw_relative_error": 1.4444351896972406e-12,
+          "crosswalk_annual_zone_mae_kwh": 3.380137059139088e-09,
+          "crosswalk_annual_zone_nmae": 3.643337358556804e-13,
+          "crosswalk_hourly_zone_mae_kwh": 1.8067565100069742e-12,
+          "crosswalk_hourly_zone_rmse_kwh": 4.2145547283933355e-12,
+          "crosswalk_peak_zone_mae_kw": 1.3062884107739592e-11,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 3.380137059139088e-09
+        },
+        "cooling": {
+          "reference_kwh": 15866.099229806085,
+          "predicted_kwh": 15866.09922981131,
+          "building_relative_error": 3.293787893731153e-13,
+          "building_hourly_mae_kwh": 3.9881010325567534e-12,
+          "building_hourly_rmse_kwh": 1.126611271860807e-11,
+          "building_peak_hourly_kw_relative_error": 2.5223286542889747e-13,
+          "crosswalk_annual_zone_mae_kwh": 2.6125235308427364e-09,
+          "crosswalk_annual_zone_nmae": 3.2932146622842805e-13,
+          "crosswalk_hourly_zone_mae_kwh": 2.344408706687372e-12,
+          "crosswalk_hourly_zone_rmse_kwh": 7.381095823364804e-12,
+          "crosswalk_peak_zone_mae_kw": 4.430233957464225e-12,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 2.6125235308427364e-09
+        }
+      },
+      "sufficiency": {
+        "heating": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 4.2145547283933355e-12,
+          "peak_zone_mae_kw": 1.3062884107739592e-11
+        },
+        "cooling": {
+          "building_sufficient": true,
+          "zone_sufficient": true,
+          "building_sensitivity": {
+            "0.01": true,
+            "0.02": true,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": true,
+            "0.1": true,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 7.381095823364804e-12,
+          "peak_zone_mae_kw": 4.430233957464225e-12
+        }
+      },
+      "zone_metrics": [
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "heating",
+          "reference_kwh": 6649.501416478688,
+          "crosswalk_predicted_kwh": 6649.501416475784,
+          "hourly_mae_kwh": 1.6875974508784334e-12,
+          "hourly_rmse_kwh": 3.997790920370301e-12,
+          "reference_peak_hourly_kw": 7.06853682925083,
+          "predicted_peak_hourly_kw": 7.068536829242473,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "heating",
+          "reference_kwh": 11905.667795070938,
+          "crosswalk_predicted_kwh": 11905.667795074794,
+          "hourly_mae_kwh": 1.9259155691355154e-12,
+          "hourly_rmse_kwh": 4.4207025317533e-12,
+          "reference_peak_hourly_kw": 11.019264257466764,
+          "predicted_peak_hourly_kw": 11.019264257448995,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "cooling",
+          "reference_kwh": 5824.88437271475,
+          "crosswalk_predicted_kwh": 5824.884372714863,
+          "hourly_mae_kwh": 1.6531668154226544e-12,
+          "hourly_rmse_kwh": 5.891628017615916e-12,
+          "reference_peak_hourly_kw": 15.502247042754949,
+          "predicted_peak_hourly_kw": 15.50224704275876,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "cooling",
+          "reference_kwh": 10041.214857091334,
+          "crosswalk_predicted_kwh": 10041.214857096445,
+          "hourly_mae_kwh": 3.03565059795209e-12,
+          "hourly_rmse_kwh": 8.616836450196201e-12,
+          "reference_peak_hourly_kw": 19.62587910314632,
+          "predicted_peak_hourly_kw": 19.62587910315137,
+          "overlap_coverage": 1.0
+        }
+      ],
+      "crosswalk": {
+        "prediction_ids": [
+          "paper_0_0_0",
+          "paper_1_0_0"
+        ],
+        "reference_ids": [
+          "reference_0_0",
+          "reference_1_0"
+        ],
+        "split_reference_zones": 0,
+        "merged_prediction_zones": 0,
+        "uncovered_reference_zones": 0,
+        "unmatched_prediction_zones": 0
+      }
+    },
+    {
+      "id": "identifiability_01__Reconstructed__differential__Base",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "reference_role": "Reference-Partitioned",
+      "status": "ok",
+      "metrics": {
+        "heating": {
+          "reference_kwh": 19093.27826322349,
+          "predicted_kwh": 18555.16921155058,
+          "building_relative_error": 0.028183167094431746,
+          "building_hourly_mae_kwh": 0.1912859981693931,
+          "building_hourly_rmse_kwh": 0.4857121078283305,
+          "building_peak_hourly_kw_relative_error": 0.1285311835732199,
+          "crosswalk_annual_zone_mae_kwh": 551.5910399132563,
+          "crosswalk_annual_zone_nmae": 0.11555711540133015,
+          "crosswalk_hourly_zone_mae_kwh": 0.12828729941262235,
+          "crosswalk_hourly_zone_rmse_kwh": 0.30760612210881666,
+          "crosswalk_peak_zone_mae_kw": 1.3677559845218175,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 4777.528541709415
+        },
+        "cooling": {
+          "reference_kwh": 19129.952319971573,
+          "predicted_kwh": 15866.09922981131,
+          "building_relative_error": 0.17061480528379658,
+          "building_hourly_mae_kwh": 0.5061253756161163,
+          "building_hourly_rmse_kwh": 1.3766012324341836,
+          "building_peak_hourly_kw_relative_error": 0.07372620138843976,
+          "crosswalk_annual_zone_mae_kwh": 2919.682202889707,
+          "crosswalk_annual_zone_nmae": 0.6104944025064973,
+          "crosswalk_hourly_zone_mae_kwh": 0.46614253906388686,
+          "crosswalk_hourly_zone_rmse_kwh": 1.267117796381491,
+          "crosswalk_peak_zone_mae_kw": 4.864633166474797,
+          "unmapped_predicted_kwh": 0.0,
+          "one_to_one_matched_zone_annual_mae_kwh": 1044.2892271526348
+        }
+      },
+      "sufficiency": {
+        "heating": {
+          "building_sufficient": true,
+          "zone_sufficient": false,
+          "building_sensitivity": {
+            "0.01": false,
+            "0.02": false,
+            "0.05": true,
+            "0.1": true
+          },
+          "zone_sensitivity": {
+            "0.05": false,
+            "0.1": false,
+            "0.2": true,
+            "0.3": true
+          },
+          "hourly_zone_rmse_kwh": 0.30760612210881666,
+          "peak_zone_mae_kw": 1.3677559845218175
+        },
+        "cooling": {
+          "building_sufficient": false,
+          "zone_sufficient": false,
+          "building_sensitivity": {
+            "0.01": false,
+            "0.02": false,
+            "0.05": false,
+            "0.1": false
+          },
+          "zone_sensitivity": {
+            "0.05": false,
+            "0.1": false,
+            "0.2": false,
+            "0.3": false
+          },
+          "hourly_zone_rmse_kwh": 1.267117796381491,
+          "peak_zone_mae_kw": 4.864633166474797
+        }
+      },
+      "zone_metrics": [
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "heating",
+          "reference_kwh": 3170.751750944448,
+          "crosswalk_predicted_kwh": 3524.2357507321667,
+          "hourly_mae_kwh": 0.1220828974509183,
+          "hourly_rmse_kwh": 0.3070920996501664,
+          "reference_peak_hourly_kw": 5.8790553102226815,
+          "predicted_peak_hourly_kw": 3.746324519498511,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_1",
+          "channel": "heating",
+          "reference_kwh": 3691.8496741392037,
+          "crosswalk_predicted_kwh": 3125.265665743619,
+          "hourly_mae_kwh": 0.09268072712124502,
+          "hourly_rmse_kwh": 0.21774832222560847,
+          "reference_peak_hourly_kw": 3.0435493210801767,
+          "predicted_peak_hourly_kw": 3.3222123097439624,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "heating",
+          "reference_kwh": 5829.3603771873,
+          "crosswalk_predicted_kwh": 6310.003931389641,
+          "hourly_mae_kwh": 0.16262389128270793,
+          "hourly_rmse_kwh": 0.3757374827246851,
+          "reference_peak_hourly_kw": 8.15693497712459,
+          "predicted_peak_hourly_kw": 5.840210056447968,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_1",
+          "channel": "heating",
+          "reference_kwh": 6401.316460952536,
+          "crosswalk_predicted_kwh": 5595.663863685155,
+          "hourly_mae_kwh": 0.1357616817956181,
+          "hourly_rmse_kwh": 0.309172379121096,
+          "reference_peak_hourly_kw": 4.436148962978337,
+          "predicted_peak_hourly_kw": 5.179054201001028,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_0",
+          "channel": "cooling",
+          "reference_kwh": 6876.285756291613,
+          "crosswalk_predicted_kwh": 3087.1887175388783,
+          "hourly_mae_kwh": 0.44725167230798607,
+          "hourly_rmse_kwh": 1.2796006544210203,
+          "reference_peak_hourly_kw": 14.7448207217117,
+          "predicted_peak_hourly_kw": 8.216190932662144,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_0_1",
+          "channel": "cooling",
+          "reference_kwh": 879.3778965200147,
+          "crosswalk_predicted_kwh": 2737.6956551759868,
+          "hourly_mae_kwh": 0.3509106671630054,
+          "hourly_rmse_kwh": 1.0237856198086364,
+          "reference_peak_hourly_kw": 4.295264682479482,
+          "predicted_peak_hourly_kw": 7.286056110096618,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_0",
+          "channel": "cooling",
+          "reference_kwh": 9004.037786367926,
+          "crosswalk_predicted_kwh": 5321.843874261116,
+          "hourly_mae_kwh": 0.5579973183844427,
+          "hourly_rmse_kwh": 1.4280719739990508,
+          "reference_peak_hourly_kw": 16.71032629188685,
+          "predicted_peak_hourly_kw": 10.401715924670226,
+          "overlap_coverage": 1.0
+        },
+        {
+          "reference_zone": "reference_1_1",
+          "channel": "cooling",
+          "reference_kwh": 2370.2508807920203,
+          "crosswalk_predicted_kwh": 4719.37098283533,
+          "hourly_mae_kwh": 0.5084104984001134,
+          "hourly_rmse_kwh": 1.3028605629857481,
+          "reference_peak_hourly_kw": 5.593662096465272,
+          "predicted_peak_hourly_kw": 9.224163178481144,
+          "overlap_coverage": 1.0
+        }
+      ],
+      "crosswalk": {
+        "prediction_ids": [
+          "paper_0_0_0",
+          "paper_1_0_0"
+        ],
+        "reference_ids": [
+          "reference_0_0",
+          "reference_0_1",
+          "reference_1_0",
+          "reference_1_1"
+        ],
+        "split_reference_zones": 0,
+        "merged_prediction_zones": 2,
+        "uncovered_reference_zones": 0,
+        "unmatched_prediction_zones": 0
+      }
+    }
+  ],
+  "executions": [
+    {
+      "id": "identifiability_00__Reference-Open__uniform__Base",
+      "case_id": "identifiability_00",
+      "role": "Reference-Open",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_00__Reference-Open__uniform__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "b6e58c874cb1fa2412ee53851d18f7dc455d51e3cf3278d0ad62bb949a2de5d9",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 2.6207161135971546,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 23655.064871022067,
+        "cooling_kwh": 23191.471730108642,
+        "electricity_kwh": 40435.19999999999,
+        "zone_hourly_sha256": "44ebac18853c25680bfb7ace1d065e428923cf51599498bb54e9923583ea1b2e",
+        "simulation_executed": true,
+        "idf_sha256": "b6e58c874cb1fa2412ee53851d18f7dc455d51e3cf3278d0ad62bb949a2de5d9",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/b4cf2a2dc240736eccf40bbb489f229539854254dbf22b544cb9ac3f408b0883"
+      },
+      "seconds": 6.01987543143332
+    },
+    {
+      "id": "identifiability_00__Reference-Open__differential__Base",
+      "case_id": "identifiability_00",
+      "role": "Reference-Open",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_00__Reference-Open__differential__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "39e969013874e9b7be553aa3c84edf5827ecd2dea87964052908c8d30e0c821c",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 3.422328118234873,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 15288.193305686567,
+        "cooling_kwh": 12366.407329117626,
+        "electricity_kwh": 39310.918707455996,
+        "zone_hourly_sha256": "2ecda164b7b07741ff556dbdd024986f6f792cdef31eee5eab6f511fca1ea64c",
+        "simulation_executed": true,
+        "idf_sha256": "39e969013874e9b7be553aa3c84edf5827ecd2dea87964052908c8d30e0c821c",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/23bdcd67a259897c3edaa4177c9106fe8aff44912912664d4ab7191f2c112af8"
+      },
+      "seconds": 7.756588967517018
+    },
+    {
+      "id": "identifiability_00__Reference-Partitioned__uniform__Base",
+      "case_id": "identifiability_00",
+      "role": "Reference-Partitioned",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_00__Reference-Partitioned__uniform__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "e31635f9b6cd66b523bf3453c71da6e28a65d0ebaf0366dedd0550f8bcb0c1b8",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 4.575137695297599,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 23614.808138717366,
+        "cooling_kwh": 23166.137934440958,
+        "electricity_kwh": 40435.19999999999,
+        "zone_hourly_sha256": "5d98f99c0dfb2a2c69812475c2f0fbd18a682202048f4b983d712907c1a669fa",
+        "simulation_executed": true,
+        "idf_sha256": "e31635f9b6cd66b523bf3453c71da6e28a65d0ebaf0366dedd0550f8bcb0c1b8",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/528c80f1b3d99373845749b4722fbf3379e53d1f4feca705fc049184cb1a9900"
+      },
+      "seconds": 9.373994216322899
+    },
+    {
+      "id": "identifiability_00__Reference-Partitioned__differential__Base",
+      "case_id": "identifiability_00",
+      "role": "Reference-Partitioned",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_00__Reference-Partitioned__differential__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "a82da18f5c7f064ff469bdb7cbfac40a2994ac24c97d15cfa95888308b60f928",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 3.272248212248087,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 15673.40712383969,
+        "cooling_kwh": 14577.1876459458,
+        "electricity_kwh": 39310.9199116128,
+        "zone_hourly_sha256": "03006d624fd1d3e67331092a6bcc1c2a06555e8f5e991408dad5ad567a570f46",
+        "simulation_executed": true,
+        "idf_sha256": "a82da18f5c7f064ff469bdb7cbfac40a2994ac24c97d15cfa95888308b60f928",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/f003aeb2b3593b67d5f8d24db136027684206d329f2501811be813a0a10b183b"
+      },
+      "seconds": 6.685114033520222
+    },
+    {
+      "id": "identifiability_00__Reconstructed__uniform__Base",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reconstructed",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_00__Reconstructed__uniform__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "303719411debc4c45f0143d17cc2b143f602911ae2311f68083dbf1a6b6d4353",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 3.2220914401113987,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 23655.06487102337,
+        "cooling_kwh": 23191.471730087032,
+        "electricity_kwh": 40435.19999999999,
+        "zone_hourly_sha256": "dd2503404b49c6d911c6d003f4cc24eed2fc9c8f18a7ccc8de91d4f681340a9c",
+        "simulation_executed": true,
+        "idf_sha256": "303719411debc4c45f0143d17cc2b143f602911ae2311f68083dbf1a6b6d4353",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/be55ff4fcafae1f586ebba4df15ef6ce3c6b548713c2990a0c62970e7e5d8d7b"
+      },
+      "seconds": 5.98464622348547
+    },
+    {
+      "id": "identifiability_00__Reconstructed__differential__Base",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reconstructed",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_00__Reconstructed__differential__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "acb2edf8cf816ab71ca0b241ee3c8308b7deb2d66ca93dd50ee4823e41565305",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 2.269644483923912,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 15288.19330569166,
+        "cooling_kwh": 12366.407329123303,
+        "electricity_kwh": 39310.918707455996,
+        "zone_hourly_sha256": "5ecc4c709de9c5b8ed487f98cf08a18da0f3b05e39b1ad35ef4ae653f5303b5d",
+        "simulation_executed": true,
+        "idf_sha256": "acb2edf8cf816ab71ca0b241ee3c8308b7deb2d66ca93dd50ee4823e41565305",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/71e9cda76e79ec679e00639e184dcd1966d6507bdbd3e201275ba0449f7d29d9"
+      },
+      "seconds": 5.473042054101825
+    },
+    {
+      "id": "identifiability_01__Reference-Open__uniform__Base",
+      "case_id": "identifiability_01",
+      "role": "Reference-Open",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_01__Reference-Open__uniform__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "9269702c9daab5a06507b260138786afe40b1b39cbeacde5089795382d8b790a",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 2.170045593753457,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 29032.655099134754,
+        "cooling_kwh": 29708.92515314869,
+        "electricity_kwh": 52415.99999999999,
+        "zone_hourly_sha256": "8b4e93844338917bf696855573f0bd9e9411fcfed4b24b274361197eca672239",
+        "simulation_executed": true,
+        "idf_sha256": "9269702c9daab5a06507b260138786afe40b1b39cbeacde5089795382d8b790a",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/21881e5706d3da36f7e7de58c16db7a9c49bcf5cddbf8b5f9f9ce6592fa20aee"
+      },
+      "seconds": 4.53711842931807
+    },
+    {
+      "id": "identifiability_01__Reference-Open__differential__Base",
+      "case_id": "identifiability_01",
+      "role": "Reference-Open",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_01__Reference-Open__differential__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "ce5da3794db164b3cf44efaa3e05e6e036cd98b5dd1654adcb353cabd92eb517",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 2.319849655032158,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 18555.169211549626,
+        "cooling_kwh": 15866.099229806085,
+        "electricity_kwh": 50958.59832447999,
+        "zone_hourly_sha256": "2cabbad276dc4be59da23be3241762a9bf8c8f0e3dad3b45756947ed711fb432",
+        "simulation_executed": true,
+        "idf_sha256": "ce5da3794db164b3cf44efaa3e05e6e036cd98b5dd1654adcb353cabd92eb517",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/90e5ab32122e8f19d0538d26b357370c41c6fa67efe433a1306b597b2cee021f"
+      },
+      "seconds": 5.352566407993436
+    },
+    {
+      "id": "identifiability_01__Reference-Partitioned__uniform__Base",
+      "case_id": "identifiability_01",
+      "role": "Reference-Partitioned",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_01__Reference-Partitioned__uniform__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "b84d9dbbb24bf50e7501bb8fdf7013d66cb9a97032b48d434f81e7aa5736e6f3",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 3.3727881237864494,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 28977.44347689379,
+        "cooling_kwh": 29680.907204077725,
+        "electricity_kwh": 52415.99999999999,
+        "zone_hourly_sha256": "6895782984dd3a27fe9a23ffaca3a79bfdc7dae89d9f62d74d765c9f5f00df47",
+        "simulation_executed": true,
+        "idf_sha256": "b84d9dbbb24bf50e7501bb8fdf7013d66cb9a97032b48d434f81e7aa5736e6f3",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/98c3c43f78a299c1477ad0484d49e04744dc0116b120316a751f8393dfde1d82"
+      },
+      "seconds": 7.372884700074792
+    },
+    {
+      "id": "identifiability_01__Reference-Partitioned__differential__Base",
+      "case_id": "identifiability_01",
+      "role": "Reference-Partitioned",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_01__Reference-Partitioned__differential__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "095947045798c38ef305194d82544e087f58be801a34668056e2df7fe4fe1a8b",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 4.476235497742891,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 19093.27826322349,
+        "cooling_kwh": 19129.95231997157,
+        "electricity_kwh": 50958.60006814897,
+        "zone_hourly_sha256": "4bd052637363f063345733b98c83e4bb3ac3a6adbdf817b62923bb4b5e76ea37",
+        "simulation_executed": true,
+        "idf_sha256": "095947045798c38ef305194d82544e087f58be801a34668056e2df7fe4fe1a8b",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/1631254b9b1cb7bc3d6aa567939dcbfe9b4b7a90ce2e96ee626a4c39f74455c1"
+      },
+      "seconds": 8.967761859297752
+    },
+    {
+      "id": "identifiability_01__Reconstructed__uniform__Base",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reconstructed",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_01__Reconstructed__uniform__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "caef330863bb7ce702ee76043acfcb853a8d3fe7c983c601dc28f5c377fd21a9",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 2.3196573685854673,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 29032.65509913412,
+        "cooling_kwh": 29708.925153150965,
+        "electricity_kwh": 52415.99999999999,
+        "zone_hourly_sha256": "7c105bda746306f1055c19b1b951baab0a6aff46dbf676266d074974b13f921a",
+        "simulation_executed": true,
+        "idf_sha256": "caef330863bb7ce702ee76043acfcb853a8d3fe7c983c601dc28f5c377fd21a9",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/4cc639dc031f0131216a4023a058e027341d1e4cf4622af40f27c3c55a5d7642"
+      },
+      "seconds": 5.146209828555584
+    },
+    {
+      "id": "identifiability_01__Reconstructed__differential__Base",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reconstructed",
+      "status": "ok",
+      "cache_hit": false,
+      "idf_exported": true,
+      "solver_status": "ok",
+      "raw_directory": "experiments/paper_validation/energy/identifiability_01__Reconstructed__differential__Base",
+      "semantic_valid": true,
+      "geometry_valid": true,
+      "idf_sha256": "5f45aa3789b92d023a67e1fdde9893add4aafeefd5ea813375aad9c8d52e32ee",
+      "option_audit": {
+        "option": "Base",
+        "modified": []
+      },
+      "performance": {
+        "returncode": 0,
+        "runtime_seconds": 2.520206715911627,
+        "warnings": 3,
+        "severe_errors": 0,
+        "fatal_errors": 0,
+        "native_reference": false,
+        "status": "ok",
+        "hours": 8760,
+        "heating_kwh": 18555.16921155058,
+        "cooling_kwh": 15866.09922981131,
+        "electricity_kwh": 50958.59832447999,
+        "zone_hourly_sha256": "61060921a02eb7fb24645b0d6d96b5533d387ed22b6465ad0b44d38ee0216ad1",
+        "simulation_executed": true,
+        "idf_sha256": "5f45aa3789b92d023a67e1fdde9893add4aafeefd5ea813375aad9c8d52e32ee",
+        "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+        "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+        "cache_hit": false,
+        "cache_source": "new solver execution",
+        "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/150796e29592d3c710d3a934c3f973f7df1c5c0120bea454a270baea96188617"
+      },
+      "seconds": 5.102635234594345
+    }
+  ],
+  "cooling_means": {
+    "uniform": {
+      "building_relative_error": 0.0010187711101313983,
+      "crosswalk_annual_zone_nmae": 0.010227409475347577
+    },
+    "differential": {
+      "building_relative_error": 0.16113754116101633,
+      "crosswalk_annual_zone_nmae": 0.6220292412199633
+    }
+  },
+  "candidate_recovery_source": "results/paper_validation/e1_independent.json",
+  "distinction": "Paper R3 candidate coverage does not establish recovery; equal observations admit different hidden structures independently of classifier performance"
+}

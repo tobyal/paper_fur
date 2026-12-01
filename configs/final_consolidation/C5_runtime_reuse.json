@@ -1,0 +1,7 @@
+{
+  "scope": "Paper-compatible only",
+  "reuse": "already completed authoritative Paper canonical state/audit/graph from identical observed input",
+  "reason": "avoid performing the same common canonical assembly twice",
+  "classification_geometry_rules_changed": false,
+  "exact_copy_optimization": "Existing canonical model files copied byte-identically; skip redundant RDF parse/reserialization before actual export, which still reads the RDF"
+}

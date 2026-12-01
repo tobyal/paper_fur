@@ -1,0 +1,46 @@
+{
+  "method": "same original build code and coverage formula; cache immutable support.buffer(tol,cap_style=2) per build; no spatial prefilter, thresholds or geometry changes",
+  "checks": [
+    {
+      "exact_equal": true,
+      "cells": 4,
+      "edges": 4,
+      "digest": "4856d2efcf028888ad86ee0f91b58b1843101ed0626243a5dff2c5f329f8493d",
+      "cache": [
+        {
+          "buffer_hits": 9,
+          "buffer_misses": 11,
+          "seconds": 0.012757087126374245
+        }
+      ]
+    },
+    {
+      "exact_equal": true,
+      "cells": 2,
+      "edges": 2,
+      "digest": "6dffc4a8e0158c2e4ee3b46506c8acfba773bf704c1edfa48b1c3aa0dc93b864",
+      "cache": [
+        {
+          "buffer_hits": 1,
+          "buffer_misses": 1,
+          "seconds": 0.005431957542896271
+        }
+      ]
+    },
+    {
+      "source": "experiments/final_consolidation/development/4205_4_24_34_118__missing_interior_L3_S31__H0/prepared.json",
+      "source_sha256": "3d140c2e829e8be6c60d022579586501bb9d8e2b392bf68601b9b0c7ea32fa9f",
+      "exact_equal": true,
+      "cells": 12,
+      "edges": 22,
+      "digest": "f964ba4773a85b692cdf75c275486595c9f6b12f1234949238bbbe609522956e",
+      "cache": [
+        {
+          "buffer_hits": 357,
+          "buffer_misses": 161,
+          "seconds": 0.09270687587559223
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "enabled": false,
+  "optional_independent": true,
+  "preregistered": true,
+  "hypothesis": "valid observed support/conflict prevents representation-induced false walls",
+  "data": "development gate then C1 missing H0 all available historical buildings",
+  "representations": [
+    "Room",
+    "Merged",
+    "Arbitrary",
+    "Fragmented"
+  ],
+  "guards": [
+    "Statistical-only",
+    "Support",
+    "Conflict",
+    "Both"
+  ],
+  "support": 0.5,
+  "conflict": 0.02,
+  "control": "same candidates, probabilities, arrangements per representation; Flat/RDF identical rules",
+  "admission": "false wall area reduction without losing true recovery; no claimed advantage for rejecting all true walls",
+  "stop": "one frozen threshold pair only"
+}

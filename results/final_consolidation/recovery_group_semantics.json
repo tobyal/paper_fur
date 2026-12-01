@@ -1,0 +1,37 @@
+{
+  "description_correction_only": true,
+  "selection_geometry_order_IDF_energy_unchanged": true,
+  "legacy_closure_groups_cost_field": "number of submitted selected-wall association components, not proven independently closed regions",
+  "records": [
+    {
+      "case_id": "2193_19_54_128_409",
+      "groups": 6,
+      "selected_internal_candidates": 79,
+      "frozen_raw_closure_hypotheses": 26,
+      "fully_selected_raw_hypotheses": 1,
+      "partially_selected_raw_hypotheses": 12,
+      "all_four_executed_path_selections_identical": true,
+      "group_definition": "selected internal candidates linked by co-membership in frozen closure hypotheses; not a guarantee of independent polygon closure"
+    },
+    {
+      "case_id": "1196_26_63_131_358",
+      "groups": 8,
+      "selected_internal_candidates": 50,
+      "frozen_raw_closure_hypotheses": 23,
+      "fully_selected_raw_hypotheses": 5,
+      "partially_selected_raw_hypotheses": 4,
+      "all_four_executed_path_selections_identical": true,
+      "group_definition": "selected internal candidates linked by co-membership in frozen closure hypotheses; not a guarantee of independent polygon closure"
+    },
+    {
+      "case_id": "5914_33_53_142_380",
+      "groups": 17,
+      "selected_internal_candidates": 90,
+      "frozen_raw_closure_hypotheses": 18,
+      "fully_selected_raw_hypotheses": 8,
+      "partially_selected_raw_hypotheses": 2,
+      "all_four_executed_path_selections_identical": true,
+      "group_definition": "selected internal candidates linked by co-membership in frozen closure hypotheses; not a guarantee of independent polygon closure"
+    }
+  ]
+}

@@ -1,0 +1,1016 @@
+{
+  "C1": {
+    "inputs": 46,
+    "ok": 46,
+    "all_checks_pass": true,
+    "groups": [
+      {
+        "variant": "clean",
+        "condition": "H0",
+        "method": "CCR-Full",
+        "members": 12,
+        "ok": 12,
+        "space_f1": 0.9973118279569892,
+        "adjacency_f1": 0.9939024390243902,
+        "missing_wall_recall": null
+      },
+      {
+        "variant": "clean",
+        "condition": "H0",
+        "method": "Full-V4",
+        "members": 12,
+        "ok": 12,
+        "space_f1": 0.9957740672026386,
+        "adjacency_f1": 0.9894323671497585,
+        "missing_wall_recall": null
+      },
+      {
+        "variant": "clean",
+        "condition": "H0",
+        "method": "GeometryEvidence",
+        "members": 12,
+        "ok": 12,
+        "space_f1": 0.9957740672026386,
+        "adjacency_f1": 0.9894323671497585,
+        "missing_wall_recall": null
+      },
+      {
+        "variant": "clean",
+        "condition": "H0",
+        "method": "Integrated-EGKR",
+        "members": 12,
+        "ok": 12,
+        "space_f1": 0.9957740672026386,
+        "adjacency_f1": 0.9894323671497585,
+        "missing_wall_recall": null
+      },
+      {
+        "variant": "clean",
+        "condition": "H3",
+        "method": "CCR-Full",
+        "members": 12,
+        "ok": 12,
+        "space_f1": 0.995059575704737,
+        "adjacency_f1": 0.9825388026607539,
+        "missing_wall_recall": null
+      },
+      {
+        "variant": "clean",
+        "condition": "H3",
+        "method": "Full-V4",
+        "members": 12,
+        "ok": 12,
+        "space_f1": 0.9957740672026386,
+        "adjacency_f1": 0.9894323671497585,
+        "missing_wall_recall": null
+      },
+      {
+        "variant": "clean",
+        "condition": "H3",
+        "method": "GeometryEvidence",
+        "members": 12,
+        "ok": 12,
+        "space_f1": 0.9935218149503864,
+        "adjacency_f1": 0.9780687307861221,
+        "missing_wall_recall": null
+      },
+      {
+        "variant": "clean",
+        "condition": "H3",
+        "method": "Integrated-EGKR",
+        "members": 12,
+        "ok": 12,
+        "space_f1": 0.9957740672026386,
+        "adjacency_f1": 0.9894323671497585,
+        "missing_wall_recall": null
+      },
+      {
+        "variant": "missing_interior_L3_S31",
+        "condition": "H0",
+        "method": "CCR-Full",
+        "members": 11,
+        "ok": 11,
+        "space_f1": 0.783647065631514,
+        "adjacency_f1": 0.5506475971845991,
+        "missing_wall_recall": 0.0
+      },
+      {
+        "variant": "missing_interior_L3_S31",
+        "condition": "H0",
+        "method": "Full-V4",
+        "members": 11,
+        "ok": 11,
+        "space_f1": 0.9924628942486086,
+        "adjacency_f1": 0.9825077789925154,
+        "missing_wall_recall": 0.9976536090674091
+      },
+      {
+        "variant": "missing_interior_L3_S31",
+        "condition": "H0",
+        "method": "GeometryEvidence",
+        "members": 11,
+        "ok": 11,
+        "space_f1": 0.990005891791606,
+        "adjacency_f1": 0.9695207660055024,
+        "missing_wall_recall": 0.9957922613647612
+      },
+      {
+        "variant": "missing_interior_L3_S31",
+        "condition": "H0",
+        "method": "Integrated-EGKR",
+        "members": 11,
+        "ok": 11,
+        "space_f1": 0.9924628942486086,
+        "adjacency_f1": 0.9825077789925154,
+        "missing_wall_recall": 0.9976536090674091
+      },
+      {
+        "variant": "missing_interior_L3_S31",
+        "condition": "H3",
+        "method": "CCR-Full",
+        "members": 11,
+        "ok": 11,
+        "space_f1": 0.783647065631514,
+        "adjacency_f1": 0.5506475971845991,
+        "missing_wall_recall": 0.0
+      },
+      {
+        "variant": "missing_interior_L3_S31",
+        "condition": "H3",
+        "method": "Full-V4",
+        "members": 11,
+        "ok": 11,
+        "space_f1": 0.9721761704019264,
+        "adjacency_f1": 0.9384229010684747,
+        "missing_wall_recall": 0.9179427371625658
+      },
+      {
+        "variant": "missing_interior_L3_S31",
+        "condition": "H3",
+        "method": "GeometryEvidence",
+        "members": 11,
+        "ok": 11,
+        "space_f1": 0.7916037185946357,
+        "adjacency_f1": 0.549170042869427,
+        "missing_wall_recall": 0.28322918751578013
+      },
+      {
+        "variant": "missing_interior_L3_S31",
+        "condition": "H3",
+        "method": "Integrated-EGKR",
+        "members": 11,
+        "ok": 11,
+        "space_f1": 0.9721761704019264,
+        "adjacency_f1": 0.9384229010684747,
+        "missing_wall_recall": 0.9179427371625658
+      }
+    ]
+  },
+  "C3": {
+    "memberships": 54,
+    "statuses": {
+      "ok": 54
+    },
+    "new_execution_memberships": 26,
+    "exact_reuse_memberships": 28,
+    "unique_successful_sources": 36,
+    "transitions": {
+      "Observed-Partial": {
+        "S->S": 44,
+        "I->S": 4
+      },
+      "CCR-Full": {
+        "I->S": 32,
+        "S->S": 16
+      }
+    }
+  },
+  "C3_controls": {
+    "memberships": 8,
+    "statuses": {
+      "ok": 8
+    },
+    "new_execution_memberships": 0,
+    "exact_reuse_memberships": 8,
+    "unique_successful_sources": 8,
+    "actual_idf_equal_memberships": 8,
+    "metric_records": 32,
+    "sufficient_metric_records": 32
+  },
+  "C5": {
+    "memberships": 32,
+    "statuses": {
+      "ok": 12,
+      "conversion_failed": 20
+    },
+    "new_execution_memberships": 8,
+    "exact_reuse_memberships": 4,
+    "unique_successful_sources": 12
+  },
+  "X4": {
+    "memberships": 52,
+    "statuses": {
+      "ok": 52
+    },
+    "new_execution_memberships": 12,
+    "exact_reuse_memberships": 40,
+    "unique_successful_sources": 20,
+    "regional_records": 96,
+    "scope": "fixed cached candidates and closure-group acquisition; equal length caps, actual spent length reported; no full preprocessing speed claim",
+    "priority_pair_outcomes": {
+      "improved": 24,
+      "equal": 32,
+      "worse": 8
+    },
+    "improved_without_more_cost": 11
+  },
+  "X5": {
+    "memberships": 24,
+    "statuses": {
+      "ok": 24
+    },
+    "new_execution_memberships": 14,
+    "exact_reuse_memberships": 10,
+    "unique_successful_sources": 18,
+    "paths": [
+      {
+        "case_id": "1196_26_63_131_358",
+        "regime": "uniform",
+        "channel": "heating",
+        "metric": "building_relative_error",
+        "errors": [
+          0.0007199070974790889,
+          0.0007199070974790889,
+          0.0004079392917852922,
+          0.00030868331554247493
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "1196_26_63_131_358",
+        "regime": "uniform",
+        "channel": "heating",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.05669370298819682,
+          0.05669370298819682,
+          0.0360139715120634,
+          0.025786504957816075
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "1196_26_63_131_358",
+        "regime": "uniform",
+        "channel": "cooling",
+        "metric": "building_relative_error",
+        "errors": [
+          0.003417824021407497,
+          0.003417824021407497,
+          0.002165215782408917,
+          0.00010505406781821663
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "1196_26_63_131_358",
+        "regime": "uniform",
+        "channel": "cooling",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.08974299575911734,
+          0.08974299575911734,
+          0.07006387117693227,
+          0.03924970889272725
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "1196_26_63_131_358",
+        "regime": "differential",
+        "channel": "heating",
+        "metric": "building_relative_error",
+        "errors": [
+          0.0028962899402466013,
+          0.0028962899402466013,
+          0.002270463970328879,
+          0.0014591956234681117
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "1196_26_63_131_358",
+        "regime": "differential",
+        "channel": "heating",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.0651092686996127,
+          0.0651092686996127,
+          0.043790239598967044,
+          0.028856940325721565
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "1196_26_63_131_358",
+        "regime": "differential",
+        "channel": "cooling",
+        "metric": "building_relative_error",
+        "errors": [
+          0.006126272543669054,
+          0.006126272543669054,
+          0.006788022366428466,
+          0.0016459860818651315
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": true
+      },
+      {
+        "case_id": "1196_26_63_131_358",
+        "regime": "differential",
+        "channel": "cooling",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.07957922622393547,
+          0.07957922622393547,
+          0.07300450224192424,
+          0.01648132197482191
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "2193_19_54_128_409",
+        "regime": "uniform",
+        "channel": "heating",
+        "metric": "building_relative_error",
+        "errors": [
+          0.00299985784310051,
+          0.0013257630201058744,
+          0.0006704957199262096,
+          0.000516509313523388
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "2193_19_54_128_409",
+        "regime": "uniform",
+        "channel": "heating",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.048723120952513806,
+          0.03310504800559156,
+          0.02360953322150447,
+          0.003283463996324486
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "2193_19_54_128_409",
+        "regime": "uniform",
+        "channel": "cooling",
+        "metric": "building_relative_error",
+        "errors": [
+          0.0016061557583858972,
+          0.002001098650669256,
+          0.0023771563648436094,
+          0.00062327430284826
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": true
+      },
+      {
+        "case_id": "2193_19_54_128_409",
+        "regime": "uniform",
+        "channel": "cooling",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.044059347608978845,
+          0.03895741588419402,
+          0.026692009431048394,
+          0.0025046611457538127
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "2193_19_54_128_409",
+        "regime": "differential",
+        "channel": "heating",
+        "metric": "building_relative_error",
+        "errors": [
+          0.0016484314980839154,
+          0.00018002774781682114,
+          8.929180220144807e-05,
+          0.0003469708117377513
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": true
+      },
+      {
+        "case_id": "2193_19_54_128_409",
+        "regime": "differential",
+        "channel": "heating",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.04580012481851983,
+          0.029739584161484114,
+          0.022162825705357433,
+          0.004096612968689468
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "2193_19_54_128_409",
+        "regime": "differential",
+        "channel": "cooling",
+        "metric": "building_relative_error",
+        "errors": [
+          0.00986338472864024,
+          0.00349920857723937,
+          0.00011660793894418918,
+          0.0007587950547479531
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": true
+      },
+      {
+        "case_id": "2193_19_54_128_409",
+        "regime": "differential",
+        "channel": "cooling",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.09146566859179923,
+          0.060046649625559896,
+          0.04067502320621142,
+          0.003018150188221843
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "5914_33_53_142_380",
+        "regime": "uniform",
+        "channel": "heating",
+        "metric": "building_relative_error",
+        "errors": [
+          0.007528196991044558,
+          0.007528196991044558,
+          0.007528196991044558,
+          0.004318072172618375
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "5914_33_53_142_380",
+        "regime": "uniform",
+        "channel": "heating",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.058349454232755796,
+          0.058349454232755796,
+          0.058349454232755796,
+          0.03075126673974305
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "5914_33_53_142_380",
+        "regime": "uniform",
+        "channel": "cooling",
+        "metric": "building_relative_error",
+        "errors": [
+          0.0026427368034867755,
+          0.0026427368034867755,
+          0.0026427368034867755,
+          0.0023313844961546986
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "5914_33_53_142_380",
+        "regime": "uniform",
+        "channel": "cooling",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.11985095300578938,
+          0.11985095300578938,
+          0.11985095300578938,
+          0.04234053495308072
+        ],
+        "sufficient": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "first_sufficient_index": 3,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "5914_33_53_142_380",
+        "regime": "differential",
+        "channel": "heating",
+        "metric": "building_relative_error",
+        "errors": [
+          0.016449433967346095,
+          0.016449433967346095,
+          0.016449433967346095,
+          0.0068731646148583354
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "5914_33_53_142_380",
+        "regime": "differential",
+        "channel": "heating",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.08253152446885138,
+          0.08253152446885138,
+          0.08253152446885138,
+          0.041647769054531374
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "5914_33_53_142_380",
+        "regime": "differential",
+        "channel": "cooling",
+        "metric": "building_relative_error",
+        "errors": [
+          0.021248876416783045,
+          0.021248876416783045,
+          0.021248876416783045,
+          0.011045945334162588
+        ],
+        "sufficient": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "first_sufficient_index": 0,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      },
+      {
+        "case_id": "5914_33_53_142_380",
+        "regime": "differential",
+        "channel": "cooling",
+        "metric": "crosswalk_annual_zone_nmae",
+        "errors": [
+          0.15739312336158132,
+          0.15739312336158132,
+          0.15739312336158132,
+          0.053738916031021836
+        ],
+        "sufficient": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "first_sufficient_index": 3,
+        "later_sufficiency_loss": false,
+        "nonmonotonic_error": false
+      }
+    ]
+  },
+  "X1": {
+    "case_statuses": {
+      "ok": 11
+    },
+    "groups": [
+      {
+        "expression": "Arbitrary",
+        "guard": "Both",
+        "n": 11,
+        "space_f1": 0.8512319889096654,
+        "recovery": 0.9056434910460003,
+        "false_wall_m2": 660.9692486454545,
+        "true_wall_m2": 568.9496618181818
+      },
+      {
+        "expression": "Arbitrary",
+        "guard": "Conflict",
+        "n": 11,
+        "space_f1": 0.8527541445500553,
+        "recovery": 0.9160920045226878,
+        "false_wall_m2": 706.4345228727271,
+        "true_wall_m2": 576.044873181818
+      },
+      {
+        "expression": "Arbitrary",
+        "guard": "Statistical-only",
+        "n": 11,
+        "space_f1": 0.8527541445500553,
+        "recovery": 0.9160920045226878,
+        "false_wall_m2": 706.4345228727271,
+        "true_wall_m2": 576.044873181818
+      },
+      {
+        "expression": "Arbitrary",
+        "guard": "Support",
+        "n": 11,
+        "space_f1": 0.8512319889096654,
+        "recovery": 0.9056434910460003,
+        "false_wall_m2": 660.9692486454545,
+        "true_wall_m2": 568.9496618181818
+      },
+      {
+        "expression": "Fragmented",
+        "guard": "Both",
+        "n": 11,
+        "space_f1": 0.8389824859976868,
+        "recovery": 0.9641511805238127,
+        "false_wall_m2": 565.3873636363636,
+        "true_wall_m2": 602.1343636363636
+      },
+      {
+        "expression": "Fragmented",
+        "guard": "Conflict",
+        "n": 11,
+        "space_f1": 0.8423480201583355,
+        "recovery": 0.9957922613647612,
+        "false_wall_m2": 602.4951818181818,
+        "true_wall_m2": 626.6716363636363
+      },
+      {
+        "expression": "Fragmented",
+        "guard": "Statistical-only",
+        "n": 11,
+        "space_f1": 0.8423480201583355,
+        "recovery": 0.9957922613647612,
+        "false_wall_m2": 602.4951818181818,
+        "true_wall_m2": 626.6716363636363
+      },
+      {
+        "expression": "Fragmented",
+        "guard": "Support",
+        "n": 11,
+        "space_f1": 0.8389824859976868,
+        "recovery": 0.9641511805238127,
+        "false_wall_m2": 565.3873636363636,
+        "true_wall_m2": 602.1343636363636
+      },
+      {
+        "expression": "Merged",
+        "guard": "Both",
+        "n": 11,
+        "space_f1": 0.9549715103623237,
+        "recovery": 0.9091283275207098,
+        "false_wall_m2": 50.60536363636363,
+        "true_wall_m2": 571.3028181818181
+      },
+      {
+        "expression": "Merged",
+        "guard": "Conflict",
+        "n": 11,
+        "space_f1": 0.969719167944924,
+        "recovery": 0.9160813894599179,
+        "false_wall_m2": 52.81445454545454,
+        "true_wall_m2": 576.036
+      },
+      {
+        "expression": "Merged",
+        "guard": "Statistical-only",
+        "n": 11,
+        "space_f1": 0.969719167944924,
+        "recovery": 0.9160813894599179,
+        "false_wall_m2": 52.81445454545454,
+        "true_wall_m2": 576.036
+      },
+      {
+        "expression": "Merged",
+        "guard": "Support",
+        "n": 11,
+        "space_f1": 0.9549715103623237,
+        "recovery": 0.9091283275207098,
+        "false_wall_m2": 50.60536363636363,
+        "true_wall_m2": 571.3028181818181
+      },
+      {
+        "expression": "Room",
+        "guard": "Both",
+        "n": 11,
+        "space_f1": 0.990005891791606,
+        "recovery": 0.9957922613647612,
+        "false_wall_m2": 71.85927272727271,
+        "true_wall_m2": 626.6716363636363
+      },
+      {
+        "expression": "Room",
+        "guard": "Conflict",
+        "n": 11,
+        "space_f1": 0.990005891791606,
+        "recovery": 0.9957922613647612,
+        "false_wall_m2": 74.06836363636363,
+        "true_wall_m2": 626.6716363636363
+      },
+      {
+        "expression": "Room",
+        "guard": "Statistical-only",
+        "n": 11,
+        "space_f1": 0.990005891791606,
+        "recovery": 0.9957922613647612,
+        "false_wall_m2": 74.06836363636363,
+        "true_wall_m2": 626.6716363636363
+      },
+      {
+        "expression": "Room",
+        "guard": "Support",
+        "n": 11,
+        "space_f1": 0.990005891791606,
+        "recovery": 0.9957922613647612,
+        "false_wall_m2": 71.85927272727271,
+        "true_wall_m2": 626.6716363636363
+      }
+    ],
+    "flat_rdf_equal": true,
+    "scope": "classifier/Cell controlled adapter, not Full-V4 joint inference",
+    "admission": "conditional mechanism evidence only; assess false-area/true-recovery tradeoff per expression"
+  },
+  "X2": {
+    "case_statuses": {
+      "ok": 11
+    },
+    "pairs": [
+      {
+        "id": "4260_25_94_147_519__missing_interior_L3_S31__H0",
+        "target_floor": 4,
+        "missing_area_m2": 96.92999999999996,
+        "coverage_R3_minus_R4": 0.763231197771588,
+        "recovery_R3_minus_R4": 0.763231197771588,
+        "space_f1_R3_minus_R4": 0.1428571428571429,
+        "adjacency_R3_minus_R4": 0.6
+      },
+      {
+        "id": "2193_19_54_128_409__missing_interior_L3_S31__H0",
+        "target_floor": 3,
+        "missing_area_m2": 112.85999999999997,
+        "coverage_R3_minus_R4": 0.4362041467304628,
+        "recovery_R3_minus_R4": 0.38225017470300493,
+        "space_f1_R3_minus_R4": 0.19999999999999996,
+        "adjacency_R3_minus_R4": 1.0
+      },
+      {
+        "id": "1072_18_27_468_184__missing_interior_L3_S31__H0",
+        "target_floor": 2,
+        "missing_area_m2": 161.45999999999998,
+        "coverage_R3_minus_R4": 0.45819397993311006,
+        "recovery_R3_minus_R4": 0.45819397993311006,
+        "space_f1_R3_minus_R4": 0.1428571428571429,
+        "adjacency_R3_minus_R4": 0.6
+      },
+      {
+        "id": "2594_20_46_115_328__missing_interior_L3_S31__H0",
+        "target_floor": 4,
+        "missing_area_m2": 0.0,
+        "coverage_R3_minus_R4": null,
+        "recovery_R3_minus_R4": null,
+        "space_f1_R3_minus_R4": 0.0,
+        "adjacency_R3_minus_R4": 0.0
+      },
+      {
+        "id": "5273_26_87_753_219__missing_interior_L3_S31__H0",
+        "target_floor": 4,
+        "missing_area_m2": 0.0,
+        "coverage_R3_minus_R4": null,
+        "recovery_R3_minus_R4": null,
+        "space_f1_R3_minus_R4": 0.0,
+        "adjacency_R3_minus_R4": 0.0
+      },
+      {
+        "id": "1196_26_63_131_358__missing_interior_L3_S31__H0",
+        "target_floor": 3,
+        "missing_area_m2": 75.546,
+        "coverage_R3_minus_R4": 0.6962115796997854,
+        "recovery_R3_minus_R4": 0.6962115796997854,
+        "space_f1_R3_minus_R4": 0.1428571428571429,
+        "adjacency_R3_minus_R4": 0.33333333333333337
+      },
+      {
+        "id": "2156_9_60_64_259__missing_interior_L3_S31__H0",
+        "target_floor": 1,
+        "missing_area_m2": 323.1899999999999,
+        "coverage_R3_minus_R4": 0.7632971317181844,
+        "recovery_R3_minus_R4": 0.7632971317181844,
+        "space_f1_R3_minus_R4": 0.5,
+        "adjacency_R3_minus_R4": 1.0
+      },
+      {
+        "id": "5914_33_53_142_380__missing_interior_L3_S31__H0",
+        "target_floor": 4,
+        "missing_area_m2": 96.92999999999996,
+        "coverage_R3_minus_R4": 0.763231197771588,
+        "recovery_R3_minus_R4": 0.763231197771588,
+        "space_f1_R3_minus_R4": 0.1428571428571429,
+        "adjacency_R3_minus_R4": 0.33333333333333337
+      },
+      {
+        "id": "9878_25_52_122_368__missing_interior_L3_S31__H0",
+        "target_floor": 3,
+        "missing_area_m2": 129.06,
+        "coverage_R3_minus_R4": 0.18967921896792195,
+        "recovery_R3_minus_R4": 0.18967921896792195,
+        "space_f1_R3_minus_R4": 0.1428571428571429,
+        "adjacency_R3_minus_R4": 0.19999999999999996
+      },
+      {
+        "id": "1082_33_71_166_497__missing_interior_L3_S31__H0",
+        "target_floor": 4,
+        "missing_area_m2": 96.92999999999999,
+        "coverage_R3_minus_R4": 0.7632311977715875,
+        "recovery_R3_minus_R4": 0.7632311977715875,
+        "space_f1_R3_minus_R4": 0.1428571428571429,
+        "adjacency_R3_minus_R4": 0.19999999999999996
+      },
+      {
+        "id": "6630_24_60_119_332__missing_interior_L3_S31__H0",
+        "target_floor": 3,
+        "missing_area_m2": 64.53,
+        "coverage_R3_minus_R4": 0.0,
+        "recovery_R3_minus_R4": 0.0,
+        "space_f1_R3_minus_R4": 0.0,
+        "adjacency_R3_minus_R4": 0.0
+      }
+    ],
+    "mean_coverage_gain": 0.537031072262692,
+    "mean_recovery_gain": 0.5310361864818633,
+    "mean_space_gain": 0.14155844155844158,
+    "scope": "actual remote-wall removal; target storey geometry fixed; horizontal H0/H3 also changes original V4 context"
+  },
+  "X3": {
+    "records": 9,
+    "statuses": {
+      "ok": 9
+    },
+    "idf_equal": 9,
+    "nonempty_unaffected": 9,
+    "stale_edges": 0,
+    "admission": "basic full-recomputation revision only; no independent incremental-speed claim"
+  }
+}

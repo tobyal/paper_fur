@@ -1,0 +1,25 @@
+{
+  "enabled": false,
+  "optional_independent": true,
+  "preregistered": true,
+  "hypothesis": "cross-storey evidence can substitute for missing horizontal information",
+  "data": "all C1 missing buildings; H0 and H3 observed geometries, fixed-pool source-family access factorial",
+  "conditions": {
+    "R1": [
+      "horizontal",
+      "cross"
+    ],
+    "R2": [
+      "horizontal"
+    ],
+    "R3": [
+      "cross"
+    ],
+    "R4": []
+  },
+  "control": "other sources constant; frozen model and candidate pool; access is not strict physical source isolation",
+  "admission": "actual recovery/separation benefit, coverage-only result labeled accordingly",
+  "stop": "no model retuning after old-dev diagnostic",
+  "actual_intervention_revision": "Before development/evaluation: use V4 H0/H3 physical horizontal intervention plus observed-only removal of remote internal walls; target middle storey held unchanged. No feature masking used.",
+  "revision_utc": "2026-12-01T16:50:17.456372+00:00"
+}

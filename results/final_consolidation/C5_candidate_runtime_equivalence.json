@@ -1,0 +1,28 @@
+{
+  "exact_equal": true,
+  "candidate_count": 8,
+  "all_features_sources_proofs_geometry_equal": true,
+  "digest": "43bbaaed55c574dd00fa77e195d8309a23e7ba65a628dc41509f9b3089b1cd90",
+  "source": "experiments/final_consolidation/development/4205_4_24_34_118__missing_interior_L3_S31__H0/prepared.json",
+  "source_sha256": "3d140c2e829e8be6c60d022579586501bb9d8e2b392bf68601b9b0c7ea32fa9f",
+  "cache": [
+    {
+      "identity_hits": 2944,
+      "identity_misses": 399,
+      "buffer_cache": {
+        "hits": 131,
+        "misses": 16,
+        "maxsize": 8192,
+        "currsize": 16
+      },
+      "union_cache": {
+        "hits": 42,
+        "misses": 6,
+        "maxsize": 256,
+        "currsize": 6
+      },
+      "seconds": 0.11040153540670872
+    }
+  ],
+  "scope": "pure operation memoization within one original node_pool invocation; identical source bytecode and unchanged feature formulas"
+}

@@ -1,0 +1,77 @@
+﻿study,variant,comparison,metric,aggregation,planned_buildings,effective_buildings,undefined_buildings,mean_paired_difference,sd_paired_difference,percentile_bootstrap_95,expression
+C1,clean,Integrated-EGKR minus CCR-Full,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,[],-0.00041163462822449426,0.007391008156794599,"[-0.004939121298568309, 0.0033783783783783716]",
+C1,clean,Integrated-EGKR minus CCR-Full,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,[],0.0012117463071863825,0.024540834284688225,"[-0.010869565217391297, 0.016198571076619834]",
+C1,clean,Integrated-EGKR minus CCR-Full,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,12,0,"[""1072_18_27_468_184"", ""1082_33_71_166_497"", ""1196_26_63_131_358"", ""2156_9_60_64_259"", ""2193_19_54_128_409"", ""2594_20_46_115_328"", ""4260_25_94_147_519"", ""5273_26_87_753_219"", ""5914_33_53_142_380"", ""6630_24_60_119_332"", ""7067_8_9_32_96"", ""9878_25_52_122_368""]",,,,
+C1,clean,Integrated-EGKR minus CCR-Full,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,12,12,[],52.99537499999999,107.63745917897579,"[3.968999999999999, 119.25449999999996]",
+C1,clean,Integrated-EGKR minus GeometryEvidence,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,[],0.001126126126126124,0.003901015332362328,"[0.0, 0.0033783783783783716]",
+C1,clean,Integrated-EGKR minus GeometryEvidence,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,[],0.005681818181818177,0.019682395540555404,"[0.0, 0.01704545454545453]",
+C1,clean,Integrated-EGKR minus GeometryEvidence,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,12,0,"[""1072_18_27_468_184"", ""1082_33_71_166_497"", ""1196_26_63_131_358"", ""2156_9_60_64_259"", ""2193_19_54_128_409"", ""2594_20_46_115_328"", ""4260_25_94_147_519"", ""5273_26_87_753_219"", ""5914_33_53_142_380"", ""6630_24_60_119_332"", ""7067_8_9_32_96"", ""9878_25_52_122_368""]",,,,
+C1,clean,Integrated-EGKR minus GeometryEvidence,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,12,12,[],3.6461249999999983,8.577973547843335,"[0.0, 8.913374999999995]",
+C1,clean,Integrated-EGKR minus Full-V4,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,[],0.0,0.0,"[0.0, 0.0]",
+C1,clean,Integrated-EGKR minus Full-V4,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,[],0.0,0.0,"[0.0, 0.0]",
+C1,clean,Integrated-EGKR minus Full-V4,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,12,0,"[""1072_18_27_468_184"", ""1082_33_71_166_497"", ""1196_26_63_131_358"", ""2156_9_60_64_259"", ""2193_19_54_128_409"", ""2594_20_46_115_328"", ""4260_25_94_147_519"", ""5273_26_87_753_219"", ""5914_33_53_142_380"", ""6630_24_60_119_332"", ""7067_8_9_32_96"", ""9878_25_52_122_368""]",,,,
+C1,clean,Integrated-EGKR minus Full-V4,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,12,12,[],0.0,0.0,"[0.0, 0.0]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus CCR-Full,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],0.19867246669375352,0.07277782608257498,"[0.1609910664996999, 0.24194110612918876]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus CCR-Full,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],0.4098177428458959,0.10410462903432272,"[0.3504012543927578, 0.4660746984523711]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus CCR-Full,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],0.9577981731149873,0.04680473440632459,"[0.9308691147313852, 0.9830289060971894]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus CCR-Full,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],58.54336363636362,111.49466457393619,"[5.2600909090909065, 129.82581818181816]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus GeometryEvidence,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],0.09151472713214653,0.03781009356117495,"[0.07154835723245419, 0.1135766470159405]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus GeometryEvidence,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],0.20111993559303032,0.05942877253122998,"[0.16671978377420174, 0.23257575471246653]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus GeometryEvidence,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],0.31828744867471676,0.05071101352035496,"[0.28936248302001505, 0.34599734521814474]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus GeometryEvidence,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],2.8129090909090895,15.370751970574146,"[-5.150863636363635, 11.380499999999994]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus Full-V4,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],0.0,0.0,"[0.0, 0.0]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus Full-V4,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],0.0,0.0,"[0.0, 0.0]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus Full-V4,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],0.0,0.0,"[0.0, 0.0]",
+C1,missing_interior_L3_S31,Integrated-EGKR minus Full-V4,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,11,11,[],0.0,0.0,"[0.0, 0.0]",
+X1,,Support minus Statistical-only,false_added_wall_area_m2,,11,11,[],-2.2090909090909103,7.32672567323966,"[-6.6272727272727305, 0.0]",Room
+X1,,Support minus Statistical-only,missing_wall_recall,,11,11,[],0.0,0.0,"[0.0, 0.0]",Room
+X1,,Support minus Statistical-only,space_f1,,11,11,[],0.0,0.0,"[0.0, 0.0]",Room
+X1,,Conflict minus Statistical-only,false_added_wall_area_m2,,11,11,[],0.0,0.0,"[0.0, 0.0]",Room
+X1,,Conflict minus Statistical-only,missing_wall_recall,,11,11,[],0.0,0.0,"[0.0, 0.0]",Room
+X1,,Conflict minus Statistical-only,space_f1,,11,11,[],0.0,0.0,"[0.0, 0.0]",Room
+X1,,Both minus Statistical-only,false_added_wall_area_m2,,11,11,[],-2.2090909090909103,7.32672567323966,"[-6.6272727272727305, 0.0]",Room
+X1,,Both minus Statistical-only,missing_wall_recall,,11,11,[],0.0,0.0,"[0.0, 0.0]",Room
+X1,,Both minus Statistical-only,space_f1,,11,11,[],0.0,0.0,"[0.0, 0.0]",Room
+X1,,Support minus Statistical-only,false_added_wall_area_m2,,11,11,[],-2.2090909090909103,7.32672567323966,"[-6.6272727272727305, 0.0]",Merged
+X1,,Support minus Statistical-only,missing_wall_recall,,11,11,[],-0.0069530619392080524,0.0221031483615341,"[-0.020431564658295723, 0.0]",Merged
+X1,,Support minus Statistical-only,space_f1,,11,11,[],-0.014747657582600236,0.02850392948756203,"[-0.032661067258332184, 0.0]",Merged
+X1,,Conflict minus Statistical-only,false_added_wall_area_m2,,11,11,[],0.0,0.0,"[0.0, 0.0]",Merged
+X1,,Conflict minus Statistical-only,missing_wall_recall,,11,11,[],0.0,0.0,"[0.0, 0.0]",Merged
+X1,,Conflict minus Statistical-only,space_f1,,11,11,[],0.0,0.0,"[0.0, 0.0]",Merged
+X1,,Both minus Statistical-only,false_added_wall_area_m2,,11,11,[],-2.2090909090909103,7.32672567323966,"[-6.6272727272727305, 0.0]",Merged
+X1,,Both minus Statistical-only,missing_wall_recall,,11,11,[],-0.0069530619392080524,0.0221031483615341,"[-0.020431564658295723, 0.0]",Merged
+X1,,Both minus Statistical-only,space_f1,,11,11,[],-0.014747657582600236,0.02850392948756203,"[-0.032661067258332184, 0.0]",Merged
+X1,,Support minus Statistical-only,false_added_wall_area_m2,,11,11,[],-45.465274227272694,69.70995542439282,"[-86.72810072727266, -9.068246590909077]",Arbitrary
+X1,,Support minus Statistical-only,missing_wall_recall,,11,11,[],-0.010448513476687495,0.02930879848071155,"[-0.02835222934834636, 0.0]",Arbitrary
+X1,,Support minus Statistical-only,space_f1,,11,11,[],-0.0015221556403897613,0.037074546138968684,"[-0.021867477705293018, 0.0194583045577739]",Arbitrary
+X1,,Conflict minus Statistical-only,false_added_wall_area_m2,,11,11,[],0.0,0.0,"[0.0, 0.0]",Arbitrary
+X1,,Conflict minus Statistical-only,missing_wall_recall,,11,11,[],0.0,0.0,"[0.0, 0.0]",Arbitrary
+X1,,Conflict minus Statistical-only,space_f1,,11,11,[],0.0,0.0,"[0.0, 0.0]",Arbitrary
+X1,,Both minus Statistical-only,false_added_wall_area_m2,,11,11,[],-45.465274227272694,69.70995542439282,"[-86.72810072727266, -9.068246590909077]",Arbitrary
+X1,,Both minus Statistical-only,missing_wall_recall,,11,11,[],-0.010448513476687495,0.02930879848071155,"[-0.02835222934834636, 0.0]",Arbitrary
+X1,,Both minus Statistical-only,space_f1,,11,11,[],-0.0015221556403897613,0.037074546138968684,"[-0.021867477705293018, 0.0194583045577739]",Arbitrary
+X1,,Support minus Statistical-only,false_added_wall_area_m2,,11,11,[],-37.107818181818175,40.71856612362028,"[-61.33706590909092, -15.070909090909081]",Fragmented
+X1,,Support minus Statistical-only,missing_wall_recall,,11,11,[],-0.03164108084094844,0.06155879803036446,"[-0.06893563339871703, 0.0]",Fragmented
+X1,,Support minus Statistical-only,space_f1,,11,11,[],-0.003365534160648745,0.03436317944580467,"[-0.023701728704845066, 0.014678208459955867]",Fragmented
+X1,,Conflict minus Statistical-only,false_added_wall_area_m2,,11,11,[],0.0,0.0,"[0.0, 0.0]",Fragmented
+X1,,Conflict minus Statistical-only,missing_wall_recall,,11,11,[],0.0,0.0,"[0.0, 0.0]",Fragmented
+X1,,Conflict minus Statistical-only,space_f1,,11,11,[],0.0,0.0,"[0.0, 0.0]",Fragmented
+X1,,Both minus Statistical-only,false_added_wall_area_m2,,11,11,[],-37.107818181818175,40.71856612362028,"[-61.33706590909092, -15.070909090909081]",Fragmented
+X1,,Both minus Statistical-only,missing_wall_recall,,11,11,[],-0.03164108084094844,0.06155879803036446,"[-0.06893563339871703, 0.0]",Fragmented
+X1,,Both minus Statistical-only,space_f1,,11,11,[],-0.003365534160648745,0.03436317944580467,"[-0.023701728704845066, 0.014678208459955867]",Fragmented
+X2,,R1 minus R2,candidate_coverage,,11,9,"[""2594_20_46_115_328"", ""5273_26_87_753_219""]",0.0,0.0,"[0.0, 0.0]",
+X2,,R1 minus R2,missing_wall_recall,,11,9,"[""2594_20_46_115_328"", ""5273_26_87_753_219""]",0.0,0.0,"[0.0, 0.0]",
+X2,,R1 minus R2,space_f1,,11,11,[],0.0,0.0,"[0.0, 0.0]",
+X2,,R1 minus R2,adjacency_f1,,11,11,[],0.0,0.0,"[0.0, 0.0]",
+X2,,R3 minus R4,candidate_coverage,,11,9,"[""2594_20_46_115_328"", ""5273_26_87_753_219""]",0.5370310722626921,0.2862410025992871,"[0.3536611421784407, 0.6954673104950877]",
+X2,,R3 minus R4,missing_wall_recall,,11,9,"[""2594_20_46_115_328"", ""5273_26_87_753_219""]",0.5310361864818633,0.28916666949826153,"[0.3474864310085456, 0.6954598013511698]",
+X2,,R3 minus R4,space_f1,,11,11,[],0.14155844155844158,0.1385720980034707,"[0.07012987012987014, 0.22727272727272727]",
+X2,,R3 minus R4,adjacency_f1,,11,11,[],0.38787878787878793,0.36976651109487013,"[0.18787878787878787, 0.6]",
+X2,,R1 minus R3,candidate_coverage,,11,9,"[""2594_20_46_115_328"", ""5273_26_87_753_219""]",0.0,0.0,"[0.0, 0.0]",
+X2,,R1 minus R3,missing_wall_recall,,11,9,"[""2594_20_46_115_328"", ""5273_26_87_753_219""]",0.0,0.0,"[0.0, 0.0]",
+X2,,R1 minus R3,space_f1,,11,11,[],0.0,0.0,"[0.0, 0.0]",
+X2,,R1 minus R3,adjacency_f1,,11,11,[],0.0,0.0,"[0.0, 0.0]",
+X2,,R2 minus R4,candidate_coverage,,11,9,"[""2594_20_46_115_328"", ""5273_26_87_753_219""]",0.5370310722626921,0.2862410025992871,"[0.3536611421784407, 0.6954673104950877]",
+X2,,R2 minus R4,missing_wall_recall,,11,9,"[""2594_20_46_115_328"", ""5273_26_87_753_219""]",0.5310361864818633,0.28916666949826153,"[0.3474864310085456, 0.6954598013511698]",
+X2,,R2 minus R4,space_f1,,11,11,[],0.14155844155844158,0.1385720980034707,"[0.07012987012987014, 0.22727272727272727]",
+X2,,R2 minus R4,adjacency_f1,,11,11,[],0.38787878787878793,0.36976651109487013,"[0.18787878787878787, 0.6]",

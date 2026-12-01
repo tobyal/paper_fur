@@ -1,5 +1,22 @@
 # Engineering Knowledge-Constrained DM–BIM–BEM · V1 / V2 / V3 / V4 / V5 / V5.1 / V6
 
+<!-- FINAL_CONSOLIDATION_START -->
+## Integrated-EGKR 核心确认与条件性扩展
+
+分支 `research/final-consolidation`，基于 Paper 冻结提交 `0b33a84`。完成 C1–C5 与独立 X1–X5；46/46 历史输入保留原 Full-V4 建筑空间，原 V4/Paper 冻结资产通过逐文件散列核验。
+
+全部 170 条工程任务均有最终记录；72 个唯一实际求解源，其中 72 个成功年度 SQL 通过逐空间 8760 小时及能量守恒核验。C3 为 54/54，外围护控制 8/8；公开 C5 分别为 Paper-compatible 8/16、Integrated-EGKR 4/16。转换、资源限制及求解失败保留在分母中。
+
+共同 BEM 下，相对 CCR 有 32/48 条记录由不充分变充分，相对仅观测模型为 4/48；这些条件/尺度/通道记录来自三栋建筑。X1 未证明普遍独立优势，X2 支持历史条件性来源替代，X3 没有增量速度收益，X4 仅为预计算候选的预算分配，X5 未发现首次充分位于中间状态的例子。
+
+- [核心证据总报告](reports/final_consolidation/CORE_RESEARCH_EVIDENCE.md) · [贡献—证据索引](reports/final_consolidation/CONTRIBUTION_EVIDENCE_INDEX.md)
+- [方法与范围](reports/final_consolidation/CORE_METHOD_AND_SCOPE.md) · [公开应用与失败](reports/final_consolidation/C5_PUBLIC_APPLICATION.md) · [扩展准入结论](reports/final_consolidation/extensions/EXTENSION_EVIDENCE_INDEX.md)
+- [复现说明](reports/final_consolidation/REPRODUCIBILITY.md) · [建筑配对统计](results/final_consolidation/building_paired_statistics.json) · [真实求解审计](results/final_consolidation/delivery_audit.json)
+- [紧凑结果](results/final_consolidation/) · [实际几何示例](results/final_consolidation/figures/) · [交付清单](results/final_consolidation/delivery_manifest.json)
+
+原始观测、图谱、IDF、SQL 和逐时结果留在服务器；Git/本机只同步代码、配置、紧凑结果、定性图与报告。本轮不生成最终论文正文或概念框架图。
+<!-- FINAL_CONSOLIDATION_END -->
+
 <!-- PAPER_VALIDATION_START -->
 ## Paper-RAEK 核心机制与工程任务充分性验证
 

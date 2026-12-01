@@ -1,0 +1,97 @@
+{
+  "name": "Integrated-EGKR",
+  "parent_commit": "0b33a84de20c426c7e630e416c7f2a0abc384092",
+  "v4_commit": "2be1247790f4dcfed7a59b4d46d44f31edc6f498",
+  "timestamp_utc": "2026-12-01T16:42:55.545188+00:00",
+  "core_default": true,
+  "historical_data_previously_touched": true,
+  "C1": {
+    "inputs": 46,
+    "buildings": 12,
+    "methods": [
+      "CCR-Full",
+      "GeometryEvidence",
+      "Full-V4",
+      "Integrated-EGKR"
+    ],
+    "H3": "original V4 coplanar horizontal union, not Paper R3"
+  },
+  "C2": {
+    "evidence_roles": [
+      "A actual frozen inference",
+      "B post-reconstruction observed-geometry validation",
+      "C engineering dependency"
+    ],
+    "interventions": [
+      "hostedBy",
+      "bounds",
+      "pairedWith"
+    ],
+    "revision_scope": "full recomputation permissible; no local-only claim"
+  },
+  "C3": {
+    "buildings": [
+      "1196_26_63_131_358",
+      "2193_19_54_128_409",
+      "5914_33_53_142_380"
+    ],
+    "conditions": [
+      "H0",
+      "H3"
+    ],
+    "variant": "missing_interior_L3_S31",
+    "regimes": [
+      "uniform",
+      "differential"
+    ],
+    "roles": [
+      "Reference",
+      "Observed-Partial",
+      "CCR-Full",
+      "Full-V4",
+      "Integrated-EGKR"
+    ],
+    "tasks": 54,
+    "fixed_envelope_control": "add when envelope differs; actual recovered internal walls only"
+  },
+  "C4": {
+    "reuse": "Paper E1 and E5B actual records; no new large experiment"
+  },
+  "C5": {
+    "cases": [
+      "public_02",
+      "public_04",
+      "public_07",
+      "public_10"
+    ],
+    "conditions": [
+      "original",
+      "controlled_missing"
+    ],
+    "pipelines": [
+      "Paper-compatible",
+      "Integrated-EGKR"
+    ],
+    "allowed_fixes": [
+      "empty/degenerate ray intersection",
+      "collinear fenestration vertex removal preserving polygon"
+    ]
+  },
+  "thresholds": {
+    "building_annual": 0.05,
+    "zone_annual_nmae": 0.1,
+    "building_sensitivity": [
+      0.01,
+      0.02,
+      0.05,
+      0.1
+    ],
+    "zone_sensitivity": [
+      0.05,
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  "stop_rule": "No classifier tuning, candidate search enlargement or post-outcome case replacement. Negative extensions retained separately; core unchanged."
+}

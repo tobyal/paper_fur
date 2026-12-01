@@ -1,0 +1,662 @@
+[
+  {
+    "id": "public_02__original__Paper-compatible",
+    "case_id": "public_02",
+    "condition": "original",
+    "pipeline": "Paper-compatible",
+    "status": "ok",
+    "observed_opening_faces": 64,
+    "last_project_trace_frames": [],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_02__original__Paper-compatible__uniform",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 100,
+        "actual_idf_windows": 100,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 0,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "787af3b66af71f78476e0e8cb1899981bfd1663b81b99d62c87362457bf65b36"
+      },
+      {
+        "id": "public_02__original__Paper-compatible__differential",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 100,
+        "actual_idf_windows": 100,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 0,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "db98e0f7d835c6b4fc1e9c3b8eb6f7767cfe66e2fc09df433fe9114a43c041a3"
+      }
+    ]
+  },
+  {
+    "id": "public_02__original__Integrated-EGKR",
+    "case_id": "public_02",
+    "condition": "original",
+    "pipeline": "Integrated-EGKR",
+    "status": "ok",
+    "observed_opening_faces": 64,
+    "last_project_trace_frames": [],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_02__original__Integrated-EGKR__uniform",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 100,
+        "actual_idf_windows": 100,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 0,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "0a10f1f47419c1c5979d101dbf96ec4ef0049326172a906e77a11b5f58e1517b"
+      },
+      {
+        "id": "public_02__original__Integrated-EGKR__differential",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 100,
+        "actual_idf_windows": 100,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 0,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "737a2396cf1e5619e7f9e09b467ca24819ae714ff970aeaa8e69eb57c1e6717e"
+      }
+    ]
+  },
+  {
+    "id": "public_02__controlled_missing__Paper-compatible",
+    "case_id": "public_02",
+    "condition": "controlled_missing",
+    "pipeline": "Paper-compatible",
+    "status": "ok",
+    "observed_opening_faces": 64,
+    "last_project_trace_frames": [],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_02__controlled_missing__Paper-compatible__uniform",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 90,
+        "actual_idf_windows": 90,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 0,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "68065b7fa1ab61dba6ec98c6bce919b1ff3cc57d63da2afddfc2444586b896aa"
+      },
+      {
+        "id": "public_02__controlled_missing__Paper-compatible__differential",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 90,
+        "actual_idf_windows": 90,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 0,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "ca6ec3341ef1bc001757fae7252982807e44256019dbc84039f3f4b506452c41"
+      }
+    ]
+  },
+  {
+    "id": "public_02__controlled_missing__Integrated-EGKR",
+    "case_id": "public_02",
+    "condition": "controlled_missing",
+    "pipeline": "Integrated-EGKR",
+    "status": "ok",
+    "observed_opening_faces": 64,
+    "last_project_trace_frames": [],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_02__controlled_missing__Integrated-EGKR__uniform",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 74,
+        "actual_idf_windows": 74,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 0,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "82df78228b8eeb7b4f1c17aea9f43f6b753309ac829e1434d72fbb70cda804f5"
+      },
+      {
+        "id": "public_02__controlled_missing__Integrated-EGKR__differential",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 74,
+        "actual_idf_windows": 74,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 0,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "346dfc93ca0937828309dc7da877ae2e02d22388ec816e5fb9ba10fb4fd622cb"
+      }
+    ]
+  },
+  {
+    "id": "public_04__original__Paper-compatible",
+    "case_id": "public_04",
+    "condition": "original",
+    "pipeline": "Paper-compatible",
+    "status": "failed",
+    "observed_opening_faces": 119,
+    "last_project_trace_frames": [],
+    "interrupted_runtime_attempts": [
+      {
+        "pid": 1573142,
+        "command": "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python /mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/final_consolidation/public.py --one public_04__original__Paper-compatible ",
+        "status": "interrupted_for_equivalent_runtime_cache",
+        "elapsed_seconds_lower_bound": 3600,
+        "scientific_failure": false,
+        "profile": "experiments/final_consolidation/profiling/public04_profile.txt",
+        "gate": "results/final_consolidation/C5_runtime_equivalence.json"
+      },
+      {
+        "pid": 1939057,
+        "command": "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python scripts/final_consolidation/public.py --one public_04__original__Paper-compatible ",
+        "status": "interrupted_for_equivalent_candidate_operation_cache",
+        "scientific_failure": false,
+        "profile": "experiments/final_consolidation/profiling/public04_profile_cached_180.txt",
+        "gate": "results/final_consolidation/C5_candidate_runtime_equivalence.json"
+      }
+    ],
+    "exports": [
+      {
+        "id": "public_04__original__Paper-compatible__uniform",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      },
+      {
+        "id": "public_04__original__Paper-compatible__differential",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      }
+    ]
+  },
+  {
+    "id": "public_04__original__Integrated-EGKR",
+    "case_id": "public_04",
+    "condition": "original",
+    "pipeline": "Integrated-EGKR",
+    "status": "failed",
+    "observed_opening_faces": 119,
+    "last_project_trace_frames": [
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_final/structural.py",
+        "29",
+        "run"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_final/structural.py",
+        "25",
+        "prepare"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v4/exterior.py",
+        "13",
+        "prepare_variant"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v2/m3_space/native.py",
+        "48",
+        "reconstruct"
+      ]
+    ],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_04__original__Integrated-EGKR__uniform",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      },
+      {
+        "id": "public_04__original__Integrated-EGKR__differential",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      }
+    ]
+  },
+  {
+    "id": "public_04__controlled_missing__Paper-compatible",
+    "case_id": "public_04",
+    "condition": "controlled_missing",
+    "pipeline": "Paper-compatible",
+    "status": "failed",
+    "observed_opening_faces": 119,
+    "last_project_trace_frames": [],
+    "interrupted_runtime_attempts": [
+      {
+        "pid": 1576674,
+        "command": "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python /mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/final_consolidation/public.py --one public_04__controlled_missing__Paper-compatible ",
+        "status": "interrupted_for_equivalent_runtime_cache",
+        "elapsed_seconds_lower_bound": 3600,
+        "scientific_failure": false,
+        "profile": "experiments/final_consolidation/profiling/public04_profile.txt",
+        "gate": "results/final_consolidation/C5_runtime_equivalence.json"
+      },
+      {
+        "pid": 1939058,
+        "command": "/mnt/sda/ubuntu/lkx/papers/paper_fur/.venv_v2/bin/python scripts/final_consolidation/public.py --one public_04__controlled_missing__Paper-compatible ",
+        "status": "interrupted_for_equivalent_candidate_operation_cache",
+        "scientific_failure": false,
+        "profile": "experiments/final_consolidation/profiling/public04_profile_cached_180.txt",
+        "gate": "results/final_consolidation/C5_candidate_runtime_equivalence.json"
+      }
+    ],
+    "exports": [
+      {
+        "id": "public_04__controlled_missing__Paper-compatible__uniform",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      },
+      {
+        "id": "public_04__controlled_missing__Paper-compatible__differential",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      }
+    ]
+  },
+  {
+    "id": "public_04__controlled_missing__Integrated-EGKR",
+    "case_id": "public_04",
+    "condition": "controlled_missing",
+    "pipeline": "Integrated-EGKR",
+    "status": "failed",
+    "observed_opening_faces": 119,
+    "last_project_trace_frames": [
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_final/structural.py",
+        "29",
+        "run"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_final/structural.py",
+        "25",
+        "prepare"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v4/exterior.py",
+        "13",
+        "prepare_variant"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v2/m3_space/native.py",
+        "48",
+        "reconstruct"
+      ]
+    ],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_04__controlled_missing__Integrated-EGKR__uniform",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      },
+      {
+        "id": "public_04__controlled_missing__Integrated-EGKR__differential",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      }
+    ]
+  },
+  {
+    "id": "public_07__original__Paper-compatible",
+    "case_id": "public_07",
+    "condition": "original",
+    "pipeline": "Paper-compatible",
+    "status": "failed",
+    "observed_opening_faces": 148,
+    "last_project_trace_frames": [
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_paper/paper_pipeline.py",
+        "151",
+        "run"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py",
+        "10",
+        "assemble"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py",
+        "165",
+        "finish"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py",
+        "70",
+        "thermal_spaces"
+      ]
+    ],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_07__original__Paper-compatible__uniform",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      },
+      {
+        "id": "public_07__original__Paper-compatible__differential",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      }
+    ]
+  },
+  {
+    "id": "public_07__original__Integrated-EGKR",
+    "case_id": "public_07",
+    "condition": "original",
+    "pipeline": "Integrated-EGKR",
+    "status": "failed",
+    "observed_opening_faces": 148,
+    "last_project_trace_frames": [
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_final/structural.py",
+        "29",
+        "run"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_final/structural.py",
+        "25",
+        "prepare"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v4/exterior.py",
+        "13",
+        "prepare_variant"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v2/m3_space/native.py",
+        "48",
+        "reconstruct"
+      ]
+    ],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_07__original__Integrated-EGKR__uniform",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      },
+      {
+        "id": "public_07__original__Integrated-EGKR__differential",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      }
+    ]
+  },
+  {
+    "id": "public_07__controlled_missing__Paper-compatible",
+    "case_id": "public_07",
+    "condition": "controlled_missing",
+    "pipeline": "Paper-compatible",
+    "status": "failed",
+    "observed_opening_faces": 148,
+    "last_project_trace_frames": [
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_paper/paper_pipeline.py",
+        "151",
+        "run"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/engineering.py",
+        "10",
+        "assemble"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py",
+        "165",
+        "finish"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py",
+        "70",
+        "thermal_spaces"
+      ]
+    ],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_07__controlled_missing__Paper-compatible__uniform",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      },
+      {
+        "id": "public_07__controlled_missing__Paper-compatible__differential",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      }
+    ]
+  },
+  {
+    "id": "public_07__controlled_missing__Integrated-EGKR",
+    "case_id": "public_07",
+    "condition": "controlled_missing",
+    "pipeline": "Integrated-EGKR",
+    "status": "failed",
+    "observed_opening_faces": 148,
+    "last_project_trace_frames": [
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_final/structural.py",
+        "29",
+        "run"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_final/structural.py",
+        "25",
+        "prepare"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v4/exterior.py",
+        "13",
+        "prepare_variant"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v2/m3_space/native.py",
+        "48",
+        "reconstruct"
+      ]
+    ],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_07__controlled_missing__Integrated-EGKR__uniform",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      },
+      {
+        "id": "public_07__controlled_missing__Integrated-EGKR__differential",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      }
+    ]
+  },
+  {
+    "id": "public_10__original__Paper-compatible",
+    "case_id": "public_10",
+    "condition": "original",
+    "pipeline": "Paper-compatible",
+    "status": "ok",
+    "observed_opening_faces": 1559,
+    "last_project_trace_frames": [],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_10__original__Paper-compatible__uniform",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 1691,
+        "actual_idf_windows": 1691,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 52,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "44880cabf913cd28061f088c7cd2c0081684db3c41e691fb29f2ae01eea969b7"
+      },
+      {
+        "id": "public_10__original__Paper-compatible__differential",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 1691,
+        "actual_idf_windows": 1691,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 52,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "d5e4b821eb423c4a618a83c90deb6545a3f3f059578a2dd061ee3b8dcb727d8d"
+      }
+    ]
+  },
+  {
+    "id": "public_10__original__Integrated-EGKR",
+    "case_id": "public_10",
+    "condition": "original",
+    "pipeline": "Integrated-EGKR",
+    "status": "failed",
+    "observed_opening_faces": 1559,
+    "last_project_trace_frames": [
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_final/structural.py",
+        "25",
+        "prepare"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v4/exterior.py",
+        "26",
+        "prepare_variant"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v3/candidates.py",
+        "59",
+        "generate"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur/knowledge.py",
+        "79",
+        "candidates_from_geometry"
+      ]
+    ],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_10__original__Integrated-EGKR__uniform",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      },
+      {
+        "id": "public_10__original__Integrated-EGKR__differential",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      }
+    ]
+  },
+  {
+    "id": "public_10__controlled_missing__Paper-compatible",
+    "case_id": "public_10",
+    "condition": "controlled_missing",
+    "pipeline": "Paper-compatible",
+    "status": "ok",
+    "observed_opening_faces": 1559,
+    "last_project_trace_frames": [],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_10__controlled_missing__Paper-compatible__uniform",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 1691,
+        "actual_idf_windows": 1691,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 52,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "585f05fddd7310e42e7623b6d32a2821502565816efe2d6fd919957d41391001"
+      },
+      {
+        "id": "public_10__controlled_missing__Paper-compatible__differential",
+        "status": "ok",
+        "solver_status": "ok",
+        "idf_exported": true,
+        "canonical_windows": 1691,
+        "actual_idf_windows": 1691,
+        "window_count_preserved": true,
+        "collinear_window_fixes": 52,
+        "all_fixed_polygons_preserved": true,
+        "idf_sha256": "cbb8bd7cddcdc05285c15ade16bc930da49009dfda1639508fdc564d74f4ac8d"
+      }
+    ]
+  },
+  {
+    "id": "public_10__controlled_missing__Integrated-EGKR",
+    "case_id": "public_10",
+    "condition": "controlled_missing",
+    "pipeline": "Integrated-EGKR",
+    "status": "failed",
+    "observed_opening_faces": 1559,
+    "last_project_trace_frames": [
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_final/structural.py",
+        "25",
+        "prepare"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v4/exterior.py",
+        "26",
+        "prepare_variant"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v3/candidates.py",
+        "59",
+        "generate"
+      ],
+      [
+        "/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur/knowledge.py",
+        "79",
+        "candidates_from_geometry"
+      ]
+    ],
+    "interrupted_runtime_attempts": [],
+    "exports": [
+      {
+        "id": "public_10__controlled_missing__Integrated-EGKR__uniform",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      },
+      {
+        "id": "public_10__controlled_missing__Integrated-EGKR__differential",
+        "status": "conversion_failed",
+        "solver_status": "not_run",
+        "idf_exported": false
+      }
+    ]
+  }
+]

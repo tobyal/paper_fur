@@ -1,0 +1,24 @@
+{
+  "enabled": false,
+  "optional_independent": true,
+  "preregistered": true,
+  "hypothesis": "observed-region task priority improves engineering result at equal acquisition budget",
+  "data": "first two C3 buildings H3",
+  "tasks": [
+    "western observed-coordinate half",
+    "eastern observed-coordinate half"
+  ],
+  "budget_fraction": [
+    0.25,
+    0.5
+  ],
+  "strategies": [
+    "Confidence",
+    "Geometry-Topology",
+    "Task-aware",
+    "FullReconstruction"
+  ],
+  "control": "fixed pool/model/operations; length budget; no reference or performance used in ranking",
+  "admission": "same-budget engineering improvement with false-wall risk; no cached preprocessing saving claim",
+  "stop": "no search or new optimizer"
+}

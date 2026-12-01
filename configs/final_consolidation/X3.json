@@ -1,0 +1,19 @@
+{
+  "enabled": false,
+  "optional_independent": true,
+  "preregistered": true,
+  "hypothesis": "dependency propagation yields consistent revision with nonempty unaffected storeys",
+  "data": "three C3 multifloor buildings",
+  "edits": [
+    "AddDirectWall",
+    "WithdrawEvidenceSupport",
+    "ChangeCrossStoreyCorrespondence"
+  ],
+  "control": [
+    "NoUpdate",
+    "FullRecomputation",
+    "Dependency-aware"
+  ],
+  "admission": "actual IDF/structure equality and nonempty unaffected denominator; conservative full scope disclosed",
+  "stop": "no new incremental geometry engine"
+}

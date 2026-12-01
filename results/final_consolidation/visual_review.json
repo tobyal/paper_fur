@@ -1,0 +1,47 @@
+{
+  "reviewed_figures": [
+    {
+      "path": "results/final_consolidation/figures/1196_26_63_131_358_C3.png",
+      "sha256": "9207c609cbf70a1f430f3f35b6968b4b2a3e15b8a51c09f85e687f4984999277"
+    },
+    {
+      "path": "results/final_consolidation/figures/2193_19_54_128_409_C3.png",
+      "sha256": "da2283f867735e1d866258fe2ffadf2f4350c288f6eca32e5dc2f268a4a763f0"
+    },
+    {
+      "path": "results/final_consolidation/figures/5914_33_53_142_380_C3.png",
+      "sha256": "9a10219d89897de05d488dbcc219d90c87703bd04b1ac7e476e0eb308477c371"
+    },
+    {
+      "path": "results/final_consolidation/figures/X1_fragmented_geometry.png",
+      "sha256": "18f995a52fe4a508835d036139406d73688b2ab0a99800760def08dba1eff9b2"
+    },
+    {
+      "path": "results/final_consolidation/figures/X5_actual_path.png",
+      "sha256": "d13fb135667cad2fc972a15d588cd8b0dfd412ac9ea13ef2f07cb5591cb3aa5a"
+    },
+    {
+      "path": "results/final_consolidation/figures/public_02_application.png",
+      "sha256": "6508026444ef083c77d60099054c323a9edb01bdc77479bbe047c2f9c669f719"
+    },
+    {
+      "path": "results/final_consolidation/figures/public_04_application.png",
+      "sha256": "ae78a0aec9236e5a859653b50e101a3b5fa1a9b20c1df07e7e913bebce42bffa"
+    },
+    {
+      "path": "results/final_consolidation/figures/public_07_application.png",
+      "sha256": "936157127c1b2495a26ca79acf75da6d031ced0ffab89a17f7b27f63e1aeda7d"
+    },
+    {
+      "path": "results/final_consolidation/figures/public_10_application.png",
+      "sha256": "baa249cacf955f1aacb35164c0fb3d5f05f8816c31b5146602dccf99b2b300c0"
+    }
+  ],
+  "checked": [
+    "readable titles and axes",
+    "actual observed/reconstructed geometry",
+    "runtime limits distinguished from geometry/topology failures",
+    "no independent structural truth claim for public cases"
+  ],
+  "figure_generation": "matplotlib from saved actual geometry; no invented performance plot"
+}
