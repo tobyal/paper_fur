@@ -1,0 +1,2211 @@
+{
+  "selection_policy": "validation Domain A/B missing recovery, separation, Space and Adjacency macro mean; bounded false-wall and clean-space penalties; existing thresholds only; guarded integration selected",
+  "models": [
+    {
+      "model": "GeometryEvidence-V3",
+      "guard": false,
+      "utility": 0.46298416835641665,
+      "metrics": {
+        "missing_recovery": 0.5034846200020205,
+        "separation_recovery": 0.4219050625300625,
+        "space_f1": 0.885400691533727,
+        "adjacency_f1": 0.704902425727617,
+        "false_added_wall_m2": 88.04624999999999,
+        "clean_false_added_wall_m2": 152.76461538461538,
+        "clean_space_f1": 0.9786407755133802
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 0.5203513281919452,
+          "separation_recovery": 0.5,
+          "space_f1": 0.9050691244239631,
+          "adjacency_f1": 0.7105691056910569,
+          "false_added_wall_m2": 24.43499999999995,
+          "clean_false_added_wall_m2": 32.03999999999989,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.5205408216328653,
+          "separation_recovery": 0.4375,
+          "space_f1": 0.903995848469123,
+          "adjacency_f1": 0.7584287039901021,
+          "false_added_wall_m2": 0.0,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 24.705000000000002,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.4932292496415485,
+          "separation_recovery": 0.3888888888888889,
+          "space_f1": 0.8238095238095238,
+          "adjacency_f1": 0.5857814336075206,
+          "false_added_wall_m2": 144.441,
+          "clean_false_added_wall_m2": 263.637,
+          "clean_space_f1": 0.972972972972973
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.5029085982946849,
+          "separation_recovery": 0.4090909090909091,
+          "space_f1": 0.8503401360544218,
+          "adjacency_f1": 0.6349906668929238,
+          "false_added_wall_m2": 70.4205,
+          "clean_false_added_wall_m2": 124.011,
+          "clean_space_f1": 0.9803921568627451
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.5277465478970279,
+          "separation_recovery": 0.4375,
+          "space_f1": 0.8552188552188552,
+          "adjacency_f1": 0.6417481311098332,
+          "false_added_wall_m2": 150.14249999999996,
+          "clean_false_added_wall_m2": 283.4549999999999,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 0.5,
+          "separation_recovery": 0.5,
+          "space_f1": 0.9150256849315068,
+          "adjacency_f1": 0.7995299112897112,
+          "false_added_wall_m2": 34.199999999999974,
+          "clean_false_added_wall_m2": 68.39999999999995,
+          "clean_space_f1": 0.9863013698630136
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.513757203941253,
+          "separation_recovery": 0.2777777777777778,
+          "space_f1": 0.9022727272727273,
+          "adjacency_f1": 0.7873357228195939,
+          "false_added_wall_m2": 299.331,
+          "clean_false_added_wall_m2": 508.12200000000024,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 0.5,
+          "separation_recovery": 0.5,
+          "space_f1": 0.9516129032258065,
+          "adjacency_f1": 0.8333333333333333,
+          "false_added_wall_m2": 4.207499999999994,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.4947290468722775,
+          "separation_recovery": 0.3888888888888889,
+          "space_f1": 0.8875291375291375,
+          "adjacency_f1": 0.6343201754385965,
+          "false_added_wall_m2": 23.714999999999968,
+          "clean_false_added_wall_m2": 30.599999999999923,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 0.5046296296296297,
+          "separation_recovery": 0.4375,
+          "space_f1": 0.9335357624831309,
+          "adjacency_f1": 0.7505622572071151,
+          "false_added_wall_m2": 97.78499999999997,
+          "clean_false_added_wall_m2": 260.4599999999999,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.5,
+          "separation_recovery": 0.5,
+          "space_f1": 0.8337612323491657,
+          "adjacency_f1": 0.621680216802168,
+          "false_added_wall_m2": 72.85499999999999,
+          "clean_false_added_wall_m2": 145.70999999999998,
+          "clean_space_f1": 0.8780487804878049
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.46392301392301405,
+          "separation_recovery": 0.2857142857142857,
+          "space_f1": 0.8626373626373627,
+          "adjacency_f1": 0.7005494505494505,
+          "false_added_wall_m2": 135.02250000000004,
+          "clean_false_added_wall_m2": 244.80000000000007,
+          "clean_space_f1": 0.9545454545454546
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "GeometryEvidence-V3",
+      "guard": true,
+      "utility": 0.46269889540725884,
+      "metrics": {
+        "missing_recovery": 0.5023435282053895,
+        "separation_recovery": 0.4219050625300625,
+        "space_f1": 0.885400691533727,
+        "adjacency_f1": 0.704902425727617,
+        "false_added_wall_m2": 88.04624999999999,
+        "clean_false_added_wall_m2": 152.76461538461538,
+        "clean_space_f1": 0.9786407755133802
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 0.5203513281919452,
+          "separation_recovery": 0.5,
+          "space_f1": 0.9050691244239631,
+          "adjacency_f1": 0.7105691056910569,
+          "false_added_wall_m2": 24.43499999999995,
+          "clean_false_added_wall_m2": 32.03999999999989,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.5205408216328653,
+          "separation_recovery": 0.4375,
+          "space_f1": 0.903995848469123,
+          "adjacency_f1": 0.7584287039901021,
+          "false_added_wall_m2": 0.0,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 24.705000000000002,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.4932292496415485,
+          "separation_recovery": 0.3888888888888889,
+          "space_f1": 0.8238095238095238,
+          "adjacency_f1": 0.5857814336075206,
+          "false_added_wall_m2": 144.441,
+          "clean_false_added_wall_m2": 263.637,
+          "clean_space_f1": 0.972972972972973
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.5029085982946849,
+          "separation_recovery": 0.4090909090909091,
+          "space_f1": 0.8503401360544218,
+          "adjacency_f1": 0.6349906668929238,
+          "false_added_wall_m2": 70.4205,
+          "clean_false_added_wall_m2": 124.011,
+          "clean_space_f1": 0.9803921568627451
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.5140534463374558,
+          "separation_recovery": 0.4375,
+          "space_f1": 0.8552188552188552,
+          "adjacency_f1": 0.6417481311098332,
+          "false_added_wall_m2": 150.14249999999996,
+          "clean_false_added_wall_m2": 283.4549999999999,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 0.5,
+          "separation_recovery": 0.5,
+          "space_f1": 0.9150256849315068,
+          "adjacency_f1": 0.7995299112897112,
+          "false_added_wall_m2": 34.199999999999974,
+          "clean_false_added_wall_m2": 68.39999999999995,
+          "clean_space_f1": 0.9863013698630136
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.513757203941253,
+          "separation_recovery": 0.2777777777777778,
+          "space_f1": 0.9022727272727273,
+          "adjacency_f1": 0.7873357228195939,
+          "false_added_wall_m2": 299.331,
+          "clean_false_added_wall_m2": 508.12200000000024,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 0.5,
+          "separation_recovery": 0.5,
+          "space_f1": 0.9516129032258065,
+          "adjacency_f1": 0.8333333333333333,
+          "false_added_wall_m2": 4.207499999999994,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.4947290468722775,
+          "separation_recovery": 0.3888888888888889,
+          "space_f1": 0.8875291375291375,
+          "adjacency_f1": 0.6343201754385965,
+          "false_added_wall_m2": 23.714999999999968,
+          "clean_false_added_wall_m2": 30.599999999999923,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 0.5046296296296297,
+          "separation_recovery": 0.4375,
+          "space_f1": 0.9335357624831309,
+          "adjacency_f1": 0.7505622572071151,
+          "false_added_wall_m2": 97.78499999999997,
+          "clean_false_added_wall_m2": 260.4599999999999,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.5,
+          "separation_recovery": 0.5,
+          "space_f1": 0.8337612323491657,
+          "adjacency_f1": 0.621680216802168,
+          "false_added_wall_m2": 72.85499999999999,
+          "clean_false_added_wall_m2": 145.70999999999998,
+          "clean_space_f1": 0.8780487804878049
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.46392301392301405,
+          "separation_recovery": 0.2857142857142857,
+          "space_f1": 0.8626373626373627,
+          "adjacency_f1": 0.7005494505494505,
+          "false_added_wall_m2": 135.02250000000004,
+          "clean_false_added_wall_m2": 244.80000000000007,
+          "clean_space_f1": 0.9545454545454546
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Horizontal-Robust-V4",
+      "guard": false,
+      "utility": 0.6853079508449359,
+      "metrics": {
+        "missing_recovery": 0.9508529344925812,
+        "separation_recovery": 0.8154912217412217,
+        "space_f1": 0.9368596670683509,
+        "adjacency_f1": 0.8431036729667843,
+        "false_added_wall_m2": 213.63299999999995,
+        "clean_false_added_wall_m2": 200.04715384615386,
+        "clean_space_f1": 0.961932961344139
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9714285714285714,
+          "adjacency_f1": 0.9333333333333333,
+          "false_added_wall_m2": 48.8699999999999,
+          "clean_false_added_wall_m2": 32.03999999999989,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.942129113735978,
+          "separation_recovery": 0.875,
+          "space_f1": 0.9787234042553191,
+          "adjacency_f1": 0.9508196721311475,
+          "false_added_wall_m2": 16.830000000000027,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 107.23500000000004,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.9285752217088842,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.9142857142857143,
+          "adjacency_f1": 0.782608695652174,
+          "false_added_wall_m2": 195.471,
+          "clean_false_added_wall_m2": 237.98700000000002,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.997330464578851,
+          "separation_recovery": 0.9545454545454546,
+          "space_f1": 0.8951378809869376,
+          "adjacency_f1": 0.7512820512820513,
+          "false_added_wall_m2": 355.9274999999999,
+          "clean_false_added_wall_m2": 326.47499999999997,
+          "clean_space_f1": 0.9056603773584906
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.9437718008590621,
+          "separation_recovery": 0.75,
+          "space_f1": 0.9375,
+          "adjacency_f1": 0.782608695652174,
+          "false_added_wall_m2": 204.714,
+          "clean_false_added_wall_m2": 238.83300000000003,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9473684210526315,
+          "adjacency_f1": 0.8412698412698413,
+          "false_added_wall_m2": 212.48999999999998,
+          "clean_false_added_wall_m2": 212.48999999999998,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.8733035880275144,
+          "separation_recovery": 0.5555555555555556,
+          "space_f1": 0.8920454545454546,
+          "adjacency_f1": 0.7234181343770385,
+          "false_added_wall_m2": 930.3660000000003,
+          "clean_false_added_wall_m2": 935.0730000000004,
+          "clean_space_f1": 0.9387755102040817
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 1.0,
+          "adjacency_f1": 1.0,
+          "false_added_wall_m2": 24.52499999999998,
+          "clean_false_added_wall_m2": 8.414999999999988,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.9620578497996167,
+          "separation_recovery": 0.8888888888888888,
+          "space_f1": 0.9777777777777777,
+          "adjacency_f1": 0.8923076923076924,
+          "false_added_wall_m2": 85.0724999999999,
+          "clean_false_added_wall_m2": 45.899999999999885,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 1.0,
+          "adjacency_f1": 1.0,
+          "false_added_wall_m2": 168.92999999999998,
+          "clean_false_added_wall_m2": 176.76,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.9309623430962344,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.85,
+          "adjacency_f1": 0.6818181818181818,
+          "false_added_wall_m2": 62.23499999999987,
+          "clean_false_added_wall_m2": 70.37999999999988,
+          "clean_space_f1": 0.8780487804878049
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.8321048321048323,
+          "separation_recovery": 0.42857142857142855,
+          "space_f1": 0.8780487804878049,
+          "adjacency_f1": 0.7777777777777778,
+          "false_added_wall_m2": 258.16499999999985,
+          "clean_false_added_wall_m2": 209.02499999999986,
+          "clean_space_f1": 0.9545454545454546
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Horizontal-Robust-V4",
+      "guard": true,
+      "utility": 0.6824496465250212,
+      "metrics": {
+        "missing_recovery": 0.8930118934825858,
+        "separation_recovery": 0.7796115921115921,
+        "space_f1": 0.9331907168166138,
+        "adjacency_f1": 0.8347426565010664,
+        "false_added_wall_m2": 111.885375,
+        "clean_false_added_wall_m2": 143.9473846153846,
+        "clean_space_f1": 0.961932961344139
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9714285714285714,
+          "adjacency_f1": 0.9333333333333333,
+          "false_added_wall_m2": 24.43499999999995,
+          "clean_false_added_wall_m2": 32.03999999999989,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.8646088700690885,
+          "separation_recovery": 0.75,
+          "space_f1": 0.967622571692877,
+          "adjacency_f1": 0.9330369547096415,
+          "false_added_wall_m2": 0.0,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 33.120000000000005,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.857316393181456,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.9142857142857143,
+          "adjacency_f1": 0.782608695652174,
+          "false_added_wall_m2": 159.066,
+          "clean_false_added_wall_m2": 237.98700000000002,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.9639811937206153,
+          "separation_recovery": 0.9545454545454546,
+          "space_f1": 0.8951378809869376,
+          "adjacency_f1": 0.7512820512820513,
+          "false_added_wall_m2": 133.76249999999993,
+          "clean_false_added_wall_m2": 129.55499999999995,
+          "clean_space_f1": 0.9056603773584906
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.875306293061201,
+          "separation_recovery": 0.625,
+          "space_f1": 0.9203629032258065,
+          "adjacency_f1": 0.7549407114624507,
+          "false_added_wall_m2": 135.4815,
+          "clean_false_added_wall_m2": 238.83300000000003,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 0.957384162405083,
+          "separation_recovery": 0.9444444444444444,
+          "space_f1": 0.9403508771929825,
+          "adjacency_f1": 0.8206349206349206,
+          "false_added_wall_m2": 104.94,
+          "clean_false_added_wall_m2": 113.48999999999998,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.792572968953337,
+          "separation_recovery": 0.5555555555555556,
+          "space_f1": 0.8920454545454546,
+          "adjacency_f1": 0.7234181343770385,
+          "false_added_wall_m2": 395.6445000000001,
+          "clean_false_added_wall_m2": 575.8110000000003,
+          "clean_space_f1": 0.9387755102040817
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 1.0,
+          "adjacency_f1": 1.0,
+          "false_added_wall_m2": 16.109999999999992,
+          "clean_false_added_wall_m2": 8.414999999999988,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.9563948423070221,
+          "separation_recovery": 0.8888888888888888,
+          "space_f1": 0.9777777777777777,
+          "adjacency_f1": 0.8923076923076924,
+          "false_added_wall_m2": 35.16749999999995,
+          "clean_false_added_wall_m2": 45.899999999999885,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 0.9548486658701714,
+          "separation_recovery": 0.875,
+          "space_f1": 0.9912280701754386,
+          "adjacency_f1": 0.9657534246575342,
+          "false_added_wall_m2": 112.005,
+          "clean_false_added_wall_m2": 176.76,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.8183403068340307,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.85,
+          "adjacency_f1": 0.6818181818181818,
+          "false_added_wall_m2": 50.309999999999874,
+          "clean_false_added_wall_m2": 70.37999999999988,
+          "clean_space_f1": 0.8780487804878049
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.6753890253890256,
+          "separation_recovery": 0.42857142857142855,
+          "space_f1": 0.8780487804878049,
+          "adjacency_f1": 0.7777777777777778,
+          "false_added_wall_m2": 175.70249999999984,
+          "clean_false_added_wall_m2": 209.02499999999986,
+          "clean_space_f1": 0.9545454545454546
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Horizontal-Robust-V4-Common",
+      "guard": false,
+      "utility": 0.6853079508449359,
+      "metrics": {
+        "missing_recovery": 0.9508529344925812,
+        "separation_recovery": 0.8154912217412217,
+        "space_f1": 0.9368596670683509,
+        "adjacency_f1": 0.8431036729667843,
+        "false_added_wall_m2": 213.63299999999995,
+        "clean_false_added_wall_m2": 200.04715384615386,
+        "clean_space_f1": 0.961932961344139
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9714285714285714,
+          "adjacency_f1": 0.9333333333333333,
+          "false_added_wall_m2": 48.8699999999999,
+          "clean_false_added_wall_m2": 32.03999999999989,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.942129113735978,
+          "separation_recovery": 0.875,
+          "space_f1": 0.9787234042553191,
+          "adjacency_f1": 0.9508196721311475,
+          "false_added_wall_m2": 16.830000000000027,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 107.23500000000004,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.9285752217088842,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.9142857142857143,
+          "adjacency_f1": 0.782608695652174,
+          "false_added_wall_m2": 195.471,
+          "clean_false_added_wall_m2": 237.98700000000002,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.997330464578851,
+          "separation_recovery": 0.9545454545454546,
+          "space_f1": 0.8951378809869376,
+          "adjacency_f1": 0.7512820512820513,
+          "false_added_wall_m2": 355.9274999999999,
+          "clean_false_added_wall_m2": 326.47499999999997,
+          "clean_space_f1": 0.9056603773584906
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.9437718008590621,
+          "separation_recovery": 0.75,
+          "space_f1": 0.9375,
+          "adjacency_f1": 0.782608695652174,
+          "false_added_wall_m2": 204.714,
+          "clean_false_added_wall_m2": 238.83300000000003,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9473684210526315,
+          "adjacency_f1": 0.8412698412698413,
+          "false_added_wall_m2": 212.48999999999998,
+          "clean_false_added_wall_m2": 212.48999999999998,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.8733035880275144,
+          "separation_recovery": 0.5555555555555556,
+          "space_f1": 0.8920454545454546,
+          "adjacency_f1": 0.7234181343770385,
+          "false_added_wall_m2": 930.3660000000003,
+          "clean_false_added_wall_m2": 935.0730000000004,
+          "clean_space_f1": 0.9387755102040817
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 1.0,
+          "adjacency_f1": 1.0,
+          "false_added_wall_m2": 24.52499999999998,
+          "clean_false_added_wall_m2": 8.414999999999988,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.9620578497996167,
+          "separation_recovery": 0.8888888888888888,
+          "space_f1": 0.9777777777777777,
+          "adjacency_f1": 0.8923076923076924,
+          "false_added_wall_m2": 85.0724999999999,
+          "clean_false_added_wall_m2": 45.899999999999885,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 1.0,
+          "adjacency_f1": 1.0,
+          "false_added_wall_m2": 168.92999999999998,
+          "clean_false_added_wall_m2": 176.76,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.9309623430962344,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.85,
+          "adjacency_f1": 0.6818181818181818,
+          "false_added_wall_m2": 62.23499999999987,
+          "clean_false_added_wall_m2": 70.37999999999988,
+          "clean_space_f1": 0.8780487804878049
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.8321048321048323,
+          "separation_recovery": 0.42857142857142855,
+          "space_f1": 0.8780487804878049,
+          "adjacency_f1": 0.7777777777777778,
+          "false_added_wall_m2": 258.16499999999985,
+          "clean_false_added_wall_m2": 209.02499999999986,
+          "clean_space_f1": 0.9545454545454546
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Horizontal-Robust-V4-Common",
+      "guard": true,
+      "utility": 0.6824496465250212,
+      "metrics": {
+        "missing_recovery": 0.8930118934825858,
+        "separation_recovery": 0.7796115921115921,
+        "space_f1": 0.9331907168166138,
+        "adjacency_f1": 0.8347426565010664,
+        "false_added_wall_m2": 111.885375,
+        "clean_false_added_wall_m2": 143.9473846153846,
+        "clean_space_f1": 0.961932961344139
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9714285714285714,
+          "adjacency_f1": 0.9333333333333333,
+          "false_added_wall_m2": 24.43499999999995,
+          "clean_false_added_wall_m2": 32.03999999999989,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.8646088700690885,
+          "separation_recovery": 0.75,
+          "space_f1": 0.967622571692877,
+          "adjacency_f1": 0.9330369547096415,
+          "false_added_wall_m2": 0.0,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 33.120000000000005,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.857316393181456,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.9142857142857143,
+          "adjacency_f1": 0.782608695652174,
+          "false_added_wall_m2": 159.066,
+          "clean_false_added_wall_m2": 237.98700000000002,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.9639811937206153,
+          "separation_recovery": 0.9545454545454546,
+          "space_f1": 0.8951378809869376,
+          "adjacency_f1": 0.7512820512820513,
+          "false_added_wall_m2": 133.76249999999993,
+          "clean_false_added_wall_m2": 129.55499999999995,
+          "clean_space_f1": 0.9056603773584906
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.875306293061201,
+          "separation_recovery": 0.625,
+          "space_f1": 0.9203629032258065,
+          "adjacency_f1": 0.7549407114624507,
+          "false_added_wall_m2": 135.4815,
+          "clean_false_added_wall_m2": 238.83300000000003,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 0.957384162405083,
+          "separation_recovery": 0.9444444444444444,
+          "space_f1": 0.9403508771929825,
+          "adjacency_f1": 0.8206349206349206,
+          "false_added_wall_m2": 104.94,
+          "clean_false_added_wall_m2": 113.48999999999998,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.792572968953337,
+          "separation_recovery": 0.5555555555555556,
+          "space_f1": 0.8920454545454546,
+          "adjacency_f1": 0.7234181343770385,
+          "false_added_wall_m2": 395.6445000000001,
+          "clean_false_added_wall_m2": 575.8110000000003,
+          "clean_space_f1": 0.9387755102040817
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 1.0,
+          "adjacency_f1": 1.0,
+          "false_added_wall_m2": 16.109999999999992,
+          "clean_false_added_wall_m2": 8.414999999999988,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.9563948423070221,
+          "separation_recovery": 0.8888888888888888,
+          "space_f1": 0.9777777777777777,
+          "adjacency_f1": 0.8923076923076924,
+          "false_added_wall_m2": 35.16749999999995,
+          "clean_false_added_wall_m2": 45.899999999999885,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 0.9548486658701714,
+          "separation_recovery": 0.875,
+          "space_f1": 0.9912280701754386,
+          "adjacency_f1": 0.9657534246575342,
+          "false_added_wall_m2": 112.005,
+          "clean_false_added_wall_m2": 176.76,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.8183403068340307,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.85,
+          "adjacency_f1": 0.6818181818181818,
+          "false_added_wall_m2": 50.309999999999874,
+          "clean_false_added_wall_m2": 70.37999999999988,
+          "clean_space_f1": 0.8780487804878049
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.6753890253890256,
+          "separation_recovery": 0.42857142857142855,
+          "space_f1": 0.8780487804878049,
+          "adjacency_f1": 0.7777777777777778,
+          "false_added_wall_m2": 175.70249999999984,
+          "clean_false_added_wall_m2": 209.02499999999986,
+          "clean_space_f1": 0.9545454545454546
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Original-domain-V6",
+      "guard": false,
+      "utility": 0.7527644993904395,
+      "metrics": {
+        "missing_recovery": 0.9908102138787213,
+        "separation_recovery": 0.9376803751803752,
+        "space_f1": 0.9385807663967997,
+        "adjacency_f1": 0.8474468836047143,
+        "false_added_wall_m2": 123.29212499999996,
+        "clean_false_added_wall_m2": 109.76746153846149,
+        "clean_space_f1": 0.942218080663133
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9714285714285714,
+          "adjacency_f1": 0.9333333333333333,
+          "false_added_wall_m2": 8.415000000000004,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.9855137062625361,
+          "separation_recovery": 0.9375,
+          "space_f1": 0.9893617021276595,
+          "adjacency_f1": 0.9754098360655737,
+          "false_added_wall_m2": 21.03750000000002,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 8.415000000000004,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.9870559184323722,
+          "separation_recovery": 0.8888888888888888,
+          "space_f1": 0.9209979209979211,
+          "adjacency_f1": 0.8350943396226416,
+          "false_added_wall_m2": 117.0675,
+          "clean_false_added_wall_m2": 137.16,
+          "clean_space_f1": 0.9230769230769231
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.997330464578851,
+          "separation_recovery": 0.9545454545454546,
+          "space_f1": 0.8867521367521367,
+          "adjacency_f1": 0.7283687943262411,
+          "false_added_wall_m2": 239.7689999999999,
+          "clean_false_added_wall_m2": 234.26999999999992,
+          "clean_space_f1": 0.8888888888888888
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.9858600709158524,
+          "separation_recovery": 0.8125,
+          "space_f1": 0.9393382352941176,
+          "adjacency_f1": 0.7871376811594203,
+          "false_added_wall_m2": 62.090999999999994,
+          "clean_false_added_wall_m2": 75.22199999999998,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9473684210526315,
+          "adjacency_f1": 0.8412698412698413,
+          "false_added_wall_m2": 96.39000000000001,
+          "clean_false_added_wall_m2": 96.39000000000001,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.9818739542665924,
+          "separation_recovery": 0.9444444444444444,
+          "space_f1": 0.8983333333333333,
+          "adjacency_f1": 0.7648648648648648,
+          "false_added_wall_m2": 261.702,
+          "clean_false_added_wall_m2": 274.6260000000001,
+          "clean_space_f1": 0.88
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 1.0,
+          "adjacency_f1": 1.0,
+          "false_added_wall_m2": 16.109999999999992,
+          "clean_false_added_wall_m2": 8.414999999999988,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 1.0,
+          "adjacency_f1": 1.0,
+          "false_added_wall_m2": 31.724999999999966,
+          "clean_false_added_wall_m2": 30.599999999999923,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9666666666666667,
+          "adjacency_f1": 0.9102564102564102,
+          "false_added_wall_m2": 141.3,
+          "clean_false_added_wall_m2": 193.85999999999999,
+          "clean_space_f1": 0.9333333333333333
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.867595818815331,
+          "adjacency_f1": 0.7182033096926714,
+          "false_added_wall_m2": 221.54849999999993,
+          "clean_false_added_wall_m2": 182.84399999999994,
+          "clean_space_f1": 0.8780487804878049
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.9520884520884523,
+          "separation_recovery": 0.7142857142857143,
+          "space_f1": 0.8751263902932255,
+          "adjacency_f1": 0.675424192665572,
+          "false_added_wall_m2": 262.34999999999985,
+          "clean_false_added_wall_m2": 185.17499999999984,
+          "clean_space_f1": 0.9130434782608695
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Original-domain-V6",
+      "guard": true,
+      "utility": 0.7114856483453232,
+      "metrics": {
+        "missing_recovery": 0.9146411838088695,
+        "separation_recovery": 0.8601340788840789,
+        "space_f1": 0.9304744595337926,
+        "adjacency_f1": 0.8255248609734216,
+        "false_added_wall_m2": 110.23837499999995,
+        "clean_false_added_wall_m2": 108.5316923076923,
+        "clean_space_f1": 0.942218080663133
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9714285714285714,
+          "adjacency_f1": 0.9333333333333333,
+          "false_added_wall_m2": 8.415000000000004,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.8863011663323676,
+          "separation_recovery": 0.8125,
+          "space_f1": 0.9782608695652174,
+          "adjacency_f1": 0.9576271186440678,
+          "false_added_wall_m2": 0.0,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 8.415000000000004,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.8865567415432,
+          "separation_recovery": 0.8333333333333333,
+          "space_f1": 0.905982905982906,
+          "adjacency_f1": 0.7824412783981518,
+          "false_added_wall_m2": 117.0675,
+          "clean_false_added_wall_m2": 137.16,
+          "clean_space_f1": 0.9230769230769231
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.9639811937206153,
+          "separation_recovery": 0.9545454545454546,
+          "space_f1": 0.8867521367521367,
+          "adjacency_f1": 0.7283687943262411,
+          "false_added_wall_m2": 235.5614999999999,
+          "clean_false_added_wall_m2": 234.26999999999992,
+          "clean_space_f1": 0.8888888888888888
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.8963504280895962,
+          "separation_recovery": 0.6875,
+          "space_f1": 0.922201138519924,
+          "adjacency_f1": 0.759469696969697,
+          "false_added_wall_m2": 53.675999999999995,
+          "clean_false_added_wall_m2": 75.22199999999998,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 0.957384162405083,
+          "separation_recovery": 0.9444444444444444,
+          "space_f1": 0.9403508771929825,
+          "adjacency_f1": 0.8206349206349206,
+          "false_added_wall_m2": 96.39000000000001,
+          "clean_false_added_wall_m2": 96.39000000000001,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.8601970626510504,
+          "separation_recovery": 0.7222222222222222,
+          "space_f1": 0.8747826086956522,
+          "adjacency_f1": 0.708148446954417,
+          "false_added_wall_m2": 249.07950000000002,
+          "clean_false_added_wall_m2": 274.6260000000001,
+          "clean_space_f1": 0.88
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 1.0,
+          "adjacency_f1": 1.0,
+          "false_added_wall_m2": 16.109999999999992,
+          "clean_false_added_wall_m2": 8.414999999999988,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.9818348144276006,
+          "separation_recovery": 0.9444444444444444,
+          "space_f1": 0.9888888888888889,
+          "adjacency_f1": 0.9461538461538461,
+          "false_added_wall_m2": 31.724999999999966,
+          "clean_false_added_wall_m2": 30.599999999999923,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 0.9548486658701714,
+          "separation_recovery": 0.875,
+          "space_f1": 0.9578947368421052,
+          "adjacency_f1": 0.8760098349139445,
+          "false_added_wall_m2": 132.885,
+          "clean_false_added_wall_m2": 193.85999999999999,
+          "clean_space_f1": 0.9333333333333333
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.8528591352859136,
+          "separation_recovery": 0.8333333333333333,
+          "space_f1": 0.8640243902439024,
+          "adjacency_f1": 0.7186868686868686,
+          "false_added_wall_m2": 144.59849999999992,
+          "clean_false_added_wall_m2": 166.77899999999994,
+          "clean_space_f1": 0.8780487804878049
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.7353808353808354,
+          "separation_recovery": 0.7142857142857143,
+          "space_f1": 0.8751263902932255,
+          "adjacency_f1": 0.675424192665572,
+          "false_added_wall_m2": 237.35249999999985,
+          "clean_false_added_wall_m2": 185.17499999999984,
+          "clean_space_f1": 0.9130434782608695
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Source-conditioned-V6",
+      "guard": false,
+      "utility": 0.36399921635392096,
+      "metrics": {
+        "missing_recovery": 0.7993435158784705,
+        "separation_recovery": 0.3916847041847041,
+        "space_f1": 0.7714218001143229,
+        "adjacency_f1": 0.5432122142553654,
+        "false_added_wall_m2": 872.8316249999999,
+        "clean_false_added_wall_m2": 1250.689846153846,
+        "clean_space_f1": 0.6879182624919223
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 0.9226113967437874,
+          "separation_recovery": 0.5,
+          "space_f1": 0.8422619047619048,
+          "adjacency_f1": 0.6376488095238095,
+          "false_added_wall_m2": 309.31649999999996,
+          "clean_false_added_wall_m2": 531.3149999999999,
+          "clean_space_f1": 0.7727272727272727
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.7178515712057054,
+          "separation_recovery": 0.3125,
+          "space_f1": 0.8485714285714285,
+          "adjacency_f1": 0.6103535353535353,
+          "false_added_wall_m2": 186.05250000000004,
+          "clean_false_added_wall_m2": 473.24699999999996,
+          "clean_space_f1": 0.7241379310344828
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 1642.23,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.7644840953746481,
+          "separation_recovery": 0.3333333333333333,
+          "space_f1": 0.5550724637681159,
+          "adjacency_f1": 0.30852390852390854,
+          "false_added_wall_m2": 1435.7069999999999,
+          "clean_false_added_wall_m2": 2046.8340000000003,
+          "clean_space_f1": 0.34210526315789475
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.8970834329428641,
+          "separation_recovery": 0.5454545454545454,
+          "space_f1": 0.7796101949025487,
+          "adjacency_f1": 0.5280599903241413,
+          "false_added_wall_m2": 806.2515,
+          "clean_false_added_wall_m2": 944.0819999999999,
+          "clean_space_f1": 0.7540983606557377
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.6888278705065007,
+          "separation_recovery": 0.1875,
+          "space_f1": 0.5825123152709359,
+          "adjacency_f1": 0.30521817363922626,
+          "false_added_wall_m2": 1407.3074999999997,
+          "clean_false_added_wall_m2": 2406.104999999999,
+          "clean_space_f1": 0.32432432432432434
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 0.9332868433286843,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.9092996555683124,
+          "adjacency_f1": 0.7805309734513275,
+          "false_added_wall_m2": 325.8225,
+          "clean_false_added_wall_m2": 613.8450000000001,
+          "clean_space_f1": 0.9230769230769231
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.7455382041271612,
+          "separation_recovery": 0.3333333333333333,
+          "space_f1": 0.6516754850088183,
+          "adjacency_f1": 0.4749001403433013,
+          "false_added_wall_m2": 2356.2270000000008,
+          "clean_false_added_wall_m2": 2623.5720000000006,
+          "clean_space_f1": 0.47619047619047616
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 0.7974573319400906,
+          "separation_recovery": 0.25,
+          "space_f1": 0.8927893738140418,
+          "adjacency_f1": 0.6594202898550725,
+          "false_added_wall_m2": 253.84950000000003,
+          "clean_false_added_wall_m2": 378.702,
+          "clean_space_f1": 0.918918918918919
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.937053493640007,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.8813320825515947,
+          "adjacency_f1": 0.6788028974456729,
+          "false_added_wall_m2": 515.565,
+          "clean_false_added_wall_m2": 598.23,
+          "clean_space_f1": 0.8679245283018868
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 0.8642970927917166,
+          "separation_recovery": 0.5,
+          "space_f1": 0.8041815400305967,
+          "adjacency_f1": 0.562467464862051,
+          "false_added_wall_m2": 1142.8649999999998,
+          "clean_false_added_wall_m2": 1623.4649999999997,
+          "clean_space_f1": 0.6666666666666666
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.795211529521153,
+          "separation_recovery": 0.3333333333333333,
+          "space_f1": 0.7994987468671679,
+          "adjacency_f1": 0.5239024390243903,
+          "false_added_wall_m2": 663.4304999999999,
+          "clean_false_added_wall_m2": 700.776,
+          "clean_space_f1": 0.8181818181818182
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.5284193284193286,
+          "separation_recovery": 0.07142857142857142,
+          "space_f1": 0.7102564102564102,
+          "adjacency_f1": 0.44871794871794873,
+          "false_added_wall_m2": 1071.5849999999996,
+          "clean_false_added_wall_m2": 1676.5649999999996,
+          "clean_space_f1": 0.6666666666666666
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Source-conditioned-V6",
+      "guard": true,
+      "utility": 0.35492372682068235,
+      "metrics": {
+        "missing_recovery": 0.7689646064595541,
+        "separation_recovery": 0.38326719576719576,
+        "space_f1": 0.7724330012825442,
+        "adjacency_f1": 0.5443709579815605,
+        "false_added_wall_m2": 512.387625,
+        "clean_false_added_wall_m2": 1053.9602307692307,
+        "clean_space_f1": 0.6882884957388681
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 0.9226113967437874,
+          "separation_recovery": 0.5,
+          "space_f1": 0.8422619047619048,
+          "adjacency_f1": 0.6376488095238095,
+          "false_added_wall_m2": 232.25399999999996,
+          "clean_false_added_wall_m2": 531.3149999999999,
+          "clean_space_f1": 0.7727272727272727
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.6951935220265952,
+          "separation_recovery": 0.3125,
+          "space_f1": 0.8485714285714285,
+          "adjacency_f1": 0.6103535353535353,
+          "false_added_wall_m2": 130.4055,
+          "clean_false_added_wall_m2": 473.24699999999996,
+          "clean_space_f1": 0.7241379310344828
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 1453.9049999999997,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.7259837501991397,
+          "separation_recovery": 0.3333333333333333,
+          "space_f1": 0.5550724637681159,
+          "adjacency_f1": 0.30852390852390854,
+          "false_added_wall_m2": 996.1200000000002,
+          "clean_false_added_wall_m2": 1948.3740000000003,
+          "clean_space_f1": 0.34210526315789475
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.8610646266634794,
+          "separation_recovery": 0.5,
+          "space_f1": 0.7670498084291189,
+          "adjacency_f1": 0.5233366434955313,
+          "false_added_wall_m2": 532.179,
+          "clean_false_added_wall_m2": 747.1619999999999,
+          "clean_space_f1": 0.7540983606557377
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.6626668396321602,
+          "separation_recovery": 0.1875,
+          "space_f1": 0.5858395989974937,
+          "adjacency_f1": 0.3070175438596491,
+          "false_added_wall_m2": 1046.0339999999994,
+          "clean_false_added_wall_m2": 2379.158999999999,
+          "clean_space_f1": 0.3287671232876712
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 0.8906710057337672,
+          "separation_recovery": 0.6111111111111112,
+          "space_f1": 0.9009324009324009,
+          "adjacency_f1": 0.7571428571428571,
+          "false_added_wall_m2": 153.4725,
+          "clean_false_added_wall_m2": 255.64500000000004,
+          "clean_space_f1": 0.9230769230769231
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.7106804238706079,
+          "separation_recovery": 0.3333333333333333,
+          "space_f1": 0.6814102564102564,
+          "adjacency_f1": 0.5151171579743008,
+          "false_added_wall_m2": 1104.9660000000003,
+          "clean_false_added_wall_m2": 2006.838000000001,
+          "clean_space_f1": 0.47619047619047616
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 0.7974573319400906,
+          "separation_recovery": 0.25,
+          "space_f1": 0.8927893738140418,
+          "adjacency_f1": 0.6594202898550725,
+          "false_added_wall_m2": 68.73749999999998,
+          "clean_false_added_wall_m2": 193.58999999999997,
+          "clean_space_f1": 0.918918918918919
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.9313904861474125,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.8813320825515947,
+          "adjacency_f1": 0.6788028974456729,
+          "false_added_wall_m2": 262.215,
+          "clean_false_added_wall_m2": 484.10999999999996,
+          "clean_space_f1": 0.8679245283018868
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 0.8188470728793311,
+          "separation_recovery": 0.5,
+          "space_f1": 0.8041815400305967,
+          "adjacency_f1": 0.562467464862051,
+          "false_added_wall_m2": 627.0525,
+          "clean_false_added_wall_m2": 1299.8249999999996,
+          "clean_space_f1": 0.6666666666666666
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.6825894932589494,
+          "separation_recovery": 0.3333333333333333,
+          "space_f1": 0.7994987468671679,
+          "adjacency_f1": 0.5239024390243903,
+          "false_added_wall_m2": 208.9305,
+          "clean_false_added_wall_m2": 390.798,
+          "clean_space_f1": 0.8181818181818182
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.5284193284193286,
+          "separation_recovery": 0.07142857142857142,
+          "space_f1": 0.7102564102564102,
+          "adjacency_f1": 0.44871794871794873,
+          "false_added_wall_m2": 786.2849999999997,
+          "clean_false_added_wall_m2": 1537.5149999999994,
+          "clean_space_f1": 0.6666666666666666
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Semantic-KG-V6",
+      "guard": false,
+      "utility": 0.6303189352508881,
+      "metrics": {
+        "missing_recovery": 0.9252939135052737,
+        "separation_recovery": 0.7399440836940837,
+        "space_f1": 0.9031277288831884,
+        "adjacency_f1": 0.768936376903115,
+        "false_added_wall_m2": 143.56425,
+        "clean_false_added_wall_m2": 241.03246153846152,
+        "clean_space_f1": 0.9183785246030799
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9714285714285714,
+          "adjacency_f1": 0.9333333333333333,
+          "false_added_wall_m2": 0.0,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.9227397667335265,
+          "separation_recovery": 0.625,
+          "space_f1": 0.9565217391304348,
+          "adjacency_f1": 0.9152542372881356,
+          "false_added_wall_m2": 25.244999999999997,
+          "clean_false_added_wall_m2": 75.735,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 421.7400000000001,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.9072672720514046,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.8648648648648649,
+          "adjacency_f1": 0.6666666666666666,
+          "false_added_wall_m2": 162.405,
+          "clean_false_added_wall_m2": 204.48,
+          "clean_space_f1": 0.9230769230769231
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.9582436847557577,
+          "separation_recovery": 0.9090909090909091,
+          "space_f1": 0.8679245283018868,
+          "adjacency_f1": 0.6808510638297872,
+          "false_added_wall_m2": 287.28899999999993,
+          "clean_false_added_wall_m2": 430.86599999999993,
+          "clean_space_f1": 0.8214285714285714
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.917034218340108,
+          "separation_recovery": 0.5,
+          "space_f1": 0.875,
+          "adjacency_f1": 0.6666666666666666,
+          "false_added_wall_m2": 113.91299999999991,
+          "clean_false_added_wall_m2": 186.2639999999998,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 0.9442119944211993,
+          "separation_recovery": 0.8888888888888888,
+          "space_f1": 0.9333333333333333,
+          "adjacency_f1": 0.8,
+          "false_added_wall_m2": 96.39000000000001,
+          "clean_false_added_wall_m2": 96.39000000000001,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.8394683026584869,
+          "separation_recovery": 0.5555555555555556,
+          "space_f1": 0.8352657004830918,
+          "adjacency_f1": 0.6270053475935828,
+          "false_added_wall_m2": 212.11649999999995,
+          "clean_false_added_wall_m2": 337.3829999999998,
+          "clean_space_f1": 0.88
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9444444444444444,
+          "adjacency_f1": 0.9166666666666666,
+          "false_added_wall_m2": 202.27499999999998,
+          "clean_false_added_wall_m2": 258.39,
+          "clean_space_f1": 0.918918918918919
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.9886739850148109,
+          "separation_recovery": 0.8888888888888888,
+          "space_f1": 0.9777777777777777,
+          "adjacency_f1": 0.8923076923076924,
+          "false_added_wall_m2": 20.227500000000006,
+          "clean_false_added_wall_m2": 96.885,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 0.9618180007964956,
+          "separation_recovery": 0.75,
+          "space_f1": 0.9655172413793104,
+          "adjacency_f1": 0.88,
+          "false_added_wall_m2": 124.76250000000002,
+          "clean_false_added_wall_m2": 235.93499999999995,
+          "clean_space_f1": 0.9333333333333333
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.8630869363086935,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.85,
+          "adjacency_f1": 0.6818181818181818,
+          "false_added_wall_m2": 47.182499999999905,
+          "clean_false_added_wall_m2": 117.77399999999992,
+          "clean_space_f1": 0.8780487804878049
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.800982800982801,
+          "separation_recovery": 0.42857142857142855,
+          "space_f1": 0.7954545454545454,
+          "adjacency_f1": 0.5666666666666667,
+          "false_added_wall_m2": 430.9649999999998,
+          "clean_false_added_wall_m2": 671.5799999999998,
+          "clean_space_f1": 0.7755102040816326
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Semantic-KG-V6",
+      "guard": true,
+      "utility": 0.6180121295297808,
+      "metrics": {
+        "missing_recovery": 0.8760666906208442,
+        "separation_recovery": 0.7399440836940837,
+        "space_f1": 0.9031277288831884,
+        "adjacency_f1": 0.768936376903115,
+        "false_added_wall_m2": 143.56425,
+        "clean_false_added_wall_m2": 241.03246153846152,
+        "clean_space_f1": 0.9183785246030799
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9714285714285714,
+          "adjacency_f1": 0.9333333333333333,
+          "false_added_wall_m2": 0.0,
+          "clean_false_added_wall_m2": 0.0,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.8476710496991309,
+          "separation_recovery": 0.625,
+          "space_f1": 0.9565217391304348,
+          "adjacency_f1": 0.9152542372881356,
+          "false_added_wall_m2": 25.244999999999997,
+          "clean_false_added_wall_m2": 75.735,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 421.7400000000001,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.8401903775689022,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.8648648648648649,
+          "adjacency_f1": 0.6666666666666666,
+          "false_added_wall_m2": 162.405,
+          "clean_false_added_wall_m2": 204.48,
+          "clean_space_f1": 0.9230769230769231
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.9431030360984941,
+          "separation_recovery": 0.9090909090909091,
+          "space_f1": 0.8679245283018868,
+          "adjacency_f1": 0.6808510638297872,
+          "false_added_wall_m2": 287.28899999999993,
+          "clean_false_added_wall_m2": 430.86599999999993,
+          "clean_space_f1": 0.8214285714285714
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.8549107786329961,
+          "separation_recovery": 0.5,
+          "space_f1": 0.875,
+          "adjacency_f1": 0.6666666666666666,
+          "false_added_wall_m2": 113.91299999999991,
+          "clean_false_added_wall_m2": 186.2639999999998,
+          "clean_space_f1": 0.9714285714285714
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 0.9294901596156826,
+          "separation_recovery": 0.8888888888888888,
+          "space_f1": 0.9333333333333333,
+          "adjacency_f1": 0.8,
+          "false_added_wall_m2": 96.39000000000001,
+          "clean_false_added_wall_m2": 96.39000000000001,
+          "clean_space_f1": 0.9473684210526315
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.7580870050195205,
+          "separation_recovery": 0.5555555555555556,
+          "space_f1": 0.8352657004830918,
+          "adjacency_f1": 0.6270053475935828,
+          "false_added_wall_m2": 212.11649999999995,
+          "clean_false_added_wall_m2": 337.3829999999998,
+          "clean_space_f1": 0.88
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "space_f1": 0.9444444444444444,
+          "adjacency_f1": 0.9166666666666666,
+          "false_added_wall_m2": 202.27499999999998,
+          "clean_false_added_wall_m2": 258.39,
+          "clean_space_f1": 0.918918918918919
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.976171806935006,
+          "separation_recovery": 0.8888888888888888,
+          "space_f1": 0.9777777777777777,
+          "adjacency_f1": 0.8923076923076924,
+          "false_added_wall_m2": 20.227500000000006,
+          "clean_false_added_wall_m2": 96.885,
+          "clean_space_f1": 1.0
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 0.9429012345679013,
+          "separation_recovery": 0.75,
+          "space_f1": 0.9655172413793104,
+          "adjacency_f1": 0.88,
+          "false_added_wall_m2": 124.76250000000002,
+          "clean_false_added_wall_m2": 235.93499999999995,
+          "clean_space_f1": 0.9333333333333333
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.7844026034402602,
+          "separation_recovery": 0.6666666666666666,
+          "space_f1": 0.85,
+          "adjacency_f1": 0.6818181818181818,
+          "false_added_wall_m2": 47.182499999999905,
+          "clean_false_added_wall_m2": 117.77399999999992,
+          "clean_space_f1": 0.8780487804878049
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.635872235872236,
+          "separation_recovery": 0.42857142857142855,
+          "space_f1": 0.7954545454545454,
+          "adjacency_f1": 0.5666666666666667,
+          "false_added_wall_m2": 430.9649999999998,
+          "clean_false_added_wall_m2": 671.5799999999998,
+          "clean_space_f1": 0.7755102040816326
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Frozen-V5.1-Scorer",
+      "guard": false,
+      "utility": 0.05983255426385928,
+      "metrics": {
+        "missing_recovery": 0.0848020086829795,
+        "separation_recovery": 0.07835798460798461,
+        "space_f1": 0.7038426765013185,
+        "adjacency_f1": 0.4340718964817271,
+        "false_added_wall_m2": 569.901,
+        "clean_false_added_wall_m2": 1177.5606923076923,
+        "clean_space_f1": 0.6728083458696226
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 0.0006426735218509242,
+          "separation_recovery": 0.0,
+          "space_f1": 0.615007012622721,
+          "adjacency_f1": 0.3105691056910569,
+          "false_added_wall_m2": 705.0644999999998,
+          "clean_false_added_wall_m2": 1410.1289999999997,
+          "clean_space_f1": 0.5
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.08000891464229996,
+          "separation_recovery": 0.0625,
+          "space_f1": 0.7542567878508973,
+          "adjacency_f1": 0.5266086115142719,
+          "false_added_wall_m2": 286.227,
+          "clean_false_added_wall_m2": 572.454,
+          "clean_space_f1": 0.711864406779661
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 1630.665,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.12934124581806597,
+          "separation_recovery": 0.1111111111111111,
+          "space_f1": 0.4860696517412935,
+          "adjacency_f1": 0.2555862949563737,
+          "false_added_wall_m2": 949.6620000000001,
+          "clean_false_added_wall_m2": 1907.7390000000003,
+          "clean_space_f1": 0.37333333333333335
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.0429117857996653,
+          "separation_recovery": 0.045454545454545456,
+          "space_f1": 0.6946778711484594,
+          "adjacency_f1": 0.3636499850164819,
+          "false_added_wall_m2": 336.32550000000003,
+          "clean_false_added_wall_m2": 672.6510000000001,
+          "clean_space_f1": 0.8
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.07826688575629163,
+          "separation_recovery": 0.0625,
+          "space_f1": 0.5422453703703703,
+          "adjacency_f1": 0.28544698544698544,
+          "false_added_wall_m2": 1184.3009999999997,
+          "clean_false_added_wall_m2": 2368.6019999999994,
+          "clean_space_f1": 0.3561643835616438
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 0.05555555555555556,
+          "separation_recovery": 0.05555555555555555,
+          "space_f1": 0.8162411971830985,
+          "adjacency_f1": 0.5578282448488494,
+          "false_added_wall_m2": 258.4575,
+          "clean_false_added_wall_m2": 516.915,
+          "clean_space_f1": 0.9113924050632911
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.1674567763524819,
+          "separation_recovery": 0.16666666666666666,
+          "space_f1": 0.6457792207792208,
+          "adjacency_f1": 0.48023023023023026,
+          "false_added_wall_m2": 1142.1900000000003,
+          "clean_false_added_wall_m2": 2275.965,
+          "clean_space_f1": 0.47058823529411764
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 0.0,
+          "separation_recovery": 0.0,
+          "space_f1": 0.8758553274682307,
+          "adjacency_f1": 0.6287878787878788,
+          "false_added_wall_m2": 64.52999999999999,
+          "clean_false_added_wall_m2": 129.05999999999997,
+          "clean_space_f1": 0.9444444444444444
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.031364349189754316,
+          "separation_recovery": 0.05555555555555555,
+          "space_f1": 0.788034188034188,
+          "adjacency_f1": 0.45664160401002507,
+          "false_added_wall_m2": 242.05499999999998,
+          "clean_false_added_wall_m2": 484.10999999999996,
+          "clean_space_f1": 0.8679245283018868
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 0.00029868578255676166,
+          "separation_recovery": 0.0,
+          "space_f1": 0.7321627647714604,
+          "adjacency_f1": 0.44001689664883126,
+          "false_added_wall_m2": 613.4399999999998,
+          "clean_false_added_wall_m2": 1226.8799999999997,
+          "clean_space_f1": 0.6578947368421053
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.16666666666666666,
+          "separation_recovery": 0.16666666666666666,
+          "space_f1": 0.7697368421052632,
+          "adjacency_f1": 0.4395546129374337,
+          "false_added_wall_m2": 87.43949999999998,
+          "clean_false_added_wall_m2": 174.87899999999996,
+          "clean_space_f1": 0.8571428571428571
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.2651105651105652,
+          "separation_recovery": 0.21428571428571427,
+          "space_f1": 0.7260458839406208,
+          "adjacency_f1": 0.4639423076923077,
+          "false_added_wall_m2": 969.1199999999998,
+          "clean_false_added_wall_m2": 1938.2399999999996,
+          "clean_space_f1": 0.6229508196721312
+        }
+      ],
+      "validation_inputs": 39
+    },
+    {
+      "model": "Frozen-V5.1-Scorer",
+      "guard": true,
+      "utility": 0.05983255426385928,
+      "metrics": {
+        "missing_recovery": 0.0848020086829795,
+        "separation_recovery": 0.07835798460798461,
+        "space_f1": 0.7038426765013185,
+        "adjacency_f1": 0.4340718964817271,
+        "false_added_wall_m2": 569.901,
+        "clean_false_added_wall_m2": 1177.5606923076923,
+        "clean_space_f1": 0.6728083458696226
+      },
+      "building_rows": [
+        {
+          "case_id": "1028_17_46_89_255",
+          "missing_recovery": 0.0006426735218509242,
+          "separation_recovery": 0.0,
+          "space_f1": 0.615007012622721,
+          "adjacency_f1": 0.3105691056910569,
+          "false_added_wall_m2": 705.0644999999998,
+          "clean_false_added_wall_m2": 1410.1289999999997,
+          "clean_space_f1": 0.5
+        },
+        {
+          "case_id": "1225_24_47_109_292",
+          "missing_recovery": 0.08000891464229996,
+          "separation_recovery": 0.0625,
+          "space_f1": 0.7542567878508973,
+          "adjacency_f1": 0.5266086115142719,
+          "false_added_wall_m2": 286.227,
+          "clean_false_added_wall_m2": 572.454,
+          "clean_space_f1": 0.711864406779661
+        },
+        {
+          "case_id": "2455_35_63_443_420",
+          "missing_recovery": null,
+          "separation_recovery": null,
+          "space_f1": null,
+          "adjacency_f1": null,
+          "false_added_wall_m2": null,
+          "clean_false_added_wall_m2": 1630.665,
+          "clean_space_f1": null
+        },
+        {
+          "case_id": "2475_18_78_103_369",
+          "missing_recovery": 0.12934124581806597,
+          "separation_recovery": 0.1111111111111111,
+          "space_f1": 0.4860696517412935,
+          "adjacency_f1": 0.2555862949563737,
+          "false_added_wall_m2": 949.6620000000001,
+          "clean_false_added_wall_m2": 1907.7390000000003,
+          "clean_space_f1": 0.37333333333333335
+        },
+        {
+          "case_id": "3178_25_49_127_383",
+          "missing_recovery": 0.0429117857996653,
+          "separation_recovery": 0.045454545454545456,
+          "space_f1": 0.6946778711484594,
+          "adjacency_f1": 0.3636499850164819,
+          "false_added_wall_m2": 336.32550000000003,
+          "clean_false_added_wall_m2": 672.6510000000001,
+          "clean_space_f1": 0.8
+        },
+        {
+          "case_id": "4768_28_7_236_245",
+          "missing_recovery": 0.07826688575629163,
+          "separation_recovery": 0.0625,
+          "space_f1": 0.5422453703703703,
+          "adjacency_f1": 0.28544698544698544,
+          "false_added_wall_m2": 1184.3009999999997,
+          "clean_false_added_wall_m2": 2368.6019999999994,
+          "clean_space_f1": 0.3561643835616438
+        },
+        {
+          "case_id": "5497_36_52_169_472",
+          "missing_recovery": 0.05555555555555556,
+          "separation_recovery": 0.05555555555555555,
+          "space_f1": 0.8162411971830985,
+          "adjacency_f1": 0.5578282448488494,
+          "false_added_wall_m2": 258.4575,
+          "clean_false_added_wall_m2": 516.915,
+          "clean_space_f1": 0.9113924050632911
+        },
+        {
+          "case_id": "5642_23_86_149_357",
+          "missing_recovery": 0.1674567763524819,
+          "separation_recovery": 0.16666666666666666,
+          "space_f1": 0.6457792207792208,
+          "adjacency_f1": 0.48023023023023026,
+          "false_added_wall_m2": 1142.1900000000003,
+          "clean_false_added_wall_m2": 2275.965,
+          "clean_space_f1": 0.47058823529411764
+        },
+        {
+          "case_id": "6208_17_27_76_250",
+          "missing_recovery": 0.0,
+          "separation_recovery": 0.0,
+          "space_f1": 0.8758553274682307,
+          "adjacency_f1": 0.6287878787878788,
+          "false_added_wall_m2": 64.52999999999999,
+          "clean_false_added_wall_m2": 129.05999999999997,
+          "clean_space_f1": 0.9444444444444444
+        },
+        {
+          "case_id": "6398_24_53_844_762",
+          "missing_recovery": 0.031364349189754316,
+          "separation_recovery": 0.05555555555555555,
+          "space_f1": 0.788034188034188,
+          "adjacency_f1": 0.45664160401002507,
+          "false_added_wall_m2": 242.05499999999998,
+          "clean_false_added_wall_m2": 484.10999999999996,
+          "clean_space_f1": 0.8679245283018868
+        },
+        {
+          "case_id": "7107_29_65_145_351",
+          "missing_recovery": 0.00029868578255676166,
+          "separation_recovery": 0.0,
+          "space_f1": 0.7321627647714604,
+          "adjacency_f1": 0.44001689664883126,
+          "false_added_wall_m2": 613.4399999999998,
+          "clean_false_added_wall_m2": 1226.8799999999997,
+          "clean_space_f1": 0.6578947368421053
+        },
+        {
+          "case_id": "8169_20_31_90_332",
+          "missing_recovery": 0.16666666666666666,
+          "separation_recovery": 0.16666666666666666,
+          "space_f1": 0.7697368421052632,
+          "adjacency_f1": 0.4395546129374337,
+          "false_added_wall_m2": 87.43949999999998,
+          "clean_false_added_wall_m2": 174.87899999999996,
+          "clean_space_f1": 0.8571428571428571
+        },
+        {
+          "case_id": "9454_21_61_117_388",
+          "missing_recovery": 0.2651105651105652,
+          "separation_recovery": 0.21428571428571427,
+          "space_f1": 0.7260458839406208,
+          "adjacency_f1": 0.4639423076923077,
+          "false_added_wall_m2": 969.1199999999998,
+          "clean_false_added_wall_m2": 1938.2399999999996,
+          "clean_space_f1": 0.6229508196721312
+        }
+      ],
+      "validation_inputs": 39
+    }
+  ],
+  "selected": {
+    "model": "Original-domain-V6",
+    "guard": true,
+    "utility": 0.7114856483453232,
+    "metrics": {
+      "missing_recovery": 0.9146411838088695,
+      "separation_recovery": 0.8601340788840789,
+      "space_f1": 0.9304744595337926,
+      "adjacency_f1": 0.8255248609734216,
+      "false_added_wall_m2": 110.23837499999995,
+      "clean_false_added_wall_m2": 108.5316923076923,
+      "clean_space_f1": 0.942218080663133
+    },
+    "building_rows": [
+      {
+        "case_id": "1028_17_46_89_255",
+        "missing_recovery": 1.0,
+        "separation_recovery": 1.0,
+        "space_f1": 0.9714285714285714,
+        "adjacency_f1": 0.9333333333333333,
+        "false_added_wall_m2": 8.415000000000004,
+        "clean_false_added_wall_m2": 0.0,
+        "clean_space_f1": 0.9714285714285714
+      },
+      {
+        "case_id": "1225_24_47_109_292",
+        "missing_recovery": 0.8863011663323676,
+        "separation_recovery": 0.8125,
+        "space_f1": 0.9782608695652174,
+        "adjacency_f1": 0.9576271186440678,
+        "false_added_wall_m2": 0.0,
+        "clean_false_added_wall_m2": 0.0,
+        "clean_space_f1": 1.0
+      },
+      {
+        "case_id": "2455_35_63_443_420",
+        "missing_recovery": null,
+        "separation_recovery": null,
+        "space_f1": null,
+        "adjacency_f1": null,
+        "false_added_wall_m2": null,
+        "clean_false_added_wall_m2": 8.415000000000004,
+        "clean_space_f1": null
+      },
+      {
+        "case_id": "2475_18_78_103_369",
+        "missing_recovery": 0.8865567415432,
+        "separation_recovery": 0.8333333333333333,
+        "space_f1": 0.905982905982906,
+        "adjacency_f1": 0.7824412783981518,
+        "false_added_wall_m2": 117.0675,
+        "clean_false_added_wall_m2": 137.16,
+        "clean_space_f1": 0.9230769230769231
+      },
+      {
+        "case_id": "3178_25_49_127_383",
+        "missing_recovery": 0.9639811937206153,
+        "separation_recovery": 0.9545454545454546,
+        "space_f1": 0.8867521367521367,
+        "adjacency_f1": 0.7283687943262411,
+        "false_added_wall_m2": 235.5614999999999,
+        "clean_false_added_wall_m2": 234.26999999999992,
+        "clean_space_f1": 0.8888888888888888
+      },
+      {
+        "case_id": "4768_28_7_236_245",
+        "missing_recovery": 0.8963504280895962,
+        "separation_recovery": 0.6875,
+        "space_f1": 0.922201138519924,
+        "adjacency_f1": 0.759469696969697,
+        "false_added_wall_m2": 53.675999999999995,
+        "clean_false_added_wall_m2": 75.22199999999998,
+        "clean_space_f1": 0.9714285714285714
+      },
+      {
+        "case_id": "5497_36_52_169_472",
+        "missing_recovery": 0.957384162405083,
+        "separation_recovery": 0.9444444444444444,
+        "space_f1": 0.9403508771929825,
+        "adjacency_f1": 0.8206349206349206,
+        "false_added_wall_m2": 96.39000000000001,
+        "clean_false_added_wall_m2": 96.39000000000001,
+        "clean_space_f1": 0.9473684210526315
+      },
+      {
+        "case_id": "5642_23_86_149_357",
+        "missing_recovery": 0.8601970626510504,
+        "separation_recovery": 0.7222222222222222,
+        "space_f1": 0.8747826086956522,
+        "adjacency_f1": 0.708148446954417,
+        "false_added_wall_m2": 249.07950000000002,
+        "clean_false_added_wall_m2": 274.6260000000001,
+        "clean_space_f1": 0.88
+      },
+      {
+        "case_id": "6208_17_27_76_250",
+        "missing_recovery": 1.0,
+        "separation_recovery": 1.0,
+        "space_f1": 1.0,
+        "adjacency_f1": 1.0,
+        "false_added_wall_m2": 16.109999999999992,
+        "clean_false_added_wall_m2": 8.414999999999988,
+        "clean_space_f1": 1.0
+      },
+      {
+        "case_id": "6398_24_53_844_762",
+        "missing_recovery": 0.9818348144276006,
+        "separation_recovery": 0.9444444444444444,
+        "space_f1": 0.9888888888888889,
+        "adjacency_f1": 0.9461538461538461,
+        "false_added_wall_m2": 31.724999999999966,
+        "clean_false_added_wall_m2": 30.599999999999923,
+        "clean_space_f1": 1.0
+      },
+      {
+        "case_id": "7107_29_65_145_351",
+        "missing_recovery": 0.9548486658701714,
+        "separation_recovery": 0.875,
+        "space_f1": 0.9578947368421052,
+        "adjacency_f1": 0.8760098349139445,
+        "false_added_wall_m2": 132.885,
+        "clean_false_added_wall_m2": 193.85999999999999,
+        "clean_space_f1": 0.9333333333333333
+      },
+      {
+        "case_id": "8169_20_31_90_332",
+        "missing_recovery": 0.8528591352859136,
+        "separation_recovery": 0.8333333333333333,
+        "space_f1": 0.8640243902439024,
+        "adjacency_f1": 0.7186868686868686,
+        "false_added_wall_m2": 144.59849999999992,
+        "clean_false_added_wall_m2": 166.77899999999994,
+        "clean_space_f1": 0.8780487804878049
+      },
+      {
+        "case_id": "9454_21_61_117_388",
+        "missing_recovery": 0.7353808353808354,
+        "separation_recovery": 0.7142857142857143,
+        "space_f1": 0.8751263902932255,
+        "adjacency_f1": 0.675424192665572,
+        "false_added_wall_m2": 237.35249999999985,
+        "clean_false_added_wall_m2": 185.17499999999984,
+        "clean_space_f1": 0.9130434782608695
+      }
+    ],
+    "validation_inputs": 39
+  },
+  "no_new_model_training": true
+}

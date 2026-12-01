@@ -1,0 +1,1433 @@
+[
+  {
+    "case_id": "public_02",
+    "condition": "original",
+    "status": "ok",
+    "inference_path": "experiments/paper_validation/public/public_02/original/inference/inference.json",
+    "selection": "first verified and first unresolved goal in stored order, without reference truth; at most four candidate details per goal",
+    "all_goals": 78,
+    "verified_goals": 0,
+    "engineering_spaces": 30,
+    "engineering_boundaries": 258,
+    "window_vertex_counts": {
+      "4": 100
+    },
+    "more_than_four_vertex_corner_counts": [],
+    "corner_diagnostic": "Post-hoc inspection of saved engineering geometry only: cross-product norm > 1e-8 * max(adjacent-edge norm product,1); not a repaired export or new solver run",
+    "boundary_origin_complete": true,
+    "goals": [
+      {
+        "goal_id": "goal:2af0900ddd18f711f316",
+        "floor": 0,
+        "accepted": false,
+        "candidate_count": 1,
+        "displayed_candidates": [
+          {
+            "candidate_index": 8,
+            "wall_node": "wall:c27ef63eb4779d7d4ea96408",
+            "current_state": "Unresolved",
+            "selected": false,
+            "a": [
+              11.1,
+              9.1
+            ],
+            "b": [
+              11.1,
+              10.9
+            ],
+            "z0": 0.0,
+            "z1": 3.0,
+            "probability": 9.235988429625851e-05,
+            "support_vector": {
+              "horizontal": 0.01388888888888908,
+              "connection": 1.0,
+              "cross": 0.0,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "horizontal",
+                "origin": "horizontal:ecd4c0c6812dcba0731edbb4",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:939b466b7f8b2058c39acdb7",
+                  "observation:cae7665782d4a7c10d36b7c8"
+                ],
+                "evidence_node": "group:140bf47726489e2b9a8a980f:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:aab56277ef0dd21f4023c68c",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:5dabe570e8b1f7e0a45e6184",
+                  "observation:f6174b5d50296014d590d04a"
+                ],
+                "evidence_node": "group:63aa82318fe486278852401d:evidence"
+              },
+              {
+                "family": "connection",
+                "origin": "connection:3000d251d1508a4a477816bc",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:29681041285f2da62f65e5ed",
+                  "observation:58725005b14d6ea6c83984f5"
+                ],
+                "evidence_node": "group:8296fceb4084e016e40eff41:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:7982ec005e758d5a7e63aefe",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:79e836e7a9f7823d9051d907",
+                  "observation:5dabe570e8b1f7e0a45e6184"
+                ],
+                "evidence_node": "group:8ea3968a44e29b6fbf7f50c0:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:6bad903e8d712b780a50e8c7",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:30f2fadaf742b04bc6b82694",
+                  "observation:cae7665782d4a7c10d36b7c8"
+                ],
+                "evidence_node": "group:e4368ff2571f729fe49fa6b1:evidence"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "public_02",
+    "condition": "controlled_missing",
+    "status": "ok",
+    "inference_path": "experiments/paper_validation/public/public_02/controlled_missing/inference/inference.json",
+    "selection": "first verified and first unresolved goal in stored order, without reference truth; at most four candidate details per goal",
+    "all_goals": 80,
+    "verified_goals": 6,
+    "engineering_spaces": 22,
+    "engineering_boundaries": 204,
+    "window_vertex_counts": {
+      "4": 90
+    },
+    "more_than_four_vertex_corner_counts": [],
+    "corner_diagnostic": "Post-hoc inspection of saved engineering geometry only: cross-product norm > 1e-8 * max(adjacent-edge norm product,1); not a repaired export or new solver run",
+    "boundary_origin_complete": true,
+    "goals": [
+      {
+        "goal_id": "goal:2deb31cb44bb27e2ebe5",
+        "floor": 0,
+        "accepted": true,
+        "candidate_count": 2,
+        "displayed_candidates": [
+          {
+            "candidate_index": 1,
+            "wall_node": "wall:055207a907832735591f4452",
+            "current_state": "Supported",
+            "selected": true,
+            "a": [
+              11.1,
+              13.7
+            ],
+            "b": [
+              11.1,
+              14.9
+            ],
+            "z0": 0.0,
+            "z1": 3.0,
+            "probability": 0.7915247514401198,
+            "support_vector": {
+              "horizontal": 0.9791666666666664,
+              "connection": 1.0,
+              "cross": 0.0,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "connection",
+                "origin": "connection:3000d251d1508a4a477816bc",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 1,
+                "observation_examples": [
+                  "observation:58725005b14d6ea6c83984f5"
+                ],
+                "evidence_node": "group:16fe5e31f0dc3b05bf510dc3:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:438a1c58259a8240819a5eca",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:4d156070cdc2ee7a14736fae",
+                  "observation:cb340d0c351da9208f12ce94"
+                ],
+                "evidence_node": "group:7e5eca87eca586c8a718fb2d:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:318f9998ed9884676264e048",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:ca48c97f4530ccd3e69e21e2",
+                  "observation:e207995f191a4aa8802ffeb4"
+                ],
+                "evidence_node": "group:c9eda8f775cfafed3701ea58:evidence"
+              }
+            ]
+          },
+          {
+            "candidate_index": 2,
+            "wall_node": "wall:c61d1423f0c1df565ba1c838",
+            "current_state": "Supported",
+            "selected": true,
+            "a": [
+              11.1,
+              14.9
+            ],
+            "b": [
+              11.1,
+              16.7
+            ],
+            "z0": 0.0,
+            "z1": 3.0,
+            "probability": 0.6687207217239864,
+            "support_vector": {
+              "horizontal": 1.0,
+              "connection": 1.0,
+              "cross": 0.0,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "connection",
+                "origin": "connection:3000d251d1508a4a477816bc",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 1,
+                "observation_examples": [
+                  "observation:c50a8412f51a626d78a62eef"
+                ],
+                "evidence_node": "group:1c9a9c46f3ce4fee68f2c15a:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:6bbe7da02fc07962b72fdca3",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:c0f0556b413a23577547e2b1",
+                  "observation:ca48c97f4530ccd3e69e21e2"
+                ],
+                "evidence_node": "group:256cfbc2c4a640aaa4ca449f:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:c0915b1b848cfbeb014c6eca",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:cc7f3b04a07f9543505786d6",
+                  "observation:cb340d0c351da9208f12ce94"
+                ],
+                "evidence_node": "group:6f80005eb4af7566230ca872:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:438a1c58259a8240819a5eca",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:4d156070cdc2ee7a14736fae",
+                  "observation:cb340d0c351da9208f12ce94"
+                ],
+                "evidence_node": "group:841d0f613d15bf82cbee1d9c:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:318f9998ed9884676264e048",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:ca48c97f4530ccd3e69e21e2",
+                  "observation:e207995f191a4aa8802ffeb4"
+                ],
+                "evidence_node": "group:8b92d1f7b766dbe8e824e60d:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:530494ee2bc9232d7b86b538",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:a511a80ffb6e48b38dcea46f",
+                  "observation:e207995f191a4aa8802ffeb4"
+                ],
+                "evidence_node": "group:a3a91642b58aca91e351aadf:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:73af07672ca6c7e3e6c40527",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:4d156070cdc2ee7a14736fae",
+                  "observation:9a491f44c675f2fbf0e6e7d0"
+                ],
+                "evidence_node": "group:e15f71210a86e7613a2956d3:evidence"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "goal_id": "goal:2af0900ddd18f711f316",
+        "floor": 0,
+        "accepted": false,
+        "candidate_count": 1,
+        "displayed_candidates": [
+          {
+            "candidate_index": 61,
+            "wall_node": "wall:c27ef63eb4779d7d4ea96408",
+            "current_state": "Unresolved",
+            "selected": false,
+            "a": [
+              11.1,
+              9.1
+            ],
+            "b": [
+              11.1,
+              10.9
+            ],
+            "z0": 0.0,
+            "z1": 3.0,
+            "probability": 9.235988429625851e-05,
+            "support_vector": {
+              "horizontal": 0.01388888888888908,
+              "connection": 1.0,
+              "cross": 0.0,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "horizontal",
+                "origin": "horizontal:ecd4c0c6812dcba0731edbb4",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:939b466b7f8b2058c39acdb7",
+                  "observation:cae7665782d4a7c10d36b7c8"
+                ],
+                "evidence_node": "group:140bf47726489e2b9a8a980f:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:aab56277ef0dd21f4023c68c",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:5dabe570e8b1f7e0a45e6184",
+                  "observation:f6174b5d50296014d590d04a"
+                ],
+                "evidence_node": "group:63aa82318fe486278852401d:evidence"
+              },
+              {
+                "family": "connection",
+                "origin": "connection:3000d251d1508a4a477816bc",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:29681041285f2da62f65e5ed",
+                  "observation:58725005b14d6ea6c83984f5"
+                ],
+                "evidence_node": "group:8296fceb4084e016e40eff41:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:7982ec005e758d5a7e63aefe",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:79e836e7a9f7823d9051d907",
+                  "observation:5dabe570e8b1f7e0a45e6184"
+                ],
+                "evidence_node": "group:8ea3968a44e29b6fbf7f50c0:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:6bad903e8d712b780a50e8c7",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:30f2fadaf742b04bc6b82694",
+                  "observation:cae7665782d4a7c10d36b7c8"
+                ],
+                "evidence_node": "group:e4368ff2571f729fe49fa6b1:evidence"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "public_07",
+    "condition": "original",
+    "status": "failed",
+    "error": "IndexError('index 0 is out of bounds for axis 0 with size 0')",
+    "goals": []
+  },
+  {
+    "case_id": "public_07",
+    "condition": "controlled_missing",
+    "status": "failed",
+    "error": "IndexError('index 0 is out of bounds for axis 0 with size 0')",
+    "goals": []
+  },
+  {
+    "case_id": "public_04",
+    "condition": "original",
+    "status": "failed",
+    "error": "IndexError('index 0 is out of bounds for axis 0 with size 0')",
+    "goals": []
+  },
+  {
+    "case_id": "public_04",
+    "condition": "controlled_missing",
+    "status": "failed",
+    "error": "IndexError('index 0 is out of bounds for axis 0 with size 0')",
+    "goals": []
+  },
+  {
+    "case_id": "public_10",
+    "condition": "original",
+    "status": "ok",
+    "inference_path": "experiments/paper_validation/public/public_10/original/inference/inference.json",
+    "selection": "first verified and first unresolved goal in stored order, without reference truth; at most four candidate details per goal",
+    "all_goals": 2026,
+    "verified_goals": 1,
+    "engineering_spaces": 331,
+    "engineering_boundaries": 3983,
+    "window_vertex_counts": {
+      "4": 1665,
+      "6": 26
+    },
+    "more_than_four_vertex_corner_counts": [
+      {
+        "stored_vertices": 6,
+        "noncollinear_corners": 4,
+        "windows": 26
+      }
+    ],
+    "corner_diagnostic": "Post-hoc inspection of saved engineering geometry only: cross-product norm > 1e-8 * max(adjacent-edge norm product,1); not a repaired export or new solver run",
+    "boundary_origin_complete": true,
+    "goals": [
+      {
+        "goal_id": "goal:7a02f5f90e5de1394fd1",
+        "floor": 1,
+        "accepted": true,
+        "candidate_count": 2,
+        "displayed_candidates": [
+          {
+            "candidate_index": 693,
+            "wall_node": "wall:23aa844708a3737363974bbd",
+            "current_state": "Supported",
+            "selected": true,
+            "a": [
+              110.6,
+              75.5
+            ],
+            "b": [
+              110.6,
+              79.9
+            ],
+            "z0": 4.3,
+            "z1": 8.5,
+            "probability": 0.8388777866413857,
+            "support_vector": {
+              "horizontal": 1.0,
+              "connection": 0.0,
+              "cross": 0.7310258859194466,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "horizontal",
+                "origin": "horizontal:f9d3fb2ba9def77262e31434",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:57fac1ddc2d708466db3b26f",
+                  "observation:4dd2c8c08aa3a949379f8c58"
+                ],
+                "evidence_node": "group:1feeed7561659afddb8168ee:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:f4591f88d4f5468495f2264c",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:8dde7c29614568b5b14a9356",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:32d4c9fa5b5474db4e6a5bc2:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:992683f3b9bd6cd9592843c1",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:acdf1450025cd13e6a647256",
+                  "observation:1b2127c84cfb4b869a1ec48c"
+                ],
+                "evidence_node": "group:3fec9855ed1ee23234e38cc3:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:32d0233c01eec2519292b9a5",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:9e9846a109c6367492e723e6",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:433fcd25a82dc8f7be35bdc2:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:e6340a2766a2003197883f7c",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:ee061e0fadfe672a0157e690",
+                  "observation:1b2127c84cfb4b869a1ec48c"
+                ],
+                "evidence_node": "group:4babe93bfc25b191a4c29dc2:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:4d11f1cf7da3b6945c9d159d",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:6cc28d6423d4da1fc2f4138f",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:5857dcadfe1f3491fbc7f79a:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:39799d7fae27e2f79e712c4f",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:dfa308941c162d63f1d50215",
+                  "observation:4dd2c8c08aa3a949379f8c58"
+                ],
+                "evidence_node": "group:5fdeed6adb0f2abad5dd5492:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:23f982a0a6f17e9f9add8afe",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:acdf1450025cd13e6a647256",
+                  "observation:ee061e0fadfe672a0157e690"
+                ],
+                "evidence_node": "group:8585ae83b827ee6d83832c14:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:641023ae1c330301da15ffda",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:7e61eeeef1b8cb761c67d1af",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:ab96886f2b449efe37c0d5e1:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:1b0bf5053ae6e16e621ff137",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:dfa308941c162d63f1d50215",
+                  "observation:57fac1ddc2d708466db3b26f"
+                ],
+                "evidence_node": "group:b7dc10b2a5619b763262eef0:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:13b928af6a28c5fecd8e934a",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:3779a09d37db39dd2e6f8f0e",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:c97fad8a3f44b8cb28beb4a9:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:300eec8ae584e3ccc2d18bbb",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:ef03e3007013ac77b1935a9c",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:e4543e88710962cc17e1bb0e:evidence"
+              }
+            ]
+          },
+          {
+            "candidate_index": 694,
+            "wall_node": "wall:8f5ad5f6d6eb38249bd7aca1",
+            "current_state": "Supported",
+            "selected": true,
+            "a": [
+              110.6,
+              73.5
+            ],
+            "b": [
+              110.6,
+              75.5
+            ],
+            "z0": 4.3,
+            "z1": 8.5,
+            "probability": 0.9561145365404159,
+            "support_vector": {
+              "horizontal": 0.9874999999999972,
+              "connection": 0.0,
+              "cross": 0.7175760129265701,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "cross",
+                "origin": "cross:fe255c6bf7a1fad0386cdd7f",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:2c21dbdf1155b52eb5fca55a",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:4f1233b5182144818f6484f7:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:a71b4cdedfae321033bf9419",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:2f0b500c9f4b038a06d2d8d2",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:7e0f604548dfd73c786bdd61:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:641023ae1c330301da15ffda",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:7e61eeeef1b8cb761c67d1af",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:862deded4331a86aa44cc34d:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:9e97484a510ba74d0090bdc7",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:791f774b9a2a7ff346ac9c12",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:972ef6b686acbceec1c6e2fd:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:1b0bf5053ae6e16e621ff137",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:dfa308941c162d63f1d50215",
+                  "observation:57fac1ddc2d708466db3b26f"
+                ],
+                "evidence_node": "group:c539076d08226fbfc449656f:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:300eec8ae584e3ccc2d18bbb",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:ef03e3007013ac77b1935a9c",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:ceed368bda8bb2fda317893d:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:23f982a0a6f17e9f9add8afe",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:acdf1450025cd13e6a647256",
+                  "observation:ee061e0fadfe672a0157e690"
+                ],
+                "evidence_node": "group:d91b68f4cce8031937ccfb31:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:4c88b21194c24e4b2e6cbc97",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 40,
+                "observation_examples": [
+                  "observation:3fede71817b494b953b0b510",
+                  "observation:06292360ca84370c1f5ea99d",
+                  "observation:74034d22e7e081accb1771df"
+                ],
+                "evidence_node": "group:f0ef096aec3f835c1fc1bb66:evidence"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "goal_id": "goal:d5aad85464773b33a34c",
+        "floor": 0,
+        "accepted": false,
+        "candidate_count": 2,
+        "displayed_candidates": [
+          {
+            "candidate_index": 202,
+            "wall_node": "wall:abf6b2bc2e94bd79faa67a25",
+            "current_state": "Unresolved",
+            "selected": false,
+            "a": [
+              9.5,
+              17.65
+            ],
+            "b": [
+              11.7,
+              17.65
+            ],
+            "z0": 0.0,
+            "z1": 4.3,
+            "probability": 1.2473159931209347e-05,
+            "support_vector": {
+              "horizontal": 0.011363636363636529,
+              "connection": 1.0,
+              "cross": 0.02031427262377858,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "connection",
+                "origin": "connection:4644280e1a52395c924eb113",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 1,
+                "observation_examples": [
+                  "observation:7e4fd9ed497c630fdb84e775"
+                ],
+                "evidence_node": "group:82ed37189ff3b7a9cefba1a1:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:b7cf6d6a52c6c4042dccc5f8",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 30,
+                "observation_examples": [
+                  "observation:bb0c86389bccc6a473d97686",
+                  "observation:c72a5b29c68a4a01f63bc5ac",
+                  "observation:d182ec7a7a7e28737413f127"
+                ],
+                "evidence_node": "group:943676c615a924607770a9b6:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:aea151fd52903ddd296aadcc",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 30,
+                "observation_examples": [
+                  "observation:dcbac9dcca1035a206d0c9d0",
+                  "observation:c72a5b29c68a4a01f63bc5ac",
+                  "observation:d182ec7a7a7e28737413f127"
+                ],
+                "evidence_node": "group:d3d7b66b050452ccafa3c460:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:b539c461f3182718e7d79448",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:573b8b28be4854d4bb8e1fef",
+                  "observation:2912ea4d90a6ea5fb1a87192"
+                ],
+                "evidence_node": "group:e5b611e15b9cd7e70f6bcc98:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:869c1cca8323738dfc561395",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:1cf18fcc7dd634f00a93e348",
+                  "observation:3e9f10746cd56ddc660b296a"
+                ],
+                "evidence_node": "group:f55dea9701e0bea00264610a:evidence"
+              }
+            ]
+          },
+          {
+            "candidate_index": 409,
+            "wall_node": "wall:c8d4c5f10e3f877316603f61",
+            "current_state": "Unresolved",
+            "selected": false,
+            "a": [
+              9.5,
+              13.75
+            ],
+            "b": [
+              11.7,
+              13.75
+            ],
+            "z0": 0.0,
+            "z1": 4.3,
+            "probability": 1.1939764923804302e-05,
+            "support_vector": {
+              "horizontal": 0.022727272727273058,
+              "connection": 1.0,
+              "cross": 0.01009561753894114,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "horizontal",
+                "origin": "horizontal:869c1cca8323738dfc561395",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:1cf18fcc7dd634f00a93e348",
+                  "observation:3e9f10746cd56ddc660b296a"
+                ],
+                "evidence_node": "group:13a018aa2d021eda55174fe1:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:ed467088e581b71baea55c43",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:92fba186b082d69497e3e350",
+                  "observation:3e9f10746cd56ddc660b296a"
+                ],
+                "evidence_node": "group:31858731f73c0535647404e7:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:2e40aa74d747183904b1628c",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:2995c22c2a6b5b364e7bfe6b",
+                  "observation:573b8b28be4854d4bb8e1fef"
+                ],
+                "evidence_node": "group:4ff4097913f1719c27ff6d90:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:aea151fd52903ddd296aadcc",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 30,
+                "observation_examples": [
+                  "observation:dcbac9dcca1035a206d0c9d0",
+                  "observation:c72a5b29c68a4a01f63bc5ac",
+                  "observation:d182ec7a7a7e28737413f127"
+                ],
+                "evidence_node": "group:5d8e1cd37b0cc403fab761c5:evidence"
+              },
+              {
+                "family": "connection",
+                "origin": "connection:6f2b6551be00105261ac3a9d",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 1,
+                "observation_examples": [
+                  "observation:b4c305eea8a090802f7520be"
+                ],
+                "evidence_node": "group:ae9c2f88c960e423e3cd8821:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:b539c461f3182718e7d79448",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:573b8b28be4854d4bb8e1fef",
+                  "observation:2912ea4d90a6ea5fb1a87192"
+                ],
+                "evidence_node": "group:da8458c6113e1805d188e92a:evidence"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "public_10",
+    "condition": "controlled_missing",
+    "status": "ok",
+    "inference_path": "experiments/paper_validation/public/public_10/controlled_missing/inference/inference.json",
+    "selection": "first verified and first unresolved goal in stored order, without reference truth; at most four candidate details per goal",
+    "all_goals": 2009,
+    "verified_goals": 4,
+    "engineering_spaces": 310,
+    "engineering_boundaries": 3831,
+    "window_vertex_counts": {
+      "4": 1665,
+      "6": 26
+    },
+    "more_than_four_vertex_corner_counts": [
+      {
+        "stored_vertices": 6,
+        "noncollinear_corners": 4,
+        "windows": 26
+      }
+    ],
+    "corner_diagnostic": "Post-hoc inspection of saved engineering geometry only: cross-product norm > 1e-8 * max(adjacent-edge norm product,1); not a repaired export or new solver run",
+    "boundary_origin_complete": true,
+    "goals": [
+      {
+        "goal_id": "goal:83c506d7cf87c98c0fc5",
+        "floor": 1,
+        "accepted": true,
+        "candidate_count": 2,
+        "displayed_candidates": [
+          {
+            "candidate_index": 705,
+            "wall_node": "wall:896648f3d45d53cc7d2a1543",
+            "current_state": "Supported",
+            "selected": true,
+            "a": [
+              61.0,
+              16.1
+            ],
+            "b": [
+              61.0,
+              18.1
+            ],
+            "z0": 4.3,
+            "z1": 8.5,
+            "probability": 0.9650263346194249,
+            "support_vector": {
+              "horizontal": 0.9875000000000007,
+              "connection": 0.0,
+              "cross": 0.5687389924305652,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "cross",
+                "origin": "cross:98fa22d29133209023d73ade",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 27,
+                "observation_examples": [
+                  "observation:4d7147f0d5dc1bff2d5d1f8f",
+                  "observation:0ba72651c584fafea8a7354b",
+                  "observation:854627ae7fb4259f80726d0e"
+                ],
+                "evidence_node": "group:0b50d6a25e3e2f2ba48ef405:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:4c3d905dedd5a3a3b1146131",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 27,
+                "observation_examples": [
+                  "observation:445d7f943bf60f3ac56cfc17",
+                  "observation:0ba72651c584fafea8a7354b",
+                  "observation:854627ae7fb4259f80726d0e"
+                ],
+                "evidence_node": "group:127e2ce83b77d34921e31720:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:b332fa9d724a4720a80d2b2c",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 27,
+                "observation_examples": [
+                  "observation:ed8547cca93e903670faf4c4",
+                  "observation:0ba72651c584fafea8a7354b",
+                  "observation:854627ae7fb4259f80726d0e"
+                ],
+                "evidence_node": "group:45437498a17232fd35af2c84:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:46474a18b3730dc32ddae92a",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:4233fe7f84b64849e0d03f12",
+                  "observation:e89f4af59b90176ba4094139"
+                ],
+                "evidence_node": "group:7befe7463dc9a192b347da81:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:998ba6231eba9278c9e73687",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:23162290c468b4a9f631139f",
+                  "observation:365ab8c5b017bbd5e8700ea9"
+                ],
+                "evidence_node": "group:a300eba63574b8123562e015:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:c3df3c35f34c448c75aff72c",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 27,
+                "observation_examples": [
+                  "observation:a551745f0620fb2f41c4add3",
+                  "observation:0ba72651c584fafea8a7354b",
+                  "observation:854627ae7fb4259f80726d0e"
+                ],
+                "evidence_node": "group:b25b384d5bdd9d0785c40852:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:aa652e6a83f2613a73d47bdd",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 27,
+                "observation_examples": [
+                  "observation:df539f3e26873293cab6ef9f",
+                  "observation:0ba72651c584fafea8a7354b",
+                  "observation:854627ae7fb4259f80726d0e"
+                ],
+                "evidence_node": "group:db5883ef9b696c0d427c19f2:evidence"
+              }
+            ]
+          },
+          {
+            "candidate_index": 706,
+            "wall_node": "wall:98b3f6889baf81110225118b",
+            "current_state": "Supported",
+            "selected": true,
+            "a": [
+              61.0,
+              11.7
+            ],
+            "b": [
+              61.0,
+              16.1
+            ],
+            "z0": 4.3,
+            "z1": 8.5,
+            "probability": 0.8640474089880568,
+            "support_vector": {
+              "horizontal": 1.0,
+              "connection": 0.0,
+              "cross": 0.5819614082585354,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "cross",
+                "origin": "cross:24c2541728543ada41d2334f",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 27,
+                "observation_examples": [
+                  "observation:e160ade3d9f4481c259c27a0",
+                  "observation:0ba72651c584fafea8a7354b",
+                  "observation:854627ae7fb4259f80726d0e"
+                ],
+                "evidence_node": "group:0537371dc664b39d16d3eb2f:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:ed07b639b6b70a91e34aaa93",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 27,
+                "observation_examples": [
+                  "observation:dfc7656e676955d2ecdd751a",
+                  "observation:0ba72651c584fafea8a7354b",
+                  "observation:854627ae7fb4259f80726d0e"
+                ],
+                "evidence_node": "group:0756a3ee5a1a0909d3a0949f:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:47b5676422ce3d3a32684207",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:4233fe7f84b64849e0d03f12",
+                  "observation:571c9d8b6e14c2de0f4238d7"
+                ],
+                "evidence_node": "group:1ba242c483f40e7c00f3b6d1:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:998ba6231eba9278c9e73687",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:23162290c468b4a9f631139f",
+                  "observation:365ab8c5b017bbd5e8700ea9"
+                ],
+                "evidence_node": "group:260a09cca88dfa48729aca4e:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:f359ec044295f9d273936ce8",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:e89f4af59b90176ba4094139",
+                  "observation:571c9d8b6e14c2de0f4238d7"
+                ],
+                "evidence_node": "group:6c140ea61ae7de7476d2b89c:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:98fa22d29133209023d73ade",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 27,
+                "observation_examples": [
+                  "observation:4d7147f0d5dc1bff2d5d1f8f",
+                  "observation:0ba72651c584fafea8a7354b",
+                  "observation:854627ae7fb4259f80726d0e"
+                ],
+                "evidence_node": "group:965e42cc69380b28294b9885:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:04e4e276a7a570d3c22c39d1",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 27,
+                "observation_examples": [
+                  "observation:e1463bc8d8fc3664e85fb4cb",
+                  "observation:0ba72651c584fafea8a7354b",
+                  "observation:854627ae7fb4259f80726d0e"
+                ],
+                "evidence_node": "group:9774c92f410c71a2409d2936:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:46474a18b3730dc32ddae92a",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:4233fe7f84b64849e0d03f12",
+                  "observation:e89f4af59b90176ba4094139"
+                ],
+                "evidence_node": "group:978c1ff7266aff801ffbc5c4:evidence"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "goal_id": "goal:d5aad85464773b33a34c",
+        "floor": 0,
+        "accepted": false,
+        "candidate_count": 2,
+        "displayed_candidates": [
+          {
+            "candidate_index": 202,
+            "wall_node": "wall:abf6b2bc2e94bd79faa67a25",
+            "current_state": "Unresolved",
+            "selected": false,
+            "a": [
+              9.5,
+              17.65
+            ],
+            "b": [
+              11.7,
+              17.65
+            ],
+            "z0": 0.0,
+            "z1": 4.3,
+            "probability": 1.302152861451895e-05,
+            "support_vector": {
+              "horizontal": 0.011363636363636529,
+              "connection": 1.0,
+              "cross": 0.018599914798623822,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "connection",
+                "origin": "connection:4644280e1a52395c924eb113",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 1,
+                "observation_examples": [
+                  "observation:7e4fd9ed497c630fdb84e775"
+                ],
+                "evidence_node": "group:82ed37189ff3b7a9cefba1a1:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:b7cf6d6a52c6c4042dccc5f8",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 30,
+                "observation_examples": [
+                  "observation:bb0c86389bccc6a473d97686",
+                  "observation:c72a5b29c68a4a01f63bc5ac",
+                  "observation:d182ec7a7a7e28737413f127"
+                ],
+                "evidence_node": "group:943676c615a924607770a9b6:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:aea151fd52903ddd296aadcc",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 30,
+                "observation_examples": [
+                  "observation:dcbac9dcca1035a206d0c9d0",
+                  "observation:c72a5b29c68a4a01f63bc5ac",
+                  "observation:d182ec7a7a7e28737413f127"
+                ],
+                "evidence_node": "group:d3d7b66b050452ccafa3c460:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:b539c461f3182718e7d79448",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:573b8b28be4854d4bb8e1fef",
+                  "observation:2912ea4d90a6ea5fb1a87192"
+                ],
+                "evidence_node": "group:e5b611e15b9cd7e70f6bcc98:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:869c1cca8323738dfc561395",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:1cf18fcc7dd634f00a93e348",
+                  "observation:3e9f10746cd56ddc660b296a"
+                ],
+                "evidence_node": "group:f55dea9701e0bea00264610a:evidence"
+              }
+            ]
+          },
+          {
+            "candidate_index": 409,
+            "wall_node": "wall:c8d4c5f10e3f877316603f61",
+            "current_state": "Unresolved",
+            "selected": false,
+            "a": [
+              9.5,
+              13.75
+            ],
+            "b": [
+              11.7,
+              13.75
+            ],
+            "z0": 0.0,
+            "z1": 4.3,
+            "probability": 1.2464683777754095e-05,
+            "support_vector": {
+              "horizontal": 0.022727272727273058,
+              "connection": 1.0,
+              "cross": 0.009272880315286815,
+              "opening": 0.0,
+              "conflict": 0.0
+            },
+            "records": [
+              {
+                "family": "horizontal",
+                "origin": "horizontal:869c1cca8323738dfc561395",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:1cf18fcc7dd634f00a93e348",
+                  "observation:3e9f10746cd56ddc660b296a"
+                ],
+                "evidence_node": "group:13a018aa2d021eda55174fe1:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:ed467088e581b71baea55c43",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:92fba186b082d69497e3e350",
+                  "observation:3e9f10746cd56ddc660b296a"
+                ],
+                "evidence_node": "group:31858731f73c0535647404e7:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:2e40aa74d747183904b1628c",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:2995c22c2a6b5b364e7bfe6b",
+                  "observation:573b8b28be4854d4bb8e1fef"
+                ],
+                "evidence_node": "group:4ff4097913f1719c27ff6d90:evidence"
+              },
+              {
+                "family": "cross",
+                "origin": "cross:aea151fd52903ddd296aadcc",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 30,
+                "observation_examples": [
+                  "observation:dcbac9dcca1035a206d0c9d0",
+                  "observation:c72a5b29c68a4a01f63bc5ac",
+                  "observation:d182ec7a7a7e28737413f127"
+                ],
+                "evidence_node": "group:5d8e1cd37b0cc403fab761c5:evidence"
+              },
+              {
+                "family": "connection",
+                "origin": "connection:6f2b6551be00105261ac3a9d",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 1,
+                "observation_examples": [
+                  "observation:b4c305eea8a090802f7520be"
+                ],
+                "evidence_node": "group:ae9c2f88c960e423e3cd8821:evidence"
+              },
+              {
+                "family": "horizontal",
+                "origin": "horizontal:b539c461f3182718e7d79448",
+                "applicable": true,
+                "polarity": 1,
+                "observation_count": 2,
+                "observation_examples": [
+                  "observation:573b8b28be4854d4bb8e1fef",
+                  "observation:2912ea4d90a6ea5fb1a87192"
+                ],
+                "evidence_node": "group:da8458c6113e1805d188e92a:evidence"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1343 @@
+{
+  "tasks": [
+    {
+      "id": "paper_test_00__Reference__uniform__Base",
+      "case_id": "paper_test_00",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reference"
+    },
+    {
+      "id": "paper_test_00__Reference__uniform__A_WallInsulation",
+      "case_id": "paper_test_00",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reference"
+    },
+    {
+      "id": "paper_test_00__Reference__uniform__B_RoofInsulation",
+      "case_id": "paper_test_00",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reference"
+    },
+    {
+      "id": "paper_test_00__Reference__differential__Base",
+      "case_id": "paper_test_00",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reference"
+    },
+    {
+      "id": "paper_test_00__Reference__differential__A_WallInsulation",
+      "case_id": "paper_test_00",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reference"
+    },
+    {
+      "id": "paper_test_00__Reference__differential__B_RoofInsulation",
+      "case_id": "paper_test_00",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reference"
+    },
+    {
+      "id": "paper_test_00__Observed-Partial__uniform__Base",
+      "case_id": "paper_test_00",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Observed-Partial"
+    },
+    {
+      "id": "paper_test_00__Observed-Partial__uniform__A_WallInsulation",
+      "case_id": "paper_test_00",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Observed-Partial"
+    },
+    {
+      "id": "paper_test_00__Observed-Partial__uniform__B_RoofInsulation",
+      "case_id": "paper_test_00",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Observed-Partial"
+    },
+    {
+      "id": "paper_test_00__Observed-Partial__differential__Base",
+      "case_id": "paper_test_00",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Observed-Partial"
+    },
+    {
+      "id": "paper_test_00__Observed-Partial__differential__A_WallInsulation",
+      "case_id": "paper_test_00",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Observed-Partial"
+    },
+    {
+      "id": "paper_test_00__Observed-Partial__differential__B_RoofInsulation",
+      "case_id": "paper_test_00",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Observed-Partial"
+    },
+    {
+      "id": "paper_test_00__Reconstructed__uniform__Base",
+      "case_id": "paper_test_00",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reconstructed"
+    },
+    {
+      "id": "paper_test_00__Reconstructed__uniform__A_WallInsulation",
+      "case_id": "paper_test_00",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reconstructed"
+    },
+    {
+      "id": "paper_test_00__Reconstructed__uniform__B_RoofInsulation",
+      "case_id": "paper_test_00",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reconstructed"
+    },
+    {
+      "id": "paper_test_00__Reconstructed__differential__Base",
+      "case_id": "paper_test_00",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reconstructed"
+    },
+    {
+      "id": "paper_test_00__Reconstructed__differential__A_WallInsulation",
+      "case_id": "paper_test_00",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reconstructed"
+    },
+    {
+      "id": "paper_test_00__Reconstructed__differential__B_RoofInsulation",
+      "case_id": "paper_test_00",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reconstructed"
+    },
+    {
+      "id": "paper_test_00__Alternative__uniform__Base",
+      "case_id": "paper_test_00",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Alternative"
+    },
+    {
+      "id": "paper_test_00__Alternative__uniform__A_WallInsulation",
+      "case_id": "paper_test_00",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Alternative"
+    },
+    {
+      "id": "paper_test_00__Alternative__uniform__B_RoofInsulation",
+      "case_id": "paper_test_00",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Alternative"
+    },
+    {
+      "id": "paper_test_00__Alternative__differential__Base",
+      "case_id": "paper_test_00",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Alternative"
+    },
+    {
+      "id": "paper_test_00__Alternative__differential__A_WallInsulation",
+      "case_id": "paper_test_00",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Alternative"
+    },
+    {
+      "id": "paper_test_00__Alternative__differential__B_RoofInsulation",
+      "case_id": "paper_test_00",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_00/Alternative"
+    },
+    {
+      "id": "paper_test_04__Reference__uniform__Base",
+      "case_id": "paper_test_04",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reference"
+    },
+    {
+      "id": "paper_test_04__Reference__uniform__A_WallInsulation",
+      "case_id": "paper_test_04",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reference"
+    },
+    {
+      "id": "paper_test_04__Reference__uniform__B_RoofInsulation",
+      "case_id": "paper_test_04",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reference"
+    },
+    {
+      "id": "paper_test_04__Reference__differential__Base",
+      "case_id": "paper_test_04",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reference"
+    },
+    {
+      "id": "paper_test_04__Reference__differential__A_WallInsulation",
+      "case_id": "paper_test_04",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reference"
+    },
+    {
+      "id": "paper_test_04__Reference__differential__B_RoofInsulation",
+      "case_id": "paper_test_04",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reference"
+    },
+    {
+      "id": "paper_test_04__Observed-Partial__uniform__Base",
+      "case_id": "paper_test_04",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Observed-Partial"
+    },
+    {
+      "id": "paper_test_04__Observed-Partial__uniform__A_WallInsulation",
+      "case_id": "paper_test_04",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Observed-Partial"
+    },
+    {
+      "id": "paper_test_04__Observed-Partial__uniform__B_RoofInsulation",
+      "case_id": "paper_test_04",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Observed-Partial"
+    },
+    {
+      "id": "paper_test_04__Observed-Partial__differential__Base",
+      "case_id": "paper_test_04",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Observed-Partial"
+    },
+    {
+      "id": "paper_test_04__Observed-Partial__differential__A_WallInsulation",
+      "case_id": "paper_test_04",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Observed-Partial"
+    },
+    {
+      "id": "paper_test_04__Observed-Partial__differential__B_RoofInsulation",
+      "case_id": "paper_test_04",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Observed-Partial"
+    },
+    {
+      "id": "paper_test_04__Reconstructed__uniform__Base",
+      "case_id": "paper_test_04",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reconstructed"
+    },
+    {
+      "id": "paper_test_04__Reconstructed__uniform__A_WallInsulation",
+      "case_id": "paper_test_04",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reconstructed"
+    },
+    {
+      "id": "paper_test_04__Reconstructed__uniform__B_RoofInsulation",
+      "case_id": "paper_test_04",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reconstructed"
+    },
+    {
+      "id": "paper_test_04__Reconstructed__differential__Base",
+      "case_id": "paper_test_04",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reconstructed"
+    },
+    {
+      "id": "paper_test_04__Reconstructed__differential__A_WallInsulation",
+      "case_id": "paper_test_04",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reconstructed"
+    },
+    {
+      "id": "paper_test_04__Reconstructed__differential__B_RoofInsulation",
+      "case_id": "paper_test_04",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reconstructed"
+    },
+    {
+      "id": "paper_test_04__Alternative__uniform__Base",
+      "case_id": "paper_test_04",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Alternative"
+    },
+    {
+      "id": "paper_test_04__Alternative__uniform__A_WallInsulation",
+      "case_id": "paper_test_04",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Alternative"
+    },
+    {
+      "id": "paper_test_04__Alternative__uniform__B_RoofInsulation",
+      "case_id": "paper_test_04",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Alternative"
+    },
+    {
+      "id": "paper_test_04__Alternative__differential__Base",
+      "case_id": "paper_test_04",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Alternative"
+    },
+    {
+      "id": "paper_test_04__Alternative__differential__A_WallInsulation",
+      "case_id": "paper_test_04",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Alternative"
+    },
+    {
+      "id": "paper_test_04__Alternative__differential__B_RoofInsulation",
+      "case_id": "paper_test_04",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_04/Alternative"
+    },
+    {
+      "id": "paper_test_08__Reference__uniform__Base",
+      "case_id": "paper_test_08",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reference"
+    },
+    {
+      "id": "paper_test_08__Reference__uniform__A_WallInsulation",
+      "case_id": "paper_test_08",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reference"
+    },
+    {
+      "id": "paper_test_08__Reference__uniform__B_RoofInsulation",
+      "case_id": "paper_test_08",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reference"
+    },
+    {
+      "id": "paper_test_08__Reference__differential__Base",
+      "case_id": "paper_test_08",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reference"
+    },
+    {
+      "id": "paper_test_08__Reference__differential__A_WallInsulation",
+      "case_id": "paper_test_08",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reference"
+    },
+    {
+      "id": "paper_test_08__Reference__differential__B_RoofInsulation",
+      "case_id": "paper_test_08",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reference"
+    },
+    {
+      "id": "paper_test_08__Observed-Partial__uniform__Base",
+      "case_id": "paper_test_08",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Observed-Partial"
+    },
+    {
+      "id": "paper_test_08__Observed-Partial__uniform__A_WallInsulation",
+      "case_id": "paper_test_08",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Observed-Partial"
+    },
+    {
+      "id": "paper_test_08__Observed-Partial__uniform__B_RoofInsulation",
+      "case_id": "paper_test_08",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Observed-Partial"
+    },
+    {
+      "id": "paper_test_08__Observed-Partial__differential__Base",
+      "case_id": "paper_test_08",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Observed-Partial"
+    },
+    {
+      "id": "paper_test_08__Observed-Partial__differential__A_WallInsulation",
+      "case_id": "paper_test_08",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Observed-Partial"
+    },
+    {
+      "id": "paper_test_08__Observed-Partial__differential__B_RoofInsulation",
+      "case_id": "paper_test_08",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Observed-Partial"
+    },
+    {
+      "id": "paper_test_08__Reconstructed__uniform__Base",
+      "case_id": "paper_test_08",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reconstructed"
+    },
+    {
+      "id": "paper_test_08__Reconstructed__uniform__A_WallInsulation",
+      "case_id": "paper_test_08",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reconstructed"
+    },
+    {
+      "id": "paper_test_08__Reconstructed__uniform__B_RoofInsulation",
+      "case_id": "paper_test_08",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reconstructed"
+    },
+    {
+      "id": "paper_test_08__Reconstructed__differential__Base",
+      "case_id": "paper_test_08",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reconstructed"
+    },
+    {
+      "id": "paper_test_08__Reconstructed__differential__A_WallInsulation",
+      "case_id": "paper_test_08",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reconstructed"
+    },
+    {
+      "id": "paper_test_08__Reconstructed__differential__B_RoofInsulation",
+      "case_id": "paper_test_08",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reconstructed"
+    },
+    {
+      "id": "paper_test_08__Alternative__uniform__Base",
+      "case_id": "paper_test_08",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Alternative"
+    },
+    {
+      "id": "paper_test_08__Alternative__uniform__A_WallInsulation",
+      "case_id": "paper_test_08",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Alternative"
+    },
+    {
+      "id": "paper_test_08__Alternative__uniform__B_RoofInsulation",
+      "case_id": "paper_test_08",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Alternative"
+    },
+    {
+      "id": "paper_test_08__Alternative__differential__Base",
+      "case_id": "paper_test_08",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Alternative"
+    },
+    {
+      "id": "paper_test_08__Alternative__differential__A_WallInsulation",
+      "case_id": "paper_test_08",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Alternative"
+    },
+    {
+      "id": "paper_test_08__Alternative__differential__B_RoofInsulation",
+      "case_id": "paper_test_08",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_08/Alternative"
+    },
+    {
+      "id": "paper_test_10__Reference__uniform__Base",
+      "case_id": "paper_test_10",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reference"
+    },
+    {
+      "id": "paper_test_10__Reference__uniform__A_WallInsulation",
+      "case_id": "paper_test_10",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reference"
+    },
+    {
+      "id": "paper_test_10__Reference__uniform__B_RoofInsulation",
+      "case_id": "paper_test_10",
+      "role": "Reference",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reference"
+    },
+    {
+      "id": "paper_test_10__Reference__differential__Base",
+      "case_id": "paper_test_10",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reference"
+    },
+    {
+      "id": "paper_test_10__Reference__differential__A_WallInsulation",
+      "case_id": "paper_test_10",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reference"
+    },
+    {
+      "id": "paper_test_10__Reference__differential__B_RoofInsulation",
+      "case_id": "paper_test_10",
+      "role": "Reference",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reference"
+    },
+    {
+      "id": "paper_test_10__Observed-Partial__uniform__Base",
+      "case_id": "paper_test_10",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Observed-Partial"
+    },
+    {
+      "id": "paper_test_10__Observed-Partial__uniform__A_WallInsulation",
+      "case_id": "paper_test_10",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Observed-Partial"
+    },
+    {
+      "id": "paper_test_10__Observed-Partial__uniform__B_RoofInsulation",
+      "case_id": "paper_test_10",
+      "role": "Observed-Partial",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Observed-Partial"
+    },
+    {
+      "id": "paper_test_10__Observed-Partial__differential__Base",
+      "case_id": "paper_test_10",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Observed-Partial"
+    },
+    {
+      "id": "paper_test_10__Observed-Partial__differential__A_WallInsulation",
+      "case_id": "paper_test_10",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Observed-Partial"
+    },
+    {
+      "id": "paper_test_10__Observed-Partial__differential__B_RoofInsulation",
+      "case_id": "paper_test_10",
+      "role": "Observed-Partial",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Observed-Partial"
+    },
+    {
+      "id": "paper_test_10__Reconstructed__uniform__Base",
+      "case_id": "paper_test_10",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reconstructed"
+    },
+    {
+      "id": "paper_test_10__Reconstructed__uniform__A_WallInsulation",
+      "case_id": "paper_test_10",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reconstructed"
+    },
+    {
+      "id": "paper_test_10__Reconstructed__uniform__B_RoofInsulation",
+      "case_id": "paper_test_10",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reconstructed"
+    },
+    {
+      "id": "paper_test_10__Reconstructed__differential__Base",
+      "case_id": "paper_test_10",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reconstructed"
+    },
+    {
+      "id": "paper_test_10__Reconstructed__differential__A_WallInsulation",
+      "case_id": "paper_test_10",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reconstructed"
+    },
+    {
+      "id": "paper_test_10__Reconstructed__differential__B_RoofInsulation",
+      "case_id": "paper_test_10",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reconstructed"
+    },
+    {
+      "id": "paper_test_10__Alternative__uniform__Base",
+      "case_id": "paper_test_10",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Alternative"
+    },
+    {
+      "id": "paper_test_10__Alternative__uniform__A_WallInsulation",
+      "case_id": "paper_test_10",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Alternative"
+    },
+    {
+      "id": "paper_test_10__Alternative__uniform__B_RoofInsulation",
+      "case_id": "paper_test_10",
+      "role": "Alternative",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Alternative"
+    },
+    {
+      "id": "paper_test_10__Alternative__differential__Base",
+      "case_id": "paper_test_10",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Alternative"
+    },
+    {
+      "id": "paper_test_10__Alternative__differential__A_WallInsulation",
+      "case_id": "paper_test_10",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Alternative"
+    },
+    {
+      "id": "paper_test_10__Alternative__differential__B_RoofInsulation",
+      "case_id": "paper_test_10",
+      "role": "Alternative",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5A",
+      "directory": "experiments/paper_validation/engineering_models/paper_test_10/Alternative"
+    },
+    {
+      "id": "identifiability_00__Reference-Open__uniform__Base",
+      "case_id": "identifiability_00",
+      "role": "Reference-Open",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open"
+    },
+    {
+      "id": "identifiability_00__Reference-Open__uniform__A_WallInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reference-Open",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open"
+    },
+    {
+      "id": "identifiability_00__Reference-Open__uniform__B_RoofInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reference-Open",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open"
+    },
+    {
+      "id": "identifiability_00__Reference-Open__differential__Base",
+      "case_id": "identifiability_00",
+      "role": "Reference-Open",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open"
+    },
+    {
+      "id": "identifiability_00__Reference-Open__differential__A_WallInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reference-Open",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open"
+    },
+    {
+      "id": "identifiability_00__Reference-Open__differential__B_RoofInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reference-Open",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open"
+    },
+    {
+      "id": "identifiability_00__Reference-Partitioned__uniform__Base",
+      "case_id": "identifiability_00",
+      "role": "Reference-Partitioned",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_00__Reference-Partitioned__uniform__A_WallInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reference-Partitioned",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_00__Reference-Partitioned__uniform__B_RoofInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reference-Partitioned",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_00__Reference-Partitioned__differential__Base",
+      "case_id": "identifiability_00",
+      "role": "Reference-Partitioned",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_00__Reference-Partitioned__differential__A_WallInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reference-Partitioned",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_00__Reference-Partitioned__differential__B_RoofInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reference-Partitioned",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_00__Reconstructed__uniform__Base",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reconstructed"
+    },
+    {
+      "id": "identifiability_00__Reconstructed__uniform__A_WallInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reconstructed"
+    },
+    {
+      "id": "identifiability_00__Reconstructed__uniform__B_RoofInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reconstructed"
+    },
+    {
+      "id": "identifiability_00__Reconstructed__differential__Base",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reconstructed"
+    },
+    {
+      "id": "identifiability_00__Reconstructed__differential__A_WallInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reconstructed"
+    },
+    {
+      "id": "identifiability_00__Reconstructed__differential__B_RoofInsulation",
+      "case_id": "identifiability_00",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reconstructed"
+    },
+    {
+      "id": "identifiability_01__Reference-Open__uniform__Base",
+      "case_id": "identifiability_01",
+      "role": "Reference-Open",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open"
+    },
+    {
+      "id": "identifiability_01__Reference-Open__uniform__A_WallInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reference-Open",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open"
+    },
+    {
+      "id": "identifiability_01__Reference-Open__uniform__B_RoofInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reference-Open",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open"
+    },
+    {
+      "id": "identifiability_01__Reference-Open__differential__Base",
+      "case_id": "identifiability_01",
+      "role": "Reference-Open",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open"
+    },
+    {
+      "id": "identifiability_01__Reference-Open__differential__A_WallInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reference-Open",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open"
+    },
+    {
+      "id": "identifiability_01__Reference-Open__differential__B_RoofInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reference-Open",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open"
+    },
+    {
+      "id": "identifiability_01__Reference-Partitioned__uniform__Base",
+      "case_id": "identifiability_01",
+      "role": "Reference-Partitioned",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_01__Reference-Partitioned__uniform__A_WallInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reference-Partitioned",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_01__Reference-Partitioned__uniform__B_RoofInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reference-Partitioned",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_01__Reference-Partitioned__differential__Base",
+      "case_id": "identifiability_01",
+      "role": "Reference-Partitioned",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_01__Reference-Partitioned__differential__A_WallInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reference-Partitioned",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_01__Reference-Partitioned__differential__B_RoofInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reference-Partitioned",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned"
+    },
+    {
+      "id": "identifiability_01__Reconstructed__uniform__Base",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reconstructed"
+    },
+    {
+      "id": "identifiability_01__Reconstructed__uniform__A_WallInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reconstructed"
+    },
+    {
+      "id": "identifiability_01__Reconstructed__uniform__B_RoofInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "uniform",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reconstructed"
+    },
+    {
+      "id": "identifiability_01__Reconstructed__differential__Base",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reconstructed"
+    },
+    {
+      "id": "identifiability_01__Reconstructed__differential__A_WallInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "A_WallInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reconstructed"
+    },
+    {
+      "id": "identifiability_01__Reconstructed__differential__B_RoofInsulation",
+      "case_id": "identifiability_01",
+      "role": "Reconstructed",
+      "regime": "differential",
+      "option": "B_RoofInsulation",
+      "study": "E5B",
+      "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reconstructed"
+    },
+    {
+      "id": "public_02__original__uniform__Base",
+      "case_id": "public_02",
+      "role": "original",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_02/original"
+    },
+    {
+      "id": "public_02__original__differential__Base",
+      "case_id": "public_02",
+      "role": "original",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_02/original"
+    },
+    {
+      "id": "public_02__controlled_missing__uniform__Base",
+      "case_id": "public_02",
+      "role": "controlled_missing",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_02/controlled_missing"
+    },
+    {
+      "id": "public_02__controlled_missing__differential__Base",
+      "case_id": "public_02",
+      "role": "controlled_missing",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_02/controlled_missing"
+    },
+    {
+      "id": "public_07__original__uniform__Base",
+      "case_id": "public_07",
+      "role": "original",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_07/original"
+    },
+    {
+      "id": "public_07__original__differential__Base",
+      "case_id": "public_07",
+      "role": "original",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_07/original"
+    },
+    {
+      "id": "public_07__controlled_missing__uniform__Base",
+      "case_id": "public_07",
+      "role": "controlled_missing",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_07/controlled_missing"
+    },
+    {
+      "id": "public_07__controlled_missing__differential__Base",
+      "case_id": "public_07",
+      "role": "controlled_missing",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_07/controlled_missing"
+    },
+    {
+      "id": "public_04__original__uniform__Base",
+      "case_id": "public_04",
+      "role": "original",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_04/original"
+    },
+    {
+      "id": "public_04__original__differential__Base",
+      "case_id": "public_04",
+      "role": "original",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_04/original"
+    },
+    {
+      "id": "public_04__controlled_missing__uniform__Base",
+      "case_id": "public_04",
+      "role": "controlled_missing",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_04/controlled_missing"
+    },
+    {
+      "id": "public_04__controlled_missing__differential__Base",
+      "case_id": "public_04",
+      "role": "controlled_missing",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_04/controlled_missing"
+    },
+    {
+      "id": "public_10__original__uniform__Base",
+      "case_id": "public_10",
+      "role": "original",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_10/original"
+    },
+    {
+      "id": "public_10__original__differential__Base",
+      "case_id": "public_10",
+      "role": "original",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_10/original"
+    },
+    {
+      "id": "public_10__controlled_missing__uniform__Base",
+      "case_id": "public_10",
+      "role": "controlled_missing",
+      "regime": "uniform",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_10/controlled_missing"
+    },
+    {
+      "id": "public_10__controlled_missing__differential__Base",
+      "case_id": "public_10",
+      "role": "controlled_missing",
+      "regime": "differential",
+      "option": "Base",
+      "study": "E6",
+      "directory": "experiments/paper_validation/engineering_models/public_10/controlled_missing"
+    }
+  ],
+  "parameters": {
+    "Base": "unchanged V5.1 thermal, weather, engine, schedules, canonical boundaries",
+    "A": "exterior wall total resistance 2.0 -> 4.0 m2K/W",
+    "B": "roof total resistance 3.3 -> 6.6 m2K/W",
+    "design_objective": "annual heating plus cooling ideal-load thermal demand; no equipment electricity or economic-optimality claim",
+    "operating_regions": "same observed-coordinate quadrants; area/density weighting for merged zones; no truth-based zone splitting"
+  }
+}

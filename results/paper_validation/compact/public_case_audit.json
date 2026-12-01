@@ -1,0 +1,2640 @@
+[
+  {
+    "case_id": "public_01",
+    "public_index": 1,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_1_out.geo": "0a4c0fa4d56c75ff4db8902c29b7a415cd668935e44bbf259d02cea438c837a3",
+      "_1_topology.xml": "78fe9fe9fa19e7fbf87459ca3e608ed5b6e1ee25221a9213ecb2a41d615cc3a3",
+      "_1_in.geo": "f0702de1d6ac83cdad5298fcf4a83d3eb3f57db3de158fc4548352c31afd8f56",
+      "_1_.skp": "c6156663a878f88cb29f92ad798e6dabdb2b861dc22ec3466a6402058c88784f"
+    },
+    "path": "data/raw/extracted/1/__temp/_1_in.geo",
+    "status": "audited",
+    "faces": 1776,
+    "storeys": 6,
+    "area_m2": 18617.049999999996,
+    "nonplanar_or_sloped_count": 0,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 3735.929999999998,
+    "supplied_output_quality": {
+      "valid": true,
+      "spaces": 133,
+      "issues": []
+    },
+    "eligible": true,
+    "selected": false,
+    "selection_reason": "eligible; not selected by prespecified complexity quantiles"
+  },
+  {
+    "case_id": "public_02",
+    "public_index": 2,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_2_.skp": "03b49de15a10a4f26bf51e005013e1133e9e95bd9bdb747a0f7e40179889d0ed",
+      "_2_topology.xml": "662f8e5aa919a5a5887d44d64bb9461ac6c98b0d72507af3ab4ee038ab96a5d7",
+      "_2_out.geo": "edde1f849ec2107f80ca76b22f4e7c496570dd9d6ef71089cde7eccbab621777",
+      "_2_in.geo": "402e29b26de23b324defeca3cf80a00cf14d4f5e49805b604d72dababd2693c7"
+    },
+    "path": "data/raw/extracted/2/__temp/_2_in.geo",
+    "status": "audited",
+    "faces": 237,
+    "storeys": 1,
+    "area_m2": 390.79999999999995,
+    "nonplanar_or_sloped_count": 0,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 171.5,
+    "supplied_output_quality": {
+      "valid": true,
+      "spaces": 30,
+      "issues": []
+    },
+    "eligible": true,
+    "selected": true,
+    "selection_reason": "pre-outcome complexity quantiles over eligible public cases"
+  },
+  {
+    "case_id": "public_03",
+    "public_index": 3,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_3_in.geo": "f7cd351f3e86638205b5423e77c2c035046c5e549678c3aa34946ebb9e4991aa",
+      "_3_.skp": "6567d06c6ce49e7dc6428a79291d87c746529a655ce8e09f784895c8c203e6f9",
+      "_3_topology.xml": "2eaddc7168aca541db7316dbab4b1e85361c7ea12cad6c0a0822919fda3785da",
+      "_3_out.geo": "f2fc0d672d3bd0febfb1d802996ec8f251115493d6be9cedd5b884380d277efb"
+    },
+    "path": "data/raw/extracted/3/__temp/_3_in.geo",
+    "status": "audited",
+    "faces": 3743,
+    "storeys": 7,
+    "area_m2": 86030.8146447282,
+    "nonplanar_or_sloped_count": 0,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 20052.008796888284,
+    "supplied_output_quality": {
+      "valid": true,
+      "spaces": 525,
+      "issues": []
+    },
+    "eligible": true,
+    "selected": false,
+    "selection_reason": "eligible; not selected by prespecified complexity quantiles"
+  },
+  {
+    "case_id": "public_04",
+    "public_index": 4,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_4_topology.xml": "3ab083b4902fc65646cad4dfdfeb15b86c20166f422bea70106f0fd0771068d1",
+      "_4_in.geo": "a38a82fefe15ae3159111f287ee5cee1e5ad65b259c5eadf48353db695482f29",
+      "_4_.skp": "5a50c43289632b75422ce27e90904b068f0b86000626564cd24051d2f14d500c",
+      "_4_out.geo": "43b0e37ce7dd8d8e8100d7c50c067eabdb5aa75bd443d0d97291c7be1f2b1e97"
+    },
+    "path": "data/raw/extracted/4/__temp/_4_in.geo",
+    "status": "audited",
+    "faces": 1569,
+    "storeys": 4,
+    "area_m2": 23206.078098756618,
+    "nonplanar_or_sloped_count": 2,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 3899.639557432058,
+    "supplied_output_quality": {
+      "valid": true,
+      "spaces": 84,
+      "issues": []
+    },
+    "eligible": true,
+    "selected": true,
+    "selection_reason": "pre-outcome complexity quantiles over eligible public cases"
+  },
+  {
+    "case_id": "public_05",
+    "public_index": 5,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_5_topology.xml": "189d776b7c64fa6394c3d7895e11a9b298801ed22b096fd4f877c24c05458b5a",
+      "_5_out.geo": "c1be1cfaf41d0ece3e528c38011198ee92e6054a0cdb23926f5df5ed51aacc1c",
+      "_5_.skp": "2b48380552a8d2aedf199bc4b9539568369da748eabff7404fb6805d742d3b59",
+      "_5_in.geo": "c7bf7f8054e4310cbee816d08b19fb37692c93fd8cfe05eb0c970a9609b63cb7"
+    },
+    "path": "data/raw/extracted/5/__temp/_5_in.geo",
+    "status": "audited",
+    "faces": 540,
+    "storeys": 3,
+    "area_m2": 4773.22344173297,
+    "nonplanar_or_sloped_count": 0,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 1381.2547569681128,
+    "supplied_output_quality": {
+      "valid": true,
+      "spaces": 23,
+      "issues": []
+    },
+    "eligible": true,
+    "selected": false,
+    "selection_reason": "eligible; not selected by prespecified complexity quantiles"
+  },
+  {
+    "case_id": "public_06",
+    "public_index": 6,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_6_.skp": "0a436100d2a16abe883690b2953df15bcd1b6d9b7965ae815f719c878cce74e6",
+      "_6_topology.xml": "c4135f7acf862dd88468e518bfee758f6ef91486f3b48682f4ccac3a8573973a",
+      "_6_in.geo": "9f6809fae4bc24d49156ff08fcd45b8d5be2aa64746561f5482469bfdab5694f",
+      "_6_out.geo": "1594bd2a49d758928072cf08e5ba7a880114caf1616097c9867e29286319560a"
+    },
+    "path": "data/raw/extracted/6/__temp/_6_in.geo",
+    "status": "audited",
+    "faces": 1331,
+    "storeys": 1,
+    "area_m2": 3339.018927194318,
+    "nonplanar_or_sloped_count": 4,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 748.7444030593022,
+    "supplied_output_quality": {
+      "valid": false,
+      "spaces": 54,
+      "issues": [
+        {
+          "a": "0x52001dd18071ec",
+          "b": "0xc2034bb5a00i90",
+          "area_m2": 0.031243958878632298,
+          "height_m": 5.09
+        }
+      ]
+    },
+    "eligible": true,
+    "selected": false,
+    "selection_reason": "eligible; not selected by prespecified complexity quantiles"
+  },
+  {
+    "case_id": "public_07",
+    "public_index": 7,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_7_.skp": "58948af05c3372c3b17e8a3dfba5a962c2e5c6b65b19f44b82cdc50dfbb37db4",
+      "_7_out.geo": "4d1bf0c465d2b65a4fe023d088ed0dd331ee9c936f8860f097852da5a9726104",
+      "_7_in.geo": "9fdaf00e66e4943f11902fc979ac7840eadfb850529669cf85318c902a5d2089",
+      "_7_topology.xml": "fb87d817a78f66321449fc3fc4153b03a7c1d880b447e2e70a1f10fb21cfdf5c"
+    },
+    "path": "data/raw/extracted/7/__temp/_7_in.geo",
+    "status": "audited",
+    "faces": 1130,
+    "storeys": 7,
+    "area_m2": 98682.00457357682,
+    "nonplanar_or_sloped_count": 49,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 21888.43014682491,
+    "supplied_output_quality": {
+      "valid": true,
+      "spaces": 28,
+      "issues": []
+    },
+    "eligible": true,
+    "selected": true,
+    "selection_reason": "pre-outcome complexity quantiles over eligible public cases"
+  },
+  {
+    "case_id": "public_08",
+    "public_index": 8,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_8_in.geo": "99bdd27aa6b96e9430026403d64e610f92a71d4964a63788c1e854bdcfe7742a",
+      "_8_topology.xml": "bd5f8bbd6630f492c7f532b5f3315f3d3dbfd640f430fed1e2f4db80ef7e5779",
+      "_8_out.geo": "80edd9c6171d5d172df814283f239511be8cfd59a78b83be0d134287bb1bd844",
+      "_8_.skp": "ace2b1532b8924c67d50569f0e61343d368201d9ca2f0fcb32df721facb8cd2d"
+    },
+    "path": "data/raw/extracted/8/__temp/_8_in.geo",
+    "status": "audited",
+    "faces": 1398,
+    "storeys": 5,
+    "area_m2": 185446.30601753556,
+    "nonplanar_or_sloped_count": 8,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 23445.89972577992,
+    "supplied_output_quality": {
+      "valid": true,
+      "spaces": 63,
+      "issues": []
+    },
+    "eligible": true,
+    "selected": false,
+    "selection_reason": "eligible; not selected by prespecified complexity quantiles"
+  },
+  {
+    "case_id": "public_09",
+    "public_index": 9,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_9_topology.xml": "3ce14ab3533a891af984f55691b629d4a0f5056c7db99406d5d29a8a4bc804f7",
+      "_9_out.geo": "54b5ed169109c15906389e2789936c0b37a7c906b5d23e94ebecb03b863ea186",
+      "_9_.skp": "b117e3e6c165bfe3e0d5adc2c885b89fcc71047a8d93a5da8ce505a81a160358",
+      "_9_in.geo": "61299d9eb79c53ccaad00d92dd7f3ba469a0e9407c06b7868356d8fc6fb287d4"
+    },
+    "path": "data/raw/extracted/9/__temp/_9_in.geo",
+    "status": "audited",
+    "faces": 645,
+    "storeys": 3,
+    "area_m2": 222392.94316099997,
+    "nonplanar_or_sloped_count": 39,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 18064.424718429043,
+    "supplied_output_quality": {
+      "valid": true,
+      "spaces": 34,
+      "issues": []
+    },
+    "eligible": false,
+    "exclusion_reason": "basic horizontal-storey scope or oblique geometry or no observable indirect seams; no inference outcomes inspected",
+    "selected": false
+  },
+  {
+    "case_id": "public_10",
+    "public_index": 10,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_10_out.geo": "38720bf897327051429a4632356747e0d8a06843113bdd18023314ab1c6eea1b",
+      "_10_.skp": "c6a1d71d3b3e5e0f90aea3f2466f3b40462b8bf0db0f530ddc36308ffbab26be",
+      "_10_in.geo": "75ea9c383cf454fa10fdec4fc7ed1ebbfe84b79e15758530821c7f6d7ec137af",
+      "_10_topology.xml": "2a8765c109c7ad7bd269703be21ad1b2a48b58e6fffd09d8386bc0f50585d783"
+    },
+    "path": "data/raw/extracted/10/__temp/_10_in.geo",
+    "status": "audited",
+    "faces": 4018,
+    "storeys": 7,
+    "area_m2": 57069.41718400002,
+    "nonplanar_or_sloped_count": 40,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 14203.184000000003,
+    "supplied_output_quality": {
+      "valid": false,
+      "spaces": 324,
+      "issues": [
+        {
+          "a": "0xb203cb2h10h2dh",
+          "b": "0x62000j4k1050i5",
+          "area_m2": 146.37000000000003,
+          "height_m": 4.3
+        },
+        {
+          "a": "0xb203cb2h10h2dh",
+          "b": "0xa200019k1040gi",
+          "area_m2": 230.5019999999999,
+          "height_m": 4.3
+        },
+        {
+          "a": "0xb203cb2h10h2dh",
+          "b": "0xa2000g9k1040ji",
+          "area_m2": 230.5019999999999,
+          "height_m": 4.3
+        },
+        {
+          "a": "0x22204a03014gjh",
+          "b": "0x722173k0013cbe",
+          "area_m2": 0.018500000000009443,
+          "height_m": 4.2
+        },
+        {
+          "a": "0x31500b82ij5062",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 65.18969999999997,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0xe1502b0cij46cg",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 306.7184999999998,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x31500be2ij506a",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 65.18969999999997,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0xd1501kf1ij4jia",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 274.0671000000001,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x115009fjij403a",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 40.256999999999984,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0xd1501k71ij4ji2",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 274.4960000000002,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x8150dk03ij83ig",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 2376.1060000000007,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0xb150290kij463g",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 251.99999999999994,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x1150097jij4032",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 40.31999999999999,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x1150097jij40b2",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 40.31999999999999,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0xd1501i71ij4ih2",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 274.6240000000001,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0xc1502901ij46bf",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 253.8269999999999,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x8150di04ij87hg",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 2377.214,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x115009fjij40ba",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 40.256999999999984,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0xd1502if1ij43ha",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 274.1949,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0xe150270bij461g",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 305.7615,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x315007e1ij508a",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 64.98630000000001,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x31500781ij5082",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 64.98630000000001,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x91502j7fij47h2",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 204.22400000000005,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x1150dj54ij6bh8",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 1789.8318999999997,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x115025f3ij408e",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 24.79499999999998,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x61502jf6ij4aie",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 132.2400000000001,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0x11502df3ij406e",
+          "b": "0xg152ck1eij3g34",
+          "area_m2": 24.852000000000007,
+          "height_m": 3.899999999999997
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x31700b82hg5062",
+          "area_m2": 65.18969999999997,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0xe1702b0chg46cg",
+          "area_m2": 306.7184999999998,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0xd1701k71hg4ji2",
+          "area_m2": 274.4960000000002,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x8170dk03hg83ig",
+          "area_m2": 2376.1060000000007,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x1170097jhg4032",
+          "area_m2": 40.31999999999999,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0xb170290khg463g",
+          "area_m2": 251.99999999999994,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x31700be2hg506a",
+          "area_m2": 65.18969999999997,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0xd1701kf1hg4jia",
+          "area_m2": 274.0671000000001,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x117009fjhg403a",
+          "area_m2": 40.256999999999984,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x117009fjhg40ba",
+          "area_m2": 40.256999999999984,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0xc1702901hg46bf",
+          "area_m2": 253.8269999999999,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x1170097jhg40b2",
+          "area_m2": 40.31999999999999,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0xd1701i71hg4ih2",
+          "area_m2": 274.6240000000001,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x8170di04hg87hg",
+          "area_m2": 2377.214,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0xd1702if1hg43ha",
+          "area_m2": 274.1949,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x31700781hg5082",
+          "area_m2": 64.98630000000001,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0xe170270bhg461g",
+          "area_m2": 305.7615,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x317007e1hg508a",
+          "area_m2": 64.98630000000001,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x91702j7fhg47h2",
+          "area_m2": 204.22400000000005,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x1170dj54hg6bh8",
+          "area_m2": 1789.8318999999997,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x117025f3hg408e",
+          "area_m2": 24.79499999999998,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x61702jf6hg4aie",
+          "area_m2": 132.2400000000001,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg172ck1ehg3g34",
+          "b": "0x11702df3hg406e",
+          "area_m2": 24.852000000000007,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x91902j7fid47h2",
+          "area_m2": 204.22400000000005,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x1190dj54id6bh8",
+          "area_m2": 1789.8318999999997,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x119025f3id408e",
+          "area_m2": 24.79499999999998,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x61902jf6id4aie",
+          "area_m2": 132.2400000000001,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x11902df3id406e",
+          "area_m2": 24.852000000000007,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0xd1901k71id4ji2",
+          "area_m2": 274.4960000000002,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x1190097jid4032",
+          "area_m2": 40.31999999999999,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x8190dk03id83ig",
+          "area_m2": 2376.1060000000007,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0xb190290kid463g",
+          "area_m2": 251.99999999999994,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x31900b82id5062",
+          "area_m2": 65.18969999999997,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0xe1902b0cid46cg",
+          "area_m2": 306.7184999999998,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x31900be2id506a",
+          "area_m2": 65.18969999999997,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0xd1901kf1id4jia",
+          "area_m2": 274.0671000000001,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x119009fjid403a",
+          "area_m2": 40.256999999999984,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x1190097jid40b2",
+          "area_m2": 40.31999999999999,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0xd1901i71id4ih2",
+          "area_m2": 274.6240000000001,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x31900781id5082",
+          "area_m2": 64.98630000000001,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0xc1902901id46bf",
+          "area_m2": 253.8269999999999,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x119009fjid40ba",
+          "area_m2": 40.256999999999984,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x8190di04id87hg",
+          "area_m2": 2377.214,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0xd1902if1id43ha",
+          "area_m2": 274.1949,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0xe190270bid461g",
+          "area_m2": 305.7615,
+          "height_m": 3.899999999999995
+        },
+        {
+          "a": "0xg192ck1eid3g34",
+          "b": "0x319007e1id508a",
+          "area_m2": 64.98630000000001,
+          "height_m": 3.899999999999995
+        }
+      ]
+    },
+    "eligible": true,
+    "selected": true,
+    "selection_reason": "pre-outcome complexity quantiles over eligible public cases"
+  },
+  {
+    "case_id": "public_11",
+    "public_index": 11,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_11_.skp": "6ce53417ba7257aa89aa7c3510cfd1e7478eb6b62cee83622878a9f828e08916",
+      "_11_topology.xml": "617a0e7271c2a3b2dfea239c8c57174c92cc4e552a9e8780297615370d757ae6",
+      "_11_out.geo": "734c90eb7fa9cc7958d1c6427cc0bd703ccefda6d06b11113e0713733b36c97f",
+      "_11_in.geo": "4000e093a8e46c454d034a63e276ab456b33c0b81cc64528c340aab8196edbd9"
+    },
+    "path": "data/raw/extracted/11/__temp/_11_in.geo",
+    "status": "audited",
+    "faces": 477,
+    "storeys": 5,
+    "area_m2": 22377.39211200491,
+    "nonplanar_or_sloped_count": 1,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 4808.067851084466,
+    "supplied_output_quality": {
+      "valid": false,
+      "spaces": 50,
+      "issues": [
+        {
+          "a": "0xc202j31ic01126",
+          "b": "0x22000achc04066",
+          "area_m2": 59.17000000000003,
+          "height_m": 5.4
+        },
+        {
+          "a": "0x822155ke3c5d31",
+          "b": "0x22200ic93c40a6",
+          "area_m2": 51.85000000000001,
+          "height_m": 4.499999999999999
+        },
+        {
+          "a": "0x822155ke3c5d31",
+          "b": "0xj22003jb3c50jj",
+          "area_m2": 1292.0000000000002,
+          "height_m": 4.499999999999999
+        },
+        {
+          "a": "0x824155ke3f5d31",
+          "b": "0x22400ic93f40a6",
+          "area_m2": 51.85000000000001,
+          "height_m": 4.499999999999998
+        },
+        {
+          "a": "0x824155ke3f5d31",
+          "b": "0xj24003jb3f50jj",
+          "area_m2": 1292.0000000000002,
+          "height_m": 4.499999999999998
+        }
+      ]
+    },
+    "eligible": true,
+    "selected": false,
+    "selection_reason": "eligible; not selected by prespecified complexity quantiles"
+  },
+  {
+    "case_id": "public_12",
+    "public_index": 12,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_12_topology.xml": "9d820e49cfb1f326a670a9ea03634ebf7192363e68d2dfbf73381f2a0e521cd7",
+      "_12_out.geo": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "_12_in.geo": "d17fa6cfdb30db2c2ef849270c53115f9252ac20272c162d053a90b5a9ff05e9",
+      "_12_.skp": "45bff61db82f8709cb42345c32b64f7f650ea358e64a69b80520996e071b5072"
+    },
+    "path": "data/raw/extracted/12/__temp/_12_in.geo",
+    "status": "audited",
+    "faces": 5109,
+    "storeys": 88,
+    "area_m2": 397170.77431750996,
+    "nonplanar_or_sloped_count": 39,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 30271.896476732214,
+    "supplied_output_quality": {
+      "valid": false,
+      "spaces": 807,
+      "issues": [
+        {
+          "a": "0x92500j5k35a04j",
+          "b": "0xf2500j5e35504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92700j5k38a04j",
+          "b": "0xf2700j5e38504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92900j5k3ba04j",
+          "b": "0xf2900j5e3b504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92b00j5k3ea04j",
+          "b": "0xf2b00j5e3e504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2d00j5e3h504j",
+          "b": "0x92d00j5k3ha04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2f00j5e3k504j",
+          "b": "0x92f00j5k3ka04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2i00j5e32504j",
+          "b": "0x92i00j5k32a04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf5100j5e58504j",
+          "b": "0xc5105j5058ad4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 11.0
+        },
+        {
+          "a": "0x92600j5k3da04j",
+          "b": "0xf2600j5e3d504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2800j5e3g504j",
+          "b": "0x92800j5k3ga04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92a00j5k3ja04j",
+          "b": "0xf2a00j5e3j504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2d00j5e31504j",
+          "b": "0x92d00j5k31a04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92f00j5k34a04j",
+          "b": "0xf2f00j5e34504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2h00j5e37504j",
+          "b": "0x92h00j5k37a04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2j00j5e3a504j",
+          "b": "0x92j00j5k3aa04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92000j5k3da04j",
+          "b": "0xf2000j5e3d504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2200j5e3g504j",
+          "b": "0x92200j5k3ga04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf5400j5e5j504j",
+          "b": "0xc5405j505jad4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 11.0
+        },
+        {
+          "a": "0xf2a00j5e33504j",
+          "b": "0x92a00j5k33a04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92c00j5k36a04j",
+          "b": "0xf2c00j5e36504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2e00j5e39504j",
+          "b": "0x92e00j5k39a04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92g00j5k3ca04j",
+          "b": "0xf2g00j5e3c504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92i00j5k3fa04j",
+          "b": "0xf2i00j5e3f504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92k00j5k3ia04j",
+          "b": "0xf2k00j5e3i504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92200j5k30a04j",
+          "b": "0xf2200j5e30504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2400j5e33504j",
+          "b": "0x92400j5k33a04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2600j5e36504j",
+          "b": "0x92600j5k36a04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf5800j5e59504j",
+          "b": "0xc5805j5059ad4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 11.0
+        },
+        {
+          "a": "0x92d00j5k3ea04j",
+          "b": "0xf2d00j5e3e504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92f00j5k3ha04j",
+          "b": "0xf2f00j5e3h504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92h00j5k3ka04j",
+          "b": "0xf2h00j5e3k504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92k00j5k32a04j",
+          "b": "0xf2k00j5e32504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92100j5k35a04j",
+          "b": "0xf2100j5e35504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2300j5e38504j",
+          "b": "0x92300j5k38a04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92500j5k3ba04j",
+          "b": "0xf2500j5e3b504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2700j5e3e504j",
+          "b": "0x92700j5k3ea04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92900j5k3ha04j",
+          "b": "0xf2900j5e3h504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2b00j5e3k504j",
+          "b": "0x92b00j5k3ka04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf5e00j5e52504j",
+          "b": "0xc5e05j5052ad4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 11.0
+        },
+        {
+          "a": "0x92j00j5k37a04j",
+          "b": "0xf2j00j5e37504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92000j5k3aa04j",
+          "b": "0xf2000j5e3a504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2200j5e3d504j",
+          "b": "0x92200j5k3da04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92400j5k3ga04j",
+          "b": "0xf2400j5e3g504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2600j5e3j504j",
+          "b": "0x92600j5k3ja04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2900j5e31504j",
+          "b": "0x92900j5k31a04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92b00j5k34a04j",
+          "b": "0xf2b00j5e34504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92d00j5k37a04j",
+          "b": "0xf2d00j5e37504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf5f00j5e5a504j",
+          "b": "0xc5f05j505aad4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 11.0
+        },
+        {
+          "a": "0x92k00j5k3fa04j",
+          "b": "0xf2k00j5e3f504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92100j5k3ia04j",
+          "b": "0xf2100j5e3i504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2400j5e30504j",
+          "b": "0x92400j5k30a04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92600j5k33a04j",
+          "b": "0xf2600j5e33504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92800j5k36a04j",
+          "b": "0xf2800j5e36504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2a00j5e39504j",
+          "b": "0x92a00j5k39a04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92c00j5k3ca04j",
+          "b": "0xf2c00j5e3c504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92e00j5k3fa04j",
+          "b": "0xf2e00j5e3f504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2g00j5e3i504j",
+          "b": "0x92g00j5k3ia04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92j00j5k30a04j",
+          "b": "0xf2j00j5e30504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf5000j5e53504j",
+          "b": "0xc5005j5053ad4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 11.0
+        },
+        {
+          "a": "0x92500j5k38a04j",
+          "b": "0xf2500j5e38504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2700j5e3b504j",
+          "b": "0x92700j5k3ba04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92900j5k3ea04j",
+          "b": "0xf2900j5e3e504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2b00j5e3h504j",
+          "b": "0x92b00j5k3ha04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf2d00j5e3k504j",
+          "b": "0x92d00j5k3ka04j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92g00j5k32a04j",
+          "b": "0xf2g00j5e32504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92i00j5k35a04j",
+          "b": "0xf2i00j5e35504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92k00j5k38a04j",
+          "b": "0xf2k00j5e38504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92100j5k3ba04j",
+          "b": "0xf2100j5e3b504j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf5300j5e5e504j",
+          "b": "0xc5305j505ead4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 11.0
+        },
+        {
+          "a": "0x92800j5k3ja04j",
+          "b": "0xf2802j5e3j5h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92b00j5k31a04j",
+          "b": "0xf2b02j5e315h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92d00j5k34a04j",
+          "b": "0xf2d02j5e345h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92f00j5k37a04j",
+          "b": "0xf2f02j5e375h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92h00j5k3aa04j",
+          "b": "0xf2h02j5e3a5h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92j00j5k3da04j",
+          "b": "0xf2j02j5e3d5h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92000j5k3ga04j",
+          "b": "0xf2002j5e3g5h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92200j5k3ja04j",
+          "b": "0xf2202j5e3j5h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92500j5k31a04j",
+          "b": "0xf2502j5e315h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf5700j5e54504j",
+          "b": "0xc5705j5054ad4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 11.0
+        },
+        {
+          "a": "0x92c00j5k39a04j",
+          "b": "0xf2c02j5e395h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92e00j5k3ca04j",
+          "b": "0xf2e02j5e3c5h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92g00j5k3fa04j",
+          "b": "0xf2g02j5e3f5h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92i00j5k3ia04j",
+          "b": "0xf2i02j5e3i5h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92000j5k30a04j",
+          "b": "0xf2002j5e305h4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 4.5
+        },
+        {
+          "a": "0xf5200j5e53504j",
+          "b": "0xc5205j5053ad4j",
+          "area_m2": 770.5738000000001,
+          "height_m": 11.0
+        }
+      ]
+    },
+    "eligible": false,
+    "exclusion_reason": "basic horizontal-storey scope or oblique geometry or no observable indirect seams; no inference outcomes inspected",
+    "selected": false
+  },
+  {
+    "case_id": "public_13",
+    "public_index": 13,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_13_out.geo": "eb83f2356ec0e8367bdab4f03203e61e7bae78f45d6777934b4c07f392a5470a",
+      "_13_topology.xml": "e4bba59c563dbecfd8c86bdd14f5ef20b02055e57aca4d961afa5cf7a50bfcc5",
+      "_13_.skp": "617432e9d7cf962b297902cc9a1eed5cbeff69e74208d5c7c44cf41b82c0c5c4",
+      "_13_in.geo": "6b5cec7dfb9a1521a4c21bf1c3d008d1884d0669c3c196b5fbaa961afab195a5"
+    },
+    "path": "data/raw/extracted/13/__temp/_13_in.geo",
+    "status": "audited",
+    "faces": 4377,
+    "storeys": 71,
+    "area_m2": 168479.84694758838,
+    "nonplanar_or_sloped_count": 566,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 16627.18396275964,
+    "supplied_output_quality": {
+      "valid": false,
+      "spaces": 280,
+      "issues": [
+        {
+          "a": "0xk1000ja1i0gg04",
+          "b": "0xb1000h95i0400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9
+        },
+        {
+          "a": "0xk1000ja1i0gg04",
+          "b": "0xb10004c5i04036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9
+        },
+        {
+          "a": "0xk1000ja1i0gg04",
+          "b": "0x310009d2i0408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.9
+        },
+        {
+          "a": "0xk1100ja1iigg04",
+          "b": "0xb1100h95ii400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9
+        },
+        {
+          "a": "0xk1100ja1iigg04",
+          "b": "0xb11004c5ii4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9
+        },
+        {
+          "a": "0xk1100ja1iigg04",
+          "b": "0x311009d2ii408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.9
+        },
+        {
+          "a": "0x3130e2dhhfcfgi",
+          "b": "0xb1300h95hf400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999995
+        },
+        {
+          "a": "0x3130e2dhhfcfgi",
+          "b": "0xb13004c5hf4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999995
+        },
+        {
+          "a": "0x3130e2dhhfcfgi",
+          "b": "0x313009d2hf408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999995
+        },
+        {
+          "a": "0x3150e2dhiccfgi",
+          "b": "0xb1500h95ic400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0x3150e2dhiccfgi",
+          "b": "0xb15004c5ic4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0x3150e2dhiccfgi",
+          "b": "0x315009d2ic408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0x3170e2dhi9cfgi",
+          "b": "0xb1700h95i9400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000004
+        },
+        {
+          "a": "0x3170e2dhi9cfgi",
+          "b": "0xb17004c5i94036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000004
+        },
+        {
+          "a": "0x3170e2dhi9cfgi",
+          "b": "0x317009d2i9408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.9000000000000004
+        },
+        {
+          "a": "0x3190e2dhh6cfgi",
+          "b": "0xb1900h95h6400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0x3190e2dhh6cfgi",
+          "b": "0xb19004c5h64036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0x3190e2dhh6cfgi",
+          "b": "0x319009d2h6408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg1e0kjb1iibbec",
+          "b": "0xb1e00h95ii400f",
+          "area_m2": 236.3064,
+          "height_m": 3.900000000000002
+        },
+        {
+          "a": "0xg1e0kjb1iibbec",
+          "b": "0xb1e004c5ii4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.900000000000002
+        },
+        {
+          "a": "0xg1e0kjb1iibbec",
+          "b": "0x31e009d2ii408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.900000000000002
+        },
+        {
+          "a": "0xg1g0kjb1hfbbec",
+          "b": "0xb1g00h95hf400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg1g0kjb1hfbbec",
+          "b": "0xb1g004c5hf4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg1g0kjb1hfbbec",
+          "b": "0x31g009d2hf408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xb1i00h95hc400f",
+          "b": "0xg1i0kjb1hcbbec",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xb1i004c5hc4036",
+          "b": "0xg1i0kjb1hcbbec",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0x31i009d2hc408k",
+          "b": "0xg1i0kjb1hcbbec",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg1k0kjb1h9bbec",
+          "b": "0xb1k00h95h9400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg1k0kjb1h9bbec",
+          "b": "0xb1k004c5h94036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg1k0kjb1h9bbec",
+          "b": "0x31k009d2h9408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg110kjb1i6bbec",
+          "b": "0xb1100h95i6400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg110kjb1i6bbec",
+          "b": "0xb11004c5i64036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg110kjb1i6bbec",
+          "b": "0x311009d2i6408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg130kjb1h3bbec",
+          "b": "0xb1300h95h3400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg130kjb1h3bbec",
+          "b": "0xb13004c5h34036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg130kjb1h3bbec",
+          "b": "0x313009d2h3408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg150kjb1h0bbec",
+          "b": "0xb1500h95h0400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg150kjb1h0bbec",
+          "b": "0xb15004c5h04036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg150kjb1h0bbec",
+          "b": "0x315009d2h0408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg160kjb1hibbec",
+          "b": "0xb1600h95hi400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg160kjb1hibbec",
+          "b": "0xb16004c5hi4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg160kjb1hibbec",
+          "b": "0x316009d2hi408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg180kjb1hfbbec",
+          "b": "0xb1800h95hf400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg180kjb1hfbbec",
+          "b": "0xb18004c5hf4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg180kjb1hfbbec",
+          "b": "0x318009d2hf408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999986
+        },
+        {
+          "a": "0xg1a0kjb1icbbec",
+          "b": "0xb1a00h95ic400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg1a0kjb1icbbec",
+          "b": "0xb1a004c5ic4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg1a0kjb1icbbec",
+          "b": "0x31a009d2ic408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xb1c00h95h9400f",
+          "b": "0xg1c0kjb1h9b2ec",
+          "area_m2": 236.3064,
+          "height_m": 3.8899999999999864
+        },
+        {
+          "a": "0xb1c004c5h94036",
+          "b": "0xg1c0kjb1h9b2ec",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8899999999999864
+        },
+        {
+          "a": "0x31c009d2h9408k",
+          "b": "0xg1c0kjb1h9b2ec",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8899999999999864
+        },
+        {
+          "a": "0xg1e0kjb1i5bjec",
+          "b": "0xb1e00h95i5400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9099999999999824
+        },
+        {
+          "a": "0xg1e0kjb1i5bjec",
+          "b": "0xb1e004c5i54036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9099999999999824
+        },
+        {
+          "a": "0xg1e0kjb1i5bjec",
+          "b": "0x31e009d2i5408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.9099999999999824
+        },
+        {
+          "a": "0xg1g0kjb1i3bbec",
+          "b": "0xb1g00h95i3400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1g0kjb1i3bbec",
+          "b": "0xb1g004c5i34036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1g0kjb1i3bbec",
+          "b": "0x31g009d2i3408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1i0kjb1h0bbec",
+          "b": "0xb1i00h95h0400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg1i0kjb1h0bbec",
+          "b": "0xb1i004c5h04036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg1i0kjb1h0bbec",
+          "b": "0x31i009d2h0408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg180kjb1i3bbec",
+          "b": "0xb1800h95i3400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg180kjb1i3bbec",
+          "b": "0xb18004c5i34036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg180kjb1i3bbec",
+          "b": "0x318009d2i3408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1a0kjb1h0bbec",
+          "b": "0xb1a00h95h0400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg1a0kjb1h0bbec",
+          "b": "0xb1a004c5h04036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg1a0kjb1h0bbec",
+          "b": "0x31a009d2h0408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999915
+        },
+        {
+          "a": "0xg1b0kjb1iibbec",
+          "b": "0xb1b00h95ii400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1b0kjb1iibbec",
+          "b": "0xb1b004c5ii4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1b0kjb1iibbec",
+          "b": "0x31b009d2ii408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1d0kjb1ifbbec",
+          "b": "0xb1d00h95if400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1d0kjb1ifbbec",
+          "b": "0xb1d004c5if4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1d0kjb1ifbbec",
+          "b": "0x31d009d2if408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1f0kjb1hcbbec",
+          "b": "0xb1f00h95hc400f",
+          "area_m2": 236.3064,
+          "height_m": 3.899999999999963
+        },
+        {
+          "a": "0xg1f0kjb1hcbbec",
+          "b": "0xb1f004c5hc4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.899999999999963
+        },
+        {
+          "a": "0xg1f0kjb1hcbbec",
+          "b": "0x31f009d2hc408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.899999999999963
+        },
+        {
+          "a": "0xg1h0kjb1h9b2ec",
+          "b": "0xb1h00h95h9400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8900000000000006
+        },
+        {
+          "a": "0xg1h0kjb1h9b2ec",
+          "b": "0xb1h004c5h94036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8900000000000006
+        },
+        {
+          "a": "0xg1h0kjb1h9b2ec",
+          "b": "0x31h009d2h9408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8900000000000006
+        },
+        {
+          "a": "0xg1j0kjb1i5bjec",
+          "b": "0xb1j00h95i5400f",
+          "area_m2": 236.3064,
+          "height_m": 3.909999999999968
+        },
+        {
+          "a": "0xg1j0kjb1i5bjec",
+          "b": "0xb1j004c5i54036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.909999999999968
+        },
+        {
+          "a": "0xg1j0kjb1i5bjec",
+          "b": "0x31j009d2i5408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.909999999999968
+        },
+        {
+          "a": "0xg100kjb1i3bbec",
+          "b": "0xb1000h95i3400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg100kjb1i3bbec",
+          "b": "0xb10004c5i34036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg100kjb1i3bbec",
+          "b": "0x310009d2i3408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg120kjb1i0bbec",
+          "b": "0xb1200h95i0400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg120kjb1i0bbec",
+          "b": "0xb12004c5i04036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg120kjb1i0bbec",
+          "b": "0x312009d2i0408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg130kjb1iibbec",
+          "b": "0xb1300h95ii400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg130kjb1iibbec",
+          "b": "0xb13004c5ii4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg130kjb1iibbec",
+          "b": "0x313009d2ii408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg150kjb1hfb2ec",
+          "b": "0xb1500h95hf400f",
+          "area_m2": 236.3064,
+          "height_m": 3.889999999999958
+        },
+        {
+          "a": "0xg150kjb1hfb2ec",
+          "b": "0xb15004c5hf4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.889999999999958
+        },
+        {
+          "a": "0xg150kjb1hfb2ec",
+          "b": "0x315009d2hf408k",
+          "area_m2": 65.64129999999994,
+          "height_m": 3.889999999999958
+        },
+        {
+          "a": "0xg190kjb1i9bbec",
+          "b": "0xb1900h95i9400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg190kjb1i9bbec",
+          "b": "0xb19004c5i94036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg1b0kjb1i6bbec",
+          "b": "0xb1b00h95i6400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1b0kjb1i6bbec",
+          "b": "0xb1b004c5i64036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1d0kjb1i3bbec",
+          "b": "0xb1d00h95i3400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg1d0kjb1i3bbec",
+          "b": "0xb1d004c5i34036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg1f0kjb1h0bbec",
+          "b": "0xb1f00h95h0400f",
+          "area_m2": 236.3064,
+          "height_m": 3.899999999999949
+        },
+        {
+          "a": "0xg1f0kjb1h0bbec",
+          "b": "0xb1f004c5h04036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.899999999999949
+        },
+        {
+          "a": "0xg1g0kjb1iibbec",
+          "b": "0xb1g00h95ii400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg1g0kjb1iibbec",
+          "b": "0xb1g004c5ii4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg1i0kjb1ifbbec",
+          "b": "0xb1i00h95if400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg1i0kjb1ifbbec",
+          "b": "0xb1i004c5if4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg1k0kjb1icbbec",
+          "b": "0xb1k00h95ic400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1k0kjb1icbbec",
+          "b": "0xb1k004c5ic4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg110kjb1i9bbec",
+          "b": "0xb1100h95i9400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg110kjb1i9bbec",
+          "b": "0xb11004c5i94036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xb1300h95h6400f",
+          "b": "0xg130kjb1h6bbec",
+          "area_m2": 236.3064,
+          "height_m": 3.899999999999949
+        },
+        {
+          "a": "0xb13004c5h64036",
+          "b": "0xg130kjb1h6bbec",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.899999999999949
+        },
+        {
+          "a": "0xg150kjb1i3bbec",
+          "b": "0xb1500h95i3400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg150kjb1i3bbec",
+          "b": "0xb15004c5i34036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1e0kjb1i9bbec",
+          "b": "0xb1e00h95i9400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1e0kjb1i9bbec",
+          "b": "0xb1e004c5i94036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1i0kjb1i3bbec",
+          "b": "0xb1i00h95i3400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1i0kjb1i3bbec",
+          "b": "0xb1i004c5i34036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1k0kjb1i0bbec",
+          "b": "0xb1k00h95i0400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg1k0kjb1i0bbec",
+          "b": "0xb1k004c5i04036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg100kjb1hibbec",
+          "b": "0xb1000h95hi400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg100kjb1hibbec",
+          "b": "0xb10004c5hi4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xf12090b4ifch12",
+          "b": "0xb1200h95if400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xf12090b4ifch12",
+          "b": "0xb12004c5if4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xg140kjb1icbbec",
+          "b": "0xb1400h95ic400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xg140kjb1icbbec",
+          "b": "0xb14004c5ic4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0x91609k9fi9f5bi",
+          "b": "0xb1600h95i9400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0x91609k9fi9f5bi",
+          "b": "0xb16004c5i94036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0x81809k9ci6f1bi",
+          "b": "0xb1800h95i6400f",
+          "area_m2": 236.3064,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0x81809k9ci6f1bi",
+          "b": "0xb18004c5i64036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.8999999999999773
+        },
+        {
+          "a": "0xb1a00h95h3400f",
+          "b": "0x71a09k9ah3f7ch",
+          "area_m2": 236.3064,
+          "height_m": 3.899999999999892
+        },
+        {
+          "a": "0xb1a004c5h34036",
+          "b": "0x71a09k9ah3f7ch",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.899999999999892
+        },
+        {
+          "a": "0x51c0909ji0gkbc",
+          "b": "0xb1c00h95i0400f",
+          "area_m2": 236.3064,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0x51c0909ji0gkbc",
+          "b": "0xb1c004c5i04036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.9000000000000057
+        },
+        {
+          "a": "0xb1d00h95ii400f",
+          "b": "0x41d0e0a1iii334",
+          "area_m2": 236.3064,
+          "height_m": 3.7888888888888914
+        },
+        {
+          "a": "0xb1d004c5ii4036",
+          "b": "0x41d0e0a1iii334",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.7888888888888914
+        },
+        {
+          "a": "0x41d0e0a1iii334",
+          "b": "0xb1f00h95hf400f",
+          "area_m2": 236.3064,
+          "height_m": 0.11111111111111427
+        },
+        {
+          "a": "0x41d0e0a1iii334",
+          "b": "0xb1f004c5hf4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 0.11111111111111427
+        },
+        {
+          "a": "0xb1f00h95hf400f",
+          "b": "0x01f0j1a7hff5a4",
+          "area_m2": 236.3064,
+          "height_m": 3.7566666666666606
+        },
+        {
+          "a": "0xb1f004c5hf4036",
+          "b": "0x01f0j1a7hff5a4",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.7566666666666606
+        },
+        {
+          "a": "0x01f0j1a7hff5a4",
+          "b": "0xb1h00h95ib400f",
+          "area_m2": 236.3064,
+          "height_m": 0.13333333333332575
+        },
+        {
+          "a": "0x01f0j1a7hff5a4",
+          "b": "0xb1h004c5ib4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 0.13333333333332575
+        },
+        {
+          "a": "0x91h0d07eibcda8",
+          "b": "0xb1h00h95ib400f",
+          "area_m2": 236.3064,
+          "height_m": 3.7016666666667106
+        },
+        {
+          "a": "0x91h0d07eibcda8",
+          "b": "0xb1h004c5ib4036",
+          "area_m2": 236.2916999999999,
+          "height_m": 3.7016666666667106
+        },
+        {
+          "a": "0xd1000i90i660jj",
+          "b": "0x210000bii66098",
+          "area_m2": 60.58648330501435,
+          "height_m": 3.900000000000034
+        },
+        {
+          "a": "0xd1000i90i660jj",
+          "b": "0x9100dj88i6j0ec",
+          "area_m2": 60.6250214293709,
+          "height_m": 3.794736842105351
+        },
+        {
+          "a": "0x210000bii66098",
+          "b": "0x9100dj88i6j0ec",
+          "area_m2": 60.58648330501435,
+          "height_m": 3.794736842105351
+        }
+      ]
+    },
+    "eligible": false,
+    "exclusion_reason": "basic horizontal-storey scope or oblique geometry or no observable indirect seams; no inference outcomes inspected",
+    "selected": false
+  },
+  {
+    "case_id": "public_14",
+    "public_index": 14,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_14_out.geo": "3e587388c04998911e6a69010e3a7f2497e3db5d2542060852385faa40d78892",
+      "_14_.skp": "21782d9212ac06fb6285057b19aa5f1603cb1cdd5971438afec33aaaf9459717",
+      "_14_in.geo": "7dfc92073b51f0b44682a8d4fed4823816546033ad01388ae1fa59e560ad950c",
+      "_14_topology.xml": "ddef9a01a4caf41c1536b9b23a9747b7417dd035e8c84ae319b7aadd1a62c9ac"
+    },
+    "path": "data/raw/extracted/14/__temp/_14_in.geo",
+    "status": "audited",
+    "faces": 5721,
+    "storeys": 56,
+    "area_m2": 151713.7738471227,
+    "nonplanar_or_sloped_count": 543,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 24669.140576644742,
+    "supplied_output_quality": {
+      "valid": false,
+      "spaces": 482,
+      "issues": [
+        {
+          "a": "0x92e007113f60d9",
+          "b": "0x92e007113f60d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5000000000000036
+        },
+        {
+          "a": "0x92g007113i60d9",
+          "b": "0x92g007113i60d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92j007113060d9",
+          "b": "0x92j007113060d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x920007113360d9",
+          "b": "0x920007113360d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x922007113660d9",
+          "b": "0x922007113660d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x924007113960d9",
+          "b": "0x924007113960d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x926007113c60d9",
+          "b": "0x926007113c60d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x928007113f60d9",
+          "b": "0x928007113f60d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.500000000000007
+        },
+        {
+          "a": "0x92a007113i60d9",
+          "b": "0x92a007113i60d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92d007113060d9",
+          "b": "0x92d007113060d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92f007113360d9",
+          "b": "0x92f007113360d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92h007113660d9",
+          "b": "0x92h007113660d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92j007113960d9",
+          "b": "0x92j007113960d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x920007113c60d9",
+          "b": "0x920007113c60d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x922007113f60d9",
+          "b": "0x922007113f60d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x924007113i60d9",
+          "b": "0x924007113i60d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x927007113060d9",
+          "b": "0x927007113060d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x929007113360d9",
+          "b": "0x929007113360d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92b007113660d9",
+          "b": "0x92b007113660d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92d007113960d9",
+          "b": "0x92d007113960d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92f007113c60d9",
+          "b": "0x92f007113c60d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92h007113f60d9",
+          "b": "0x92h007113f60d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.499999999999986
+        },
+        {
+          "a": "0x92j007113i60d9",
+          "b": "0x92j007113i60d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52104ikc304g7c",
+          "b": "0x52104e4c304fi9",
+          "area_m2": 0.027226246715251534,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x921007113060d9",
+          "b": "0x921007113060d9",
+          "area_m2": 631.2532999999996,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52500ikc26407c",
+          "b": "0x52504e4b264fi9",
+          "area_m2": 0.05415256032051019,
+          "height_m": 4.489999999999981
+        },
+        {
+          "a": "0x52704ikc384g7c",
+          "b": "0x52704e4b384gi9",
+          "area_m2": 0.02702623760298195,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x529000f73b50fb",
+          "b": "0x52900ikb3b407c",
+          "area_m2": 0.03772627256195743,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52900ikb3b407c",
+          "b": "0x52900e4a3b40i9",
+          "area_m2": 0.026926253934977495,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52b00ikb3e407c",
+          "b": "0x52b04e4a3e4gh9",
+          "area_m2": 0.026876241172072213,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52k040f5355gfa",
+          "b": "0xa2k09g2j355ak4",
+          "area_m2": 0.026676247530843966,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x521040f5385gfa",
+          "b": "0xa2109g3i386ac4",
+          "area_m2": 0.02662625581360345,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x525040f43e5ffa",
+          "b": "0x52504ik83e4f7b",
+          "area_m2": 0.02647631956232777,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x527000f43h50fa",
+          "b": "0xa2709g2g3h5aj4",
+          "area_m2": 0.026426246612086146,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52904ib93k5gj9",
+          "b": "0x7290e3a23k6688",
+          "area_m2": 0.02998840744956055,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52904dcg3k4g2i",
+          "b": "0x529047eh3k4g6a",
+          "area_m2": 0.04628717922248704,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x529040f43k5gfa",
+          "b": "0xa2900g2g3k50j4",
+          "area_m2": 0.02632626335795507,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x54e04e46654gh8",
+          "b": "0xa2i09g2d3b5bj4",
+          "area_m2": 111.4243400131086,
+          "height_m": 1.1250000000000284
+        },
+        {
+          "a": "0x52i040f33b5gea",
+          "b": "0xa2i09g2d3b5bj4",
+          "area_m2": 0.026076262579717735,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52k000f33e50ea",
+          "b": "0xa2k00g2d3e50j4",
+          "area_m2": 0.052052573010914926,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52k047eg3e4g6a",
+          "b": "0xa2k09kh03e6b6b",
+          "area_m2": 0.012787137262029714,
+          "height_m": 4.499999999999972
+        },
+        {
+          "a": "0x523040f23k5gea",
+          "b": "0xa2309g2c3k5bj3",
+          "area_m2": 0.025876274992953086,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x526042aa326gje",
+          "b": "0x526000f23250ea",
+          "area_m2": 0.01883224650322429,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x526000f23250ea",
+          "b": "0xa2604g2b325fi3",
+          "area_m2": 0.010801079894583232,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52800dcf35402i",
+          "b": "0x528007eg35406a",
+          "area_m2": 0.045987151008861894,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52c000f13b50e9",
+          "b": "0xa2c09g2a3b5ai3",
+          "area_m2": 0.02562625234897098,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52e040f13e5ge9",
+          "b": "0xa2e00g293e50i3",
+          "area_m2": 0.025576260977331344,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52g04dce3h4g2i",
+          "b": "0x52g047ef3h4g6a",
+          "area_m2": 0.045837142233144945,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x52g000f03h50e9",
+          "b": "0x52g00ik43h406a",
+          "area_m2": 0.025476343349774215,
+          "height_m": 4.5
+        },
+        {
+          "a": "0x92a007113960d9",
+          "b": "0x12a00ak139f0ca",
+          "area_m2": 631.2532999999997,
+          "height_m": 4.499999999999993
+        },
+        {
+          "a": "0x92c007113c60d9",
+          "b": "0x12c00ak13cf0ca",
+          "area_m2": 631.2532999999997,
+          "height_m": 4.499999999999989
+        }
+      ]
+    },
+    "eligible": false,
+    "exclusion_reason": "basic horizontal-storey scope or oblique geometry or no observable indirect seams; no inference outcomes inspected",
+    "selected": false
+  },
+  {
+    "case_id": "public_15",
+    "public_index": 15,
+    "source": "TransformationTestingDataset Figshare v1, additional numbered building archive",
+    "independent_reference_available": false,
+    "provenance_limit": "numbered public design model; XML/out.geo are supplied transformation outputs, not independently verified ground truth",
+    "files": {
+      "_15_topology.xml": "4c837246f4a4d31b9593433dde7baf26a2e80d13b4ea077d40968661ee641055",
+      "_15_in.geo": "7d07902182ef64559724e2cd766490995435916289989fa6126202681322305d",
+      "_15_.skp": "f4a0fdac03c6054a1144febbecb974add298cc3d5e38d84fd390a6c4fc7eeb72",
+      "_15_out.geo": "99b05f02392bb207a43e2e46a03f47eb36843bcea59b337f5f556ef0b3bad4bd"
+    },
+    "path": "data/raw/extracted/15/__temp/_15_in.geo",
+    "status": "audited",
+    "faces": 1179,
+    "storeys": 0,
+    "area_m2": 0,
+    "nonplanar_or_sloped_count": 50,
+    "horizontal_invalid_faces": [],
+    "horizontal_seam_m": 0,
+    "supplied_output_quality": {
+      "valid": false,
+      "spaces": 25,
+      "issues": [
+        {
+          "a": "0x00409agbf39b27",
+          "b": "0x004029gbgjc1k4",
+          "area_m2": 11.142050000000037,
+          "height_m": 0.07222222222222285
+        },
+        {
+          "a": "0x5142gf003j280k",
+          "b": "0x00501gk3ik8hce",
+          "area_m2": 2.1229999999999696,
+          "height_m": 0.0318181818181813
+        },
+        {
+          "a": "0x5142gf003j280k",
+          "b": "0x01502e422k7d4g",
+          "area_m2": 0.5100000000000191,
+          "height_m": 0.0318181818181813
+        },
+        {
+          "a": "0x00500bh1kk90j1",
+          "b": "0x00614ah66k6fhf",
+          "area_m2": 1.0533999999999886,
+          "height_m": 0.1144444444444428
+        },
+        {
+          "a": "0x005009h1kka0j2",
+          "b": "0x00614ah66k6fhf",
+          "area_m2": 1.4627999999999959,
+          "height_m": 0.10299999999999798
+        }
+      ]
+    },
+    "eligible": false,
+    "exclusion_reason": "basic horizontal-storey scope or oblique geometry or no observable indirect seams; no inference outcomes inspected",
+    "selected": false
+  }
+]

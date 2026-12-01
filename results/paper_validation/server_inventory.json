@@ -1,0 +1,30 @@
+{
+  "host": "ubuntuA6000",
+  "root": "/mnt/sda/ubuntu/lkx/papers/paper_fur",
+  "raw_roots": [
+    {
+      "server_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/data/paper_validation",
+      "files": 355,
+      "bytes": 11294191,
+      "copied_to_local_or_git": false
+    },
+    {
+      "server_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation",
+      "files": 14277,
+      "bytes": 15835436974,
+      "copied_to_local_or_git": false
+    }
+  ],
+  "lookup": {
+    "E1": "experiments/paper_validation/e1/<input>/<method>",
+    "E2": "experiments/paper_validation/e2/<input>/<goal_scope>/<strategy_budget>",
+    "E3": "experiments/paper_validation/e3/<input>/<event>/<before/full/incremental/flat_then_revision>",
+    "E4": "experiments/paper_validation/e4",
+    "models": "experiments/paper_validation/engineering_models/<case>/<role>",
+    "public": "experiments/paper_validation/public/<case>/<condition>",
+    "energy": "experiments/paper_validation/energy/<task>",
+    "solver_outputs": "experiments/paper_validation/energy_cache/<exact-content-signature>",
+    "preserved_development_drafts": "experiments/paper_validation/revisions"
+  },
+  "individual_checksums": "Input SHA in manifests, graph/state hashes in delivery_audit, exact IDF/weather/engine and SQL/hourly SHA in compact/unique_solver_audit.json"
+}

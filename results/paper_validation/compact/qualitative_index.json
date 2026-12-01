@@ -1,0 +1,53 @@
+[
+  {
+    "file": "figures/paper_validation/horizontal_expression.png",
+    "case_id": "paper_test_00",
+    "selection": "predeclared first fresh case",
+    "caption": "Observed walls black, apertures cyan, horizontal patches colored; source coverage equality audited before reconstruction."
+  },
+  {
+    "file": "figures/paper_validation/substitution_development.png",
+    "case_id": "1014_42_44_625_704",
+    "selection": "predeclared first original development / first fresh case, regardless outcome",
+    "caption": "Actual target-floor outputs. Red inferred physical walls; no improvement is hidden."
+  },
+  {
+    "file": "figures/paper_validation/substitution_independent.png",
+    "case_id": "paper_test_00",
+    "selection": "predeclared first original development / first fresh case, regardless outcome",
+    "caption": "Actual target-floor outputs. Red inferred physical walls; no improvement is hidden."
+  },
+  {
+    "file": "figures/paper_validation/minimal_support_geometry.png",
+    "case_id": "paper_test_05",
+    "goal": "goal:6f281878427b240cfef9",
+    "scope": "automatic",
+    "selection": "first measured multiple-minimal-set goal, otherwise first supported goal; illustration selection only",
+    "caption": "Displayed support geometries are computed from actual observations; minimal sets are rule-relative, not logical proof of physical existence."
+  },
+  {
+    "file": "figures/paper_validation/actual_dependency_update.png",
+    "case_id": "paper_test_00",
+    "event": "Remove Observation",
+    "selection": "predeclared first fresh event case",
+    "caption": "Physical geometry, spaces, boundaries, current knowledge states and actual exported IDFs are compared; engineering assembly remains whole-building."
+  },
+  {
+    "file": "figures/paper_validation/ambiguity_and_actual_thermal_demand.png",
+    "case_id": "identifiability_00",
+    "selection": "predeclared first known ambiguity family",
+    "caption": "Actual differential-operation annual Ideal Loads thermal demand, not HVAC electricity; both physical alternatives are controlled scenarios, not two predictions from one input."
+  },
+  {
+    "file": "figures/paper_validation/public_public_02.png",
+    "case_id": "public_02",
+    "selection": "smallest/largest complexity quantiles fixed before inference; controlled target floor shown",
+    "caption": "Actual public design input and reconstructed spaces at the controlled deletion floor. Black observed walls, red inferred walls, cyan apertures, colored spaces; colors are not cross-model identity labels. The supplied author conversion output is not treated as independent truth."
+  },
+  {
+    "file": "figures/paper_validation/public_public_10.png",
+    "case_id": "public_10",
+    "selection": "smallest/largest complexity quantiles fixed before inference; controlled target floor shown",
+    "caption": "Actual public design input and reconstructed spaces at the controlled deletion floor. Black observed walls, red inferred walls, cyan apertures, colored spaces; colors are not cross-model identity labels. The supplied author conversion output is not treated as independent truth."
+  }
+]

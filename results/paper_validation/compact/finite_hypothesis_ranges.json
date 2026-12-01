@@ -1,0 +1,434 @@
+[
+  {
+    "case_id": "identifiability_00",
+    "regime": "differential",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 2,
+    "geometry_hashes": {
+      "Reconstructed": "a0871e66f385eef8a0bdc6a9d958daa99e97dfc087b9c3f701fa4a3d6e86056e",
+      "Reference-Open": "a0871e66f385eef8a0bdc6a9d958daa99e97dfc087b9c3f701fa4a3d6e86056e",
+      "Reference-Partitioned": "41a1a2d63e5861b045c4089d57d05ea06278054c404865a8e26cff082e03d128"
+    },
+    "roles": [
+      "Reconstructed",
+      "Reference-Open",
+      "Reference-Partitioned"
+    ],
+    "min_annual_heat_plus_cool_kwh": 27654.600634804192,
+    "max_annual_heat_plus_cool_kwh": 30250.59476978549,
+    "range_kwh": 2595.994134981298,
+    "reference_annual_heat_plus_cool_kwh": null,
+    "reference_inside_finite_range": null,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 843.9018403662326,
+        "normalized_by_reference_annual": 0.05384290943879294,
+        "mean_common_zone_peak_range_kw": 1.6507825946563495,
+        "common_zones": 4
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 9235.582478923103,
+        "normalized_by_reference_annual": 0.6335640799336008,
+        "mean_common_zone_peak_range_kw": 3.958456556707992,
+        "common_zones": 4
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  },
+  {
+    "case_id": "identifiability_00",
+    "regime": "uniform",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 2,
+    "geometry_hashes": {
+      "Reconstructed": "a0871e66f385eef8a0bdc6a9d958daa99e97dfc087b9c3f701fa4a3d6e86056e",
+      "Reference-Open": "a0871e66f385eef8a0bdc6a9d958daa99e97dfc087b9c3f701fa4a3d6e86056e",
+      "Reference-Partitioned": "41a1a2d63e5861b045c4089d57d05ea06278054c404865a8e26cff082e03d128"
+    },
+    "roles": [
+      "Reconstructed",
+      "Reference-Open",
+      "Reference-Partitioned"
+    ],
+    "min_annual_heat_plus_cool_kwh": 46780.946073158324,
+    "max_annual_heat_plus_cool_kwh": 46846.536601130705,
+    "range_kwh": 65.5905279723811,
+    "reference_annual_heat_plus_cool_kwh": null,
+    "reference_inside_finite_range": null,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 370.9709776404907,
+        "normalized_by_reference_annual": 0.01570925223958393,
+        "mean_common_zone_peak_range_kw": 0.051231725240776904,
+        "common_zones": 4
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 298.18476087776617,
+        "normalized_by_reference_annual": 0.012871578409902181,
+        "mean_common_zone_peak_range_kw": 0.023600396968506132,
+        "common_zones": 4
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  },
+  {
+    "case_id": "identifiability_01",
+    "regime": "differential",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 2,
+    "geometry_hashes": {
+      "Reconstructed": "567f3959f0c0d1ef2c9e51ec227c5550176bf5b6b2785419539a028fb82cc30c",
+      "Reference-Open": "567f3959f0c0d1ef2c9e51ec227c5550176bf5b6b2785419539a028fb82cc30c",
+      "Reference-Partitioned": "82115c25c09419dfd7a0464899c1e068d14a6170a7c8f8afb3b3ce7ea124d4c8"
+    },
+    "roles": [
+      "Reconstructed",
+      "Reference-Open",
+      "Reference-Partitioned"
+    ],
+    "min_annual_heat_plus_cool_kwh": 34421.268441355714,
+    "max_annual_heat_plus_cool_kwh": 38223.23058319506,
+    "range_kwh": 3801.9621418393435,
+    "reference_annual_heat_plus_cool_kwh": null,
+    "reference_inside_finite_range": null,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 2206.3641596563766,
+        "normalized_by_reference_annual": 0.11555711540150568,
+        "mean_common_zone_peak_range_kw": 1.3677559845248872,
+        "common_zones": 4
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 11678.728811561596,
+        "normalized_by_reference_annual": 0.610494402506642,
+        "mean_common_zone_peak_range_kw": 4.864633166475971,
+        "common_zones": 4
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  },
+  {
+    "case_id": "identifiability_01",
+    "regime": "uniform",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 2,
+    "geometry_hashes": {
+      "Reconstructed": "567f3959f0c0d1ef2c9e51ec227c5550176bf5b6b2785419539a028fb82cc30c",
+      "Reference-Open": "567f3959f0c0d1ef2c9e51ec227c5550176bf5b6b2785419539a028fb82cc30c",
+      "Reference-Partitioned": "82115c25c09419dfd7a0464899c1e068d14a6170a7c8f8afb3b3ce7ea124d4c8"
+    },
+    "roles": [
+      "Reconstructed",
+      "Reference-Open",
+      "Reference-Partitioned"
+    ],
+    "min_annual_heat_plus_cool_kwh": 58658.35068097152,
+    "max_annual_heat_plus_cool_kwh": 58741.580252285086,
+    "range_kwh": 83.22957131356816,
+    "reference_annual_heat_plus_cool_kwh": null,
+    "reference_inside_finite_range": null,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 457.10613476733124,
+        "normalized_by_reference_annual": 0.015774550130063108,
+        "mean_common_zone_peak_range_kw": 0.06754195422520781,
+        "common_zones": 4
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 225.0774588167924,
+        "normalized_by_reference_annual": 0.007583240541443761,
+        "mean_common_zone_peak_range_kw": 0.012082079421414704,
+        "common_zones": 4
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  },
+  {
+    "case_id": "paper_test_00",
+    "regime": "differential",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 1,
+    "geometry_hashes": {
+      "Alternative": "8351f6468baa98a81f7daabc46d52a83f98fda14e68e1f450be3bcd83b8e00ad",
+      "Observed-Partial": "8351f6468baa98a81f7daabc46d52a83f98fda14e68e1f450be3bcd83b8e00ad",
+      "Reconstructed": "8351f6468baa98a81f7daabc46d52a83f98fda14e68e1f450be3bcd83b8e00ad"
+    },
+    "roles": [
+      "Alternative",
+      "Observed-Partial",
+      "Reconstructed"
+    ],
+    "min_annual_heat_plus_cool_kwh": 81206.15174857614,
+    "max_annual_heat_plus_cool_kwh": 81208.57176155169,
+    "range_kwh": 2.420012975548161,
+    "reference_annual_heat_plus_cool_kwh": 81512.27289674338,
+    "reference_inside_finite_range": false,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 25.12312284842318,
+        "normalized_by_reference_annual": 0.0008438216643824725,
+        "mean_common_zone_peak_range_kw": 0.0011998398639572084,
+        "common_zones": 30
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 7.780621519164555,
+        "normalized_by_reference_annual": 0.00015038141677150242,
+        "mean_common_zone_peak_range_kw": 0.00021098760813755466,
+        "common_zones": 30
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  },
+  {
+    "case_id": "paper_test_00",
+    "regime": "uniform",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 1,
+    "geometry_hashes": {
+      "Alternative": "8351f6468baa98a81f7daabc46d52a83f98fda14e68e1f450be3bcd83b8e00ad",
+      "Observed-Partial": "8351f6468baa98a81f7daabc46d52a83f98fda14e68e1f450be3bcd83b8e00ad",
+      "Reconstructed": "8351f6468baa98a81f7daabc46d52a83f98fda14e68e1f450be3bcd83b8e00ad"
+    },
+    "roles": [
+      "Alternative",
+      "Observed-Partial",
+      "Reconstructed"
+    ],
+    "min_annual_heat_plus_cool_kwh": 113686.5219367447,
+    "max_annual_heat_plus_cool_kwh": 113687.49129092362,
+    "range_kwh": 0.9693541789165465,
+    "reference_annual_heat_plus_cool_kwh": 113453.8409084892,
+    "reference_inside_finite_range": false,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 32.54660754409588,
+        "normalized_by_reference_annual": 0.0007367797043685624,
+        "mean_common_zone_peak_range_kw": 0.0006445717016283862,
+        "common_zones": 30
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 8.346124788158704,
+        "normalized_by_reference_annual": 0.00012046998338948142,
+        "mean_common_zone_peak_range_kw": 0.00016472323887712915,
+        "common_zones": 30
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  },
+  {
+    "case_id": "paper_test_04",
+    "regime": "differential",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 1,
+    "geometry_hashes": {
+      "Alternative": "9003f557d46ab868ff77a6dd66fe50ed2bd0d2e1f17ad3a5cef1370ee2c34f8d",
+      "Observed-Partial": "9003f557d46ab868ff77a6dd66fe50ed2bd0d2e1f17ad3a5cef1370ee2c34f8d",
+      "Reconstructed": "9003f557d46ab868ff77a6dd66fe50ed2bd0d2e1f17ad3a5cef1370ee2c34f8d"
+    },
+    "roles": [
+      "Alternative",
+      "Observed-Partial",
+      "Reconstructed"
+    ],
+    "min_annual_heat_plus_cool_kwh": 77936.16178540945,
+    "max_annual_heat_plus_cool_kwh": 77936.69524479148,
+    "range_kwh": 0.5334593820298323,
+    "reference_annual_heat_plus_cool_kwh": 78348.02097076825,
+    "reference_inside_finite_range": false,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 8.519598657759616,
+        "normalized_by_reference_annual": 0.00029122085969941124,
+        "mean_common_zone_peak_range_kw": 0.00038788591652669897,
+        "common_zones": 21
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 8.01260752804501,
+        "normalized_by_reference_annual": 0.00016321198997098325,
+        "mean_common_zone_peak_range_kw": 0.00012066748491759572,
+        "common_zones": 21
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  },
+  {
+    "case_id": "paper_test_04",
+    "regime": "uniform",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 1,
+    "geometry_hashes": {
+      "Alternative": "9003f557d46ab868ff77a6dd66fe50ed2bd0d2e1f17ad3a5cef1370ee2c34f8d",
+      "Observed-Partial": "9003f557d46ab868ff77a6dd66fe50ed2bd0d2e1f17ad3a5cef1370ee2c34f8d",
+      "Reconstructed": "9003f557d46ab868ff77a6dd66fe50ed2bd0d2e1f17ad3a5cef1370ee2c34f8d"
+    },
+    "roles": [
+      "Alternative",
+      "Observed-Partial",
+      "Reconstructed"
+    ],
+    "min_annual_heat_plus_cool_kwh": 113224.00509794148,
+    "max_annual_heat_plus_cool_kwh": 113224.74853608686,
+    "range_kwh": 0.7434381453786045,
+    "reference_annual_heat_plus_cool_kwh": 113293.42572168249,
+    "reference_inside_finite_range": false,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 13.825232191374653,
+        "normalized_by_reference_annual": 0.00031158361089307965,
+        "mean_common_zone_peak_range_kw": 0.000422703635988392,
+        "common_zones": 21
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 4.131012056347117,
+        "normalized_by_reference_annual": 5.99370017699542e-05,
+        "mean_common_zone_peak_range_kw": 7.436560296811412e-05,
+        "common_zones": 21
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  },
+  {
+    "case_id": "paper_test_08",
+    "regime": "differential",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 1,
+    "geometry_hashes": {
+      "Alternative": "c2ab5e144f79b79c92146f8f912483beb64e89eb4b63662243c117bab7c65631",
+      "Observed-Partial": "c2ab5e144f79b79c92146f8f912483beb64e89eb4b63662243c117bab7c65631",
+      "Reconstructed": "c2ab5e144f79b79c92146f8f912483beb64e89eb4b63662243c117bab7c65631"
+    },
+    "roles": [
+      "Alternative",
+      "Observed-Partial",
+      "Reconstructed"
+    ],
+    "min_annual_heat_plus_cool_kwh": 127826.93342020191,
+    "max_annual_heat_plus_cool_kwh": 127828.06744068718,
+    "range_kwh": 1.1340204852749594,
+    "reference_annual_heat_plus_cool_kwh": 128966.53337710688,
+    "reference_inside_finite_range": false,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 12.11035350169891,
+        "normalized_by_reference_annual": 0.0002644677416608168,
+        "mean_common_zone_peak_range_kw": 0.0005494944394891569,
+        "common_zones": 19
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 13.20343621928646,
+        "normalized_by_reference_annual": 0.00015874263013689394,
+        "mean_common_zone_peak_range_kw": 0.0002588218192073391,
+        "common_zones": 19
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  },
+  {
+    "case_id": "paper_test_08",
+    "regime": "uniform",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 1,
+    "geometry_hashes": {
+      "Alternative": "c2ab5e144f79b79c92146f8f912483beb64e89eb4b63662243c117bab7c65631",
+      "Observed-Partial": "c2ab5e144f79b79c92146f8f912483beb64e89eb4b63662243c117bab7c65631",
+      "Reconstructed": "c2ab5e144f79b79c92146f8f912483beb64e89eb4b63662243c117bab7c65631"
+    },
+    "roles": [
+      "Alternative",
+      "Observed-Partial",
+      "Reconstructed"
+    ],
+    "min_annual_heat_plus_cool_kwh": 189520.02436088986,
+    "max_annual_heat_plus_cool_kwh": 189520.25034007587,
+    "range_kwh": 0.22597918601240963,
+    "reference_annual_heat_plus_cool_kwh": 189490.01565971578,
+    "reference_inside_finite_range": false,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 17.331013537445642,
+        "normalized_by_reference_annual": 0.00024305467489560518,
+        "mean_common_zone_peak_range_kw": 0.0006046483376335001,
+        "common_zones": 19
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 8.867330454029343,
+        "normalized_by_reference_annual": 7.502922758227059e-05,
+        "mean_common_zone_peak_range_kw": 0.00015106187604989842,
+        "common_zones": 19
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  },
+  {
+    "case_id": "paper_test_10",
+    "regime": "differential",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 1,
+    "geometry_hashes": {
+      "Alternative": "2442a7f7bb699c2522e42ea9441dfd1e2e75c7383fd630b562454185bd8d4e15",
+      "Observed-Partial": "2442a7f7bb699c2522e42ea9441dfd1e2e75c7383fd630b562454185bd8d4e15",
+      "Reconstructed": "2442a7f7bb699c2522e42ea9441dfd1e2e75c7383fd630b562454185bd8d4e15"
+    },
+    "roles": [
+      "Alternative",
+      "Observed-Partial",
+      "Reconstructed"
+    ],
+    "min_annual_heat_plus_cool_kwh": 93515.73314240697,
+    "max_annual_heat_plus_cool_kwh": 93554.10467671964,
+    "range_kwh": 38.37153431266779,
+    "reference_annual_heat_plus_cool_kwh": 95414.51291634204,
+    "reference_inside_finite_range": false,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 23.102860926285217,
+        "normalized_by_reference_annual": 0.0006720706379046973,
+        "mean_common_zone_peak_range_kw": 0.0005307222624784632,
+        "common_zones": 30
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 63.30773832524153,
+        "normalized_by_reference_annual": 0.0010371708937041576,
+        "mean_common_zone_peak_range_kw": 0.002028109568692693,
+        "common_zones": 30
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  },
+  {
+    "case_id": "paper_test_10",
+    "regime": "uniform",
+    "hypothesis_memberships": 3,
+    "unique_thermal_geometries": 1,
+    "geometry_hashes": {
+      "Alternative": "2442a7f7bb699c2522e42ea9441dfd1e2e75c7383fd630b562454185bd8d4e15",
+      "Observed-Partial": "2442a7f7bb699c2522e42ea9441dfd1e2e75c7383fd630b562454185bd8d4e15",
+      "Reconstructed": "2442a7f7bb699c2522e42ea9441dfd1e2e75c7383fd630b562454185bd8d4e15"
+    },
+    "roles": [
+      "Alternative",
+      "Observed-Partial",
+      "Reconstructed"
+    ],
+    "min_annual_heat_plus_cool_kwh": 134059.77033190435,
+    "max_annual_heat_plus_cool_kwh": 134093.33330484186,
+    "range_kwh": 33.562972937506856,
+    "reference_annual_heat_plus_cool_kwh": 134371.88510180765,
+    "reference_inside_finite_range": false,
+    "common_zone_spans": {
+      "heating": {
+        "sum_common_zone_annual_ranges_kwh": 34.67743939693946,
+        "normalized_by_reference_annual": 0.0006664599008498032,
+        "mean_common_zone_peak_range_kw": 0.0004821763034962549,
+        "common_zones": 30
+      },
+      "cooling": {
+        "sum_common_zone_annual_ranges_kwh": 71.35054661108666,
+        "normalized_by_reference_annual": 0.0008665399976178641,
+        "mean_common_zone_peak_range_kw": 0.0005902113584180283,
+        "common_zones": 30
+      }
+    },
+    "interpretation": "finite declared hypotheses; complete reference excluded for fresh cases; controlled Open/Partitioned scenarios included for ambiguity study; not confidence interval or exhaustive bound"
+  }
+]

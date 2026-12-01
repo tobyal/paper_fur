@@ -1,0 +1,55 @@
+{
+  "created_utc": "2026-12-01T13:00:11.674608+00:00",
+  "method_freeze_sha256": "d9ec35029bdd195d0335bad172c8f2f3d8b16a569b0d854c9fa4d8f0fa77cc57",
+  "adapter_sha256": "b30568b4c058ca38afe27a1e658b98293d94a91d8a399f6fb891c887e3bd5d6e",
+  "original_module_sha256": "20a39054c1c1aeaad19d7623a28256ee65acf12eecc237d9e208299883e51cf2",
+  "original_method_sha256": "7b5a242e53c9c61b2bb91352a85b93fe2047ba595f84daaf8d0b1c5b34fce131",
+  "revised_method_sha256": "22c3270b0dd08a95b088c8a7c36e458e175577462b630c64408c112e20fa0644",
+  "scope": "public_10 only; E1-E5 and other public cases remain original frozen execution",
+  "reason": "Move the existing empty-support guard before expensive argument evaluation; no evidence records added/deleted beyond the same pre-existing guard",
+  "post_freeze_runtime_revision": true,
+  "no_model_threshold_domain_or_geometry_change": true,
+  "equivalence_checks": [
+    {
+      "input": "public_02 original",
+      "prepared_sha256": "44855772a19bf6951d29153495891ada234e0c030902a6bca4063ef7876a30eb",
+      "candidate_queries": 102,
+      "record_values_and_order_identical": true,
+      "original_seconds": 5.973210534080863,
+      "short_circuit_seconds": 5.974288249388337
+    },
+    {
+      "input": "public_02 controlled",
+      "prepared_sha256": "f83563bd35453b46017bf435eaa08b5d451da19d0836b69810496599ada8bd2f",
+      "candidate_queries": 146,
+      "record_values_and_order_identical": true,
+      "original_seconds": 7.8620257172733545,
+      "short_circuit_seconds": 7.8934486117213964
+    },
+    {
+      "input": "public_10 original",
+      "prepared_sha256": "c3873697b5d7703c01561ac2dafae539439e47d63731b8eb7f7b56824ee7b443",
+      "candidate_queries": 7,
+      "record_values_and_order_identical": true,
+      "original_seconds": 7.803993200883269,
+      "short_circuit_seconds": 2.5706601087003946
+    },
+    {
+      "input": "new grid fixed result",
+      "prepared_sha256": "afa592e99c6f3d544b4298f945dda48ba40e51833a225bcba2f61b7525851724",
+      "candidate_queries": 4,
+      "record_values_and_order_identical": true,
+      "original_seconds": 0.15720847062766552,
+      "short_circuit_seconds": 0.06883143819868565
+    }
+  ],
+  "cached_original_preparation": {
+    "path": "experiments/paper_validation/public/public_10/original/prepared.json",
+    "sha256": "c3873697b5d7703c01561ac2dafae539439e47d63731b8eb7f7b56824ee7b443",
+    "source_path": "data/raw/extracted/10/__temp/_10_in.geo",
+    "source_sha256": "75ea9c383cf454fa10fdec4fc7ed1ebbfe84b79e15758530821c7f6d7ec137af",
+    "source_faces_digest": "e02340d88d04ff48ab5b871ad9a500a5ee92fa0ab5a9158c6c385e5fa439e293",
+    "reuse_policy": "same frozen preparation computed before the runtime revision; exact source and preparation hashes checked; no result inferred from partial run"
+  },
+  "interrupted_original_attempt": "original public_10 process was active in applicability classification; prepared geometry retained; no completed reconstruction result existed"
+}

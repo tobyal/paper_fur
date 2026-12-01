@@ -1,0 +1,722 @@
+[
+  {
+    "case_id": "1014_42_44_625_704",
+    "goal_id": "goal:01f4c0923c90ec01665d",
+    "scope": "automatic",
+    "goal_geometrically_true": false,
+    "floor": 5,
+    "candidate_ids": [
+      156,
+      157
+    ],
+    "minimal_support_sets": [],
+    "nonmonotonic_transitions": []
+  },
+  {
+    "case_id": "1014_42_44_625_704",
+    "goal_id": "goal:09c84b72acd6dfe80a58",
+    "scope": "automatic",
+    "goal_geometrically_true": false,
+    "floor": 2,
+    "candidate_ids": [
+      77,
+      99
+    ],
+    "minimal_support_sets": [],
+    "nonmonotonic_transitions": []
+  },
+  {
+    "case_id": "1014_42_44_625_704",
+    "goal_id": "goal:0c3ff1a572778e249dd4",
+    "scope": "automatic",
+    "goal_geometrically_true": false,
+    "floor": 3,
+    "candidate_ids": [
+      110,
+      111
+    ],
+    "minimal_support_sets": [],
+    "nonmonotonic_transitions": []
+  },
+  {
+    "case_id": "6096_25_22_849_339",
+    "goal_id": "goal:b049d0b0324df228913f",
+    "scope": "automatic",
+    "goal_geometrically_true": false,
+    "floor": 0,
+    "candidate_ids": [
+      19
+    ],
+    "minimal_support_sets": [],
+    "nonmonotonic_transitions": []
+  },
+  {
+    "case_id": "6096_25_22_849_339",
+    "goal_id": "goal:b049d0b0324df228913f",
+    "scope": "automatic",
+    "goal_geometrically_true": false,
+    "floor": 0,
+    "candidate_ids": [
+      19
+    ],
+    "minimal_support_sets": [],
+    "nonmonotonic_transitions": []
+  },
+  {
+    "case_id": "6096_25_22_849_339",
+    "goal_id": "goal:005ee8b45bbadbf510d7",
+    "scope": "automatic",
+    "goal_geometrically_true": false,
+    "floor": 6,
+    "candidate_ids": [
+      258,
+      259
+    ],
+    "minimal_support_sets": [],
+    "nonmonotonic_transitions": []
+  },
+  {
+    "case_id": "v6_test_12",
+    "goal_id": "goal:01115ac3ef872beb788c",
+    "scope": "automatic",
+    "goal_geometrically_true": true,
+    "floor": 1,
+    "candidate_ids": [
+      6
+    ],
+    "minimal_support_sets": [
+      [
+        "cross"
+      ]
+    ],
+    "nonmonotonic_transitions": [
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "v6_test_12",
+    "goal_id": "goal:0e1676ffac3305a3a76e",
+    "scope": "automatic",
+    "goal_geometrically_true": false,
+    "floor": 0,
+    "candidate_ids": [
+      2
+    ],
+    "minimal_support_sets": [],
+    "nonmonotonic_transitions": []
+  },
+  {
+    "case_id": "v6_test_12",
+    "goal_id": "goal:2f2f2e0911d0b6cd4aae",
+    "scope": "automatic",
+    "goal_geometrically_true": true,
+    "floor": 1,
+    "candidate_ids": [
+      7
+    ],
+    "minimal_support_sets": [],
+    "nonmonotonic_transitions": []
+  },
+  {
+    "case_id": "v6_test_12",
+    "goal_id": "goal:01115ac3ef872beb788c",
+    "scope": "evaluation_supplied_true_target",
+    "goal_geometrically_true": true,
+    "floor": 1,
+    "candidate_ids": [
+      6
+    ],
+    "minimal_support_sets": [
+      [
+        "cross"
+      ]
+    ],
+    "nonmonotonic_transitions": [
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "v6_test_13",
+    "goal_id": "goal:168db9b26dcddd5745fa",
+    "scope": "automatic",
+    "goal_geometrically_true": false,
+    "floor": 3,
+    "candidate_ids": [
+      19
+    ],
+    "minimal_support_sets": [],
+    "nonmonotonic_transitions": []
+  },
+  {
+    "case_id": "v6_test_13",
+    "goal_id": "goal:2e59ffdf9c7ae624f425",
+    "scope": "automatic",
+    "goal_geometrically_true": true,
+    "floor": 1,
+    "candidate_ids": [
+      7
+    ],
+    "minimal_support_sets": [
+      [
+        "horizontal"
+      ],
+      [
+        "cross"
+      ]
+    ],
+    "nonmonotonic_transitions": [
+      {
+        "smaller": [
+          "horizontal"
+        ],
+        "larger": [
+          "horizontal",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal"
+        ],
+        "larger": [
+          "horizontal",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "v6_test_13",
+    "goal_id": "goal:2e86d2d4c8b24b16b244",
+    "scope": "automatic",
+    "goal_geometrically_true": true,
+    "floor": 1,
+    "candidate_ids": [
+      9
+    ],
+    "minimal_support_sets": [],
+    "nonmonotonic_transitions": []
+  },
+  {
+    "case_id": "v6_test_13",
+    "goal_id": "goal:2e59ffdf9c7ae624f425",
+    "scope": "evaluation_supplied_true_target",
+    "goal_geometrically_true": true,
+    "floor": 1,
+    "candidate_ids": [
+      7
+    ],
+    "minimal_support_sets": [
+      [
+        "horizontal"
+      ],
+      [
+        "cross"
+      ]
+    ],
+    "nonmonotonic_transitions": [
+      {
+        "smaller": [
+          "horizontal"
+        ],
+        "larger": [
+          "horizontal",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal"
+        ],
+        "larger": [
+          "horizontal",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      },
+      {
+        "smaller": [
+          "horizontal",
+          "cross",
+          "opening"
+        ],
+        "larger": [
+          "horizontal",
+          "cross",
+          "connection",
+          "opening"
+        ]
+      }
+    ]
+  }
+]

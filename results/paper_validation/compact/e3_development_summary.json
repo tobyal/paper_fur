@@ -1,0 +1,339 @@
+{
+  "events": 24,
+  "successful": 24,
+  "groups": [
+    {
+      "event": "Add Cross-storey Evidence",
+      "planned": 4,
+      "ok": 4,
+      "geometry_equal": 4,
+      "knowledge_states_equal": 4,
+      "idf_equal": 4,
+      "unaffected_preserved": 4,
+      "full_recomputed": 129.0,
+      "incremental_recomputed": 33.25,
+      "full_evidence_seconds": 13.91794116096571,
+      "incremental_evidence_seconds": 8.737667959183455,
+      "kg_management_seconds": 0.8496561986394227,
+      "shared_preprocessing_seconds": 0.0728579186834395,
+      "shared_feature_recomputations": 0.0,
+      "full_assembly_seconds": 23.75568483583629,
+      "incremental_assembly_seconds": 22.119037738069892,
+      "affected_identification_recall": 1.0
+    },
+    {
+      "event": "Add Direct Wall Observation",
+      "planned": 4,
+      "ok": 4,
+      "geometry_equal": 4,
+      "knowledge_states_equal": 4,
+      "idf_equal": 4,
+      "unaffected_preserved": 4,
+      "full_recomputed": 129.0,
+      "incremental_recomputed": 65.25,
+      "full_evidence_seconds": 10.581983745563775,
+      "incremental_evidence_seconds": 14.75860093254596,
+      "kg_management_seconds": 3.78300792677328,
+      "shared_preprocessing_seconds": 6.04168565524742,
+      "shared_feature_recomputations": 129.0,
+      "full_assembly_seconds": 30.333315814845264,
+      "incremental_assembly_seconds": 32.282608235254884,
+      "affected_identification_recall": 1.0
+    },
+    {
+      "event": "Add Horizontal Evidence",
+      "planned": 4,
+      "ok": 4,
+      "geometry_equal": 4,
+      "knowledge_states_equal": 4,
+      "idf_equal": 4,
+      "unaffected_preserved": 4,
+      "full_recomputed": 129.0,
+      "incremental_recomputed": 33.25,
+      "full_evidence_seconds": 13.253086693119258,
+      "incremental_evidence_seconds": 10.370612471364439,
+      "kg_management_seconds": 1.0586283192969859,
+      "shared_preprocessing_seconds": 0.30238650599494576,
+      "shared_feature_recomputations": 0.0,
+      "full_assembly_seconds": 26.798734423238784,
+      "incremental_assembly_seconds": 23.254187603946775,
+      "affected_identification_recall": 1.0
+    },
+    {
+      "event": "Duplicate Evidence",
+      "planned": 4,
+      "ok": 4,
+      "geometry_equal": 4,
+      "knowledge_states_equal": 4,
+      "idf_equal": 4,
+      "unaffected_preserved": 4,
+      "full_recomputed": 129.0,
+      "incremental_recomputed": 0.0,
+      "full_evidence_seconds": 10.803461393807083,
+      "incremental_evidence_seconds": 6.924884630832821,
+      "kg_management_seconds": 0.0,
+      "shared_preprocessing_seconds": 0.044899214059114456,
+      "shared_feature_recomputations": 0.0,
+      "full_assembly_seconds": 25.211336141452193,
+      "incremental_assembly_seconds": 25.927938697393984,
+      "affected_identification_recall": 1.0
+    },
+    {
+      "event": "Invalidate Evidence Condition",
+      "planned": 4,
+      "ok": 4,
+      "geometry_equal": 4,
+      "knowledge_states_equal": 4,
+      "idf_equal": 4,
+      "unaffected_preserved": 4,
+      "full_recomputed": 129.0,
+      "incremental_recomputed": 33.25,
+      "full_evidence_seconds": 12.501094243023545,
+      "incremental_evidence_seconds": 10.326442564837635,
+      "kg_management_seconds": 2.8184259817935526,
+      "shared_preprocessing_seconds": 0.06501354975625873,
+      "shared_feature_recomputations": 0.0,
+      "full_assembly_seconds": 22.656198171898723,
+      "incremental_assembly_seconds": 21.15465509193018,
+      "affected_identification_recall": 1.0
+    },
+    {
+      "event": "Remove Observation",
+      "planned": 4,
+      "ok": 4,
+      "geometry_equal": 4,
+      "knowledge_states_equal": 4,
+      "idf_equal": 4,
+      "unaffected_preserved": 4,
+      "full_recomputed": 129.0,
+      "incremental_recomputed": 65.25,
+      "full_evidence_seconds": 12.060073477216065,
+      "incremental_evidence_seconds": 12.477021923754364,
+      "kg_management_seconds": 2.408359370660037,
+      "shared_preprocessing_seconds": 6.31855993764475,
+      "shared_feature_recomputations": 129.0,
+      "full_assembly_seconds": 24.765951517038047,
+      "incremental_assembly_seconds": 20.439922087825835,
+      "affected_identification_recall": 1.0
+    }
+  ],
+  "paired_cost_effects": [
+    {
+      "event": "Add Cross-storey Evidence",
+      "contrast": "incremental minus full",
+      "component": "evidence_seconds",
+      "buildings": 4,
+      "mean": -5.180273201782256,
+      "sd": 8.478480955180032,
+      "ci95": [
+        -12.890617036726326,
+        0.6042733965441585
+      ],
+      "building_values": {
+        "1014_42_44_625_704": -4.569709174335003,
+        "6096_25_22_849_339": -17.35993042588234,
+        "v6_test_12": 0.5173231307417154,
+        "v6_test_13": 0.6912236623466015
+      }
+    },
+    {
+      "event": "Add Cross-storey Evidence",
+      "contrast": "incremental minus full",
+      "component": "assembly_seconds",
+      "buildings": 4,
+      "mean": -1.6366470977663994,
+      "sd": 4.8360199412409655,
+      "ci95": [
+        -6.466450016479939,
+        1.9081829790957272
+      ],
+      "building_values": {
+        "1014_42_44_625_704": -8.556689158082008,
+        "6096_25_22_849_339": -0.5076159201562405,
+        "v6_test_12": -0.1957325916737318,
+        "v6_test_13": 2.713449278846383
+      }
+    },
+    {
+      "event": "Add Direct Wall Observation",
+      "contrast": "incremental minus full",
+      "component": "evidence_seconds",
+      "buildings": 4,
+      "mean": 4.176617186982185,
+      "sd": 4.447789458651359,
+      "ci95": [
+        1.7342238202691078,
+        8.575425709132105
+      ],
+      "building_values": {
+        "1014_42_44_625_704": 1.6587190553545952,
+        "6096_25_22_849_339": 10.8306580837816,
+        "v6_test_12": 1.8097285851836205,
+        "v6_test_13": 2.407363023608923
+      }
+    },
+    {
+      "event": "Add Direct Wall Observation",
+      "contrast": "incremental minus full",
+      "component": "assembly_seconds",
+      "buildings": 4,
+      "mean": 1.9492924204096198,
+      "sd": 4.461650300761785,
+      "ci95": [
+        -1.0979377864859998,
+        6.43616566574201
+      ],
+      "building_values": {
+        "1014_42_44_625_704": 8.457964301109314,
+        "6096_25_22_849_339": -1.6800933834165335,
+        "v6_test_12": 0.3707697596400976,
+        "v6_test_13": 0.6485290043056011
+      }
+    },
+    {
+      "event": "Add Horizontal Evidence",
+      "contrast": "incremental minus full",
+      "component": "evidence_seconds",
+      "buildings": 4,
+      "mean": -2.882474221754819,
+      "sd": 5.348376608801078,
+      "ci95": [
+        -7.289310196880251,
+        1.2328967303037643
+      ],
+      "building_values": {
+        "1014_42_44_625_704": -4.035501584410667,
+        "6096_25_22_849_339": -9.960188763216138,
+        "v6_test_12": 0.723325502127409,
+        "v6_test_13": 1.7424679584801197
+      }
+    },
+    {
+      "event": "Add Horizontal Evidence",
+      "contrast": "incremental minus full",
+      "component": "assembly_seconds",
+      "buildings": 4,
+      "mean": -3.544546819292009,
+      "sd": 4.0729410599189455,
+      "ci95": [
+        -7.039281141012907,
+        -0.049812497571110725
+      ],
+      "building_values": {
+        "1014_42_44_625_704": -6.380705704912543,
+        "6096_25_22_849_339": -7.697856577113271,
+        "v6_test_12": -0.20217966102063656,
+        "v6_test_13": 0.10255466587841511
+      }
+    },
+    {
+      "event": "Duplicate Evidence",
+      "contrast": "incremental minus full",
+      "component": "evidence_seconds",
+      "buildings": 4,
+      "mean": -3.8785767629742622,
+      "sd": 5.4441163933879935,
+      "ci95": [
+        -8.701444736216217,
+        -0.00011839624494314194
+      ],
+      "building_values": {
+        "1014_42_44_625_704": -3.969845987856388,
+        "6096_25_22_849_339": -11.544224271550775,
+        "v6_test_12": 0.1728693377226591,
+        "v6_test_13": -0.1731061302125454
+      }
+    },
+    {
+      "event": "Duplicate Evidence",
+      "contrast": "incremental minus full",
+      "component": "assembly_seconds",
+      "buildings": 4,
+      "mean": 0.7166025559417903,
+      "sd": 2.1767131869485574,
+      "ci95": [
+        -0.7735167318023741,
+        2.8718339847400784
+      ],
+      "building_values": {
+        "1014_42_44_625_704": 3.8700794707983732,
+        "6096_25_22_849_339": -1.1066500768065453,
+        "v6_test_12": -0.12290247343480587,
+        "v6_test_13": 0.22588330321013927
+      }
+    },
+    {
+      "event": "Invalidate Evidence Condition",
+      "contrast": "incremental minus full",
+      "component": "evidence_seconds",
+      "buildings": 4,
+      "mean": -2.17465167818591,
+      "sd": 5.5551473147412995,
+      "ci95": [
+        -7.0390499625355005,
+        1.8675562422722578
+      ],
+      "building_values": {
+        "1014_42_44_625_704": -2.544966684654355,
+        "6096_25_22_849_339": -9.8887525126338,
+        "v6_test_12": 1.5100576877593994,
+        "v6_test_13": 2.225054796785116
+      }
+    },
+    {
+      "event": "Invalidate Evidence Condition",
+      "contrast": "incremental minus full",
+      "component": "assembly_seconds",
+      "buildings": 4,
+      "mean": -1.5015430799685419,
+      "sd": 2.0003616118954843,
+      "ci95": [
+        -3.206111474893987,
+        0.20302531495690346
+      ],
+      "building_values": {
+        "1014_42_44_625_704": -2.864050976932049,
+        "6096_25_22_849_339": -3.5481719728559256,
+        "v6_test_12": -0.06911005079746246,
+        "v6_test_13": 0.4751606807112694
+      }
+    },
+    {
+      "event": "Remove Observation",
+      "contrast": "incremental minus full",
+      "component": "evidence_seconds",
+      "buildings": 4,
+      "mean": 0.4169484465382993,
+      "sd": 3.6068953885527604,
+      "ci95": [
+        -2.9052620539441705,
+        3.1713364426977932
+      ],
+      "building_values": {
+        "1014_42_44_625_704": 0.2792290449142456,
+        "6096_25_22_849_339": -4.437120357528329,
+        "v6_test_12": 1.6903128568083048,
+        "v6_test_13": 4.135372241958976
+      }
+    },
+    {
+      "event": "Remove Observation",
+      "contrast": "incremental minus full",
+      "component": "assembly_seconds",
+      "buildings": 4,
+      "mean": -4.326029429212213,
+      "sd": 7.903598399390125,
+      "ci95": [
+        -12.009407490957528,
+        0.3775266669690609
+      ],
+      "building_values": {
+        "1014_42_44_625_704": -2.001436371356249,
+        "6096_25_22_849_339": -16.057734679430723,
+        "v6_test_12": 0.13557407446205616,
+        "v6_test_13": 0.6194792594760656
+      }
+    }
+  ],
+  "scope": "fixed candidates/domain; family-access/condition changes and two physical observation edits; global feature/Cell refresh shared for physical edits, whole-building canonical assembly for every method"
+}

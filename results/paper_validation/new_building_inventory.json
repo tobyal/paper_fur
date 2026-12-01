@@ -1,0 +1,126 @@
+{
+  "spec": {
+    "buildings": 12,
+    "seed_base": 9201001,
+    "seed_step": 103,
+    "generator": "4 repeated orthogonal grid + 4 repeated corridor + 2 locally varying corridor + 2 weakly repeating grid",
+    "storeys": 3,
+    "removal_fraction": 0.3,
+    "target_floor": 1,
+    "interventions": [
+      "actual_R1",
+      "actual_R2",
+      "actual_R3",
+      "actual_R4",
+      "actual_Arbitrary",
+      "access_R1",
+      "access_R2",
+      "access_R3",
+      "access_R4"
+    ],
+    "representation_seed": 9151
+  },
+  "sources": [
+    {
+      "case_id": "paper_test_00",
+      "clean": "data/paper_validation/independent/paper_test_00/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_00/reference.json",
+      "generator": "grid",
+      "seed": 9201001
+    },
+    {
+      "case_id": "paper_test_01",
+      "clean": "data/paper_validation/independent/paper_test_01/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_01/reference.json",
+      "generator": "grid",
+      "seed": 9201104
+    },
+    {
+      "case_id": "paper_test_02",
+      "clean": "data/paper_validation/independent/paper_test_02/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_02/reference.json",
+      "generator": "grid",
+      "seed": 9201207
+    },
+    {
+      "case_id": "paper_test_03",
+      "clean": "data/paper_validation/independent/paper_test_03/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_03/reference.json",
+      "generator": "grid",
+      "seed": 9201310
+    },
+    {
+      "case_id": "paper_test_04",
+      "clean": "data/paper_validation/independent/paper_test_04/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_04/reference.json",
+      "generator": "corridor",
+      "seed": 9201413
+    },
+    {
+      "case_id": "paper_test_05",
+      "clean": "data/paper_validation/independent/paper_test_05/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_05/reference.json",
+      "generator": "corridor",
+      "seed": 9201516
+    },
+    {
+      "case_id": "paper_test_06",
+      "clean": "data/paper_validation/independent/paper_test_06/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_06/reference.json",
+      "generator": "corridor",
+      "seed": 9201619
+    },
+    {
+      "case_id": "paper_test_07",
+      "clean": "data/paper_validation/independent/paper_test_07/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_07/reference.json",
+      "generator": "corridor",
+      "seed": 9201722
+    },
+    {
+      "case_id": "paper_test_08",
+      "clean": "data/paper_validation/independent/paper_test_08/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_08/reference.json",
+      "generator": "corridor",
+      "seed": 9201825
+    },
+    {
+      "case_id": "paper_test_09",
+      "clean": "data/paper_validation/independent/paper_test_09/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_09/reference.json",
+      "generator": "corridor",
+      "seed": 9201928
+    },
+    {
+      "case_id": "paper_test_10",
+      "clean": "data/paper_validation/independent/paper_test_10/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_10/reference.json",
+      "generator": "grid",
+      "seed": 9202031
+    },
+    {
+      "case_id": "paper_test_11",
+      "clean": "data/paper_validation/independent/paper_test_11/clean.geo",
+      "reference": "data/paper_validation/independent/paper_test_11/reference.json",
+      "generator": "grid",
+      "seed": 9202134
+    }
+  ],
+  "geometry_sha256": [
+    "07835a0c2103fa540984675bac69d7a8a486e169ae639398c167597f9c790938",
+    "4e20a7c41c7a8a0678ddce256a068c2963fed3dec4de19bbabff59e238200942",
+    "323a588be82df2921c83e2eabcaf0b9a60c06f468da5347e04bb3131c91f0e12",
+    "2c3786a9c5cbc658ce3063f4b169b3102254ebd0197127b7ec14507ae4949f86",
+    "d6e73ee41ef558af7883f4eeb83402dfb9d81b741f4857e90cc725a68677a309",
+    "7e55b7600c724a4ab06be92f14e20e34f0a93307dcff11c6348ab66b47a9ee85",
+    "7124eca5167b85ed670945336ed80383018780ac8730af7cb2806fb4dbf13962",
+    "cb43fcb77954568486ecab590c925b1340b75ea5ee1e2d2e919c42e5db7bacb3",
+    "6076351cb5d5ad0be03bc8361fb9c8653085794a5dbeeba4603eedd303348856",
+    "531b544322eac1e36786c03da35a1c7e40f89daecda14f557b0465bcc9b4eb97",
+    "fcc913e6b88700d506008b4c0b1d33be2d63f54e3b080513b8e63d0f72aaabdb",
+    "6429b6486f9aa7481041b1cd01d8144ae3536019f0e95a1d2cca34f409ce0d86"
+  ],
+  "previous_unique_checked": 133,
+  "freeze_sha256": "d9ec35029bdd195d0335bad172c8f2f3d8b16a569b0d854c9fa4d8f0fa77cc57",
+  "generated_after_freeze": true
+}

@@ -1,0 +1,4628 @@
+[
+  {
+    "pairing": {
+      "case_id": "1014_42_44_625_704",
+      "status": "paired",
+      "relative_area_difference": 0.0,
+      "count_effect_difference": 0,
+      "area_effect_difference_m2": 311.0400000000009,
+      "screened": [
+        {
+          "face_id": "surface_220",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2672.6112
+        },
+        {
+          "face_id": "surface_208",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2672.6111999999985
+        },
+        {
+          "face_id": "surface_153",
+          "area_m2": 97.19999999999997,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2672.6111999999985
+        },
+        {
+          "face_id": "surface_271",
+          "area_m2": 32.39999999999995,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2361.571199999999
+        },
+        {
+          "face_id": "surface_154",
+          "area_m2": 97.2,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2361.571199999999
+        },
+        {
+          "face_id": "surface_232",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2361.571199999999
+        },
+        {
+          "face_id": "surface_173",
+          "area_m2": 97.2,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2672.6112
+        },
+        {
+          "face_id": "surface_210",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2672.6112
+        }
+      ],
+      "pair": [
+        {
+          "case_id": "1014_42_44_625_704",
+          "clean": "data/processed/1014_42_44_625_704/clean.geo",
+          "reference": "data/ground_truth/1014_42_44_625_704/reference.json",
+          "id": "1014_42_44_625_704__access_R4",
+          "cohort": "development",
+          "condition": "R4",
+          "mechanism": "access",
+          "path": "data/paper_validation/development/1014_42_44_625_704/access_R4/observed.geo",
+          "target_floor": 1,
+          "allowed": [
+            "connection",
+            "opening"
+          ],
+          "defect": "data/paper_validation/development/1014_42_44_625_704/defect.json",
+          "audit": "data/paper_validation/development/1014_42_44_625_704/access_R4/audit.json",
+          "observed_sha256": "ef631a6c873b3c613aca865d5fb2baf5b3511b9dcb4f2bb97dae3b6701082adc",
+          "pair_condition": "lower",
+          "delete_face_id": "surface_232",
+          "effect_evaluation_only": {
+            "face_id": "surface_232",
+            "area_m2": 64.80000000000001,
+            "merged_spaces": 1,
+            "largest_affected_floor_space_m2": 2361.571199999999
+          }
+        },
+        {
+          "case_id": "1014_42_44_625_704",
+          "clean": "data/processed/1014_42_44_625_704/clean.geo",
+          "reference": "data/ground_truth/1014_42_44_625_704/reference.json",
+          "id": "1014_42_44_625_704__access_R4",
+          "cohort": "development",
+          "condition": "R4",
+          "mechanism": "access",
+          "path": "data/paper_validation/development/1014_42_44_625_704/access_R4/observed.geo",
+          "target_floor": 1,
+          "allowed": [
+            "connection",
+            "opening"
+          ],
+          "defect": "data/paper_validation/development/1014_42_44_625_704/defect.json",
+          "audit": "data/paper_validation/development/1014_42_44_625_704/access_R4/audit.json",
+          "observed_sha256": "ef631a6c873b3c613aca865d5fb2baf5b3511b9dcb4f2bb97dae3b6701082adc",
+          "pair_condition": "critical",
+          "delete_face_id": "surface_220",
+          "effect_evaluation_only": {
+            "face_id": "surface_220",
+            "area_m2": 64.80000000000001,
+            "merged_spaces": 1,
+            "largest_affected_floor_space_m2": 2672.6112
+          }
+        }
+      ],
+      "selection_uses_reference_only_for_controlled_defect_design": true
+    },
+    "results": [
+      {
+        "case_id": "1014_42_44_625_704",
+        "condition": "lower",
+        "strategy": "Confidence-first",
+        "controlled_effect": {
+          "face_id": "surface_232",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2361.571199999999
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9940733256732306,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9970278307635246,
+          "wall_distance_mean_m": 0.03784946236559132,
+          "wall_direction_error_deg": 0.967741935483871,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 161.45999999999998,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 96.92999999999996,
+          "new_wall_precision": 0.39966555183946506,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 1.0,
+          "space_f1": 1.0,
+          "mean_matched_iou": 1.0,
+          "adjacency_f1": 1.0,
+          "boundary_1lsb_area_f1": 1.0000000000000002,
+          "shared_2lsb_area_f1": 1.0,
+          "aligned_graph_edit_count": 0,
+          "aligned_graph_similarity": 1.0,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 0.0,
+          "predicted_spaces": 5,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 4,
+          "predicted_area_m2": 4124.131199999999,
+          "reference_area_m2": 4124.131199999999,
+          "predicted_volume_m3": 18558.590399999994,
+          "reference_volume_m3": 18558.590399999994,
+          "predicted_envelope_m2": 10067.846399999999,
+          "reference_envelope_m2": 10067.846399999999,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 8,
+            "selected": [
+              26,
+              30,
+              23,
+              25,
+              27,
+              29,
+              24,
+              28
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 6,
+            "selected": [
+              158,
+              160,
+              159
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 3
+          }
+        ]
+      },
+      {
+        "case_id": "1014_42_44_625_704",
+        "condition": "lower",
+        "strategy": "Geometry-first",
+        "controlled_effect": {
+          "face_id": "surface_232",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2361.571199999999
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9940733256732306,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9970278307635246,
+          "wall_distance_mean_m": 0.03784946236559132,
+          "wall_direction_error_deg": 0.967741935483871,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 161.45999999999998,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 96.92999999999996,
+          "new_wall_precision": 0.39966555183946506,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 1.0,
+          "space_f1": 1.0,
+          "mean_matched_iou": 1.0,
+          "adjacency_f1": 1.0,
+          "boundary_1lsb_area_f1": 1.0000000000000002,
+          "shared_2lsb_area_f1": 1.0,
+          "aligned_graph_edit_count": 0,
+          "aligned_graph_similarity": 1.0,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 0.0,
+          "predicted_spaces": 5,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 4,
+          "predicted_area_m2": 4124.131199999999,
+          "reference_area_m2": 4124.131199999999,
+          "predicted_volume_m3": 18558.590399999994,
+          "reference_volume_m3": 18558.590399999994,
+          "predicted_envelope_m2": 10067.846399999999,
+          "reference_envelope_m2": 10067.846399999999,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 8,
+            "selected": [
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 6,
+            "selected": [
+              158,
+              159,
+              160
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 3
+          }
+        ]
+      },
+      {
+        "case_id": "1014_42_44_625_704",
+        "condition": "lower",
+        "strategy": "Joint-Reconstruction",
+        "controlled_effect": {
+          "face_id": "surface_232",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2361.571199999999
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9940733256732306,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9970278307635246,
+          "wall_distance_mean_m": 0.03784946236559132,
+          "wall_direction_error_deg": 0.967741935483871,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 161.45999999999998,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 96.92999999999996,
+          "new_wall_precision": 0.39966555183946506,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 1.0,
+          "space_f1": 1.0,
+          "mean_matched_iou": 1.0,
+          "adjacency_f1": 1.0,
+          "boundary_1lsb_area_f1": 1.0000000000000002,
+          "shared_2lsb_area_f1": 1.0,
+          "aligned_graph_edit_count": 0,
+          "aligned_graph_similarity": 1.0,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 0.0,
+          "predicted_spaces": 5,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 4,
+          "predicted_area_m2": 4124.131199999999,
+          "reference_area_m2": 4124.131199999999,
+          "predicted_volume_m3": 18558.590399999994,
+          "reference_volume_m3": 18558.590399999994,
+          "predicted_envelope_m2": 10067.846399999999,
+          "reference_envelope_m2": 10067.846399999999,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 8,
+            "selected": [
+              26,
+              30,
+              23,
+              25,
+              27,
+              29,
+              24,
+              28
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 6,
+            "selected": [
+              158,
+              160,
+              159
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 3
+          }
+        ]
+      },
+      {
+        "case_id": "1014_42_44_625_704",
+        "condition": "lower",
+        "strategy": "Topology-aware",
+        "controlled_effect": {
+          "face_id": "surface_232",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2361.571199999999
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9940733256732306,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9970278307635246,
+          "wall_distance_mean_m": 0.03784946236559132,
+          "wall_direction_error_deg": 0.967741935483871,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 161.45999999999998,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 96.92999999999996,
+          "new_wall_precision": 0.39966555183946506,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 1.0,
+          "space_f1": 1.0,
+          "mean_matched_iou": 1.0,
+          "adjacency_f1": 1.0,
+          "boundary_1lsb_area_f1": 1.0000000000000002,
+          "shared_2lsb_area_f1": 1.0,
+          "aligned_graph_edit_count": 0,
+          "aligned_graph_similarity": 1.0,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 0.0,
+          "predicted_spaces": 5,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 4,
+          "predicted_area_m2": 4124.131199999999,
+          "reference_area_m2": 4124.131199999999,
+          "predicted_volume_m3": 18558.590399999994,
+          "reference_volume_m3": 18558.590399999994,
+          "predicted_envelope_m2": 10067.846399999999,
+          "reference_envelope_m2": 10067.846399999999,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 8,
+            "selected": [
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 6,
+            "selected": [
+              158,
+              159,
+              160
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 3
+          }
+        ]
+      },
+      {
+        "case_id": "1014_42_44_625_704",
+        "condition": "critical",
+        "strategy": "Confidence-first",
+        "controlled_effect": {
+          "face_id": "surface_220",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2672.6112
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9940733256732306,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9970278307635246,
+          "wall_distance_mean_m": 0.03784946236559132,
+          "wall_direction_error_deg": 0.967741935483871,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 161.45999999999998,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 96.92999999999996,
+          "new_wall_precision": 0.39966555183946506,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 1.0,
+          "space_f1": 1.0,
+          "mean_matched_iou": 1.0,
+          "adjacency_f1": 1.0,
+          "boundary_1lsb_area_f1": 1.0000000000000002,
+          "shared_2lsb_area_f1": 1.0,
+          "aligned_graph_edit_count": 0,
+          "aligned_graph_similarity": 1.0,
+          "area_recovery_ratio": 1.0000000000000002,
+          "area_relative_error": 2.205300116962643e-16,
+          "volume_relative_error": 3.920533541266921e-16,
+          "envelope_relative_error": 1.8067313815453689e-16,
+          "predicted_spaces": 5,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 4,
+          "predicted_area_m2": 4124.1312,
+          "reference_area_m2": 4124.131199999999,
+          "predicted_volume_m3": 18558.5904,
+          "reference_volume_m3": 18558.590399999994,
+          "predicted_envelope_m2": 10067.8464,
+          "reference_envelope_m2": 10067.846399999999,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 8,
+            "selected": [
+              34,
+              38,
+              31,
+              33,
+              35,
+              37,
+              32,
+              36
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 6,
+            "selected": [
+              159,
+              161,
+              160
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 3
+          }
+        ]
+      },
+      {
+        "case_id": "1014_42_44_625_704",
+        "condition": "critical",
+        "strategy": "Geometry-first",
+        "controlled_effect": {
+          "face_id": "surface_220",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2672.6112
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9940733256732306,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9970278307635246,
+          "wall_distance_mean_m": 0.03784946236559132,
+          "wall_direction_error_deg": 0.967741935483871,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 161.45999999999998,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 96.92999999999996,
+          "new_wall_precision": 0.39966555183946506,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 1.0,
+          "space_f1": 1.0,
+          "mean_matched_iou": 1.0,
+          "adjacency_f1": 1.0,
+          "boundary_1lsb_area_f1": 1.0000000000000002,
+          "shared_2lsb_area_f1": 1.0,
+          "aligned_graph_edit_count": 0,
+          "aligned_graph_similarity": 1.0,
+          "area_recovery_ratio": 1.0000000000000002,
+          "area_relative_error": 2.205300116962643e-16,
+          "volume_relative_error": 3.920533541266921e-16,
+          "envelope_relative_error": 1.8067313815453689e-16,
+          "predicted_spaces": 5,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 4,
+          "predicted_area_m2": 4124.1312,
+          "reference_area_m2": 4124.131199999999,
+          "predicted_volume_m3": 18558.5904,
+          "reference_volume_m3": 18558.590399999994,
+          "predicted_envelope_m2": 10067.8464,
+          "reference_envelope_m2": 10067.846399999999,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 8,
+            "selected": [
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 6,
+            "selected": [
+              159,
+              160,
+              161
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 3
+          }
+        ]
+      },
+      {
+        "case_id": "1014_42_44_625_704",
+        "condition": "critical",
+        "strategy": "Joint-Reconstruction",
+        "controlled_effect": {
+          "face_id": "surface_220",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2672.6112
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9940733256732306,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9970278307635246,
+          "wall_distance_mean_m": 0.03784946236559132,
+          "wall_direction_error_deg": 0.967741935483871,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 161.45999999999998,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 96.92999999999996,
+          "new_wall_precision": 0.39966555183946506,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 1.0,
+          "space_f1": 1.0,
+          "mean_matched_iou": 1.0,
+          "adjacency_f1": 1.0,
+          "boundary_1lsb_area_f1": 1.0000000000000002,
+          "shared_2lsb_area_f1": 1.0,
+          "aligned_graph_edit_count": 0,
+          "aligned_graph_similarity": 1.0,
+          "area_recovery_ratio": 1.0000000000000002,
+          "area_relative_error": 2.205300116962643e-16,
+          "volume_relative_error": 3.920533541266921e-16,
+          "envelope_relative_error": 1.8067313815453689e-16,
+          "predicted_spaces": 5,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 4,
+          "predicted_area_m2": 4124.1312,
+          "reference_area_m2": 4124.131199999999,
+          "predicted_volume_m3": 18558.5904,
+          "reference_volume_m3": 18558.590399999994,
+          "predicted_envelope_m2": 10067.8464,
+          "reference_envelope_m2": 10067.846399999999,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 8,
+            "selected": [
+              34,
+              38,
+              31,
+              33,
+              35,
+              37,
+              32,
+              36
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 6,
+            "selected": [
+              159,
+              161,
+              160
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 3
+          }
+        ]
+      },
+      {
+        "case_id": "1014_42_44_625_704",
+        "condition": "critical",
+        "strategy": "Topology-aware",
+        "controlled_effect": {
+          "face_id": "surface_220",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2672.6112
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9940733256732306,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9970278307635246,
+          "wall_distance_mean_m": 0.03784946236559132,
+          "wall_direction_error_deg": 0.967741935483871,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 161.45999999999998,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 96.92999999999996,
+          "new_wall_precision": 0.39966555183946506,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 1.0,
+          "space_f1": 1.0,
+          "mean_matched_iou": 1.0,
+          "adjacency_f1": 1.0,
+          "boundary_1lsb_area_f1": 1.0000000000000002,
+          "shared_2lsb_area_f1": 1.0,
+          "aligned_graph_edit_count": 0,
+          "aligned_graph_similarity": 1.0,
+          "area_recovery_ratio": 1.0000000000000002,
+          "area_relative_error": 2.205300116962643e-16,
+          "volume_relative_error": 3.920533541266921e-16,
+          "envelope_relative_error": 1.8067313815453689e-16,
+          "predicted_spaces": 5,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 4,
+          "predicted_area_m2": 4124.1312,
+          "reference_area_m2": 4124.131199999999,
+          "predicted_volume_m3": 18558.5904,
+          "reference_volume_m3": 18558.590399999994,
+          "predicted_envelope_m2": 10067.8464,
+          "reference_envelope_m2": 10067.846399999999,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 8,
+            "selected": [
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 6,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 6,
+            "selected": [
+              159,
+              160,
+              161
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pairing": {
+      "case_id": "6096_25_22_849_339",
+      "status": "paired",
+      "relative_area_difference": 0.0,
+      "count_effect_difference": 0,
+      "area_effect_difference_m2": 311.03999999999974,
+      "screened": [
+        {
+          "face_id": "surface_264",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2319.8399999999997
+        },
+        {
+          "face_id": "surface_265",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2319.84
+        },
+        {
+          "face_id": "surface_261",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2008.8000000000004
+        },
+        {
+          "face_id": "surface_309",
+          "area_m2": 48.59999999999999,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2319.84
+        },
+        {
+          "face_id": "surface_294",
+          "area_m2": 52.64999999999995,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2008.8000000000004
+        },
+        {
+          "face_id": "surface_226",
+          "area_m2": 97.2,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2319.8399999999997
+        },
+        {
+          "face_id": "surface_262",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2319.8399999999997
+        }
+      ],
+      "pair": [
+        {
+          "case_id": "6096_25_22_849_339",
+          "clean": "data/processed/6096_25_22_849_339/clean.geo",
+          "reference": "data/ground_truth/6096_25_22_849_339/reference.json",
+          "id": "6096_25_22_849_339__access_R4",
+          "cohort": "development",
+          "condition": "R4",
+          "mechanism": "access",
+          "path": "data/paper_validation/development/6096_25_22_849_339/access_R4/observed.geo",
+          "target_floor": 1,
+          "allowed": [
+            "connection",
+            "opening"
+          ],
+          "defect": "data/paper_validation/development/6096_25_22_849_339/defect.json",
+          "audit": "data/paper_validation/development/6096_25_22_849_339/access_R4/audit.json",
+          "observed_sha256": "0b5e196101303a982792b9768f85a78fc0e919dc4801581d5affbaaa42e0bcf2",
+          "pair_condition": "lower",
+          "delete_face_id": "surface_261",
+          "effect_evaluation_only": {
+            "face_id": "surface_261",
+            "area_m2": 64.80000000000001,
+            "merged_spaces": 1,
+            "largest_affected_floor_space_m2": 2008.8000000000004
+          }
+        },
+        {
+          "case_id": "6096_25_22_849_339",
+          "clean": "data/processed/6096_25_22_849_339/clean.geo",
+          "reference": "data/ground_truth/6096_25_22_849_339/reference.json",
+          "id": "6096_25_22_849_339__access_R4",
+          "cohort": "development",
+          "condition": "R4",
+          "mechanism": "access",
+          "path": "data/paper_validation/development/6096_25_22_849_339/access_R4/observed.geo",
+          "target_floor": 1,
+          "allowed": [
+            "connection",
+            "opening"
+          ],
+          "defect": "data/paper_validation/development/6096_25_22_849_339/defect.json",
+          "audit": "data/paper_validation/development/6096_25_22_849_339/access_R4/audit.json",
+          "observed_sha256": "0b5e196101303a982792b9768f85a78fc0e919dc4801581d5affbaaa42e0bcf2",
+          "pair_condition": "critical",
+          "delete_face_id": "surface_265",
+          "effect_evaluation_only": {
+            "face_id": "surface_265",
+            "area_m2": 64.80000000000001,
+            "merged_spaces": 1,
+            "largest_affected_floor_space_m2": 2319.84
+          }
+        }
+      ],
+      "selection_uses_reference_only_for_controlled_defect_design": true
+    },
+    "results": [
+      {
+        "case_id": "6096_25_22_849_339",
+        "condition": "lower",
+        "strategy": "Confidence-first",
+        "controlled_effect": {
+          "face_id": "surface_261",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2008.8000000000004
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9853622194566496,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9926269914372463,
+          "wall_distance_mean_m": 0.16493894024119912,
+          "wall_direction_error_deg": 2.4,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 344.62799999999993,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 280.0979999999999,
+          "new_wall_precision": 0.18724537762456928,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 0.8333333333333334,
+          "space_recall": 1.0,
+          "space_f1": 0.9090909090909091,
+          "mean_matched_iou": 0.95929203539823,
+          "adjacency_f1": 0.5714285714285714,
+          "boundary_1lsb_area_f1": 0.9206804780044879,
+          "shared_2lsb_area_f1": 0.672,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.7777777777777778,
+          "area_recovery_ratio": 0.9999999999999998,
+          "area_relative_error": 1.9936664864200337e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.5948878798212595e-16,
+          "predicted_spaces": 6,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 3,
+          "predicted_area_m2": 4561.92,
+          "reference_area_m2": 4561.920000000001,
+          "predicted_volume_m3": 20528.640000000003,
+          "reference_volume_m3": 20528.640000000003,
+          "predicted_envelope_m2": 11405.124,
+          "reference_envelope_m2": 11405.124000000002,
+          "split_reference_spaces": 1,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 96.92999999999996,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 96.92999999999996,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 12,
+            "selected": [
+              28,
+              25,
+              27,
+              29,
+              31,
+              26,
+              30,
+              41,
+              37,
+              40,
+              36
+            ],
+            "spaces": 6
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 10,
+            "selected": [
+              173,
+              165,
+              174,
+              164
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 7,
+            "selected": [
+              224,
+              220,
+              223,
+              219
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 5,
+            "selected": [],
+            "spaces": 4
+          }
+        ]
+      },
+      {
+        "case_id": "6096_25_22_849_339",
+        "condition": "lower",
+        "strategy": "Geometry-first",
+        "controlled_effect": {
+          "face_id": "surface_261",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2008.8000000000004
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9853622194566496,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9926269914372463,
+          "wall_distance_mean_m": 0.16493894024119912,
+          "wall_direction_error_deg": 2.4,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 344.62799999999993,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 280.0979999999999,
+          "new_wall_precision": 0.18724537762456928,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 0.8333333333333334,
+          "space_recall": 1.0,
+          "space_f1": 0.9090909090909091,
+          "mean_matched_iou": 0.95929203539823,
+          "adjacency_f1": 0.5714285714285714,
+          "boundary_1lsb_area_f1": 0.9206804780044879,
+          "shared_2lsb_area_f1": 0.672,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.7777777777777778,
+          "area_recovery_ratio": 0.9999999999999998,
+          "area_relative_error": 1.9936664864200337e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.5948878798212595e-16,
+          "predicted_spaces": 6,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 3,
+          "predicted_area_m2": 4561.92,
+          "reference_area_m2": 4561.920000000001,
+          "predicted_volume_m3": 20528.640000000003,
+          "reference_volume_m3": 20528.640000000003,
+          "predicted_envelope_m2": 11405.124,
+          "reference_envelope_m2": 11405.124000000002,
+          "split_reference_spaces": 1,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 96.92999999999996,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 96.92999999999996,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 12,
+            "selected": [
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              36,
+              37,
+              40,
+              41
+            ],
+            "spaces": 6
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 10,
+            "selected": [
+              164,
+              165,
+              173,
+              174
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 7,
+            "selected": [
+              219,
+              220,
+              223,
+              224
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 5,
+            "selected": [],
+            "spaces": 4
+          }
+        ]
+      },
+      {
+        "case_id": "6096_25_22_849_339",
+        "condition": "lower",
+        "strategy": "Joint-Reconstruction",
+        "controlled_effect": {
+          "face_id": "surface_261",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2008.8000000000004
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9853622194566496,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9926269914372463,
+          "wall_distance_mean_m": 0.16493894024119912,
+          "wall_direction_error_deg": 2.4,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 344.62799999999993,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 280.0979999999999,
+          "new_wall_precision": 0.18724537762456928,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 0.8333333333333334,
+          "space_recall": 1.0,
+          "space_f1": 0.9090909090909091,
+          "mean_matched_iou": 0.95929203539823,
+          "adjacency_f1": 0.5714285714285714,
+          "boundary_1lsb_area_f1": 0.9206804780044879,
+          "shared_2lsb_area_f1": 0.672,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.7777777777777778,
+          "area_recovery_ratio": 0.9999999999999998,
+          "area_relative_error": 1.9936664864200337e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.5948878798212595e-16,
+          "predicted_spaces": 6,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 3,
+          "predicted_area_m2": 4561.92,
+          "reference_area_m2": 4561.920000000001,
+          "predicted_volume_m3": 20528.640000000003,
+          "reference_volume_m3": 20528.640000000003,
+          "predicted_envelope_m2": 11405.124,
+          "reference_envelope_m2": 11405.124000000002,
+          "split_reference_spaces": 1,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 96.92999999999996,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 96.92999999999996,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 12,
+            "selected": [
+              28,
+              25,
+              27,
+              29,
+              31,
+              26,
+              30,
+              41,
+              37,
+              40,
+              36
+            ],
+            "spaces": 6
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 10,
+            "selected": [
+              173,
+              165,
+              174,
+              164
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 7,
+            "selected": [
+              224,
+              220,
+              223,
+              219
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 5,
+            "selected": [],
+            "spaces": 4
+          }
+        ]
+      },
+      {
+        "case_id": "6096_25_22_849_339",
+        "condition": "lower",
+        "strategy": "Topology-aware",
+        "controlled_effect": {
+          "face_id": "surface_261",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2008.8000000000004
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9853622194566496,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9926269914372463,
+          "wall_distance_mean_m": 0.16493894024119912,
+          "wall_direction_error_deg": 2.4,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 344.62799999999993,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 280.0979999999999,
+          "new_wall_precision": 0.18724537762456928,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 0.8333333333333334,
+          "space_recall": 1.0,
+          "space_f1": 0.9090909090909091,
+          "mean_matched_iou": 0.95929203539823,
+          "adjacency_f1": 0.5714285714285714,
+          "boundary_1lsb_area_f1": 0.9206804780044879,
+          "shared_2lsb_area_f1": 0.672,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.7777777777777778,
+          "area_recovery_ratio": 0.9999999999999998,
+          "area_relative_error": 1.9936664864200337e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.5948878798212595e-16,
+          "predicted_spaces": 6,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 3,
+          "predicted_area_m2": 4561.92,
+          "reference_area_m2": 4561.920000000001,
+          "predicted_volume_m3": 20528.640000000003,
+          "reference_volume_m3": 20528.640000000003,
+          "predicted_envelope_m2": 11405.124,
+          "reference_envelope_m2": 11405.124000000002,
+          "split_reference_spaces": 1,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 96.92999999999996,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 96.92999999999996,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 12,
+            "selected": [
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              36,
+              37,
+              40,
+              41
+            ],
+            "spaces": 6
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 10,
+            "selected": [
+              164,
+              165,
+              173,
+              174
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 7,
+            "selected": [
+              219,
+              220,
+              223,
+              224
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 5,
+            "selected": [],
+            "spaces": 4
+          }
+        ]
+      },
+      {
+        "case_id": "6096_25_22_849_339",
+        "condition": "critical",
+        "strategy": "Confidence-first",
+        "controlled_effect": {
+          "face_id": "surface_265",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2319.84
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9853622194566496,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9926269914372463,
+          "wall_distance_mean_m": 0.16493894024119912,
+          "wall_direction_error_deg": 2.4,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 344.62799999999993,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 280.0979999999999,
+          "new_wall_precision": 0.18724537762456928,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 0.8333333333333334,
+          "space_recall": 1.0,
+          "space_f1": 0.9090909090909091,
+          "mean_matched_iou": 0.95929203539823,
+          "adjacency_f1": 0.5714285714285714,
+          "boundary_1lsb_area_f1": 0.9206804780044879,
+          "shared_2lsb_area_f1": 0.672,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.7777777777777778,
+          "area_recovery_ratio": 0.9999999999999998,
+          "area_relative_error": 1.9936664864200337e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.5948878798212595e-16,
+          "predicted_spaces": 6,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 3,
+          "predicted_area_m2": 4561.92,
+          "reference_area_m2": 4561.920000000001,
+          "predicted_volume_m3": 20528.640000000003,
+          "reference_volume_m3": 20528.640000000003,
+          "predicted_envelope_m2": 11405.124,
+          "reference_envelope_m2": 11405.124000000002,
+          "split_reference_spaces": 1,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 96.92999999999996,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 96.92999999999996,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 12,
+            "selected": [
+              53,
+              50,
+              52,
+              54,
+              56,
+              51,
+              55,
+              34,
+              30,
+              33,
+              29
+            ],
+            "spaces": 6
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 10,
+            "selected": [
+              173,
+              165,
+              174,
+              164
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 7,
+            "selected": [
+              224,
+              220,
+              223,
+              219
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 5,
+            "selected": [],
+            "spaces": 4
+          }
+        ]
+      },
+      {
+        "case_id": "6096_25_22_849_339",
+        "condition": "critical",
+        "strategy": "Geometry-first",
+        "controlled_effect": {
+          "face_id": "surface_265",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2319.84
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9853622194566496,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9926269914372463,
+          "wall_distance_mean_m": 0.16493894024119912,
+          "wall_direction_error_deg": 2.4,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 344.6279999999999,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 280.0979999999999,
+          "new_wall_precision": 0.18724537762456905,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 0.8333333333333334,
+          "space_recall": 1.0,
+          "space_f1": 0.9090909090909091,
+          "mean_matched_iou": 0.95929203539823,
+          "adjacency_f1": 0.5714285714285714,
+          "boundary_1lsb_area_f1": 0.9206804780044879,
+          "shared_2lsb_area_f1": 0.672,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.7777777777777778,
+          "area_recovery_ratio": 0.9999999999999998,
+          "area_relative_error": 1.9936664864200337e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.5948878798212595e-16,
+          "predicted_spaces": 6,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 3,
+          "predicted_area_m2": 4561.92,
+          "reference_area_m2": 4561.920000000001,
+          "predicted_volume_m3": 20528.640000000003,
+          "reference_volume_m3": 20528.640000000003,
+          "predicted_envelope_m2": 11405.124,
+          "reference_envelope_m2": 11405.124000000002,
+          "split_reference_spaces": 1,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 96.92999999999996,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 96.92999999999996,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 12,
+            "selected": [
+              29,
+              30,
+              33,
+              34,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56
+            ],
+            "spaces": 6
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 10,
+            "selected": [
+              164,
+              165,
+              173,
+              174
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 7,
+            "selected": [
+              219,
+              220,
+              223,
+              224
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 5,
+            "selected": [],
+            "spaces": 4
+          }
+        ]
+      },
+      {
+        "case_id": "6096_25_22_849_339",
+        "condition": "critical",
+        "strategy": "Joint-Reconstruction",
+        "controlled_effect": {
+          "face_id": "surface_265",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2319.84
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9853622194566496,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9926269914372463,
+          "wall_distance_mean_m": 0.16493894024119912,
+          "wall_direction_error_deg": 2.4,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 344.62799999999993,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 280.0979999999999,
+          "new_wall_precision": 0.18724537762456928,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 0.8333333333333334,
+          "space_recall": 1.0,
+          "space_f1": 0.9090909090909091,
+          "mean_matched_iou": 0.95929203539823,
+          "adjacency_f1": 0.5714285714285714,
+          "boundary_1lsb_area_f1": 0.9206804780044879,
+          "shared_2lsb_area_f1": 0.672,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.7777777777777778,
+          "area_recovery_ratio": 0.9999999999999998,
+          "area_relative_error": 1.9936664864200337e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.5948878798212595e-16,
+          "predicted_spaces": 6,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 3,
+          "predicted_area_m2": 4561.92,
+          "reference_area_m2": 4561.920000000001,
+          "predicted_volume_m3": 20528.640000000003,
+          "reference_volume_m3": 20528.640000000003,
+          "predicted_envelope_m2": 11405.124,
+          "reference_envelope_m2": 11405.124000000002,
+          "split_reference_spaces": 1,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 96.92999999999996,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 96.92999999999996,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 12,
+            "selected": [
+              53,
+              50,
+              52,
+              54,
+              56,
+              51,
+              55,
+              34,
+              30,
+              33,
+              29
+            ],
+            "spaces": 6
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 10,
+            "selected": [
+              173,
+              165,
+              174,
+              164
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 7,
+            "selected": [
+              224,
+              220,
+              223,
+              219
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 5,
+            "selected": [],
+            "spaces": 4
+          }
+        ]
+      },
+      {
+        "case_id": "6096_25_22_849_339",
+        "condition": "critical",
+        "strategy": "Topology-aware",
+        "controlled_effect": {
+          "face_id": "surface_265",
+          "area_m2": 64.80000000000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 2319.84
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 0.9853622194566496,
+          "wall_recall": 1.0,
+          "wall_surface_f1": 0.9926269914372463,
+          "wall_distance_mean_m": 0.16493894024119912,
+          "wall_direction_error_deg": 2.4,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 344.6279999999999,
+          "missing_wall_area_m2": 64.53,
+          "recovered_missing_wall_area_m2": 64.53,
+          "missing_wall_recall": 1.0,
+          "false_added_wall_area_m2": 280.0979999999999,
+          "new_wall_precision": 0.18724537762456905,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 0.8333333333333334,
+          "space_recall": 1.0,
+          "space_f1": 0.9090909090909091,
+          "mean_matched_iou": 0.95929203539823,
+          "adjacency_f1": 0.5714285714285714,
+          "boundary_1lsb_area_f1": 0.9206804780044879,
+          "shared_2lsb_area_f1": 0.672,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.7777777777777778,
+          "area_recovery_ratio": 0.9999999999999998,
+          "area_relative_error": 1.9936664864200337e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.5948878798212595e-16,
+          "predicted_spaces": 6,
+          "reference_spaces": 5,
+          "predicted_adjacencies": 4,
+          "reference_adjacencies": 3,
+          "predicted_area_m2": 4561.92,
+          "reference_area_m2": 4561.920000000001,
+          "predicted_volume_m3": 20528.640000000003,
+          "reference_volume_m3": 20528.640000000003,
+          "predicted_envelope_m2": 11405.124,
+          "reference_envelope_m2": 11405.124000000002,
+          "split_reference_spaces": 1,
+          "merged_prediction_spaces": 0,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 64.53,
+          "missing_in_domain_m2": 64.53,
+          "candidate_covered_global_m2": 64.53,
+          "candidate_covered_in_domain_m2": 64.53,
+          "recovered_missing_m2": 64.53,
+          "false_added_wall_m2": 96.92999999999996,
+          "target_separations": 1,
+          "recovered_separations": 1,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.0,
+          "separation_recovery": 1.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 4.5,
+              "z1": 9.0,
+              "missing_global_m2": 64.53,
+              "missing_in_domain_m2": 64.53,
+              "candidate_covered_global_m2": 64.53,
+              "candidate_covered_in_domain_m2": 64.53,
+              "recovered_missing_m2": 64.53,
+              "false_added_wall_m2": 96.92999999999996,
+              "target_separations": 1,
+              "recovered_separations": 1
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 12,
+            "selected": [
+              29,
+              30,
+              33,
+              34,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56
+            ],
+            "spaces": 6
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 5
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 10,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 4,
+            "budget_candidates": 10,
+            "selected": [
+              164,
+              165,
+              173,
+              174
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 5,
+            "budget_candidates": 7,
+            "selected": [],
+            "spaces": 4
+          },
+          {
+            "floor": 6,
+            "budget_candidates": 7,
+            "selected": [
+              219,
+              220,
+              223,
+              224
+            ],
+            "spaces": 5
+          },
+          {
+            "floor": 7,
+            "budget_candidates": 5,
+            "selected": [],
+            "spaces": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pairing": {
+      "case_id": "v6_test_12",
+      "status": "paired",
+      "relative_area_difference": 0.06352126810158384,
+      "count_effect_difference": 0,
+      "area_effect_difference_m2": 76.4600000000001,
+      "screened": [
+        {
+          "face_id": "corridor_wall_1_2",
+          "area_m2": 29.0955152,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 250.93
+        },
+        {
+          "face_id": "corridor_wall_1_9",
+          "area_m2": 32.928570560000004,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 262.90000000000003
+        },
+        {
+          "face_id": "corridor_wall_1_22",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 190.32
+        },
+        {
+          "face_id": "corridor_wall_1_4",
+          "area_m2": 34.170557120000005,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 266.7800000000001
+        },
+        {
+          "face_id": "corridor_wall_1_13",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 190.32
+        },
+        {
+          "face_id": "corridor_wall_1_15",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 193.82999999999998
+        },
+        {
+          "face_id": "corridor_wall_1_8",
+          "area_m2": 29.0955152,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 250.93
+        },
+        {
+          "face_id": "corridor_wall_1_7",
+          "area_m2": 31.805357119999996,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 259.39
+        },
+        {
+          "face_id": "corridor_wall_1_3",
+          "area_m2": 31.805357119999996,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 259.39
+        },
+        {
+          "face_id": "corridor_wall_1_6",
+          "area_m2": 34.170557120000005,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 266.78
+        },
+        {
+          "face_id": "corridor_wall_1_10",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 206.17000000000002
+        },
+        {
+          "face_id": "corridor_wall_1_24",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 193.82999999999998
+        },
+        {
+          "face_id": "corridor_wall_1_19",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 206.17000000000002
+        },
+        {
+          "face_id": "corridor_wall_1_1",
+          "area_m2": 32.928570560000004,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 262.9
+        }
+      ],
+      "pair": [
+        {
+          "case_id": "v6_test_12",
+          "clean": "data/v6/test/v6_test_12/clean.geo",
+          "reference": "data/v6/test/v6_test_12/reference.json",
+          "id": "v6_test_12__access_R4",
+          "cohort": "development",
+          "condition": "R4",
+          "mechanism": "access",
+          "path": "data/paper_validation/development/v6_test_12/access_R4/observed.geo",
+          "target_floor": 1,
+          "allowed": [
+            "connection",
+            "opening"
+          ],
+          "defect": "data/paper_validation/development/v6_test_12/defect.json",
+          "audit": "data/paper_validation/development/v6_test_12/access_R4/audit.json",
+          "observed_sha256": "981b1c6aa4a6f4b4c179176d66c1861b1b185b78fcc344f71dca1482720a4104",
+          "pair_condition": "lower",
+          "delete_face_id": "corridor_wall_1_22",
+          "effect_evaluation_only": {
+            "face_id": "corridor_wall_1_22",
+            "area_m2": 32.0,
+            "merged_spaces": 1,
+            "largest_affected_floor_space_m2": 190.32
+          }
+        },
+        {
+          "case_id": "v6_test_12",
+          "clean": "data/v6/test/v6_test_12/clean.geo",
+          "reference": "data/v6/test/v6_test_12/reference.json",
+          "id": "v6_test_12__access_R4",
+          "cohort": "development",
+          "condition": "R4",
+          "mechanism": "access",
+          "path": "data/paper_validation/development/v6_test_12/access_R4/observed.geo",
+          "target_floor": 1,
+          "allowed": [
+            "connection",
+            "opening"
+          ],
+          "defect": "data/paper_validation/development/v6_test_12/defect.json",
+          "audit": "data/paper_validation/development/v6_test_12/access_R4/audit.json",
+          "observed_sha256": "981b1c6aa4a6f4b4c179176d66c1861b1b185b78fcc344f71dca1482720a4104",
+          "pair_condition": "critical",
+          "delete_face_id": "corridor_wall_1_4",
+          "effect_evaluation_only": {
+            "face_id": "corridor_wall_1_4",
+            "area_m2": 34.170557120000005,
+            "merged_spaces": 1,
+            "largest_affected_floor_space_m2": 266.7800000000001
+          }
+        }
+      ],
+      "selection_uses_reference_only_for_controlled_defect_design": true
+    },
+    "results": [
+      {
+        "case_id": "v6_test_12",
+        "condition": "lower",
+        "strategy": "Confidence-first",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_22",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 190.32
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.987636815920398,
+          "wall_surface_f1": 0.9937797246558198,
+          "wall_distance_mean_m": 2.4578313180684867e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 31.808,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.8888888888888888,
+          "space_f1": 0.9411764705882353,
+          "mean_matched_iou": 0.9402493548298065,
+          "adjacency_f1": 0.8461538461538461,
+          "boundary_1lsb_area_f1": 0.8146055545424651,
+          "shared_2lsb_area_f1": 0.8215297967256,
+          "aligned_graph_edit_count": 5,
+          "aligned_graph_similarity": 0.8837209302325582,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 3.9040809657148356e-16,
+          "predicted_spaces": 8,
+          "reference_spaces": 9,
+          "predicted_adjacencies": 12,
+          "reference_adjacencies": 14,
+          "predicted_area_m2": 960.0,
+          "reference_area_m2": 960.0,
+          "predicted_volume_m3": 3072.0,
+          "reference_volume_m3": 3072.0,
+          "predicted_envelope_m2": 2329.5999999999995,
+          "reference_envelope_m2": 2329.6000000000004,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 31.808,
+          "missing_in_domain_m2": 31.808,
+          "candidate_covered_global_m2": 31.808,
+          "candidate_covered_in_domain_m2": 31.808,
+          "recovered_missing_m2": 0.0,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 0.0,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 31.808,
+              "missing_in_domain_m2": 31.808,
+              "candidate_covered_global_m2": 31.808,
+              "candidate_covered_in_domain_m2": 31.808,
+              "recovered_missing_m2": 0.0,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 8
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_12",
+        "condition": "lower",
+        "strategy": "Geometry-first",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_22",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 190.32
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.987636815920398,
+          "wall_surface_f1": 0.9937797246558198,
+          "wall_distance_mean_m": 2.4578313180684867e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 31.808,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.8888888888888888,
+          "space_f1": 0.9411764705882353,
+          "mean_matched_iou": 0.9402493548298065,
+          "adjacency_f1": 0.8461538461538461,
+          "boundary_1lsb_area_f1": 0.8146055545424651,
+          "shared_2lsb_area_f1": 0.8215297967256,
+          "aligned_graph_edit_count": 5,
+          "aligned_graph_similarity": 0.8837209302325582,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 3.9040809657148356e-16,
+          "predicted_spaces": 8,
+          "reference_spaces": 9,
+          "predicted_adjacencies": 12,
+          "reference_adjacencies": 14,
+          "predicted_area_m2": 960.0,
+          "reference_area_m2": 960.0,
+          "predicted_volume_m3": 3072.0,
+          "reference_volume_m3": 3072.0,
+          "predicted_envelope_m2": 2329.5999999999995,
+          "reference_envelope_m2": 2329.6000000000004,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 31.808,
+          "missing_in_domain_m2": 31.808,
+          "candidate_covered_global_m2": 31.808,
+          "candidate_covered_in_domain_m2": 31.808,
+          "recovered_missing_m2": 0.0,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 0.0,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 31.808,
+              "missing_in_domain_m2": 31.808,
+              "candidate_covered_global_m2": 31.808,
+              "candidate_covered_in_domain_m2": 31.808,
+              "recovered_missing_m2": 0.0,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 8
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_12",
+        "condition": "lower",
+        "strategy": "Joint-Reconstruction",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_22",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 190.32
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.987636815920398,
+          "wall_surface_f1": 0.9937797246558198,
+          "wall_distance_mean_m": 2.4578313180684867e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 31.808,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.8888888888888888,
+          "space_f1": 0.9411764705882353,
+          "mean_matched_iou": 0.9402493548298065,
+          "adjacency_f1": 0.8461538461538461,
+          "boundary_1lsb_area_f1": 0.8146055545424651,
+          "shared_2lsb_area_f1": 0.8215297967256,
+          "aligned_graph_edit_count": 5,
+          "aligned_graph_similarity": 0.8837209302325582,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 3.9040809657148356e-16,
+          "predicted_spaces": 8,
+          "reference_spaces": 9,
+          "predicted_adjacencies": 12,
+          "reference_adjacencies": 14,
+          "predicted_area_m2": 960.0,
+          "reference_area_m2": 960.0,
+          "predicted_volume_m3": 3072.0,
+          "reference_volume_m3": 3072.0,
+          "predicted_envelope_m2": 2329.5999999999995,
+          "reference_envelope_m2": 2329.6000000000004,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 31.808,
+          "missing_in_domain_m2": 31.808,
+          "candidate_covered_global_m2": 31.808,
+          "candidate_covered_in_domain_m2": 31.808,
+          "recovered_missing_m2": 0.0,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 0.0,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 31.808,
+              "missing_in_domain_m2": 31.808,
+              "candidate_covered_global_m2": 31.808,
+              "candidate_covered_in_domain_m2": 31.808,
+              "recovered_missing_m2": 0.0,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 8
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_12",
+        "condition": "lower",
+        "strategy": "Topology-aware",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_22",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 190.32
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.987636815920398,
+          "wall_surface_f1": 0.9937797246558198,
+          "wall_distance_mean_m": 2.4578313180684867e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 31.808,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.8888888888888888,
+          "space_f1": 0.9411764705882353,
+          "mean_matched_iou": 0.9402493548298065,
+          "adjacency_f1": 0.8461538461538461,
+          "boundary_1lsb_area_f1": 0.8146055545424651,
+          "shared_2lsb_area_f1": 0.8215297967256,
+          "aligned_graph_edit_count": 5,
+          "aligned_graph_similarity": 0.8837209302325582,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 3.9040809657148356e-16,
+          "predicted_spaces": 8,
+          "reference_spaces": 9,
+          "predicted_adjacencies": 12,
+          "reference_adjacencies": 14,
+          "predicted_area_m2": 960.0,
+          "reference_area_m2": 960.0,
+          "predicted_volume_m3": 3072.0,
+          "reference_volume_m3": 3072.0,
+          "predicted_envelope_m2": 2329.5999999999995,
+          "reference_envelope_m2": 2329.6000000000004,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 31.808,
+          "missing_in_domain_m2": 31.808,
+          "candidate_covered_global_m2": 31.808,
+          "candidate_covered_in_domain_m2": 31.808,
+          "recovered_missing_m2": 0.0,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 0.0,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 31.808,
+              "missing_in_domain_m2": 31.808,
+              "candidate_covered_global_m2": 31.808,
+              "candidate_covered_in_domain_m2": 31.808,
+              "recovered_missing_m2": 0.0,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 8
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_12",
+        "condition": "critical",
+        "strategy": "Confidence-first",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_4",
+          "area_m2": 34.170557120000005,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 266.7800000000001
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9867931604477613,
+          "wall_surface_f1": 0.9933524355216908,
+          "wall_distance_mean_m": 2.602409630442828e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 33.97855680000001,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.8888888888888888,
+          "space_f1": 0.9411764705882353,
+          "mean_matched_iou": 0.9499229670639329,
+          "adjacency_f1": 0.9230769230769231,
+          "boundary_1lsb_area_f1": 0.7813051498461357,
+          "shared_2lsb_area_f1": 0.8860833577833429,
+          "aligned_graph_edit_count": 3,
+          "aligned_graph_similarity": 0.9302325581395349,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.9520404828574178e-16,
+          "predicted_spaces": 8,
+          "reference_spaces": 9,
+          "predicted_adjacencies": 12,
+          "reference_adjacencies": 14,
+          "predicted_area_m2": 960.0,
+          "reference_area_m2": 960.0,
+          "predicted_volume_m3": 3072.0,
+          "reference_volume_m3": 3072.0,
+          "predicted_envelope_m2": 2329.6,
+          "reference_envelope_m2": 2329.6000000000004,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 33.978557120000005,
+          "missing_in_domain_m2": 33.978557120000005,
+          "candidate_covered_global_m2": 33.978557120000005,
+          "candidate_covered_in_domain_m2": 33.978557120000005,
+          "recovered_missing_m2": 3.199999980552093e-07,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 9.417704139851635e-09,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 33.978557120000005,
+              "missing_in_domain_m2": 33.978557120000005,
+              "candidate_covered_global_m2": 33.978557120000005,
+              "candidate_covered_in_domain_m2": 33.978557120000005,
+              "recovered_missing_m2": 3.199999980552093e-07,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 8
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_12",
+        "condition": "critical",
+        "strategy": "Geometry-first",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_4",
+          "area_m2": 34.170557120000005,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 266.7800000000001
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9867931604477613,
+          "wall_surface_f1": 0.9933524355216908,
+          "wall_distance_mean_m": 2.602409630442828e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 33.97855680000001,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.8888888888888888,
+          "space_f1": 0.9411764705882353,
+          "mean_matched_iou": 0.9499229670639329,
+          "adjacency_f1": 0.9230769230769231,
+          "boundary_1lsb_area_f1": 0.7813051498461357,
+          "shared_2lsb_area_f1": 0.8860833577833429,
+          "aligned_graph_edit_count": 3,
+          "aligned_graph_similarity": 0.9302325581395349,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.9520404828574178e-16,
+          "predicted_spaces": 8,
+          "reference_spaces": 9,
+          "predicted_adjacencies": 12,
+          "reference_adjacencies": 14,
+          "predicted_area_m2": 960.0,
+          "reference_area_m2": 960.0,
+          "predicted_volume_m3": 3072.0,
+          "reference_volume_m3": 3072.0,
+          "predicted_envelope_m2": 2329.6,
+          "reference_envelope_m2": 2329.6000000000004,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 33.978557120000005,
+          "missing_in_domain_m2": 33.978557120000005,
+          "candidate_covered_global_m2": 33.978557120000005,
+          "candidate_covered_in_domain_m2": 33.978557120000005,
+          "recovered_missing_m2": 3.199999980552093e-07,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 9.417704139851635e-09,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 33.978557120000005,
+              "missing_in_domain_m2": 33.978557120000005,
+              "candidate_covered_global_m2": 33.978557120000005,
+              "candidate_covered_in_domain_m2": 33.978557120000005,
+              "recovered_missing_m2": 3.199999980552093e-07,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 8
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_12",
+        "condition": "critical",
+        "strategy": "Joint-Reconstruction",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_4",
+          "area_m2": 34.170557120000005,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 266.7800000000001
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9867931604477613,
+          "wall_surface_f1": 0.9933524355216908,
+          "wall_distance_mean_m": 2.602409630442828e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 33.97855680000001,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.8888888888888888,
+          "space_f1": 0.9411764705882353,
+          "mean_matched_iou": 0.9499229670639329,
+          "adjacency_f1": 0.9230769230769231,
+          "boundary_1lsb_area_f1": 0.7813051498461357,
+          "shared_2lsb_area_f1": 0.8860833577833429,
+          "aligned_graph_edit_count": 3,
+          "aligned_graph_similarity": 0.9302325581395349,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.9520404828574178e-16,
+          "predicted_spaces": 8,
+          "reference_spaces": 9,
+          "predicted_adjacencies": 12,
+          "reference_adjacencies": 14,
+          "predicted_area_m2": 960.0,
+          "reference_area_m2": 960.0,
+          "predicted_volume_m3": 3072.0,
+          "reference_volume_m3": 3072.0,
+          "predicted_envelope_m2": 2329.6,
+          "reference_envelope_m2": 2329.6000000000004,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 33.978557120000005,
+          "missing_in_domain_m2": 33.978557120000005,
+          "candidate_covered_global_m2": 33.978557120000005,
+          "candidate_covered_in_domain_m2": 33.978557120000005,
+          "recovered_missing_m2": 3.199999980552093e-07,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 9.417704139851635e-09,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 33.978557120000005,
+              "missing_in_domain_m2": 33.978557120000005,
+              "candidate_covered_global_m2": 33.978557120000005,
+              "candidate_covered_in_domain_m2": 33.978557120000005,
+              "recovered_missing_m2": 3.199999980552093e-07,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 8
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_12",
+        "condition": "critical",
+        "strategy": "Topology-aware",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_4",
+          "area_m2": 34.170557120000005,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 266.7800000000001
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9867931604477613,
+          "wall_surface_f1": 0.9933524355216908,
+          "wall_distance_mean_m": 2.602409630442828e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 33.97855680000001,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.8888888888888888,
+          "space_f1": 0.9411764705882353,
+          "mean_matched_iou": 0.9499229670639329,
+          "adjacency_f1": 0.9230769230769231,
+          "boundary_1lsb_area_f1": 0.7813051498461357,
+          "shared_2lsb_area_f1": 0.8860833577833429,
+          "aligned_graph_edit_count": 3,
+          "aligned_graph_similarity": 0.9302325581395349,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.9520404828574178e-16,
+          "predicted_spaces": 8,
+          "reference_spaces": 9,
+          "predicted_adjacencies": 12,
+          "reference_adjacencies": 14,
+          "predicted_area_m2": 960.0,
+          "reference_area_m2": 960.0,
+          "predicted_volume_m3": 3072.0,
+          "reference_volume_m3": 3072.0,
+          "predicted_envelope_m2": 2329.6,
+          "reference_envelope_m2": 2329.6000000000004,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 33.978557120000005,
+          "missing_in_domain_m2": 33.978557120000005,
+          "candidate_covered_global_m2": 33.978557120000005,
+          "candidate_covered_in_domain_m2": 33.978557120000005,
+          "recovered_missing_m2": 3.199999980552093e-07,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 9.417704139851635e-09,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 33.978557120000005,
+              "missing_in_domain_m2": 33.978557120000005,
+              "candidate_covered_global_m2": 33.978557120000005,
+              "candidate_covered_in_domain_m2": 33.978557120000005,
+              "recovered_missing_m2": 3.199999980552093e-07,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 8
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pairing": {
+      "case_id": "v6_test_13",
+      "status": "paired",
+      "relative_area_difference": 0.0451033131849816,
+      "count_effect_difference": 0,
+      "area_effect_difference_m2": 65.01999999999998,
+      "screened": [
+        {
+          "face_id": "corridor_wall_1_11",
+          "area_m2": 28.449849599999993,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 223.90999999999997
+        },
+        {
+          "face_id": "corridor_wall_1_15",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 184.05
+        },
+        {
+          "face_id": "corridor_wall_1_23",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 186.39000000000001
+        },
+        {
+          "face_id": "corridor_wall_1_3",
+          "area_m2": 25.385692159999998,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 214.33000000000004
+        },
+        {
+          "face_id": "corridor_wall_1_4",
+          "area_m2": 33.51147872000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 239.72
+        },
+        {
+          "face_id": "corridor_wall_1_12",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 186.39
+        },
+        {
+          "face_id": "corridor_wall_1_1",
+          "area_m2": 28.449849599999993,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 223.91000000000003
+        },
+        {
+          "face_id": "corridor_wall_1_17",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 174.70000000000002
+        },
+        {
+          "face_id": "corridor_wall_1_28",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 174.70000000000002
+        },
+        {
+          "face_id": "corridor_wall_1_26",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 184.05
+        },
+        {
+          "face_id": "corridor_wall_1_30",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 184.28
+        },
+        {
+          "face_id": "corridor_wall_1_5",
+          "area_m2": 26.133209920000002,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 216.66999999999996
+        },
+        {
+          "face_id": "corridor_wall_1_7",
+          "area_m2": 26.133209920000002,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 216.67000000000002
+        },
+        {
+          "face_id": "corridor_wall_1_9",
+          "area_m2": 25.385692159999998,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 214.32999999999998
+        },
+        {
+          "face_id": "corridor_wall_1_10",
+          "area_m2": 30.519769600000007,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 230.37000000000003
+        },
+        {
+          "face_id": "corridor_wall_1_8",
+          "area_m2": 33.51147872000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 239.72
+        },
+        {
+          "face_id": "corridor_wall_1_2",
+          "area_m2": 30.519769600000007,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 230.37000000000006
+        },
+        {
+          "face_id": "corridor_wall_1_19",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 184.28
+        }
+      ],
+      "pair": [
+        {
+          "case_id": "v6_test_13",
+          "clean": "data/v6/test/v6_test_13/clean.geo",
+          "reference": "data/v6/test/v6_test_13/reference.json",
+          "id": "v6_test_13__access_R4",
+          "cohort": "development",
+          "condition": "R4",
+          "mechanism": "access",
+          "path": "data/paper_validation/development/v6_test_13/access_R4/observed.geo",
+          "target_floor": 1,
+          "allowed": [
+            "connection",
+            "opening"
+          ],
+          "defect": "data/paper_validation/development/v6_test_13/defect.json",
+          "audit": "data/paper_validation/development/v6_test_13/access_R4/audit.json",
+          "observed_sha256": "16fe9c87d69dc57e4847267840599b2cfb301db0b894fc53fb8615cabfca11c1",
+          "pair_condition": "lower",
+          "delete_face_id": "corridor_wall_1_17",
+          "effect_evaluation_only": {
+            "face_id": "corridor_wall_1_17",
+            "area_m2": 32.0,
+            "merged_spaces": 1,
+            "largest_affected_floor_space_m2": 174.70000000000002
+          }
+        },
+        {
+          "case_id": "v6_test_13",
+          "clean": "data/v6/test/v6_test_13/clean.geo",
+          "reference": "data/v6/test/v6_test_13/reference.json",
+          "id": "v6_test_13__access_R4",
+          "cohort": "development",
+          "condition": "R4",
+          "mechanism": "access",
+          "path": "data/paper_validation/development/v6_test_13/access_R4/observed.geo",
+          "target_floor": 1,
+          "allowed": [
+            "connection",
+            "opening"
+          ],
+          "defect": "data/paper_validation/development/v6_test_13/defect.json",
+          "audit": "data/paper_validation/development/v6_test_13/access_R4/audit.json",
+          "observed_sha256": "16fe9c87d69dc57e4847267840599b2cfb301db0b894fc53fb8615cabfca11c1",
+          "pair_condition": "critical",
+          "delete_face_id": "corridor_wall_1_4",
+          "effect_evaluation_only": {
+            "face_id": "corridor_wall_1_4",
+            "area_m2": 33.51147872000001,
+            "merged_spaces": 1,
+            "largest_affected_floor_space_m2": 239.72
+          }
+        }
+      ],
+      "selection_uses_reference_only_for_controlled_defect_design": true
+    },
+    "results": [
+      {
+        "case_id": "v6_test_13",
+        "condition": "lower",
+        "strategy": "Confidence-first",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_17",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 174.70000000000002
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9918121911037892,
+          "wall_surface_f1": 0.995889164598842,
+          "wall_distance_mean_m": 1.0298507583035929e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 31.808000000000007,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.9090909090909091,
+          "space_f1": 0.9523809523809523,
+          "mean_matched_iou": 0.9545580734818111,
+          "adjacency_f1": 0.8823529411764706,
+          "boundary_1lsb_area_f1": 0.8063925207213883,
+          "shared_2lsb_area_f1": 0.8610050918021357,
+          "aligned_graph_edit_count": 5,
+          "aligned_graph_similarity": 0.9090909090909091,
+          "area_recovery_ratio": 1.0000000000000002,
+          "area_relative_error": 2.1968471057317107e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 0.0,
+          "predicted_spaces": 10,
+          "reference_spaces": 11,
+          "predicted_adjacencies": 16,
+          "reference_adjacencies": 18,
+          "predicted_area_m2": 1035.0000000000002,
+          "reference_area_m2": 1035.0,
+          "predicted_volume_m3": 3312.0,
+          "reference_volume_m3": 3312.0,
+          "predicted_envelope_m2": 2505.2000000000003,
+          "reference_envelope_m2": 2505.2000000000003,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 31.808000000000007,
+          "missing_in_domain_m2": 31.808000000000007,
+          "candidate_covered_global_m2": 31.808000000000007,
+          "candidate_covered_in_domain_m2": 31.808000000000007,
+          "recovered_missing_m2": 0.0,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 0.0,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 31.808000000000007,
+              "missing_in_domain_m2": 31.808000000000007,
+              "candidate_covered_global_m2": 31.808000000000007,
+              "candidate_covered_in_domain_m2": 31.808000000000007,
+              "recovered_missing_m2": 0.0,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_13",
+        "condition": "lower",
+        "strategy": "Geometry-first",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_17",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 174.70000000000002
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9918121911037892,
+          "wall_surface_f1": 0.995889164598842,
+          "wall_distance_mean_m": 1.0298507583035929e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 31.808000000000007,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.9090909090909091,
+          "space_f1": 0.9523809523809523,
+          "mean_matched_iou": 0.9545580734818111,
+          "adjacency_f1": 0.8823529411764706,
+          "boundary_1lsb_area_f1": 0.8063925207213883,
+          "shared_2lsb_area_f1": 0.8610050918021357,
+          "aligned_graph_edit_count": 5,
+          "aligned_graph_similarity": 0.9090909090909091,
+          "area_recovery_ratio": 1.0000000000000002,
+          "area_relative_error": 2.1968471057317107e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 0.0,
+          "predicted_spaces": 10,
+          "reference_spaces": 11,
+          "predicted_adjacencies": 16,
+          "reference_adjacencies": 18,
+          "predicted_area_m2": 1035.0000000000002,
+          "reference_area_m2": 1035.0,
+          "predicted_volume_m3": 3312.0,
+          "reference_volume_m3": 3312.0,
+          "predicted_envelope_m2": 2505.2000000000003,
+          "reference_envelope_m2": 2505.2000000000003,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 31.808000000000007,
+          "missing_in_domain_m2": 31.808000000000007,
+          "candidate_covered_global_m2": 31.808000000000007,
+          "candidate_covered_in_domain_m2": 31.808000000000007,
+          "recovered_missing_m2": 0.0,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 0.0,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 31.808000000000007,
+              "missing_in_domain_m2": 31.808000000000007,
+              "candidate_covered_global_m2": 31.808000000000007,
+              "candidate_covered_in_domain_m2": 31.808000000000007,
+              "recovered_missing_m2": 0.0,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_13",
+        "condition": "lower",
+        "strategy": "Joint-Reconstruction",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_17",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 174.70000000000002
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9918121911037892,
+          "wall_surface_f1": 0.995889164598842,
+          "wall_distance_mean_m": 1.0298507583035929e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 31.808000000000007,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.9090909090909091,
+          "space_f1": 0.9523809523809523,
+          "mean_matched_iou": 0.9545580734818111,
+          "adjacency_f1": 0.8823529411764706,
+          "boundary_1lsb_area_f1": 0.8063925207213883,
+          "shared_2lsb_area_f1": 0.8610050918021357,
+          "aligned_graph_edit_count": 5,
+          "aligned_graph_similarity": 0.9090909090909091,
+          "area_recovery_ratio": 1.0000000000000002,
+          "area_relative_error": 2.1968471057317107e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 0.0,
+          "predicted_spaces": 10,
+          "reference_spaces": 11,
+          "predicted_adjacencies": 16,
+          "reference_adjacencies": 18,
+          "predicted_area_m2": 1035.0000000000002,
+          "reference_area_m2": 1035.0,
+          "predicted_volume_m3": 3312.0,
+          "reference_volume_m3": 3312.0,
+          "predicted_envelope_m2": 2505.2000000000003,
+          "reference_envelope_m2": 2505.2000000000003,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 31.808000000000007,
+          "missing_in_domain_m2": 31.808000000000007,
+          "candidate_covered_global_m2": 31.808000000000007,
+          "candidate_covered_in_domain_m2": 31.808000000000007,
+          "recovered_missing_m2": 0.0,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 0.0,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 31.808000000000007,
+              "missing_in_domain_m2": 31.808000000000007,
+              "candidate_covered_global_m2": 31.808000000000007,
+              "candidate_covered_in_domain_m2": 31.808000000000007,
+              "recovered_missing_m2": 0.0,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_13",
+        "condition": "lower",
+        "strategy": "Topology-aware",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_17",
+          "area_m2": 32.0,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 174.70000000000002
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9918121911037892,
+          "wall_surface_f1": 0.995889164598842,
+          "wall_distance_mean_m": 1.0298507583035929e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 31.808000000000007,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.9090909090909091,
+          "space_f1": 0.9523809523809523,
+          "mean_matched_iou": 0.9545580734818111,
+          "adjacency_f1": 0.8823529411764706,
+          "boundary_1lsb_area_f1": 0.8063925207213883,
+          "shared_2lsb_area_f1": 0.8610050918021357,
+          "aligned_graph_edit_count": 5,
+          "aligned_graph_similarity": 0.9090909090909091,
+          "area_recovery_ratio": 1.0000000000000002,
+          "area_relative_error": 2.1968471057317107e-16,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 0.0,
+          "predicted_spaces": 10,
+          "reference_spaces": 11,
+          "predicted_adjacencies": 16,
+          "reference_adjacencies": 18,
+          "predicted_area_m2": 1035.0000000000002,
+          "reference_area_m2": 1035.0,
+          "predicted_volume_m3": 3312.0,
+          "reference_volume_m3": 3312.0,
+          "predicted_envelope_m2": 2505.2000000000003,
+          "reference_envelope_m2": 2505.2000000000003,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 31.808000000000007,
+          "missing_in_domain_m2": 31.808000000000007,
+          "candidate_covered_global_m2": 31.808000000000007,
+          "candidate_covered_in_domain_m2": 31.808000000000007,
+          "recovered_missing_m2": 0.0,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 0.0,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 31.808000000000007,
+              "missing_in_domain_m2": 31.808000000000007,
+              "candidate_covered_global_m2": 31.808000000000007,
+              "candidate_covered_in_domain_m2": 31.808000000000007,
+              "recovered_missing_m2": 0.0,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_13",
+        "condition": "critical",
+        "strategy": "Confidence-first",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_4",
+          "area_m2": 33.51147872000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 239.72
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9914231161449752,
+          "wall_surface_f1": 0.9956929812389079,
+          "wall_distance_mean_m": 1.0298507583035929e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 33.3194784,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.9090909090909091,
+          "space_f1": 0.9523809523809523,
+          "mean_matched_iou": 0.9562832150315513,
+          "adjacency_f1": 0.9090909090909091,
+          "boundary_1lsb_area_f1": 0.7784908119457209,
+          "shared_2lsb_area_f1": 0.8468260116892711,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.9259259259259259,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.8152137589272875e-16,
+          "predicted_spaces": 10,
+          "reference_spaces": 11,
+          "predicted_adjacencies": 15,
+          "reference_adjacencies": 18,
+          "predicted_area_m2": 1035.0,
+          "reference_area_m2": 1035.0,
+          "predicted_volume_m3": 3312.0,
+          "reference_volume_m3": 3312.0,
+          "predicted_envelope_m2": 2505.2000000000007,
+          "reference_envelope_m2": 2505.2000000000003,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 33.31947872,
+          "missing_in_domain_m2": 33.31947872,
+          "candidate_covered_global_m2": 33.31947872,
+          "candidate_covered_in_domain_m2": 33.31947872,
+          "recovered_missing_m2": 6.400000074791024e-07,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.9207983800026943e-08,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 33.31947872,
+              "missing_in_domain_m2": 33.31947872,
+              "candidate_covered_global_m2": 33.31947872,
+              "candidate_covered_in_domain_m2": 33.31947872,
+              "recovered_missing_m2": 6.400000074791024e-07,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_13",
+        "condition": "critical",
+        "strategy": "Geometry-first",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_4",
+          "area_m2": 33.51147872000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 239.72
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9914231161449752,
+          "wall_surface_f1": 0.9956929812389079,
+          "wall_distance_mean_m": 1.0298507583035929e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 33.3194784,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.9090909090909091,
+          "space_f1": 0.9523809523809523,
+          "mean_matched_iou": 0.9562832150315513,
+          "adjacency_f1": 0.9090909090909091,
+          "boundary_1lsb_area_f1": 0.7784908119457209,
+          "shared_2lsb_area_f1": 0.8468260116892711,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.9259259259259259,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.8152137589272875e-16,
+          "predicted_spaces": 10,
+          "reference_spaces": 11,
+          "predicted_adjacencies": 15,
+          "reference_adjacencies": 18,
+          "predicted_area_m2": 1035.0,
+          "reference_area_m2": 1035.0,
+          "predicted_volume_m3": 3312.0,
+          "reference_volume_m3": 3312.0,
+          "predicted_envelope_m2": 2505.2000000000007,
+          "reference_envelope_m2": 2505.2000000000003,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 33.31947872,
+          "missing_in_domain_m2": 33.31947872,
+          "candidate_covered_global_m2": 33.31947872,
+          "candidate_covered_in_domain_m2": 33.31947872,
+          "recovered_missing_m2": 6.400000074791024e-07,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.9207983800026943e-08,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 33.31947872,
+              "missing_in_domain_m2": 33.31947872,
+              "candidate_covered_global_m2": 33.31947872,
+              "candidate_covered_in_domain_m2": 33.31947872,
+              "recovered_missing_m2": 6.400000074791024e-07,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_13",
+        "condition": "critical",
+        "strategy": "Joint-Reconstruction",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_4",
+          "area_m2": 33.51147872000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 239.72
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9914231161449752,
+          "wall_surface_f1": 0.9956929812389079,
+          "wall_distance_mean_m": 1.0298507583035929e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 33.3194784,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.9090909090909091,
+          "space_f1": 0.9523809523809523,
+          "mean_matched_iou": 0.9562832150315513,
+          "adjacency_f1": 0.9090909090909091,
+          "boundary_1lsb_area_f1": 0.7784908119457209,
+          "shared_2lsb_area_f1": 0.8468260116892711,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.9259259259259259,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.8152137589272875e-16,
+          "predicted_spaces": 10,
+          "reference_spaces": 11,
+          "predicted_adjacencies": 15,
+          "reference_adjacencies": 18,
+          "predicted_area_m2": 1035.0,
+          "reference_area_m2": 1035.0,
+          "predicted_volume_m3": 3312.0,
+          "reference_volume_m3": 3312.0,
+          "predicted_envelope_m2": 2505.2000000000007,
+          "reference_envelope_m2": 2505.2000000000003,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 33.31947872,
+          "missing_in_domain_m2": 33.31947872,
+          "candidate_covered_global_m2": 33.31947872,
+          "candidate_covered_in_domain_m2": 33.31947872,
+          "recovered_missing_m2": 6.400000074791024e-07,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.9207983800026943e-08,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 33.31947872,
+              "missing_in_domain_m2": 33.31947872,
+              "candidate_covered_global_m2": 33.31947872,
+              "candidate_covered_in_domain_m2": 33.31947872,
+              "recovered_missing_m2": 6.400000074791024e-07,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          }
+        ]
+      },
+      {
+        "case_id": "v6_test_13",
+        "condition": "critical",
+        "strategy": "Topology-aware",
+        "controlled_effect": {
+          "face_id": "corridor_wall_1_4",
+          "area_m2": 33.51147872000001,
+          "merged_spaces": 1,
+          "largest_affected_floor_space_m2": 239.72
+        },
+        "status": "ok",
+        "metrics": {
+          "wall_precision": 1.0,
+          "wall_recall": 0.9914231161449752,
+          "wall_surface_f1": 0.9956929812389079,
+          "wall_distance_mean_m": 1.0298507583035929e-08,
+          "wall_direction_error_deg": 0.0,
+          "connected_endpoint_fraction": 1.0,
+          "added_wall_area_m2": 0.0,
+          "missing_wall_area_m2": 33.3194784,
+          "recovered_missing_wall_area_m2": 0.0,
+          "missing_wall_recall": 0.0,
+          "false_added_wall_area_m2": 0.0,
+          "new_wall_precision": null,
+          "evaluation_tolerance_m": 0.03,
+          "space_precision": 1.0,
+          "space_recall": 0.9090909090909091,
+          "space_f1": 0.9523809523809523,
+          "mean_matched_iou": 0.9562832150315513,
+          "adjacency_f1": 0.9090909090909091,
+          "boundary_1lsb_area_f1": 0.7784908119457209,
+          "shared_2lsb_area_f1": 0.8468260116892711,
+          "aligned_graph_edit_count": 4,
+          "aligned_graph_similarity": 0.9259259259259259,
+          "area_recovery_ratio": 1.0,
+          "area_relative_error": 0.0,
+          "volume_relative_error": 0.0,
+          "envelope_relative_error": 1.8152137589272875e-16,
+          "predicted_spaces": 10,
+          "reference_spaces": 11,
+          "predicted_adjacencies": 15,
+          "reference_adjacencies": 18,
+          "predicted_area_m2": 1035.0,
+          "reference_area_m2": 1035.0,
+          "predicted_volume_m3": 3312.0,
+          "reference_volume_m3": 3312.0,
+          "predicted_envelope_m2": 2505.2000000000007,
+          "reference_envelope_m2": 2505.2000000000003,
+          "split_reference_spaces": 0,
+          "merged_prediction_spaces": 1,
+          "omitted_reference_spaces": 0,
+          "unmatched_prediction_spaces": 0,
+          "missing_global_m2": 33.31947872,
+          "missing_in_domain_m2": 33.31947872,
+          "candidate_covered_global_m2": 33.31947872,
+          "candidate_covered_in_domain_m2": 33.31947872,
+          "recovered_missing_m2": 6.400000074791024e-07,
+          "false_added_wall_m2": 0.0,
+          "target_separations": 1,
+          "recovered_separations": 0,
+          "candidate_coverage_global": 1.0,
+          "candidate_coverage_in_domain": 1.0,
+          "missing_recovery": 1.9207983800026943e-08,
+          "separation_recovery": 0.0,
+          "reference_valid": true,
+          "floor_denominators": [
+            {
+              "z0": 3.2,
+              "z1": 6.4,
+              "missing_global_m2": 33.31947872,
+              "missing_in_domain_m2": 33.31947872,
+              "candidate_covered_global_m2": 33.31947872,
+              "candidate_covered_in_domain_m2": 33.31947872,
+              "recovered_missing_m2": 6.400000074791024e-07,
+              "false_added_wall_m2": 0.0,
+              "target_separations": 1,
+              "recovered_separations": 0
+            }
+          ],
+          "denominator_policy": "all missing reference internal walls, including outside available observed domain; separate in-domain denominator; zero denominator is NA"
+        },
+        "trace": [
+          {
+            "floor": 0,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          },
+          {
+            "floor": 1,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 2,
+            "budget_candidates": 2,
+            "selected": [],
+            "spaces": 10
+          },
+          {
+            "floor": 3,
+            "budget_candidates": 1,
+            "selected": [],
+            "spaces": 11
+          }
+        ]
+      }
+    ]
+  }
+]

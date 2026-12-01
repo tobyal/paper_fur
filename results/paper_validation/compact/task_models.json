@@ -1,0 +1,382 @@
+[
+  {
+    "case_id": "paper_test_00",
+    "role": "Reconstructed",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reconstructed",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "cf19e66eeaa149749ef56773504dba35d2a63701f997e12003ff355adc426b97",
+    "spaces": 26,
+    "provenance": {
+      "kind": "actual Paper-RAEK inference",
+      "input": "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo",
+      "input_sha256": "3011c434abb38343009e02c19decb3b5f3020b9210590d24b81d61b12b3d1062"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_00",
+    "role": "Observed-Partial",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_00/Observed-Partial",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "74aa4f002faeba0e63d5a8bcceb32eb3d13994b5e7e78ba61e4264ad7fb45aeb",
+    "spaces": 26,
+    "provenance": {
+      "kind": "direct observed-wall Cell geometry; unresolved candidates retained in prepared.json",
+      "roles": [
+        "Observed Model",
+        "Partial Knowledge Model"
+      ],
+      "no_new_inferred_partition": true
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_00",
+    "role": "Alternative",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_00/Alternative",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "cf19e66eeaa149749ef56773504dba35d2a63701f997e12003ff355adc426b97",
+    "spaces": 26,
+    "provenance": {
+      "kind": "actual existing V4 Horizontal-Robust scoring on common candidates and Paper semantic acceptance; predefined before test",
+      "input": "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_00",
+    "role": "Reference",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_00/Reference",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "9cc2edc6444785e89d6763419c10945e5da9fe8747e14eb8a724d85156b9935e",
+    "spaces": 30,
+    "provenance": {
+      "kind": "controlled complete structure; evaluation only",
+      "source": "data/paper_validation/independent/paper_test_00/reference.json"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_04",
+    "role": "Reconstructed",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reconstructed",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "1440e0efa9957a6e4e220ab8f0aa134821c66cb5b2b61261da4f08c66c3dd92e",
+    "spaces": 18,
+    "provenance": {
+      "kind": "actual Paper-RAEK inference",
+      "input": "data/paper_validation/independent/paper_test_04/actual_R3/observed.geo",
+      "input_sha256": "caba257616672961c8e08c791b529907d439abc7933f07b838e8ee826ed03125"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_04/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_04",
+    "role": "Observed-Partial",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_04/Observed-Partial",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "ed52268acdff23a7b0eab2685c0d25af0247416d9d7a97ef763938354a491c21",
+    "spaces": 18,
+    "provenance": {
+      "kind": "direct observed-wall Cell geometry; unresolved candidates retained in prepared.json",
+      "roles": [
+        "Observed Model",
+        "Partial Knowledge Model"
+      ],
+      "no_new_inferred_partition": true
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_04/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_04",
+    "role": "Alternative",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_04/Alternative",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "1440e0efa9957a6e4e220ab8f0aa134821c66cb5b2b61261da4f08c66c3dd92e",
+    "spaces": 18,
+    "provenance": {
+      "kind": "actual existing V4 Horizontal-Robust scoring on common candidates and Paper semantic acceptance; predefined before test",
+      "input": "data/paper_validation/independent/paper_test_04/actual_R3/observed.geo"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_04/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_04",
+    "role": "Reference",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_04/Reference",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "a3ff3597b283f98f52bc425048c4dec849dea0c80bda7625411a57218954f2ca",
+    "spaces": 21,
+    "provenance": {
+      "kind": "controlled complete structure; evaluation only",
+      "source": "data/paper_validation/independent/paper_test_04/reference.json"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_04/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_08",
+    "role": "Reconstructed",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reconstructed",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "4198588c235b68886f1933d5f4fbc584a845c66d67dd78d9f1b1fa397a8f5ed5",
+    "spaces": 16,
+    "provenance": {
+      "kind": "actual Paper-RAEK inference",
+      "input": "data/paper_validation/independent/paper_test_08/actual_R3/observed.geo",
+      "input_sha256": "90f2e72e0335b1bf6e31b39ce257654ec55a6e6f897ad360dab5c0a63a2a787c"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_08/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_08",
+    "role": "Observed-Partial",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_08/Observed-Partial",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "e84036d6ffd367480659dcf9da5a359df0e99aaf3159ee5e7c80c3a8cd595dc2",
+    "spaces": 16,
+    "provenance": {
+      "kind": "direct observed-wall Cell geometry; unresolved candidates retained in prepared.json",
+      "roles": [
+        "Observed Model",
+        "Partial Knowledge Model"
+      ],
+      "no_new_inferred_partition": true
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_08/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_08",
+    "role": "Alternative",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_08/Alternative",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "4198588c235b68886f1933d5f4fbc584a845c66d67dd78d9f1b1fa397a8f5ed5",
+    "spaces": 16,
+    "provenance": {
+      "kind": "actual existing V4 Horizontal-Robust scoring on common candidates and Paper semantic acceptance; predefined before test",
+      "input": "data/paper_validation/independent/paper_test_08/actual_R3/observed.geo"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_08/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_08",
+    "role": "Reference",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_08/Reference",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "3694e2456b1a1010e1e9778dea86f6500fe80b92515113d47b8160a16723365c",
+    "spaces": 19,
+    "provenance": {
+      "kind": "controlled complete structure; evaluation only",
+      "source": "data/paper_validation/independent/paper_test_08/reference.json"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_08/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_10",
+    "role": "Reconstructed",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reconstructed",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "9514300ab3088d3a9352e1e3e3f77fe36126f29584b5015acf7a4170348a6140",
+    "spaces": 26,
+    "provenance": {
+      "kind": "actual Paper-RAEK inference",
+      "input": "data/paper_validation/independent/paper_test_10/actual_R3/observed.geo",
+      "input_sha256": "02bce58fb64e29f79b6387243fac8f757c5b24bed316cc190d9655424fb910de"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_10/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_10",
+    "role": "Observed-Partial",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_10/Observed-Partial",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "5d6ca3b03fb1d7ffe79443034ecc680fabd2522d004f98ef6e002c41342a9018",
+    "spaces": 26,
+    "provenance": {
+      "kind": "direct observed-wall Cell geometry; unresolved candidates retained in prepared.json",
+      "roles": [
+        "Observed Model",
+        "Partial Knowledge Model"
+      ],
+      "no_new_inferred_partition": true
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_10/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_10",
+    "role": "Alternative",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_10/Alternative",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "b389e9386233353b8773ce8a6b04c55dc49c3f6eca1505a97518caa908faa6cd",
+    "spaces": 26,
+    "provenance": {
+      "kind": "actual existing V4 Horizontal-Robust scoring on common candidates and Paper semantic acceptance; predefined before test",
+      "input": "data/paper_validation/independent/paper_test_10/actual_R3/observed.geo"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_10/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "paper_test_10",
+    "role": "Reference",
+    "directory": "experiments/paper_validation/engineering_models/paper_test_10/Reference",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "592824f65b5a56826c434a0b278b152ee493b6b4f40ae7649433cd95b55a355d",
+    "spaces": 30,
+    "provenance": {
+      "kind": "controlled complete structure; evaluation only",
+      "source": "data/paper_validation/independent/paper_test_10/reference.json"
+    },
+    "observation_path": "data/paper_validation/independent/paper_test_10/actual_R3/observed.geo",
+    "study": "E5A"
+  },
+  {
+    "case_id": "identifiability_00",
+    "role": "Reconstructed",
+    "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reconstructed",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "23311aeb8eddb3654387e359ed207528e2c720efa704ff345e1aeec29b12b06a",
+    "spaces": 2,
+    "provenance": {
+      "kind": "single identical observed input for both truth explanations",
+      "input_sha256": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2"
+    },
+    "observation_path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+    "study": "E5B"
+  },
+  {
+    "case_id": "identifiability_00",
+    "role": "Reference-Open",
+    "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "ffd0b37149882b42bf0b153f108531527c11c3f9228a98cdf93add7c3442c386",
+    "spaces": 2,
+    "provenance": {
+      "kind": "declared controlled competing physical structure",
+      "reference": "data/v5_1/identifiability/identifiability_00/open_reference.json",
+      "same_observation_sha256": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2",
+      "common_apertures": true
+    },
+    "observation_path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+    "study": "E5B"
+  },
+  {
+    "case_id": "identifiability_00",
+    "role": "Reference-Partitioned",
+    "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "008c49c63380a4b902e9f00bec50bbc924d4b3cc8cd06b9955e95a307a4ad4a3",
+    "spaces": 4,
+    "provenance": {
+      "kind": "declared controlled competing physical structure",
+      "reference": "data/v5_1/identifiability/identifiability_00/partitioned_reference.json",
+      "same_observation_sha256": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2",
+      "common_apertures": true
+    },
+    "observation_path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+    "study": "E5B"
+  },
+  {
+    "case_id": "identifiability_01",
+    "role": "Reconstructed",
+    "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reconstructed",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "6e946e9c4d3bbdbe25ca1aeb93909e456847414edc2979fc968a7f819353887f",
+    "spaces": 2,
+    "provenance": {
+      "kind": "single identical observed input for both truth explanations",
+      "input_sha256": "26d5501afcc38ea17a0aa7814203468823aa14dfd7cfdd07de8f9b64fd49ad78"
+    },
+    "observation_path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+    "study": "E5B"
+  },
+  {
+    "case_id": "identifiability_01",
+    "role": "Reference-Open",
+    "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "c14c9ca02b84878728436fdf1ba596c093bc56e6288d964a8143c08a1ae79ece",
+    "spaces": 2,
+    "provenance": {
+      "kind": "declared controlled competing physical structure",
+      "reference": "data/v5_1/identifiability/identifiability_01/open_reference.json",
+      "same_observation_sha256": "26d5501afcc38ea17a0aa7814203468823aa14dfd7cfdd07de8f9b64fd49ad78",
+      "common_apertures": true
+    },
+    "observation_path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+    "study": "E5B"
+  },
+  {
+    "case_id": "identifiability_01",
+    "role": "Reference-Partitioned",
+    "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "0d9c9ae846f0ee5345f35aa925d13b061da5cea180a29c7283d4ade6bf530dc8",
+    "spaces": 4,
+    "provenance": {
+      "kind": "declared controlled competing physical structure",
+      "reference": "data/v5_1/identifiability/identifiability_01/partitioned_reference.json",
+      "same_observation_sha256": "26d5501afcc38ea17a0aa7814203468823aa14dfd7cfdd07de8f9b64fd49ad78",
+      "common_apertures": true
+    },
+    "observation_path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+    "study": "E5B"
+  }
+]

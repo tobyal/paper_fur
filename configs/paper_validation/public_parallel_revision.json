@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-12-01T13:24:15.777770+00:00",
+  "method_freeze_sha256": "d9ec35029bdd195d0335bad172c8f2f3d8b16a569b0d854c9fa4d8f0fa77cc57",
+  "adapter_sha256": "29fd5600e16fa6104fc6c3c519a85f4b5078bcbf9e0e0161b7a1d640ec9c0fc9",
+  "frozen_module_sha256": "20a39054c1c1aeaad19d7623a28256ee65acf12eecc237d9e208299883e51cf2",
+  "frozen_method_sha256": "52ad9581c32164d67c3871150f71ce48792104ad41ecdf415ca2d9dc9e92b16e",
+  "scope": "public_10 only; all other studies unchanged",
+  "post_freeze_runtime_revision": true,
+  "scheduling": "16 isolated processes compute original per-candidate records before unchanged classification/reconstruction; exact geometry/context keyed deep-copy cache avoids duplicate evidence queries",
+  "scientific_rules_unchanged": true,
+  "previous_attempt": "configs/paper_validation/public_runtime_revision.json; verified short-circuit attempt preserved but superseded; final executor uses original evidence function",
+  "cached_original_preparation": {
+    "path": "experiments/paper_validation/public/public_10/original/prepared.json",
+    "sha256": "c3873697b5d7703c01561ac2dafae539439e47d63731b8eb7f7b56824ee7b443",
+    "source_path": "data/raw/extracted/10/__temp/_10_in.geo",
+    "source_sha256": "75ea9c383cf454fa10fdec4fc7ed1ebbfe84b79e15758530821c7f6d7ec137af",
+    "source_faces_digest": "e02340d88d04ff48ab5b871ad9a500a5ee92fa0ab5a9158c6c385e5fa439e293",
+    "reuse_policy": "same frozen preparation computed before the runtime revision; exact source and preparation hashes checked; no result inferred from partial run"
+  },
+  "interrupted_attempts_directory": "experiments/paper_validation/revisions/public_10_pre_runtime and public_10_short_circuit_attempt"
+}

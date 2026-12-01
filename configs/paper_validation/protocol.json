@@ -1,0 +1,274 @@
+{
+  "parent_commit": "5db8b0874d6546d4088eae8ae9a51deb086be365",
+  "purpose": "paper mechanism validation, not V7 optimization",
+  "observable_domains": {
+    "horizontal_density_min": 0.015,
+    "horizontal_observed_alignment_min": 0.25,
+    "substitute_candidate_fraction_min": 0.2,
+    "minimum_domain_area_m2": 1.0,
+    "support_min": 0.5
+  },
+  "generation": {
+    "buildings": 12,
+    "seed_base": 9201001,
+    "seed_step": 103,
+    "generator": "4 repeated orthogonal grid + 4 repeated corridor + 2 locally varying corridor + 2 weakly repeating grid",
+    "storeys": 3,
+    "removal_fraction": 0.3,
+    "target_floor": 1,
+    "interventions": [
+      "actual_R1",
+      "actual_R2",
+      "actual_R3",
+      "actual_R4",
+      "actual_Arbitrary",
+      "access_R1",
+      "access_R2",
+      "access_R3",
+      "access_R4"
+    ],
+    "representation_seed": 9151
+  },
+  "methods": [
+    "CCR-Full",
+    "GeometryEvidence",
+    "V4-Horizontal-Robust",
+    "Paper-RAEK"
+  ],
+  "source_policy": "gated raw candidate generation plus features, hypotheses and operations; fixed-pool controls separate",
+  "support_threshold": 0.5,
+  "conflict_tolerance": 0.02,
+  "model": {
+    "name": "Original-domain-C10.0",
+    "features": [
+      "log_length",
+      "relative_length",
+      "floor_seam",
+      "ceiling_seam",
+      "dual_seam",
+      "endpoint_support",
+      "continuation",
+      "repetition",
+      "layout_similarity",
+      "opening_support",
+      "ccr_boundary",
+      "ccr_reliability",
+      "potential_split",
+      "axis_alignment"
+    ],
+    "mean": [
+      1.2423886499727546,
+      0.09030729159198278,
+      0.29547004250288894,
+      0.2979241887271328,
+      0.28000263327547853,
+      0.28647751109515374,
+      0.24477091271334767,
+      0.5667656311345699,
+      0.7991938537637786,
+      0.2881667733286032,
+      0.007986537615632068,
+      0.5202176707163546,
+      0.06443756357721835,
+      1.0000000000002585
+    ],
+    "scale": [
+      0.9941312371892774,
+      0.13279428512001892,
+      0.4458112557637036,
+      0.4465523655687616,
+      0.43876171161082633,
+      0.3635050576579724,
+      0.41614200487890934,
+      0.49023149070013816,
+      0.1448179612038133,
+      0.45233787733493386,
+      0.04136991810594542,
+      0.49959107857406304,
+      0.24553078010187765,
+      1.0
+    ],
+    "coef": [
+      -2.306448670956849,
+      -0.11896653845259637,
+      -3.4180345213689933,
+      -2.3243803381371255,
+      6.202653988179265,
+      -1.927875901028155,
+      -0.1664885606067164,
+      1.8854604491104574,
+      -0.34075953260531516,
+      6.638368499583544,
+      0.26827894462574564,
+      -0.44034781763596403,
+      -1.5225313769545243,
+      -1.270688931244421e-12
+    ],
+    "intercept": 5.035041868838431,
+    "threshold": 0.6,
+    "C": 10.0,
+    "training_buildings": [
+      "1014_42_44_625_704",
+      "1424_23_72_682_263",
+      "1482_28_51_136_388",
+      "1666_27_72_150_353",
+      "1786_18_31_85_248",
+      "2174_21_44_98_314",
+      "2257_23_62_113_307",
+      "2380_24_87_140_420",
+      "2997_18_101_141_384",
+      "3012_32_88_156_597",
+      "3024_17_33_78_228",
+      "3160_29_68_150_412",
+      "3431_30_74_143_453",
+      "3555_26_91_142_360",
+      "3881_28_82_154_491",
+      "4205_4_24_34_118",
+      "4453_18_51_102_268",
+      "5063_34_59_124_388",
+      "5072_23_56_133_281",
+      "5241_26_29_108_668",
+      "5308_25_75_115_349",
+      "5542_10_22_60_194",
+      "6096_25_22_849_339",
+      "6298_13_78_86_362",
+      "6582_62_8_662_652",
+      "6640_21_54_99_316",
+      "6740_58_23_660_839",
+      "6883_15_46_71_229",
+      "6971_16_70_90_279",
+      "6999_28_80_136_547",
+      "7321_21_71_118_391",
+      "7329_14_40_78_284",
+      "7848_16_66_106_368",
+      "8139_19_73_104_330",
+      "8244_22_79_120_322",
+      "8306_24_52_123_307",
+      "8343_25_74_121_368",
+      "8410_30_72_137_443",
+      "8580_33_75_165_483",
+      "9077_18_91_109_184",
+      "9260_31_83_198_654",
+      "9343_27_40_119_418",
+      "9565_17_31_67_123",
+      "9784_16_32_76_220"
+    ],
+    "training_domains": [
+      "original"
+    ],
+    "weighting": "equal domains, equal buildings, equal rows within building",
+    "protocol_sha256": "5636ccebd81085ca38b367e6d24273de0e21df6061cba80d8c8b8878a79bcc8c",
+    "paper_kind": "common",
+    "paper_source": "configs/v6/model_families/Original-domain.json",
+    "paper_source_sha256": "621dc21d1ab6919b9d074f15de9cef5bc9f677e93269637b0303b805d90e338b"
+  },
+  "E2": {
+    "sources": 4,
+    "subsets": 16,
+    "goals_per_building": 3,
+    "goal_selection": "all observed floors; candidate closure groups, 1..8 pieces, smallest size then stable ID; up to three automatic goals; separate evaluation-supplied true target control",
+    "query_budgets": [
+      2,
+      4
+    ]
+  },
+  "E3": {
+    "fresh_cases": "first four new building IDs",
+    "events": 6,
+    "candidate_geometry": "fixed",
+    "assembly": "whole-building"
+  },
+  "E4": {
+    "cases": "four previously touched development diagnostics",
+    "single_deletion_candidates_max": 18,
+    "area_match_relative": 0.15,
+    "candidate_budget_fraction": 0.25,
+    "no_new_topology_optimization": true
+  },
+  "E5": {
+    "fresh_cases": [
+      "paper_test_00",
+      "paper_test_04",
+      "paper_test_08",
+      "paper_test_10"
+    ],
+    "input": "actual R3",
+    "known_ambiguity_cases": [
+      "identifiability_00",
+      "identifiability_01"
+    ],
+    "regimes": [
+      "uniform",
+      "differential"
+    ],
+    "options": [
+      "Base",
+      "A_WallInsulation",
+      "B_RoofInsulation"
+    ],
+    "tolerances": {
+      "building_annual_relative_error": 0.05,
+      "zone_annual_nmae": 0.1,
+      "building_sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "zone_sensitivity": [
+        0.05,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "design_ranking_tie_relative": 1e-06
+    },
+    "hypotheses": "observed/partial, Paper reconstruction, fixed V4-supported alternative; duplicate geometry retained",
+    "finite_hypothesis_ranges": "Declared inference hypotheses only for fresh cases; Reference excluded and reported separately. Open/Partitioned controlled scenarios included for ambiguity. Annual and peak zone spans use volume-conserving common-reference accounting; no reference-zone re-simulation. Finite ranges are not confidence intervals or guaranteed error bounds."
+  },
+  "statistics": {
+    "unit": "building; all within-building corruptions paired",
+    "bootstrap_seed": 9251,
+    "bootstrap_replicates": 5000,
+    "CI": "paired building bootstrap two-sided 95%; no superiority requirement"
+  },
+  "thermal": {
+    "version": "23.1",
+    "weather": "third_party/moosas/MoosasPy/db/CHN_BJ_Beijing-Nanyuan.AP.545120_TMYx.epw",
+    "timestep_per_hour": 6,
+    "wall_resistance_m2K_W": 2.0,
+    "roof_resistance_m2K_W": 3.3,
+    "floor_resistance_m2K_W": 2.0,
+    "interior_resistance_m2K_W": 0.5,
+    "window_U_W_m2K": 2.7,
+    "window_SHGC": 0.4,
+    "heating_setpoint_C": 20,
+    "cooling_setpoint_C": 26,
+    "infiltration_ach": 0.3,
+    "lights_W_m2": 8,
+    "equipment_W_m2": 10,
+    "people_per_m2": 0.05,
+    "activity_W_person": 120,
+    "occupancy": "Weekdays 08:00-18:00, weekends off",
+    "hvac": "Always available, unlimited ideal loads, no mechanical outdoor-air flow",
+    "solar_distribution": "FullExterior",
+    "year": 2006,
+    "opaque_mass": "two 0.10 m concrete layers, k=1.4 W/mK, rho=2200 kg/m3, cp=900 J/kgK",
+    "ground_temperature_C": 18.0,
+    "window_clip_margin_m": 0.005,
+    "interpretation": "Heating/cooling are thermal demands, not HVAC electricity or fuel use."
+  },
+  "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+  "energyplus_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+  "E6": {
+    "selected": [
+      "public_02",
+      "public_07",
+      "public_04",
+      "public_10"
+    ],
+    "policy": "four complexity quantiles of geometrically eligible cases; no Paper-RAEK outputs exist",
+    "accuracy_policy": "no verified independent truth; qualitative validation and actual solver only",
+    "audit_sha256": "a415aad091cb72757f8f7d0ee2817e4f8c76976eab14c2ffa779be9d41c69861"
+  }
+}

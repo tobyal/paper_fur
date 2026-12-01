@@ -1,0 +1,500 @@
+[
+  {
+    "case_id": "public_02",
+    "condition": "original",
+    "source": "data/raw/extracted/2/__temp/_2_in.geo",
+    "accuracy_evaluation_permitted": false,
+    "reference_quality": "no independent ground truth",
+    "role": "original",
+    "directory": "experiments/paper_validation/engineering_models/public_02/original",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "6620b45c0ea74d9a2e8026bad9947206de22bc7b73a76c864d7c3e14d5b4cec4",
+    "spaces": 30,
+    "provenance": {
+      "kind": "public design geometry",
+      "original_source": "data/raw/extracted/2/__temp/_2_in.geo",
+      "corruption": null,
+      "no_recovery_accuracy_claim": true
+    },
+    "study": "E6",
+    "observation_path": "experiments/paper_validation/public/public_02/original/observed.geo",
+    "domain": {
+      "floors": [
+        {
+          "floor": 0,
+          "z0": 0.0,
+          "z1": 3.0,
+          "domain": "A",
+          "area_m2": 390.79999999999995,
+          "seam_length_m": 171.6500000000001,
+          "seam_density": 0.43922722620266147,
+          "seam_observed_alignment": 0.9866006408389166,
+          "substitute_candidate_fraction": 0.47058823529411764,
+          "candidate_count": 102,
+          "reason": "observed seam density and wall correspondence"
+        }
+      ],
+      "definition": {
+        "horizontal_density_min": 0.015,
+        "horizontal_observed_alignment_min": 0.25,
+        "substitute_candidate_fraction_min": 0.2,
+        "minimum_domain_area_m2": 1.0,
+        "support_min": 0.5
+      },
+      "uses_reference_or_outcomes": false,
+      "building_domains": [
+        "A"
+      ],
+      "input_exclusion_reason": null
+    },
+    "goals": 78,
+    "verified_goals": 0,
+    "selected_candidates": 12
+  },
+  {
+    "case_id": "public_02",
+    "condition": "controlled_missing",
+    "source": "data/raw/extracted/2/__temp/_2_in.geo",
+    "accuracy_evaluation_permitted": false,
+    "reference_quality": "no independent ground truth",
+    "role": "controlled_missing",
+    "directory": "experiments/paper_validation/engineering_models/public_02/controlled_missing",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "f68b48d348bcac98b398c1b9cc908ccf02156daf7735353c05f22111cb57596d",
+    "spaces": 22,
+    "provenance": {
+      "kind": "public design geometry controlled local deletion",
+      "original_source": "data/raw/extracted/2/__temp/_2_in.geo",
+      "corruption": {
+        "target_floor": 0,
+        "removed_face_ids": [
+          "0_1",
+          "0_101",
+          "0_157",
+          "0_159",
+          "0_170",
+          "0_183",
+          "0_19",
+          "0_20",
+          "0_200",
+          "0_202",
+          "0_205",
+          "0_209",
+          "0_21",
+          "0_210",
+          "0_211",
+          "0_212",
+          "0_27",
+          "0_28",
+          "0_30",
+          "0_93",
+          "0_98"
+        ],
+        "eligible_internal_faces": 67,
+        "removed_count": 21,
+        "seed": 9251,
+        "reference_used_only_for_controlled_defect": true
+      },
+      "no_recovery_accuracy_claim": true
+    },
+    "study": "E6",
+    "observation_path": "experiments/paper_validation/public/public_02/controlled_missing/observed.geo",
+    "domain": {
+      "floors": [
+        {
+          "floor": 0,
+          "z0": 0.0,
+          "z1": 3.0,
+          "domain": "A",
+          "area_m2": 390.79999999999995,
+          "seam_length_m": 171.6500000000001,
+          "seam_density": 0.43922722620266147,
+          "seam_observed_alignment": 0.6862802213807166,
+          "substitute_candidate_fraction": 0.4657534246575342,
+          "candidate_count": 146,
+          "reason": "observed seam density and wall correspondence"
+        }
+      ],
+      "definition": {
+        "horizontal_density_min": 0.015,
+        "horizontal_observed_alignment_min": 0.25,
+        "substitute_candidate_fraction_min": 0.2,
+        "minimum_domain_area_m2": 1.0,
+        "support_min": 0.5
+      },
+      "uses_reference_or_outcomes": false,
+      "building_domains": [
+        "A"
+      ],
+      "input_exclusion_reason": null
+    },
+    "goals": 80,
+    "verified_goals": 6,
+    "selected_candidates": 55
+  },
+  {
+    "case_id": "public_07",
+    "condition": "original",
+    "source": "data/raw/extracted/7/__temp/_7_in.geo",
+    "accuracy_evaluation_permitted": false,
+    "reference_quality": "no independent ground truth",
+    "status": "failed",
+    "error": "IndexError('index 0 is out of bounds for axis 0 with size 0')",
+    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/paper_validation/engineering_models.py\", line 57, in public_case\n    folder=out/condition;folder.mkdir(parents=True,exist_ok=True);write_geo(folder/'observed.geo',obs,anonymize=True);path=str((folder/'observed.geo').relative_to(ROOT));p=prepare(obs);dump(folder/'prepared.json',p);domain=classify(p);dump(folder/'applicability.json',domain);q=original_equations(p) if model.get('paper_kind')=='original' else p;result,g=run(q,model,folder/'inference','Paper-RAEK');record=save_model(case,condition,result['state']['architectural_spaces'],result['state']['faces'],{'kind':'public design geometry controlled local deletion' if corruption else 'public design geometry','original_source':j['path'],'corruption':corruption,'no_recovery_accuracy_claim':True},g);r.update(**{k:v for k,v in record.items() if k!='case_id'},study='E6',observation_path=path,domain=domain,goals=len(result['goals']),verified_goals=sum(g['accepted'] for g in result['goals']),selected_candidates=len(result['selected']))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_paper/paper_pipeline.py\", line 57, in prepare\n    else:rr=query_raw(l,view,levels if 'cross' in allowed else [l],'continuity' if family=='connection' else family,target,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/candidates.py\", line 71, in query_raw\n    collect(hits)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/candidates.py\", line 68, in collect\n    elif g.geom_type=='LineString':coords.extend(np.array(g.coords)[[0,-1]])\nIndexError: index 0 is out of bounds for axis 0 with size 0\n"
+  },
+  {
+    "case_id": "public_07",
+    "condition": "controlled_missing",
+    "source": "data/raw/extracted/7/__temp/_7_in.geo",
+    "accuracy_evaluation_permitted": false,
+    "reference_quality": "no independent ground truth",
+    "status": "failed",
+    "error": "IndexError('index 0 is out of bounds for axis 0 with size 0')",
+    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/paper_validation/engineering_models.py\", line 57, in public_case\n    folder=out/condition;folder.mkdir(parents=True,exist_ok=True);write_geo(folder/'observed.geo',obs,anonymize=True);path=str((folder/'observed.geo').relative_to(ROOT));p=prepare(obs);dump(folder/'prepared.json',p);domain=classify(p);dump(folder/'applicability.json',domain);q=original_equations(p) if model.get('paper_kind')=='original' else p;result,g=run(q,model,folder/'inference','Paper-RAEK');record=save_model(case,condition,result['state']['architectural_spaces'],result['state']['faces'],{'kind':'public design geometry controlled local deletion' if corruption else 'public design geometry','original_source':j['path'],'corruption':corruption,'no_recovery_accuracy_claim':True},g);r.update(**{k:v for k,v in record.items() if k!='case_id'},study='E6',observation_path=path,domain=domain,goals=len(result['goals']),verified_goals=sum(g['accepted'] for g in result['goals']),selected_candidates=len(result['selected']))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_paper/paper_pipeline.py\", line 57, in prepare\n    else:rr=query_raw(l,view,levels if 'cross' in allowed else [l],'continuity' if family=='connection' else family,target,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/candidates.py\", line 71, in query_raw\n    collect(hits)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/candidates.py\", line 68, in collect\n    elif g.geom_type=='LineString':coords.extend(np.array(g.coords)[[0,-1]])\nIndexError: index 0 is out of bounds for axis 0 with size 0\n"
+  },
+  {
+    "case_id": "public_04",
+    "condition": "original",
+    "source": "data/raw/extracted/4/__temp/_4_in.geo",
+    "accuracy_evaluation_permitted": false,
+    "reference_quality": "no independent ground truth",
+    "status": "failed",
+    "error": "IndexError('index 0 is out of bounds for axis 0 with size 0')",
+    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/paper_validation/engineering_models.py\", line 57, in public_case\n    folder=out/condition;folder.mkdir(parents=True,exist_ok=True);write_geo(folder/'observed.geo',obs,anonymize=True);path=str((folder/'observed.geo').relative_to(ROOT));p=prepare(obs);dump(folder/'prepared.json',p);domain=classify(p);dump(folder/'applicability.json',domain);q=original_equations(p) if model.get('paper_kind')=='original' else p;result,g=run(q,model,folder/'inference','Paper-RAEK');record=save_model(case,condition,result['state']['architectural_spaces'],result['state']['faces'],{'kind':'public design geometry controlled local deletion' if corruption else 'public design geometry','original_source':j['path'],'corruption':corruption,'no_recovery_accuracy_claim':True},g);r.update(**{k:v for k,v in record.items() if k!='case_id'},study='E6',observation_path=path,domain=domain,goals=len(result['goals']),verified_goals=sum(g['accepted'] for g in result['goals']),selected_candidates=len(result['selected']))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_paper/paper_pipeline.py\", line 57, in prepare\n    else:rr=query_raw(l,view,levels if 'cross' in allowed else [l],'continuity' if family=='connection' else family,target,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/candidates.py\", line 71, in query_raw\n    collect(hits)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/candidates.py\", line 68, in collect\n    elif g.geom_type=='LineString':coords.extend(np.array(g.coords)[[0,-1]])\nIndexError: index 0 is out of bounds for axis 0 with size 0\n"
+  },
+  {
+    "case_id": "public_04",
+    "condition": "controlled_missing",
+    "source": "data/raw/extracted/4/__temp/_4_in.geo",
+    "accuracy_evaluation_permitted": false,
+    "reference_quality": "no independent ground truth",
+    "status": "failed",
+    "error": "IndexError('index 0 is out of bounds for axis 0 with size 0')",
+    "traceback": "Traceback (most recent call last):\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/scripts/paper_validation/engineering_models.py\", line 57, in public_case\n    folder=out/condition;folder.mkdir(parents=True,exist_ok=True);write_geo(folder/'observed.geo',obs,anonymize=True);path=str((folder/'observed.geo').relative_to(ROOT));p=prepare(obs);dump(folder/'prepared.json',p);domain=classify(p);dump(folder/'applicability.json',domain);q=original_equations(p) if model.get('paper_kind')=='original' else p;result,g=run(q,model,folder/'inference','Paper-RAEK');record=save_model(case,condition,result['state']['architectural_spaces'],result['state']['faces'],{'kind':'public design geometry controlled local deletion' if corruption else 'public design geometry','original_source':j['path'],'corruption':corruption,'no_recovery_accuracy_claim':True},g);r.update(**{k:v for k,v in record.items() if k!='case_id'},study='E6',observation_path=path,domain=domain,goals=len(result['goals']),verified_goals=sum(g['accepted'] for g in result['goals']),selected_candidates=len(result['selected']))\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_paper/paper_pipeline.py\", line 57, in prepare\n    else:rr=query_raw(l,view,levels if 'cross' in allowed else [l],'continuity' if family=='connection' else family,target,True)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/candidates.py\", line 71, in query_raw\n    collect(hits)\n  File \"/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/candidates.py\", line 68, in collect\n    elif g.geom_type=='LineString':coords.extend(np.array(g.coords)[[0,-1]])\nIndexError: index 0 is out of bounds for axis 0 with size 0\n"
+  },
+  {
+    "case_id": "public_10",
+    "condition": "original",
+    "source": "data/raw/extracted/10/__temp/_10_in.geo",
+    "accuracy_evaluation_permitted": false,
+    "reference_quality": "no independent ground truth",
+    "role": "original",
+    "directory": "experiments/paper_validation/engineering_models/public_10/original",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "62dab7e7032a7dfe0827185ba120d236ef535e2130e80d4c24ed4187296af3e4",
+    "spaces": 331,
+    "provenance": {
+      "kind": "public design geometry",
+      "original_source": "data/raw/extracted/10/__temp/_10_in.geo",
+      "corruption": null,
+      "no_recovery_accuracy_claim": true
+    },
+    "study": "E6",
+    "observation_path": "experiments/paper_validation/public/public_10/original/observed.geo",
+    "domain": {
+      "floors": [
+        {
+          "floor": 0,
+          "z0": 0.0,
+          "z1": 4.3,
+          "domain": "A",
+          "area_m2": 8956.600692000005,
+          "seam_length_m": 1765.1380000000004,
+          "seam_density": 0.197076777306441,
+          "seam_observed_alignment": 0.650612586664614,
+          "substitute_candidate_fraction": 0.3497615262321145,
+          "candidate_count": 629,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 1,
+          "z0": 4.3,
+          "z1": 8.5,
+          "domain": "A",
+          "area_m2": 8389.129192000004,
+          "seam_length_m": 2334.5720000000015,
+          "seam_density": 0.2782853793962648,
+          "seam_observed_alignment": 0.5746792131491352,
+          "substitute_candidate_fraction": 0.35192307692307695,
+          "candidate_count": 520,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 2,
+          "z0": 8.5,
+          "z1": 12.4,
+          "domain": "A",
+          "area_m2": 8767.034400000002,
+          "seam_length_m": 2085.182,
+          "seam_density": 0.23784348331061633,
+          "seam_observed_alignment": 0.6884195240511386,
+          "substitute_candidate_fraction": 0.3772609819121447,
+          "candidate_count": 387,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 3,
+          "z0": 12.4,
+          "z1": 16.3,
+          "domain": "A",
+          "area_m2": 7852.329900000004,
+          "seam_length_m": 1624.7670000000007,
+          "seam_density": 0.206915274917321,
+          "seam_observed_alignment": 0.8114806615348543,
+          "substitute_candidate_fraction": 0.5,
+          "candidate_count": 238,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 4,
+          "z0": 16.3,
+          "z1": 20.2,
+          "domain": "A",
+          "area_m2": 7852.329900000004,
+          "seam_length_m": 1455.6270000000009,
+          "seam_density": 0.18537517125967926,
+          "seam_observed_alignment": 0.9056008166927381,
+          "substitute_candidate_fraction": 0.4826086956521739,
+          "candidate_count": 230,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 5,
+          "z0": 20.2,
+          "z1": 24.1,
+          "domain": "A",
+          "area_m2": 7852.329900000006,
+          "seam_length_m": 1988.622,
+          "seam_density": 0.25325247733160045,
+          "seam_observed_alignment": 0.7128363258578091,
+          "substitute_candidate_fraction": 0.4491525423728814,
+          "candidate_count": 354,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 6,
+          "z0": 24.1,
+          "z1": 28.0,
+          "domain": "A",
+          "area_m2": 7399.663199999999,
+          "seam_length_m": 1776.2020000000023,
+          "seam_density": 0.24003822228017113,
+          "seam_observed_alignment": 0.8002986146845896,
+          "substitute_candidate_fraction": 0.36271186440677966,
+          "candidate_count": 295,
+          "reason": "observed seam density and wall correspondence"
+        }
+      ],
+      "definition": {
+        "horizontal_density_min": 0.015,
+        "horizontal_observed_alignment_min": 0.25,
+        "substitute_candidate_fraction_min": 0.2,
+        "minimum_domain_area_m2": 1.0,
+        "support_min": 0.5
+      },
+      "uses_reference_or_outcomes": false,
+      "building_domains": [
+        "A"
+      ],
+      "input_exclusion_reason": null
+    },
+    "goals": 2026,
+    "verified_goals": 1,
+    "selected_candidates": 172,
+    "execution_revision": "configs/paper_validation/public_parallel_revision.json",
+    "execution_revision_sha256": "1e9c8ae51cdd24c91baeab14bceee47d74d49854deba6feac9e5a91b8a4f87cc",
+    "evidence_query_implementation": "unchanged frozen function, independent-process scheduling and exact context cache"
+  },
+  {
+    "case_id": "public_10",
+    "condition": "controlled_missing",
+    "source": "data/raw/extracted/10/__temp/_10_in.geo",
+    "accuracy_evaluation_permitted": false,
+    "reference_quality": "no independent ground truth",
+    "role": "controlled_missing",
+    "directory": "experiments/paper_validation/engineering_models/public_10/controlled_missing",
+    "status": "ok",
+    "semantic_valid": true,
+    "geometry_valid": true,
+    "state_sha256": "7c8f6bd801f961f3408b4423e0c873ed59b9878e260846174e64a3a0fe8cab2b",
+    "spaces": 310,
+    "provenance": {
+      "kind": "public design geometry controlled local deletion",
+      "original_source": "data/raw/extracted/10/__temp/_10_in.geo",
+      "corruption": {
+        "target_floor": 1,
+        "removed_face_ids": [
+          "0_138",
+          "0_146",
+          "0_156",
+          "0_160",
+          "0_166",
+          "0_169",
+          "0_170",
+          "0_175",
+          "0_183",
+          "0_203",
+          "0_207",
+          "0_219",
+          "0_220",
+          "0_228",
+          "0_252",
+          "0_253",
+          "0_257",
+          "0_268",
+          "0_315",
+          "0_320",
+          "0_321",
+          "0_326",
+          "0_328",
+          "0_330",
+          "0_336",
+          "0_337",
+          "0_3392",
+          "0_3486",
+          "0_369",
+          "0_376",
+          "0_3874",
+          "0_3909",
+          "0_405",
+          "0_414",
+          "0_437",
+          "0_446",
+          "0_454",
+          "0_455",
+          "0_456",
+          "0_462",
+          "0_464",
+          "0_606",
+          "0_646"
+        ],
+        "eligible_internal_faces": 142,
+        "removed_count": 43,
+        "seed": 9251,
+        "reference_used_only_for_controlled_defect": true
+      },
+      "no_recovery_accuracy_claim": true
+    },
+    "study": "E6",
+    "observation_path": "experiments/paper_validation/public/public_10/controlled_missing/observed.geo",
+    "domain": {
+      "floors": [
+        {
+          "floor": 0,
+          "z0": 0.0,
+          "z1": 4.3,
+          "domain": "A",
+          "area_m2": 8956.600692000005,
+          "seam_length_m": 1765.1380000000004,
+          "seam_density": 0.197076777306441,
+          "seam_observed_alignment": 0.650612586664614,
+          "substitute_candidate_fraction": 0.2893481717011129,
+          "candidate_count": 629,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 1,
+          "z0": 4.3,
+          "z1": 8.5,
+          "domain": "A",
+          "area_m2": 8389.129192000004,
+          "seam_length_m": 2334.5720000000015,
+          "seam_density": 0.2782853793962648,
+          "seam_observed_alignment": 0.4199956137570389,
+          "substitute_candidate_fraction": 0.3871559633027523,
+          "candidate_count": 545,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 2,
+          "z0": 8.5,
+          "z1": 12.4,
+          "domain": "A",
+          "area_m2": 8767.034400000002,
+          "seam_length_m": 2085.182,
+          "seam_density": 0.23784348331061633,
+          "seam_observed_alignment": 0.6884195240511386,
+          "substitute_candidate_fraction": 0.36175710594315247,
+          "candidate_count": 387,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 3,
+          "z0": 12.4,
+          "z1": 16.3,
+          "domain": "A",
+          "area_m2": 7852.329900000004,
+          "seam_length_m": 1624.7670000000007,
+          "seam_density": 0.206915274917321,
+          "seam_observed_alignment": 0.8114806615348543,
+          "substitute_candidate_fraction": 0.5,
+          "candidate_count": 238,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 4,
+          "z0": 16.3,
+          "z1": 20.2,
+          "domain": "A",
+          "area_m2": 7852.329900000004,
+          "seam_length_m": 1455.6270000000009,
+          "seam_density": 0.18537517125967926,
+          "seam_observed_alignment": 0.9056008166927381,
+          "substitute_candidate_fraction": 0.4826086956521739,
+          "candidate_count": 230,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 5,
+          "z0": 20.2,
+          "z1": 24.1,
+          "domain": "A",
+          "area_m2": 7852.329900000006,
+          "seam_length_m": 1988.622,
+          "seam_density": 0.25325247733160045,
+          "seam_observed_alignment": 0.7128363258578091,
+          "substitute_candidate_fraction": 0.4491525423728814,
+          "candidate_count": 354,
+          "reason": "observed seam density and wall correspondence"
+        },
+        {
+          "floor": 6,
+          "z0": 24.1,
+          "z1": 28.0,
+          "domain": "A",
+          "area_m2": 7399.663199999999,
+          "seam_length_m": 1776.2020000000023,
+          "seam_density": 0.24003822228017113,
+          "seam_observed_alignment": 0.8002986146845896,
+          "substitute_candidate_fraction": 0.36271186440677966,
+          "candidate_count": 295,
+          "reason": "observed seam density and wall correspondence"
+        }
+      ],
+      "definition": {
+        "horizontal_density_min": 0.015,
+        "horizontal_observed_alignment_min": 0.25,
+        "substitute_candidate_fraction_min": 0.2,
+        "minimum_domain_area_m2": 1.0,
+        "support_min": 0.5
+      },
+      "uses_reference_or_outcomes": false,
+      "building_domains": [
+        "A"
+      ],
+      "input_exclusion_reason": null
+    },
+    "goals": 2009,
+    "verified_goals": 4,
+    "selected_candidates": 210,
+    "execution_revision": "configs/paper_validation/public_parallel_revision.json",
+    "execution_revision_sha256": "1e9c8ae51cdd24c91baeab14bceee47d74d49854deba6feac9e5a91b8a4f87cc",
+    "evidence_query_implementation": "unchanged frozen function, independent-process scheduling and exact context cache"
+  }
+]

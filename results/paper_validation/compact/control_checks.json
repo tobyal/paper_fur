@@ -1,0 +1,192 @@
+{
+  "checks": [
+    {
+      "name": "merged_coverage_normals_and_nonhorizontal",
+      "passed": true,
+      "audit": {
+        "mode": "merged",
+        "seed": 9151,
+        "planes": [
+          {
+            "z": 0.0,
+            "normal": 1,
+            "original_patches": 8,
+            "new_patches": 1,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 0.0
+          },
+          {
+            "z": 3.2,
+            "normal": -1,
+            "original_patches": 8,
+            "new_patches": 1,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 0.0
+          },
+          {
+            "z": 3.2,
+            "normal": 1,
+            "original_patches": 8,
+            "new_patches": 1,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 0.0
+          },
+          {
+            "z": 6.4,
+            "normal": -1,
+            "original_patches": 8,
+            "new_patches": 1,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 0.0
+          },
+          {
+            "z": 6.4,
+            "normal": 1,
+            "original_patches": 8,
+            "new_patches": 1,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 0.0
+          },
+          {
+            "z": 9.6,
+            "normal": -1,
+            "original_patches": 8,
+            "new_patches": 1,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 0.0
+          }
+        ],
+        "nonhorizontal_unchanged": true,
+        "partition_uses_truth_or_predictions": false
+      }
+    },
+    {
+      "name": "arbitrary_coverage_normals_and_nonhorizontal",
+      "passed": true,
+      "audit": {
+        "mode": "arbitrary",
+        "seed": 9151,
+        "planes": [
+          {
+            "z": 0.0,
+            "normal": 1,
+            "original_patches": 8,
+            "new_patches": 6,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 0.0
+          },
+          {
+            "z": 3.2,
+            "normal": -1,
+            "original_patches": 8,
+            "new_patches": 6,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 0.0
+          },
+          {
+            "z": 3.2,
+            "normal": 1,
+            "original_patches": 8,
+            "new_patches": 6,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 0.0
+          },
+          {
+            "z": 6.4,
+            "normal": -1,
+            "original_patches": 8,
+            "new_patches": 6,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 0.0
+          },
+          {
+            "z": 6.4,
+            "normal": 1,
+            "original_patches": 8,
+            "new_patches": 6,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 0.0
+          },
+          {
+            "z": 9.6,
+            "normal": -1,
+            "original_patches": 8,
+            "new_patches": 6,
+            "coverage_difference_m2": 0.0,
+            "overlap_area_m2": 1.1368683772161603e-13
+          }
+        ],
+        "nonhorizontal_unchanged": true,
+        "partition_uses_truth_or_predictions": false
+      }
+    },
+    {
+      "name": "source_gate_horizontal",
+      "passed": true,
+      "candidates": 3,
+      "operations": 9
+    },
+    {
+      "name": "source_gate_cross",
+      "passed": true,
+      "candidates": 3,
+      "operations": 9
+    },
+    {
+      "name": "source_gate_connection",
+      "passed": true,
+      "candidates": 3,
+      "operations": 9
+    },
+    {
+      "name": "source_gate_opening",
+      "passed": true,
+      "candidates": 3,
+      "operations": 9
+    },
+    {
+      "name": "empty_access_does_not_fall_back_to_all_sources",
+      "passed": true
+    },
+    {
+      "name": "flat_and_rdf_equal_information_then_reselection",
+      "passed": true
+    },
+    {
+      "name": "duplicate_origin_idempotent",
+      "passed": true
+    },
+    {
+      "name": "caller_observation_immutable",
+      "passed": true,
+      "input_before_sha256": "9a265e2ca77e8ae38d64e85ca2ddcf034b088769fab1a12b1abac3d2660c3715"
+    },
+    {
+      "name": "common_semantic_geometry_acceptance",
+      "passed": true
+    },
+    {
+      "name": "actual_energyplus_option_and_differential_smoke",
+      "passed": true,
+      "cache_hit": false,
+      "source_directory": "/mnt/sda/ubuntu/lkx/papers/paper_fur/experiments/paper_validation/energy_cache/ec2ef9c2533dddb6be300cece825c4cea2ac33a42ec0f164e7c3cc88d0de6b97",
+      "idf_sha256": "a6dd1e09adb2baab07010ba2f5282c0042873d566b2679078f252ecb446d9fd1",
+      "option": {
+        "option": "A_WallInsulation",
+        "material": "WallMaterial",
+        "old_insulation_resistance": 1.8571428571428572,
+        "new_insulation_resistance": 3.857142857142857,
+        "scope": "all corresponding exterior constructions; interior walls unchanged; no cost equivalence claimed"
+      }
+    },
+    {
+      "name": "all_historical_source_and_config_bytes_unchanged",
+      "passed": true,
+      "files": 273
+    }
+  ],
+  "all_passed": true,
+  "development_geometry_seed": 9151999,
+  "formal_test_data_generated": false,
+  "development_geometry_sha256": "3684692dcbebf117521f1fb592064e25020c53ea4adb5fb9d8a56a5cf6869bc5"
+}

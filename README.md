@@ -1,5 +1,22 @@
 # Engineering Knowledge-Constrained DM–BIM–BEM · V1 / V2 / V3 / V4 / V5 / V5.1 / V6
 
+<!-- PAPER_VALIDATION_START -->
+## Paper-RAEK 核心机制与工程任务充分性验证
+
+分支 `research/paper-validation`，基于冻结 V6 提交 `5db8b08`。完成已有模型共同基础比较、E1–E6 真实实验和 12 栋冻结后新建筑；新 E1 为 528/528 条产出，EnergyPlus 为 136/148 项条件成功（112 次新求解，24 次精确复用）。
+
+热工范围分别为：受控 E5 132/132，公开应用 E6 4/16。公开案例的转换失败保留在计划分母中，未调用 EnergyPlus。
+
+新建筑 actual R3 的候选覆盖为 100%，Paper-RAEK 缺失墙恢复为 0：既有模型判别与支持守卫仍构成边界。E2 的依赖引导与等价 Flat 查询没有独立准确率优势；E3 新 24 次更新与全量几何、知识状态及 IDF 一致，但耗时更长。E5 则显示建筑级任务达标不保证空间级达标；预选公开案例的实际失败完整保留。
+
+- [总报告](reports/paper_validation/EXPERIMENT_REPORT.md) · [贡献—证据索引](reports/paper_validation/CONTRIBUTION_EVIDENCE_INDEX.md)
+- [信息可恢复性](reports/paper_validation/INFORMATION_RECOVERABILITY.md) · [可执行知识机制](reports/paper_validation/EXECUTABLE_KNOWLEDGE_REASONING.md) · [任务充分性](reports/paper_validation/TASK_SUFFICIENCY.md)
+- [方法与复现](reports/paper_validation/METHOD_INTEGRATION.md) · [公开应用](reports/paper_validation/REAL_BUILDING_VALIDATION.md) · [完整审计](results/paper_validation/delivery_audit.json)
+- [紧凑结果](results/paper_validation/compact/) · [实际几何图](figures/paper_validation/) · [冻结清单](configs/paper_validation/method_freeze.json)
+
+全部原始观测、图谱、IDF、SQL 和逐时数据留在服务器；Git/本机仅同步关键代码、配置、紧凑结果、图和报告。
+<!-- PAPER_VALIDATION_END -->
+
 ## V6 工程证据推理与选择性结构修订
 
 EKR-V6 基于冻结 V5.1 R1 实现观测证据图、适用性与正负语义约束、同源去重、假设级评分及 Hbase/新结构共同竞争。旧代码、模型与结果保留；102 条重叠诊断输入精确复现 Frozen-V5.1 的三项结构指标。
