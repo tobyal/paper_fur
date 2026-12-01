@@ -1,0 +1,14 @@
+{
+  "planned_records": 1164,
+  "statuses": {
+    "ok": 1104,
+    "failed": 60
+  },
+  "failed_error_classes": {
+    "ValueError('Overlapping reconstructed spaces: Room_1087_f358eb59 and Room_1088_2c060bd5')": 45,
+    "RuntimeError('Frozen baseline unavailable; cannot claim preservation')": 15
+  },
+  "interpretation": "60 failures were reference-space overlap evaluation/dependency failures for one validation building, not 60 reconstruction crashes",
+  "raw_archive": "experiments/v6/revisions/a1",
+  "raw_matrix_sha256": "260fff2fb491387a031121172c982debd6f067b387af87cdb293398b0a029dc6"
+}

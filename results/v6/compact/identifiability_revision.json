@@ -1,0 +1,925 @@
+{
+  "changes": [
+    {
+      "id": "identifiability_00__stage_0__open",
+      "case_id": "identifiability_00",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_00__stage_0__partitioned",
+      "case_id": "identifiability_00",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_00__stage_1__partitioned",
+      "case_id": "identifiability_00",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_00__stage_2__partitioned",
+      "case_id": "identifiability_00",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_00__stage_3__partitioned",
+      "case_id": "identifiability_00",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "space_delta": 0.0,
+      "wall_delta": 0.0030939467841153423,
+      "commits": 1,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_01__stage_0__open",
+      "case_id": "identifiability_01",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_01__stage_0__partitioned",
+      "case_id": "identifiability_01",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_01__stage_1__partitioned",
+      "case_id": "identifiability_01",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_01__stage_2__partitioned",
+      "case_id": "identifiability_01",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_01__stage_3__partitioned",
+      "case_id": "identifiability_01",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "space_delta": 0.0,
+      "wall_delta": 0.002718134172726594,
+      "commits": 1,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_02__stage_0__open",
+      "case_id": "identifiability_02",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_02__stage_0__partitioned",
+      "case_id": "identifiability_02",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_02__stage_1__partitioned",
+      "case_id": "identifiability_02",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_02__stage_2__partitioned",
+      "case_id": "identifiability_02",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_02__stage_3__partitioned",
+      "case_id": "identifiability_02",
+      "space_delta": 0.0,
+      "wall_delta": 0.0,
+      "commits": 0,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "space_delta": 0.0,
+      "wall_delta": 0.0026837496683218554,
+      "commits": 1,
+      "retracted_walls": 0,
+      "classification": "unchanged"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "identifiability_00__stage_2__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "H0",
+      "aliases": [
+        "H0",
+        "Hnew",
+        "Halternative"
+      ],
+      "decision": "Rollback",
+      "quality": "harmful",
+      "space_f1_delta": -0.19047619047619047,
+      "wall_f1_delta": -0.02979113924050647,
+      "same_before_sha256": "6553439ffb798e700d76730e5e4320bc834fd6420ffcc6d2c97f44312ba3a7a6",
+      "score_gain": 1.0279939395389301,
+      "valid": false,
+      "new_true_walls_not_used_in_selection": true,
+      "space_wall_tradeoff": false
+    },
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "aliases": [
+        "Hnew"
+      ],
+      "decision": "RetainAlternative",
+      "quality": "beneficial",
+      "space_f1_delta": 0.1428571428571429,
+      "wall_f1_delta": 0.027190332326283984,
+      "same_before_sha256": "dac5972d4a990b1cd7635f661652836920ac1e25d2d7b227e978a999fd54905c",
+      "score_gain": -0.19789245094792318,
+      "valid": true,
+      "new_true_walls_not_used_in_selection": true,
+      "space_wall_tradeoff": false
+    },
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "aliases": [
+        "Halternative"
+      ],
+      "decision": "Commit",
+      "quality": "beneficial",
+      "space_f1_delta": 0.0,
+      "wall_f1_delta": 0.0030939467841153423,
+      "same_before_sha256": "dac5972d4a990b1cd7635f661652836920ac1e25d2d7b227e978a999fd54905c",
+      "score_gain": 0.39957492900468017,
+      "valid": true,
+      "new_true_walls_not_used_in_selection": true,
+      "space_wall_tradeoff": false
+    },
+    {
+      "id": "identifiability_01__stage_2__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "H0",
+      "aliases": [
+        "H0",
+        "Hnew",
+        "Halternative"
+      ],
+      "decision": "Rollback",
+      "quality": "harmful",
+      "space_f1_delta": -0.19047619047619047,
+      "wall_f1_delta": -0.02902527527527532,
+      "same_before_sha256": "177eca0c088fd5e4bb8bc8164577ed6301f04d2feaf9382ebb52d33987e3114b",
+      "score_gain": 1.1101474360280217,
+      "valid": false,
+      "new_true_walls_not_used_in_selection": true,
+      "space_wall_tradeoff": false
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "aliases": [
+        "Hnew"
+      ],
+      "decision": "RetainAlternative",
+      "quality": "beneficial",
+      "space_f1_delta": 0.1428571428571429,
+      "wall_f1_delta": 0.026548672566371723,
+      "same_before_sha256": "5c6c6785a5a6f0c6a34e9da92f0ec335c9c74dcda3121d0d95ecb626725399fb",
+      "score_gain": -0.1710908993842939,
+      "valid": true,
+      "new_true_walls_not_used_in_selection": true,
+      "space_wall_tradeoff": false
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "aliases": [
+        "Halternative"
+      ],
+      "decision": "Commit",
+      "quality": "beneficial",
+      "space_f1_delta": 0.0,
+      "wall_f1_delta": 0.002718134172726594,
+      "same_before_sha256": "5c6c6785a5a6f0c6a34e9da92f0ec335c9c74dcda3121d0d95ecb626725399fb",
+      "score_gain": 0.35902959454023964,
+      "valid": true,
+      "new_true_walls_not_used_in_selection": true,
+      "space_wall_tradeoff": false
+    },
+    {
+      "id": "identifiability_02__stage_2__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "H0",
+      "aliases": [
+        "H0",
+        "Hnew",
+        "Halternative"
+      ],
+      "decision": "Rollback",
+      "quality": "harmful",
+      "space_f1_delta": -0.19047619047619047,
+      "wall_f1_delta": -0.031693162393162444,
+      "same_before_sha256": "aa63e857133255087d13359778831d0d087e8401ddd53ca1e52537c7380e9683",
+      "score_gain": 1.1921737733478004,
+      "valid": false,
+      "new_true_walls_not_used_in_selection": true,
+      "space_wall_tradeoff": false
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "aliases": [
+        "Hnew"
+      ],
+      "decision": "RetainAlternative",
+      "quality": "beneficial",
+      "space_f1_delta": 0.1428571428571429,
+      "wall_f1_delta": 0.028770706190061057,
+      "same_before_sha256": "cae846b20551c58d91f377555babfc2fee935ec4d86dea426fc1731b6979483f",
+      "score_gain": -0.19230050470264803,
+      "valid": true,
+      "new_true_walls_not_used_in_selection": true,
+      "space_wall_tradeoff": false
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "aliases": [
+        "Halternative"
+      ],
+      "decision": "Commit",
+      "quality": "beneficial",
+      "space_f1_delta": 0.0,
+      "wall_f1_delta": 0.0026837496683218554,
+      "same_before_sha256": "cae846b20551c58d91f377555babfc2fee935ec4d86dea426fc1731b6979483f",
+      "score_gain": 0.35421713652214815,
+      "valid": true,
+      "new_true_walls_not_used_in_selection": true,
+      "space_wall_tradeoff": false
+    }
+  ],
+  "physical_removals": [
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "chosen": "Halternative",
+      "removed_true_wall_area_m2": 0.0,
+      "removed_false_inferred_wall_area_m2": 0.0,
+      "evaluation_only": true,
+      "physical_union_difference_not_candidate_piece_count": true
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "chosen": "Halternative",
+      "removed_true_wall_area_m2": 0.0,
+      "removed_false_inferred_wall_area_m2": 0.0,
+      "evaluation_only": true,
+      "physical_union_difference_not_candidate_piece_count": true
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "chosen": "Halternative",
+      "removed_true_wall_area_m2": 0.0,
+      "removed_false_inferred_wall_area_m2": 0.0,
+      "evaluation_only": true,
+      "physical_union_difference_not_candidate_piece_count": true
+    }
+  ],
+  "same_proposal_acceptance_replay": [
+    {
+      "id": "identifiability_00__stage_2__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "6553439ffb798e700d76730e5e4320bc834fd6420ffcc6d2c97f44312ba3a7a6",
+      "policy": "Always-Replace",
+      "accepted": true,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.02979113924050647,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_00__stage_2__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "6553439ffb798e700d76730e5e4320bc834fd6420ffcc6d2c97f44312ba3a7a6",
+      "policy": "Necessary-Checks-Only",
+      "accepted": false,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.02979113924050647,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_00__stage_2__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "6553439ffb798e700d76730e5e4320bc834fd6420ffcc6d2c97f44312ba3a7a6",
+      "policy": "Score-Only",
+      "accepted": true,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.02979113924050647,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_00__stage_2__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "6553439ffb798e700d76730e5e4320bc834fd6420ffcc6d2c97f44312ba3a7a6",
+      "policy": "V6-Selective",
+      "accepted": false,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.02979113924050647,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "dac5972d4a990b1cd7635f661652836920ac1e25d2d7b227e978a999fd54905c",
+      "policy": "Always-Replace",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.027190332326283984,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "dac5972d4a990b1cd7635f661652836920ac1e25d2d7b227e978a999fd54905c",
+      "policy": "Necessary-Checks-Only",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.027190332326283984,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "dac5972d4a990b1cd7635f661652836920ac1e25d2d7b227e978a999fd54905c",
+      "policy": "Score-Only",
+      "accepted": false,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.027190332326283984,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "dac5972d4a990b1cd7635f661652836920ac1e25d2d7b227e978a999fd54905c",
+      "policy": "V6-Selective",
+      "accepted": false,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.027190332326283984,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "dac5972d4a990b1cd7635f661652836920ac1e25d2d7b227e978a999fd54905c",
+      "policy": "Always-Replace",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.0030939467841153423,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "dac5972d4a990b1cd7635f661652836920ac1e25d2d7b227e978a999fd54905c",
+      "policy": "Necessary-Checks-Only",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.0030939467841153423,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "dac5972d4a990b1cd7635f661652836920ac1e25d2d7b227e978a999fd54905c",
+      "policy": "Score-Only",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.0030939467841153423,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_00__stage_4__partitioned",
+      "case_id": "identifiability_00",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "dac5972d4a990b1cd7635f661652836920ac1e25d2d7b227e978a999fd54905c",
+      "policy": "V6-Selective",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.0030939467841153423,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_2__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "177eca0c088fd5e4bb8bc8164577ed6301f04d2feaf9382ebb52d33987e3114b",
+      "policy": "Always-Replace",
+      "accepted": true,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.02902527527527532,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_2__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "177eca0c088fd5e4bb8bc8164577ed6301f04d2feaf9382ebb52d33987e3114b",
+      "policy": "Necessary-Checks-Only",
+      "accepted": false,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.02902527527527532,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_2__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "177eca0c088fd5e4bb8bc8164577ed6301f04d2feaf9382ebb52d33987e3114b",
+      "policy": "Score-Only",
+      "accepted": true,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.02902527527527532,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_2__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "177eca0c088fd5e4bb8bc8164577ed6301f04d2feaf9382ebb52d33987e3114b",
+      "policy": "V6-Selective",
+      "accepted": false,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.02902527527527532,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "5c6c6785a5a6f0c6a34e9da92f0ec335c9c74dcda3121d0d95ecb626725399fb",
+      "policy": "Always-Replace",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.026548672566371723,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "5c6c6785a5a6f0c6a34e9da92f0ec335c9c74dcda3121d0d95ecb626725399fb",
+      "policy": "Necessary-Checks-Only",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.026548672566371723,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "5c6c6785a5a6f0c6a34e9da92f0ec335c9c74dcda3121d0d95ecb626725399fb",
+      "policy": "Score-Only",
+      "accepted": false,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.026548672566371723,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "5c6c6785a5a6f0c6a34e9da92f0ec335c9c74dcda3121d0d95ecb626725399fb",
+      "policy": "V6-Selective",
+      "accepted": false,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.026548672566371723,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "5c6c6785a5a6f0c6a34e9da92f0ec335c9c74dcda3121d0d95ecb626725399fb",
+      "policy": "Always-Replace",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.002718134172726594,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "5c6c6785a5a6f0c6a34e9da92f0ec335c9c74dcda3121d0d95ecb626725399fb",
+      "policy": "Necessary-Checks-Only",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.002718134172726594,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "5c6c6785a5a6f0c6a34e9da92f0ec335c9c74dcda3121d0d95ecb626725399fb",
+      "policy": "Score-Only",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.002718134172726594,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_01__stage_4__partitioned",
+      "case_id": "identifiability_01",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "5c6c6785a5a6f0c6a34e9da92f0ec335c9c74dcda3121d0d95ecb626725399fb",
+      "policy": "V6-Selective",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.002718134172726594,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_2__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "aa63e857133255087d13359778831d0d087e8401ddd53ca1e52537c7380e9683",
+      "policy": "Always-Replace",
+      "accepted": true,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.031693162393162444,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_2__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "aa63e857133255087d13359778831d0d087e8401ddd53ca1e52537c7380e9683",
+      "policy": "Necessary-Checks-Only",
+      "accepted": false,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.031693162393162444,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_2__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "aa63e857133255087d13359778831d0d087e8401ddd53ca1e52537c7380e9683",
+      "policy": "Score-Only",
+      "accepted": true,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.031693162393162444,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_2__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "H0",
+      "before_sha256": "aa63e857133255087d13359778831d0d087e8401ddd53ca1e52537c7380e9683",
+      "policy": "V6-Selective",
+      "accepted": false,
+      "quality": "harmful",
+      "space_delta": -0.19047619047619047,
+      "wall_delta": -0.031693162393162444,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "cae846b20551c58d91f377555babfc2fee935ec4d86dea426fc1731b6979483f",
+      "policy": "Always-Replace",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.028770706190061057,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "cae846b20551c58d91f377555babfc2fee935ec4d86dea426fc1731b6979483f",
+      "policy": "Necessary-Checks-Only",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.028770706190061057,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "cae846b20551c58d91f377555babfc2fee935ec4d86dea426fc1731b6979483f",
+      "policy": "Score-Only",
+      "accepted": false,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.028770706190061057,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "Hnew",
+      "before_sha256": "cae846b20551c58d91f377555babfc2fee935ec4d86dea426fc1731b6979483f",
+      "policy": "V6-Selective",
+      "accepted": false,
+      "quality": "beneficial",
+      "space_delta": 0.1428571428571429,
+      "wall_delta": 0.028770706190061057,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "cae846b20551c58d91f377555babfc2fee935ec4d86dea426fc1731b6979483f",
+      "policy": "Always-Replace",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.0026837496683218554,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "cae846b20551c58d91f377555babfc2fee935ec4d86dea426fc1731b6979483f",
+      "policy": "Necessary-Checks-Only",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.0026837496683218554,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "cae846b20551c58d91f377555babfc2fee935ec4d86dea426fc1731b6979483f",
+      "policy": "Score-Only",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.0026837496683218554,
+      "diagnostic_not_new_trajectory": true
+    },
+    {
+      "id": "identifiability_02__stage_4__partitioned",
+      "case_id": "identifiability_02",
+      "floor": 0,
+      "hypothesis": "Halternative",
+      "before_sha256": "cae846b20551c58d91f377555babfc2fee935ec4d86dea426fc1731b6979483f",
+      "policy": "V6-Selective",
+      "accepted": true,
+      "quality": "beneficial",
+      "space_delta": 0.0,
+      "wall_delta": 0.0026837496683218554,
+      "diagnostic_not_new_trajectory": true
+    }
+  ],
+  "proposal_summary": [
+    {
+      "policy": "Always-Replace",
+      "quality": "beneficial",
+      "proposals": 6,
+      "accepted": 6,
+      "acceptance_rate": 1.0
+    },
+    {
+      "policy": "Always-Replace",
+      "quality": "harmful",
+      "proposals": 3,
+      "accepted": 3,
+      "acceptance_rate": 1.0
+    },
+    {
+      "policy": "Always-Replace",
+      "quality": "neutral",
+      "proposals": 0,
+      "accepted": 0,
+      "acceptance_rate": null
+    },
+    {
+      "policy": "Necessary-Checks-Only",
+      "quality": "beneficial",
+      "proposals": 6,
+      "accepted": 6,
+      "acceptance_rate": 1.0
+    },
+    {
+      "policy": "Necessary-Checks-Only",
+      "quality": "harmful",
+      "proposals": 3,
+      "accepted": 0,
+      "acceptance_rate": 0.0
+    },
+    {
+      "policy": "Necessary-Checks-Only",
+      "quality": "neutral",
+      "proposals": 0,
+      "accepted": 0,
+      "acceptance_rate": null
+    },
+    {
+      "policy": "Score-Only",
+      "quality": "beneficial",
+      "proposals": 6,
+      "accepted": 3,
+      "acceptance_rate": 0.5
+    },
+    {
+      "policy": "Score-Only",
+      "quality": "harmful",
+      "proposals": 3,
+      "accepted": 3,
+      "acceptance_rate": 1.0
+    },
+    {
+      "policy": "Score-Only",
+      "quality": "neutral",
+      "proposals": 0,
+      "accepted": 0,
+      "acceptance_rate": null
+    },
+    {
+      "policy": "V6-Selective",
+      "quality": "beneficial",
+      "proposals": 6,
+      "accepted": 3,
+      "acceptance_rate": 0.5
+    },
+    {
+      "policy": "V6-Selective",
+      "quality": "harmful",
+      "proposals": 3,
+      "accepted": 0,
+      "acceptance_rate": 0.0
+    },
+    {
+      "policy": "V6-Selective",
+      "quality": "neutral",
+      "proposals": 0,
+      "accepted": 0,
+      "acceptance_rate": null
+    }
+  ],
+  "unit_caution": "proposal rates are descriptive; proposals/floors are not independent buildings"
+}

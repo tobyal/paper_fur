@@ -1,0 +1,25 @@
+{
+  "base_commit": "e1daed55d5bb96aa88b50bf053d904efda72841e",
+  "seed": 6151,
+  "training": {"original_buildings": 44, "bsp_buildings": 8},
+  "validation": {"original_buildings": 13, "bsp_buildings": 4},
+  "historical_inputs": "clean H0 and missing interior L3 H0/H3/H5/I4; other conditions diagnostic only",
+  "bsp_inputs": "existing V5.1 development/validation: clean/missing x H0/H3/H5/I4",
+  "regularization_C": [0.1, 1.0, 10.0],
+  "candidate_thresholds": [0.5, 0.6, 0.7, 0.8, 0.9],
+  "model_selection_before_fitting": {
+    "within_family": "minimize maximum of original/BSP building-mean validation Brier; tie mean Brier then lower C",
+    "downstream": "initial and acquired pools, common Cell and geometry; maximize worst-domain building-mean Space F1 subject to clean-H0 Space F1 no worse than Frozen-V5.1 minus .01 and clean false-added area no greater than Frozen-V5.1 + .01 m2; if infeasible record gate failure and diagnose before expansion",
+    "tie_break": "mean domain Space F1, worst-domain Brier, higher threshold",
+    "forbidden": "no historical test, known BSP, B0 or R1 test labels for fitting or model selection"
+  },
+  "noninferiority": {
+    "space_f1_margin": 0.01, "wall_surface_f1_margin": 0.01, "adjacency_f1_margin": 0.01,
+    "zone_heating_nmae_margin": 0.01, "zone_cooling_nmae_margin": 0.01,
+    "statistics": "paired source-building bootstrap 5000 replicates seed6151; report two-sided95CI and one-sided95 bound; noninferiority only when paired bound satisfies frozen margin",
+    "failures": "all planned inputs retained; failed structure F1=0; energy errors on successful pairs only, separately report full solver denominator"
+  },
+  "phase_order": ["public_kernel_regression", "cross_domain_diagnostics", "evidence_semantics", "same_pool_and_hypothesis_controls", "freeze", "new_independent_test", "actual_energyplus"],
+  "geometry": "all V5.1 R1 source/models/config files remain unchanged; V6 adapters isolated",
+  "external_observation_policy": "reprocessing existing observed geometry is not new external information"
+}

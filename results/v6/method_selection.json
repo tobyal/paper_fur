@@ -1,0 +1,511 @@
+{
+  "selection_rule": "among all-successful candidates passing paired per-domain .01 noninferiority for Space/Wall/Adjacency and clean preservation, maximize worst-domain Space change, then mean domain Space, then higher threshold; if none pass retain best as failed-gate diagnostic only",
+  "options": [
+    {
+      "configuration": {
+        "kg_threshold": 0.5,
+        "revision_margin": 0.1,
+        "removal_confidence_limit": 0.05,
+        "revision_min_piece": 0.15
+      },
+      "domains": {
+        "bsp": {
+          "noninferiority": [
+            {
+              "method": "V6-Selective",
+              "baseline": "Frozen-V5.1",
+              "metric": "metrics.space_f1",
+              "mean_difference": 0.0029616013071895424,
+              "ci95": [
+                0.0,
+                0.008884803921568627
+              ],
+              "one_sided_95_bound": 0.0,
+              "margin": 0.01,
+              "noninferior": true,
+              "buildings": 4,
+              "paired_inputs": 32,
+              "unavailable_pairs": 0,
+              "building_differences": {
+                "v51_validation_00": 0.0,
+                "v51_validation_01": 0.01184640522875817,
+                "v51_validation_02": 0.0,
+                "v51_validation_03": 0.0
+              },
+              "bootstrap_replicates": 5000,
+              "seed": 6151
+            },
+            {
+              "method": "V6-Selective",
+              "baseline": "Frozen-V5.1",
+              "metric": "metrics.wall_surface_f1",
+              "mean_difference": 0.0001279958740606109,
+              "ci95": [
+                0.0,
+                0.00038398762218183266
+              ],
+              "one_sided_95_bound": 0.0,
+              "margin": 0.01,
+              "noninferior": true,
+              "buildings": 4,
+              "paired_inputs": 32,
+              "unavailable_pairs": 0,
+              "building_differences": {
+                "v51_validation_00": 0.0,
+                "v51_validation_01": 0.0005119834962424435,
+                "v51_validation_02": 0.0,
+                "v51_validation_03": 0.0
+              },
+              "bootstrap_replicates": 5000,
+              "seed": 6151
+            },
+            {
+              "method": "V6-Selective",
+              "baseline": "Frozen-V5.1",
+              "metric": "metrics.adjacency_f1",
+              "mean_difference": 0.0004015172225259704,
+              "ci95": [
+                0.0,
+                0.0012045516675779112
+              ],
+              "one_sided_95_bound": 0.0,
+              "margin": 0.01,
+              "noninferior": true,
+              "buildings": 4,
+              "paired_inputs": 32,
+              "unavailable_pairs": 0,
+              "building_differences": {
+                "v51_validation_00": 0.0,
+                "v51_validation_01": 0.0016060688901038817,
+                "v51_validation_02": 0.0,
+                "v51_validation_03": 0.0
+              },
+              "bootstrap_replicates": 5000,
+              "seed": 6151
+            }
+          ],
+          "clean_preservation": {
+            "method": "V6-Selective",
+            "baseline": "Frozen-V5.1",
+            "metric": "metrics.space_f1",
+            "mean_difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "one_sided_95_bound": 0.0,
+            "margin": 0.01,
+            "noninferior": true,
+            "buildings": 4,
+            "paired_inputs": 4,
+            "unavailable_pairs": 0,
+            "building_differences": {
+              "v51_validation_00": 0.0,
+              "v51_validation_01": 0.0,
+              "v51_validation_02": 0.0,
+              "v51_validation_03": 0.0
+            },
+            "bootstrap_replicates": 5000,
+            "seed": 6151
+          },
+          "selective_space_f1": 0.71196809963472,
+          "direct_space_f1": 0.6092104521186447,
+          "baseline_space_f1": 0.7090064983275305
+        },
+        "original": {
+          "noninferiority": [
+            {
+              "method": "V6-Selective",
+              "baseline": "Frozen-V5.1",
+              "metric": "metrics.space_f1",
+              "mean_difference": 0.020807903300457706,
+              "ci95": [
+                0.011545422960379758,
+                0.03266876423990748
+              ],
+              "one_sided_95_bound": 0.012720558099572584,
+              "margin": 0.01,
+              "noninferior": true,
+              "buildings": 12,
+              "paired_inputs": 60,
+              "unavailable_pairs": 0,
+              "building_differences": {
+                "1028_17_46_89_255": 0.00903225806451613,
+                "1225_24_47_109_292": 0.020700764704249974,
+                "2475_18_78_103_369": 0.007954545454545459,
+                "3178_25_49_127_383": 0.03206098818491667,
+                "4768_28_7_236_245": 0.008866995073891614,
+                "5497_36_52_169_472": 0.07102832667290286,
+                "5642_23_86_149_357": 0.005609756097560981,
+                "6208_17_27_76_250": 0.006773618538324411,
+                "6398_24_53_844_762": 0.006543385490753906,
+                "7107_29_65_145_351": 0.02785185185185186,
+                "8169_20_31_90_332": 0.012350586419906051,
+                "9454_21_61_117_388": 0.04092176305207258
+              },
+              "bootstrap_replicates": 5000,
+              "seed": 6151
+            },
+            {
+              "method": "V6-Selective",
+              "baseline": "Frozen-V5.1",
+              "metric": "metrics.wall_surface_f1",
+              "mean_difference": 0.003499649824994996,
+              "ci95": [
+                0.00195080840032349,
+                0.005427761424014594
+              ],
+              "one_sided_95_bound": 0.0021507058649882223,
+              "margin": 0.01,
+              "noninferior": true,
+              "buildings": 12,
+              "paired_inputs": 60,
+              "unavailable_pairs": 0,
+              "building_differences": {
+                "1028_17_46_89_255": 0.001345242190574969,
+                "1225_24_47_109_292": 0.0035544959788735174,
+                "2475_18_78_103_369": 0.0008084582629220404,
+                "3178_25_49_127_383": 0.004112874086163632,
+                "4768_28_7_236_245": 0.0006163363928868293,
+                "5497_36_52_169_472": 0.009606238200695904,
+                "5642_23_86_149_357": 0.001704413531384219,
+                "6208_17_27_76_250": 0.0022083770568727566,
+                "6398_24_53_844_762": 0.0025189961214613366,
+                "7107_29_65_145_351": 0.004502808301915695,
+                "8169_20_31_90_332": 0.0009204934324074099,
+                "9454_21_61_117_388": 0.010097064343781636
+              },
+              "bootstrap_replicates": 5000,
+              "seed": 6151
+            },
+            {
+              "method": "V6-Selective",
+              "baseline": "Frozen-V5.1",
+              "metric": "metrics.adjacency_f1",
+              "mean_difference": 0.04022180887962135,
+              "ci95": [
+                0.02071377161848491,
+                0.06629870247146684
+              ],
+              "one_sided_95_bound": 0.022771328310063413,
+              "margin": 0.01,
+              "noninferior": true,
+              "buildings": 12,
+              "paired_inputs": 60,
+              "unavailable_pairs": 0,
+              "building_differences": {
+                "1028_17_46_89_255": 0.01619047619047619,
+                "1225_24_47_109_292": 0.04697773155932472,
+                "2475_18_78_103_369": 0.007610993657505283,
+                "3178_25_49_127_383": 0.06373700639276238,
+                "4768_28_7_236_245": 0.025265791119449665,
+                "5497_36_52_169_472": 0.1603610028208189,
+                "5642_23_86_149_357": -0.0003898635477582957,
+                "6208_17_27_76_250": 0.020948616600790504,
+                "6398_24_53_844_762": 0.013277428371767985,
+                "7107_29_65_145_351": 0.06343431651267474,
+                "8169_20_31_90_332": 0.027457364934716854,
+                "9454_21_61_117_388": 0.03779084194292738
+              },
+              "bootstrap_replicates": 5000,
+              "seed": 6151
+            }
+          ],
+          "clean_preservation": {
+            "method": "V6-Selective",
+            "baseline": "Frozen-V5.1",
+            "metric": "metrics.space_f1",
+            "mean_difference": 0.01442748839659815,
+            "ci95": [
+              0.0,
+              0.03318152244632403
+            ],
+            "one_sided_95_bound": 0.002081474873624737,
+            "margin": 0.01,
+            "noninferior": true,
+            "buildings": 12,
+            "paired_inputs": 12,
+            "unavailable_pairs": 0,
+            "building_differences": {
+              "1028_17_46_89_255": 0.0,
+              "1225_24_47_109_292": 0.024977698483496846,
+              "2475_18_78_103_369": 0.0,
+              "3178_25_49_127_383": 0.0,
+              "4768_28_7_236_245": 0.0,
+              "5497_36_52_169_472": 0.04860759493670885,
+              "5642_23_86_149_357": 0.0,
+              "6208_17_27_76_250": 0.0,
+              "6398_24_53_844_762": 0.0,
+              "7107_29_65_145_351": 0.0,
+              "8169_20_31_90_332": 0.0,
+              "9454_21_61_117_388": 0.0995445673389721
+            },
+            "bootstrap_replicates": 5000,
+            "seed": 6151
+          },
+          "selective_space_f1": 0.715340412226188,
+          "direct_space_f1": 0.8135713597417066,
+          "baseline_space_f1": 0.6945325089257302
+        }
+      },
+      "all_inference_completed": true,
+      "noninferiority_gate": true,
+      "worst_domain_change": 0.0029616013071894765,
+      "mean_domain_space_f1": 0.713654255930454
+    }
+  ],
+  "selected": {
+    "configuration": {
+      "kg_threshold": 0.5,
+      "revision_margin": 0.1,
+      "removal_confidence_limit": 0.05,
+      "revision_min_piece": 0.15
+    },
+    "domains": {
+      "bsp": {
+        "noninferiority": [
+          {
+            "method": "V6-Selective",
+            "baseline": "Frozen-V5.1",
+            "metric": "metrics.space_f1",
+            "mean_difference": 0.0029616013071895424,
+            "ci95": [
+              0.0,
+              0.008884803921568627
+            ],
+            "one_sided_95_bound": 0.0,
+            "margin": 0.01,
+            "noninferior": true,
+            "buildings": 4,
+            "paired_inputs": 32,
+            "unavailable_pairs": 0,
+            "building_differences": {
+              "v51_validation_00": 0.0,
+              "v51_validation_01": 0.01184640522875817,
+              "v51_validation_02": 0.0,
+              "v51_validation_03": 0.0
+            },
+            "bootstrap_replicates": 5000,
+            "seed": 6151
+          },
+          {
+            "method": "V6-Selective",
+            "baseline": "Frozen-V5.1",
+            "metric": "metrics.wall_surface_f1",
+            "mean_difference": 0.0001279958740606109,
+            "ci95": [
+              0.0,
+              0.00038398762218183266
+            ],
+            "one_sided_95_bound": 0.0,
+            "margin": 0.01,
+            "noninferior": true,
+            "buildings": 4,
+            "paired_inputs": 32,
+            "unavailable_pairs": 0,
+            "building_differences": {
+              "v51_validation_00": 0.0,
+              "v51_validation_01": 0.0005119834962424435,
+              "v51_validation_02": 0.0,
+              "v51_validation_03": 0.0
+            },
+            "bootstrap_replicates": 5000,
+            "seed": 6151
+          },
+          {
+            "method": "V6-Selective",
+            "baseline": "Frozen-V5.1",
+            "metric": "metrics.adjacency_f1",
+            "mean_difference": 0.0004015172225259704,
+            "ci95": [
+              0.0,
+              0.0012045516675779112
+            ],
+            "one_sided_95_bound": 0.0,
+            "margin": 0.01,
+            "noninferior": true,
+            "buildings": 4,
+            "paired_inputs": 32,
+            "unavailable_pairs": 0,
+            "building_differences": {
+              "v51_validation_00": 0.0,
+              "v51_validation_01": 0.0016060688901038817,
+              "v51_validation_02": 0.0,
+              "v51_validation_03": 0.0
+            },
+            "bootstrap_replicates": 5000,
+            "seed": 6151
+          }
+        ],
+        "clean_preservation": {
+          "method": "V6-Selective",
+          "baseline": "Frozen-V5.1",
+          "metric": "metrics.space_f1",
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "one_sided_95_bound": 0.0,
+          "margin": 0.01,
+          "noninferior": true,
+          "buildings": 4,
+          "paired_inputs": 4,
+          "unavailable_pairs": 0,
+          "building_differences": {
+            "v51_validation_00": 0.0,
+            "v51_validation_01": 0.0,
+            "v51_validation_02": 0.0,
+            "v51_validation_03": 0.0
+          },
+          "bootstrap_replicates": 5000,
+          "seed": 6151
+        },
+        "selective_space_f1": 0.71196809963472,
+        "direct_space_f1": 0.6092104521186447,
+        "baseline_space_f1": 0.7090064983275305
+      },
+      "original": {
+        "noninferiority": [
+          {
+            "method": "V6-Selective",
+            "baseline": "Frozen-V5.1",
+            "metric": "metrics.space_f1",
+            "mean_difference": 0.020807903300457706,
+            "ci95": [
+              0.011545422960379758,
+              0.03266876423990748
+            ],
+            "one_sided_95_bound": 0.012720558099572584,
+            "margin": 0.01,
+            "noninferior": true,
+            "buildings": 12,
+            "paired_inputs": 60,
+            "unavailable_pairs": 0,
+            "building_differences": {
+              "1028_17_46_89_255": 0.00903225806451613,
+              "1225_24_47_109_292": 0.020700764704249974,
+              "2475_18_78_103_369": 0.007954545454545459,
+              "3178_25_49_127_383": 0.03206098818491667,
+              "4768_28_7_236_245": 0.008866995073891614,
+              "5497_36_52_169_472": 0.07102832667290286,
+              "5642_23_86_149_357": 0.005609756097560981,
+              "6208_17_27_76_250": 0.006773618538324411,
+              "6398_24_53_844_762": 0.006543385490753906,
+              "7107_29_65_145_351": 0.02785185185185186,
+              "8169_20_31_90_332": 0.012350586419906051,
+              "9454_21_61_117_388": 0.04092176305207258
+            },
+            "bootstrap_replicates": 5000,
+            "seed": 6151
+          },
+          {
+            "method": "V6-Selective",
+            "baseline": "Frozen-V5.1",
+            "metric": "metrics.wall_surface_f1",
+            "mean_difference": 0.003499649824994996,
+            "ci95": [
+              0.00195080840032349,
+              0.005427761424014594
+            ],
+            "one_sided_95_bound": 0.0021507058649882223,
+            "margin": 0.01,
+            "noninferior": true,
+            "buildings": 12,
+            "paired_inputs": 60,
+            "unavailable_pairs": 0,
+            "building_differences": {
+              "1028_17_46_89_255": 0.001345242190574969,
+              "1225_24_47_109_292": 0.0035544959788735174,
+              "2475_18_78_103_369": 0.0008084582629220404,
+              "3178_25_49_127_383": 0.004112874086163632,
+              "4768_28_7_236_245": 0.0006163363928868293,
+              "5497_36_52_169_472": 0.009606238200695904,
+              "5642_23_86_149_357": 0.001704413531384219,
+              "6208_17_27_76_250": 0.0022083770568727566,
+              "6398_24_53_844_762": 0.0025189961214613366,
+              "7107_29_65_145_351": 0.004502808301915695,
+              "8169_20_31_90_332": 0.0009204934324074099,
+              "9454_21_61_117_388": 0.010097064343781636
+            },
+            "bootstrap_replicates": 5000,
+            "seed": 6151
+          },
+          {
+            "method": "V6-Selective",
+            "baseline": "Frozen-V5.1",
+            "metric": "metrics.adjacency_f1",
+            "mean_difference": 0.04022180887962135,
+            "ci95": [
+              0.02071377161848491,
+              0.06629870247146684
+            ],
+            "one_sided_95_bound": 0.022771328310063413,
+            "margin": 0.01,
+            "noninferior": true,
+            "buildings": 12,
+            "paired_inputs": 60,
+            "unavailable_pairs": 0,
+            "building_differences": {
+              "1028_17_46_89_255": 0.01619047619047619,
+              "1225_24_47_109_292": 0.04697773155932472,
+              "2475_18_78_103_369": 0.007610993657505283,
+              "3178_25_49_127_383": 0.06373700639276238,
+              "4768_28_7_236_245": 0.025265791119449665,
+              "5497_36_52_169_472": 0.1603610028208189,
+              "5642_23_86_149_357": -0.0003898635477582957,
+              "6208_17_27_76_250": 0.020948616600790504,
+              "6398_24_53_844_762": 0.013277428371767985,
+              "7107_29_65_145_351": 0.06343431651267474,
+              "8169_20_31_90_332": 0.027457364934716854,
+              "9454_21_61_117_388": 0.03779084194292738
+            },
+            "bootstrap_replicates": 5000,
+            "seed": 6151
+          }
+        ],
+        "clean_preservation": {
+          "method": "V6-Selective",
+          "baseline": "Frozen-V5.1",
+          "metric": "metrics.space_f1",
+          "mean_difference": 0.01442748839659815,
+          "ci95": [
+            0.0,
+            0.03318152244632403
+          ],
+          "one_sided_95_bound": 0.002081474873624737,
+          "margin": 0.01,
+          "noninferior": true,
+          "buildings": 12,
+          "paired_inputs": 12,
+          "unavailable_pairs": 0,
+          "building_differences": {
+            "1028_17_46_89_255": 0.0,
+            "1225_24_47_109_292": 0.024977698483496846,
+            "2475_18_78_103_369": 0.0,
+            "3178_25_49_127_383": 0.0,
+            "4768_28_7_236_245": 0.0,
+            "5497_36_52_169_472": 0.04860759493670885,
+            "5642_23_86_149_357": 0.0,
+            "6208_17_27_76_250": 0.0,
+            "6398_24_53_844_762": 0.0,
+            "7107_29_65_145_351": 0.0,
+            "8169_20_31_90_332": 0.0,
+            "9454_21_61_117_388": 0.0995445673389721
+          },
+          "bootstrap_replicates": 5000,
+          "seed": 6151
+        },
+        "selective_space_f1": 0.715340412226188,
+        "direct_space_f1": 0.8135713597417066,
+        "baseline_space_f1": 0.6945325089257302
+      }
+    },
+    "all_inference_completed": true,
+    "noninferiority_gate": true,
+    "worst_domain_change": 0.0029616013071894765,
+    "mean_domain_space_f1": 0.713654255930454
+  },
+  "gate_passed": true,
+  "test_data_accessed": false
+}

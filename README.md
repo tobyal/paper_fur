@@ -1,4 +1,20 @@
-# Engineering Knowledge-Constrained DM–BIM–BEM · V1 / V2 / V3 / V4 / V5
+# Engineering Knowledge-Constrained DM–BIM–BEM · V1 / V2 / V3 / V4 / V5 / V5.1 / V6
+
+## V6 工程证据推理与选择性结构修订
+
+EKR-V6 基于冻结 V5.1 R1 实现观测证据图、适用性与正负语义约束、同源去重、假设级评分及 Hbase/新结构共同竞争。旧代码、模型与结果保留；102 条重叠诊断输入精确复现 Frozen-V5.1 的三项结构指标。
+
+2026-12-01 完成 E1–E7。冻结后生成 16 栋新建筑（12 BSP、4 走廊），128 输入。V6-Selective Space F1=0.74111，Frozen-V5.1=0.73297；配对差 0.00814，95% CI [-0.00179, 0.02058]。结构与空间能耗非劣性通过 0.01 容忍界，但不代表显著优越或零误修改：新 BSP 小幅退化、一个 clean H0 被误改，Direct 仍低于基线，旧 R1 诊断子集也有退化。全部负结果见报告。
+
+V6-Direct/Selective 均完成 128/128。EnergyPlus 全计划 738/740（两条 CCR 空空间转换失败）；V6-Selective 为 96/96。472 次新求解、266 次精确缓存复用分别记录，不混淆记录数与引擎运行次数。
+
+- [V6 正式实验报告](reports/v6/EXPERIMENT_REPORT_V6.md)
+- [跨分布退化诊断](reports/v6/CROSS_DOMAIN_DIAGNOSTICS.md) · [方法与复现](reports/v6/METHODS_AND_REPRODUCIBILITY.md)
+- [冻结清单](configs/v6/method_freeze.json) · [逐案例与配对统计](results/v6/compact/) · [完整交付审计](results/v6/delivery_audit.json)
+- [实际案例图](figures/v6/) · [源代码](src/fur_v6/) · [研究任务](references/v6/RESEARCH_BRIEF_V6.md)
+
+分支 `research/v6`。原始观测、图谱、仿真和失败日志继续留在服务器，本地/Git 只保存关键代码、模型、配置、紧凑结果、必要图片和报告。
+
 
 ## V5 R3 可执行知识依赖图与拓扑引导恢复
 

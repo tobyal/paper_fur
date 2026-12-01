@@ -1,0 +1,88 @@
+[
+  {
+    "job": {
+      "id": "1028_17_46_89_255__clean__H0",
+      "case_id": "1028_17_46_89_255",
+      "domain": "original",
+      "cohort": "original_validation",
+      "split": "validation",
+      "variant": "clean",
+      "condition": "H0",
+      "source_path": "data/processed/1028_17_46_89_255/clean.geo",
+      "path": "data/v6/development/1028_17_46_89_255__clean__H0/observed.geo",
+      "clean": "data/processed/1028_17_46_89_255/clean.geo",
+      "reference": "data/ground_truth/1028_17_46_89_255/reference.json",
+      "preparation": "experiments/v6/prepared/1028_17_46_89_255__clean__H0/prepared.json"
+    },
+    "config": {
+      "kg_threshold": 0.6,
+      "revision_margin": 0.1,
+      "removal_confidence_limit": 0.35,
+      "revision_min_piece": 0.15
+    }
+  },
+  {
+    "job": {
+      "id": "1028_17_46_89_255__missing_interior_L3_S31__H0",
+      "case_id": "1028_17_46_89_255",
+      "domain": "original",
+      "cohort": "original_validation",
+      "split": "validation",
+      "variant": "missing_interior_L3_S31",
+      "condition": "H0",
+      "source_path": "data/corrupted/1028_17_46_89_255/missing_interior_L3_S31/observed.geo",
+      "path": "data/v6/development/1028_17_46_89_255__missing_interior_L3_S31__H0/observed.geo",
+      "clean": "data/processed/1028_17_46_89_255/clean.geo",
+      "reference": "data/ground_truth/1028_17_46_89_255/reference.json",
+      "preparation": "experiments/v6/prepared/1028_17_46_89_255__missing_interior_L3_S31__H0/prepared.json"
+    },
+    "config": {
+      "kg_threshold": 0.6,
+      "revision_margin": 0.1,
+      "removal_confidence_limit": 0.35,
+      "revision_min_piece": 0.15
+    }
+  },
+  {
+    "job": {
+      "id": "v51_validation_00__clean__H0",
+      "case_id": "v51_validation_00",
+      "cohort": "new_validation",
+      "split": "validation",
+      "variant": "clean",
+      "condition": "H0",
+      "path": "data/v5_1/validation/v51_validation_00/v51_validation_00__clean__H0/observed.geo",
+      "clean": "data/v5_1/validation/v51_validation_00/clean.geo",
+      "reference": "data/v5_1/validation/v51_validation_00/reference.json",
+      "preparation": "experiments/v5_1/prepared/v51_validation_00__clean__H0/prepared.json",
+      "domain": "bsp"
+    },
+    "config": {
+      "kg_threshold": 0.6,
+      "revision_margin": 0.1,
+      "removal_confidence_limit": 0.35,
+      "revision_min_piece": 0.15
+    }
+  },
+  {
+    "job": {
+      "id": "v51_validation_00__missing__H0",
+      "case_id": "v51_validation_00",
+      "cohort": "new_validation",
+      "split": "validation",
+      "variant": "missing",
+      "condition": "H0",
+      "path": "data/v5_1/validation/v51_validation_00/v51_validation_00__missing__H0/observed.geo",
+      "clean": "data/v5_1/validation/v51_validation_00/clean.geo",
+      "reference": "data/v5_1/validation/v51_validation_00/reference.json",
+      "preparation": "experiments/v5_1/prepared/v51_validation_00__missing__H0/prepared.json",
+      "domain": "bsp"
+    },
+    "config": {
+      "kg_threshold": 0.6,
+      "revision_margin": 0.1,
+      "removal_confidence_limit": 0.35,
+      "revision_min_piece": 0.15
+    }
+  }
+]

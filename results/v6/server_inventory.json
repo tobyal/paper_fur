@@ -1,0 +1,55 @@
+{
+  "server": "ubuntuA6000",
+  "workspace": "/mnt/sda/ubuntu/lkx/papers/paper_fur",
+  "raw_directories": [
+    {
+      "path": "data/v6",
+      "bytes": 33845297
+    },
+    {
+      "path": "experiments/v6/learning",
+      "bytes": 330405240
+    },
+    {
+      "path": "experiments/v6/semantic_learning",
+      "bytes": 4149445273
+    },
+    {
+      "path": "experiments/v6/causal",
+      "bytes": 178978273
+    },
+    {
+      "path": "experiments/v6/same_pool",
+      "bytes": 870984927
+    },
+    {
+      "path": "experiments/v6/mechanisms",
+      "bytes": 915413262
+    },
+    {
+      "path": "experiments/v6/interventions",
+      "bytes": 1503244
+    },
+    {
+      "path": "experiments/v6/risk_replay",
+      "bytes": 10988569
+    },
+    {
+      "path": "experiments/v6/matrix",
+      "bytes": 39912227367
+    },
+    {
+      "path": "experiments/v6/energy",
+      "bytes": 4322082491
+    },
+    {
+      "path": "experiments/v6/energy_cache",
+      "bytes": 11449516197
+    },
+    {
+      "path": "experiments/v6/revisions",
+      "bytes": 69678649
+    }
+  ],
+  "scope": "raw observations, RDF, hypotheses, IDF, SQL and hourly outputs remain on the server; only code, models, compact summaries and figures are delivered"
+}

@@ -1,0 +1,191 @@
+{
+  "parent_unchanged": {
+    "src/fur_v5_1/engineering.py": true,
+    "src/fur_v5_1/dependency_reasoner.py": true,
+    "src/fur_v5_1/pipeline.py": true,
+    "src/fur_v5_1/knowledge_goals.py": true,
+    "src/fur_v5_1/hypotheses.py": true,
+    "src/fur_v5_1/__init__.py": true,
+    "src/fur_v5_1/candidates.py": true,
+    "src/fur_v5_1/evidence.py": true,
+    "src/fur_v5_1/knowledge_transaction.py": true,
+    "src/fur_v5_1/simulation.py": true,
+    "src/fur_v5_1/baselines.py": true,
+    "src/fur_v5_1/canonical.py": true,
+    "src/fur_v5_1/cell_view.py": true,
+    "scripts/v5_1/data.py": true,
+    "scripts/v5_1/experiment.py": true,
+    "scripts/v5_1/run_matrix.py": true,
+    "scripts/v5_1/shared_pool.py": true,
+    "scripts/v5_1/energy_matrix.py": true,
+    "scripts/v5_1/select_method.py": true,
+    "scripts/v5_1/identifiability.py": true,
+    "configs/v5_1/evidence_model.json": true,
+    "configs/v5_1/protocol.json": true,
+    "configs/v5_1/foundation_freeze.json": true
+  },
+  "exact_duplicate_source_groups": [],
+  "cross_split_exact_duplicates": [],
+  "inference_imports_reference_modules": [],
+  "e2_checks": 18,
+  "e2_passed": true,
+  "e3_rows": 5820,
+  "e4_rows": 388,
+  "e5_rows": 195,
+  "same_hypothesis_sets": true,
+  "actual_revalidation_transactions_checked": 557,
+  "transaction_invariants_passed": true,
+  "development_energy_smoke_passed": true,
+  "gate1": {
+    "timestamp_utc": "2026-12-01T07:12:58.034283+00:00",
+    "frozen_files_checked": 23,
+    "changed": [],
+    "actual_regression": [
+      {
+        "input": "independent_bsp_01__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "independent_bsp_02__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "independent_bsp_03__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "independent_bsp_04__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "independent_bsp_05__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "independent_bsp_06__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "independent_bsp_07__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "independent_bsp_08__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "independent_bsp_09__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "independent_bsp_10__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "independent_bsp_11__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "independent_bsp_12__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "v51_validation_00__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "v51_validation_01__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "v51_validation_02__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      },
+      {
+        "input": "v51_validation_03__clean__H0",
+        "space_f1": 1.0,
+        "tiny_spaces": 0,
+        "geometry_valid": true,
+        "semantic_valid": true,
+        "RDF_roundtrip_spaces": true
+      }
+    ],
+    "prior_R1_transaction_audit": {
+      "operation_budget_violations": 0,
+      "hypothesis_budget_violations": 0,
+      "missing_H0_competitor": 0,
+      "invalid_cut_certificates": 0,
+      "existence_topology_bonus_violations": 0,
+      "acquisition_invalidations": 0,
+      "rollback_integrity_failures": 0,
+      "unaffected_geometry_failures": 0,
+      "observation_preservation_failures": 0,
+      "temporary_formal_state_mutations": 0,
+      "rejected_transaction_invalidations": 0,
+      "missing_transaction_RDF_links": 0
+    },
+    "prior_transaction_audit_reused_not_new": true
+  },
+  "gate2_and_3_validation": true,
+  "test_generated": false
+}

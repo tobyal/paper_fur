@@ -1,0 +1,5947 @@
+{
+  "specification": {
+    "buildings": "all 16 fresh independent buildings",
+    "inputs": [
+      "clean H0",
+      "missing H0",
+      "missing I4"
+    ],
+    "methods": [
+      "CCR-Full",
+      "Frozen-V5.1",
+      "Mixed-domain-V5.1",
+      "Repaired-Full-V4",
+      "Repaired-RAEK-V5",
+      "V6-Direct",
+      "V6-Selective"
+    ],
+    "regimes": [
+      "uniform",
+      "differential"
+    ],
+    "failure_denominator": "all planned conversion and solver conditions",
+    "parameters": "unchanged V5.1 weather, engine, schedules, materials and ideal-loads configuration"
+  },
+  "tasks": [
+    {
+      "id": "v6_test_00__Reference__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__Reference__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Candidate-KG__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Candidate-KG",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Candidate-KG__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Candidate-KG",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Flat-Fusion__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Flat-Fusion",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Flat-Fusion__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Flat-Fusion",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Without-Applicability__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Without-Applicability",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Without-Applicability__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Without-Applicability",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Without-Polarity__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Without-Polarity",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Without-Polarity__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Without-Polarity",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Without-Origin__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Without-Origin",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Without-Origin__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Without-Origin",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Without-Contradiction__uniform",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Without-Contradiction",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_00__missing__I4__Without-Contradiction__differential",
+      "case_id": "v6_test_00",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_00__missing__I4",
+      "method": "Without-Contradiction",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__Reference__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__Reference__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Candidate-KG__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Candidate-KG",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Candidate-KG__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Candidate-KG",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Flat-Fusion__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Flat-Fusion",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Flat-Fusion__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Flat-Fusion",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Without-Applicability__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Without-Applicability",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Without-Applicability__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Without-Applicability",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Without-Polarity__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Without-Polarity",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Without-Polarity__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Without-Polarity",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Without-Origin__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Without-Origin",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Without-Origin__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Without-Origin",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Without-Contradiction__uniform",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Without-Contradiction",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_01__missing__I4__Without-Contradiction__differential",
+      "case_id": "v6_test_01",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_01__missing__I4",
+      "method": "Without-Contradiction",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__Reference__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__Reference__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_02__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_02__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_02",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_02__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__Reference__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__Reference__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_03__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_03__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_03",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_03__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__Reference__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__Reference__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_04__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_04__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_04",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_04__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__Reference__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__Reference__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_05__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_05__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_05",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_05__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__Reference__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__Reference__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_06__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_06__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_06",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_06__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__Reference__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__Reference__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_07__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_07__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_07",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_07__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__Reference__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__Reference__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_08__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_08__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_08",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_08__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__Reference__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__Reference__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_09__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_09__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_09",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_09__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__Reference__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__Reference__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_10__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_10__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_10",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_10__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__Reference__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__Reference__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_11__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_11__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_11",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_11__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__Reference__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__Reference__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Candidate-KG__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Candidate-KG",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Candidate-KG__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Candidate-KG",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Flat-Fusion__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Flat-Fusion",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Flat-Fusion__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Flat-Fusion",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Without-Applicability__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Without-Applicability",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Without-Applicability__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Without-Applicability",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Without-Polarity__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Without-Polarity",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Without-Polarity__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Without-Polarity",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Without-Origin__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Without-Origin",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Without-Origin__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Without-Origin",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Without-Contradiction__uniform",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Without-Contradiction",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_12__missing__I4__Without-Contradiction__differential",
+      "case_id": "v6_test_12",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_12__missing__I4",
+      "method": "Without-Contradiction",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__Reference__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__Reference__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_13__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_13__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_13",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_13__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__Reference__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__Reference__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_14__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_14__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_14",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_14__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__Reference__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "Reference",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__Reference__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "Reference",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__clean__H0__CCR-Full__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__clean__H0__CCR-Full__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__clean__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__clean__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__clean__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__clean__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__clean__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__clean__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__clean__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__clean__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__clean__H0__V6-Direct__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__clean__H0__V6-Direct__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__clean__H0__V6-Selective__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__clean__H0__V6-Selective__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__clean__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__H0__CCR-Full__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__H0__CCR-Full__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__H0__Frozen-V5.1__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__H0__Frozen-V5.1__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__H0__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__H0__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__H0__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__H0__Repaired-Full-V4__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__H0__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__H0__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__H0__V6-Direct__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__H0__V6-Direct__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__H0__V6-Selective__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__H0__V6-Selective__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__H0",
+      "method": "V6-Selective",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__I4__CCR-Full__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "CCR-Full",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__I4__CCR-Full__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "CCR-Full",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__I4__Frozen-V5.1__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__I4__Frozen-V5.1__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "Frozen-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__I4__Mixed-domain-V5.1__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__I4__Mixed-domain-V5.1__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "Mixed-domain-V5.1",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__I4__Repaired-Full-V4__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__I4__Repaired-Full-V4__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "Repaired-Full-V4",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__I4__Repaired-RAEK-V5__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__I4__Repaired-RAEK-V5__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "Repaired-RAEK-V5",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__I4__V6-Direct__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "V6-Direct",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__I4__V6-Direct__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "V6-Direct",
+      "regime": "differential"
+    },
+    {
+      "id": "v6_test_15__missing__I4__V6-Selective__uniform",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "V6-Selective",
+      "regime": "uniform"
+    },
+    {
+      "id": "v6_test_15__missing__I4__V6-Selective__differential",
+      "case_id": "v6_test_15",
+      "cohort": "v6_independent",
+      "input_id": "v6_test_15__missing__I4",
+      "method": "V6-Selective",
+      "regime": "differential"
+    }
+  ]
+}

@@ -1,0 +1,967 @@
+{
+  "timestamp_utc": "2026-12-01T08:45:28.660288+00:00",
+  "frozen_files_verified": 37,
+  "parent_files_verified": 23,
+  "changed_frozen_files": [],
+  "matrices": {
+    "independent": {
+      "planned": 896,
+      "records": 896,
+      "statuses": {
+        "ok": 894,
+        "failed": 2
+      }
+    },
+    "diagnostic": {
+      "planned": 714,
+      "records": 714,
+      "statuses": {
+        "ok": 709,
+        "failed": 5
+      }
+    },
+    "ablations": {
+      "planned": 108,
+      "records": 108,
+      "statuses": {
+        "ok": 108
+      }
+    },
+    "identifiability": {
+      "planned": 54,
+      "records": 54,
+      "statuses": {
+        "ok": 54
+      }
+    }
+  },
+  "energy": {
+    "planned": 740,
+    "records": 740,
+    "solver_success": 738,
+    "new_solver_executions": 472,
+    "exact_cache_reuses": 266,
+    "statuses": {
+      "ok": 738,
+      "conversion_failed": 2
+    }
+  },
+  "actual_selective_transactions": 911,
+  "transaction_invariants_passed": true,
+  "reference_equivalence_checks": [
+    {
+      "case_id": "identifiability_00",
+      "method": "Frozen-V5.1",
+      "same_observation_different_truth_same_structure": true
+    },
+    {
+      "case_id": "identifiability_00",
+      "method": "V6-Direct",
+      "same_observation_different_truth_same_structure": true
+    },
+    {
+      "case_id": "identifiability_00",
+      "method": "V6-Selective",
+      "same_observation_different_truth_same_structure": true
+    },
+    {
+      "case_id": "identifiability_01",
+      "method": "Frozen-V5.1",
+      "same_observation_different_truth_same_structure": true
+    },
+    {
+      "case_id": "identifiability_01",
+      "method": "V6-Direct",
+      "same_observation_different_truth_same_structure": true
+    },
+    {
+      "case_id": "identifiability_01",
+      "method": "V6-Selective",
+      "same_observation_different_truth_same_structure": true
+    },
+    {
+      "case_id": "identifiability_02",
+      "method": "Frozen-V5.1",
+      "same_observation_different_truth_same_structure": true
+    },
+    {
+      "case_id": "identifiability_02",
+      "method": "V6-Direct",
+      "same_observation_different_truth_same_structure": true
+    },
+    {
+      "case_id": "identifiability_02",
+      "method": "V6-Selective",
+      "same_observation_different_truth_same_structure": true
+    }
+  ],
+  "strict_isolated_condition_interventions": [
+    {
+      "case_id": "identifiability_00",
+      "before": 0.2133854101111067,
+      "after": 0.12149214280337932,
+      "strict_decrease": true,
+      "affected": [
+        "group:e30488d2701584d2ec31b732",
+        "group:e30488d2701584d2ec31b732:condition",
+        "group:e30488d2701584d2ec31b732:evidence",
+        "wall:a1448873a832b8fbe531e4ac"
+      ],
+      "recomputed_wall_state": "Unresolved",
+      "duplicate_aliases_present": false,
+      "purpose": "isolated applicability intervention independent of preceding duplicate test; post-freeze audit only"
+    },
+    {
+      "case_id": "identifiability_01",
+      "before": 0.24013937964345072,
+      "after": 0.10072088636628322,
+      "strict_decrease": true,
+      "affected": [
+        "group:857da89aeea924c25b5134bf",
+        "group:857da89aeea924c25b5134bf:condition",
+        "group:857da89aeea924c25b5134bf:evidence",
+        "wall:7f988bb144c775b4e1d361a9"
+      ],
+      "recomputed_wall_state": "Unresolved",
+      "duplicate_aliases_present": false,
+      "purpose": "isolated applicability intervention independent of preceding duplicate test; post-freeze audit only"
+    },
+    {
+      "case_id": "identifiability_02",
+      "before": 0.25210791753234446,
+      "after": 0.10339588869024963,
+      "strict_decrease": true,
+      "affected": [
+        "group:0086e67a65f10ecd1ca405b4",
+        "group:0086e67a65f10ecd1ca405b4:condition",
+        "group:0086e67a65f10ecd1ca405b4:evidence",
+        "wall:b6cbb7fd4ed8cf1a5e41f555"
+      ],
+      "recomputed_wall_state": "Unresolved",
+      "duplicate_aliases_present": false,
+      "purpose": "isolated applicability intervention independent of preceding duplicate test; post-freeze audit only"
+    }
+  ],
+  "frozen_v51_overlap_reproduction": [
+    {
+      "input": "2193_19_54_128_409__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "2193_19_54_128_409__missing_interior_L3_S31__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "2193_19_54_128_409__missing_interior_L3_S31__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "2193_19_54_128_409__missing_interior_L3_S31__H4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "2193_19_54_128_409__missing_interior_L3_S31__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "2193_19_54_128_409__missing_interior_L3_S31__I1",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "2193_19_54_128_409__missing_interior_L3_S31__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "1196_26_63_131_358__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "1196_26_63_131_358__missing_interior_L3_S31__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "1196_26_63_131_358__missing_interior_L3_S31__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "1196_26_63_131_358__missing_interior_L3_S31__H4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "1196_26_63_131_358__missing_interior_L3_S31__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "1196_26_63_131_358__missing_interior_L3_S31__I1",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "1196_26_63_131_358__missing_interior_L3_S31__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "5914_33_53_142_380__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "5914_33_53_142_380__missing_interior_L3_S31__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "5914_33_53_142_380__missing_interior_L3_S31__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "5914_33_53_142_380__missing_interior_L3_S31__H4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "5914_33_53_142_380__missing_interior_L3_S31__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "5914_33_53_142_380__missing_interior_L3_S31__I1",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "5914_33_53_142_380__missing_interior_L3_S31__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_01__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_01__missing_interior_L3_S51__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_01__missing_interior_L3_S51__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_01__missing_interior_L3_S51__H4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_01__missing_interior_L3_S51__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_01__missing_interior_L3_S51__I1",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_01__missing_interior_L3_S51__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_03__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_03__missing_interior_L3_S51__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_03__missing_interior_L3_S51__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_03__missing_interior_L3_S51__H4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_03__missing_interior_L3_S51__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_03__missing_interior_L3_S51__I1",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_03__missing_interior_L3_S51__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_06__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_06__missing_interior_L3_S51__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_06__missing_interior_L3_S51__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_06__missing_interior_L3_S51__H4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_06__missing_interior_L3_S51__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_06__missing_interior_L3_S51__I1",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "independent_bsp_06__missing_interior_L3_S51__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_00__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_00__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_00__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_00__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_00__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_01__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_01__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_01__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_01__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_01__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_02__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_02__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_02__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_02__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_02__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_03__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_03__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_03__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_03__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_03__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_04__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_04__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_04__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_04__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_04__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_05__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_05__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_05__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_05__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_05__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_06__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_06__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_06__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_06__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_06__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_07__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_07__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_07__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_07__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_07__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_08__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_08__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_08__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_08__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_08__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_09__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_09__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_09__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_09__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_09__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_10__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_10__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_10__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_10__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_10__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_11__clean__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_11__missing__H0",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_11__missing__H3",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_11__missing__H5",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    },
+    {
+      "input": "v51_test_r1_11__missing__I4",
+      "differences": {
+        "space_f1": 0.0,
+        "wall_surface_f1": 0.0,
+        "adjacency_f1": 0.0
+      }
+    }
+  ],
+  "independent_inputs": 128,
+  "independent_buildings": 16,
+  "test_freeze_provenance_valid": true,
+  "raw_data_local_sync": false
+}

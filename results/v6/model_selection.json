@@ -1,0 +1,697 @@
+{
+  "baseline": {
+    "model": "Frozen-V5.1",
+    "threshold": 0.6,
+    "domains": {
+      "original": {
+        "space_f1": 0.684422564076227,
+        "adjacency_f1": 0.4204603776197043,
+        "wall_f1": 0.8900365385126171,
+        "clean_space_f1": 0.6534991446161629,
+        "clean_false_added_area": 1233.1834615384614
+      },
+      "bsp": {
+        "space_f1": 0.6925413342109631,
+        "adjacency_f1": 0.5583910114668886,
+        "wall_f1": 0.9006054341577651,
+        "clean_space_f1": 1.0,
+        "clean_false_added_area": 0.0
+      }
+    },
+    "preservation_eligible": true,
+    "worst_domain_space_f1": 0.684422564076227,
+    "worst_domain_brier": 0.7199325479667313
+  },
+  "summary": [
+    {
+      "model": "BSP-domain",
+      "threshold": 0.5,
+      "domains": {
+        "original": {
+          "space_f1": 0.6818104178292953,
+          "adjacency_f1": 0.4161272366484517,
+          "wall_f1": 0.887474657317243,
+          "clean_space_f1": 0.6520354919897197,
+          "clean_false_added_area": 1237.5346153846153
+        },
+        "bsp": {
+          "space_f1": 0.7024337438675962,
+          "adjacency_f1": 0.5586851702662966,
+          "wall_f1": 0.8997535744765282,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": false,
+      "worst_domain_space_f1": 0.6818104178292953,
+      "worst_domain_brier": 0.7163780406176097
+    },
+    {
+      "model": "BSP-domain",
+      "threshold": 0.6,
+      "domains": {
+        "original": {
+          "space_f1": 0.6849674401193012,
+          "adjacency_f1": 0.42131285888239045,
+          "wall_f1": 0.8901567769483736,
+          "clean_space_f1": 0.6549965698530824,
+          "clean_false_added_area": 1222.1986153846153
+        },
+        "bsp": {
+          "space_f1": 0.6925413342109631,
+          "adjacency_f1": 0.5583910114668886,
+          "wall_f1": 0.9005547267460496,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.6849674401193012,
+      "worst_domain_brier": 0.7163780406176097
+    },
+    {
+      "model": "BSP-domain",
+      "threshold": 0.7,
+      "domains": {
+        "original": {
+          "space_f1": 0.6892790160580943,
+          "adjacency_f1": 0.42431617031501323,
+          "wall_f1": 0.8928278461064545,
+          "clean_space_f1": 0.6618960439707002,
+          "clean_false_added_area": 1187.6095384615385
+        },
+        "bsp": {
+          "space_f1": 0.6874321062186707,
+          "adjacency_f1": 0.5580066260102912,
+          "wall_f1": 0.8992318080115151,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.6874321062186707,
+      "worst_domain_brier": 0.7163780406176097
+    },
+    {
+      "model": "BSP-domain",
+      "threshold": 0.8,
+      "domains": {
+        "original": {
+          "space_f1": 0.6903507993582423,
+          "adjacency_f1": 0.4254614872802651,
+          "wall_f1": 0.8937653737841946,
+          "clean_space_f1": 0.663417291393587,
+          "clean_false_added_area": 1175.1687692307692
+        },
+        "bsp": {
+          "space_f1": 0.6744600850571987,
+          "adjacency_f1": 0.5403916613485751,
+          "wall_f1": 0.8975081909029374,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.6744600850571987,
+      "worst_domain_brier": 0.7163780406176097
+    },
+    {
+      "model": "BSP-domain",
+      "threshold": 0.9,
+      "domains": {
+        "original": {
+          "space_f1": 0.6894025533316982,
+          "adjacency_f1": 0.4261619360336443,
+          "wall_f1": 0.8938153311066264,
+          "clean_space_f1": 0.663417291393587,
+          "clean_false_added_area": 1175.1687692307692
+        },
+        "bsp": {
+          "space_f1": 0.6738223299551579,
+          "adjacency_f1": 0.536734746454958,
+          "wall_f1": 0.8975071959719167,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.6738223299551579,
+      "worst_domain_brier": 0.7163780406176097
+    },
+    {
+      "model": "Balanced-Mixed",
+      "threshold": 0.5,
+      "domains": {
+        "original": {
+          "space_f1": 0.8392137939293577,
+          "adjacency_f1": 0.6532985729600919,
+          "wall_f1": 0.9250211938556193,
+          "clean_space_f1": 0.9262770842621759,
+          "clean_false_added_area": 203.68280769230765
+        },
+        "bsp": {
+          "space_f1": 0.6139184663475823,
+          "adjacency_f1": 0.44593530346218613,
+          "wall_f1": 0.8868707880495265,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.6139184663475823,
+      "worst_domain_brier": 0.09447329339402982
+    },
+    {
+      "model": "Balanced-Mixed",
+      "threshold": 0.6,
+      "domains": {
+        "original": {
+          "space_f1": 0.836745439610652,
+          "adjacency_f1": 0.6455711110627234,
+          "wall_f1": 0.9248071480026763,
+          "clean_space_f1": 0.9580889917406269,
+          "clean_false_added_area": 94.824
+        },
+        "bsp": {
+          "space_f1": 0.6067697955664183,
+          "adjacency_f1": 0.4371935329913521,
+          "wall_f1": 0.8871199829913388,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.6067697955664183,
+      "worst_domain_brier": 0.09447329339402982
+    },
+    {
+      "model": "Balanced-Mixed",
+      "threshold": 0.7,
+      "domains": {
+        "original": {
+          "space_f1": 0.8330802111112299,
+          "adjacency_f1": 0.6391422604234857,
+          "wall_f1": 0.9246222337371398,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 31.683461538461536
+        },
+        "bsp": {
+          "space_f1": 0.6045737214208351,
+          "adjacency_f1": 0.4355903321829644,
+          "wall_f1": 0.8856765864800036,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.6045737214208351,
+      "worst_domain_brier": 0.09447329339402982
+    },
+    {
+      "model": "Balanced-Mixed",
+      "threshold": 0.8,
+      "domains": {
+        "original": {
+          "space_f1": 0.8215826974102352,
+          "adjacency_f1": 0.6054081037588797,
+          "wall_f1": 0.9230165334805651,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 6.21
+        },
+        "bsp": {
+          "space_f1": 0.5991624660095796,
+          "adjacency_f1": 0.4343690990088437,
+          "wall_f1": 0.8845628631615721,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.5991624660095796,
+      "worst_domain_brier": 0.09447329339402982
+    },
+    {
+      "model": "Balanced-Mixed",
+      "threshold": 0.9,
+      "domains": {
+        "original": {
+          "space_f1": 0.803755351256748,
+          "adjacency_f1": 0.5669403501017825,
+          "wall_f1": 0.920855349604767,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 0.0
+        },
+        "bsp": {
+          "space_f1": 0.5991624660095796,
+          "adjacency_f1": 0.4343690990088437,
+          "wall_f1": 0.8840045978300618,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.5991624660095796,
+      "worst_domain_brier": 0.09447329339402982
+    },
+    {
+      "model": "Frozen-V4-AdaptedFeatures",
+      "threshold": 0.5,
+      "domains": {
+        "original": {
+          "space_f1": 0.8992303863687562,
+          "adjacency_f1": 0.7852669031290838,
+          "wall_f1": 0.9373587455519748,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 2.0935384615384622
+        },
+        "bsp": {
+          "space_f1": 0.5339282817373756,
+          "adjacency_f1": 0.36418075307448294,
+          "wall_f1": 0.8648054361707324,
+          "clean_space_f1": 0.926456072108246,
+          "clean_false_added_area": 83.03681664
+        }
+      },
+      "preservation_eligible": false,
+      "worst_domain_space_f1": 0.5339282817373756,
+      "worst_domain_brier": 0.2905903744134796
+    },
+    {
+      "model": "Frozen-V5.1",
+      "threshold": 0.6,
+      "domains": {
+        "original": {
+          "space_f1": 0.684422564076227,
+          "adjacency_f1": 0.4204603776197043,
+          "wall_f1": 0.8900365385126171,
+          "clean_space_f1": 0.6534991446161629,
+          "clean_false_added_area": 1233.1834615384614
+        },
+        "bsp": {
+          "space_f1": 0.6925413342109631,
+          "adjacency_f1": 0.5583910114668886,
+          "wall_f1": 0.9006054341577651,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.684422564076227,
+      "worst_domain_brier": 0.7199325479667313
+    },
+    {
+      "model": "Mixed-domain",
+      "threshold": 0.5,
+      "domains": {
+        "original": {
+          "space_f1": 0.9051675038763844,
+          "adjacency_f1": 0.790891692161131,
+          "wall_f1": 0.9369050301984647,
+          "clean_space_f1": 0.9754420033653244,
+          "clean_false_added_area": 35.48734615384615
+        },
+        "bsp": {
+          "space_f1": 0.5821784047761301,
+          "adjacency_f1": 0.41733630154288204,
+          "wall_f1": 0.8767044898974827,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.06961424000000135
+        }
+      },
+      "preservation_eligible": false,
+      "worst_domain_space_f1": 0.5821784047761301,
+      "worst_domain_brier": 0.1480126838264953
+    },
+    {
+      "model": "Mixed-domain",
+      "threshold": 0.6,
+      "domains": {
+        "original": {
+          "space_f1": 0.8967920799455814,
+          "adjacency_f1": 0.7726879637336198,
+          "wall_f1": 0.9362693956126625,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 13.282961538461542
+        },
+        "bsp": {
+          "space_f1": 0.588337302462369,
+          "adjacency_f1": 0.4217475598229472,
+          "wall_f1": 0.8786010361677182,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.031214240000001326
+        }
+      },
+      "preservation_eligible": false,
+      "worst_domain_space_f1": 0.588337302462369,
+      "worst_domain_brier": 0.1480126838264953
+    },
+    {
+      "model": "Mixed-domain",
+      "threshold": 0.7,
+      "domains": {
+        "original": {
+          "space_f1": 0.8817115336778423,
+          "adjacency_f1": 0.7389344844092821,
+          "wall_f1": 0.9344232123021163,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 1.0467692307692311
+        },
+        "bsp": {
+          "space_f1": 0.5927520937606547,
+          "adjacency_f1": 0.4296565244759691,
+          "wall_f1": 0.8805970092935419,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.031214240000001326
+        }
+      },
+      "preservation_eligible": false,
+      "worst_domain_space_f1": 0.5927520937606547,
+      "worst_domain_brier": 0.1480126838264953
+    },
+    {
+      "model": "Mixed-domain",
+      "threshold": 0.8,
+      "domains": {
+        "original": {
+          "space_f1": 0.8590667554607521,
+          "adjacency_f1": 0.6889566155983406,
+          "wall_f1": 0.9303541988181796,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 0.0
+        },
+        "bsp": {
+          "space_f1": 0.5984244430676093,
+          "adjacency_f1": 0.4337604924514666,
+          "wall_f1": 0.8817294037439697,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.5984244430676093,
+      "worst_domain_brier": 0.1480126838264953
+    },
+    {
+      "model": "Mixed-domain",
+      "threshold": 0.9,
+      "domains": {
+        "original": {
+          "space_f1": 0.8300385985261778,
+          "adjacency_f1": 0.6222946966091221,
+          "wall_f1": 0.9242779091112037,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 0.0
+        },
+        "bsp": {
+          "space_f1": 0.5991624660095796,
+          "adjacency_f1": 0.4343690990088437,
+          "wall_f1": 0.8835091997806094,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.5991624660095796,
+      "worst_domain_brier": 0.1480126838264953
+    },
+    {
+      "model": "Original-domain",
+      "threshold": 0.5,
+      "domains": {
+        "original": {
+          "space_f1": 0.912897778688477,
+          "adjacency_f1": 0.8032414545445951,
+          "wall_f1": 0.9379614360985352,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 10.167576923076922
+        },
+        "bsp": {
+          "space_f1": 0.48012373778582224,
+          "adjacency_f1": 0.2897863927335572,
+          "wall_f1": 0.8479652790804204,
+          "clean_space_f1": 0.9950980392156863,
+          "clean_false_added_area": 8.242059440000002
+        }
+      },
+      "preservation_eligible": false,
+      "worst_domain_space_f1": 0.48012373778582224,
+      "worst_domain_brier": 0.3245664393053733
+    },
+    {
+      "model": "Original-domain",
+      "threshold": 0.6,
+      "domains": {
+        "original": {
+          "space_f1": 0.9097618771056327,
+          "adjacency_f1": 0.7966260373007154,
+          "wall_f1": 0.9379117017982541,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 2.282538461538462
+        },
+        "bsp": {
+          "space_f1": 0.4844838133969423,
+          "adjacency_f1": 0.2962054684630169,
+          "wall_f1": 0.8524130631458864,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 6.624468960000003
+        }
+      },
+      "preservation_eligible": false,
+      "worst_domain_space_f1": 0.4844838133969423,
+      "worst_domain_brier": 0.3245664393053733
+    },
+    {
+      "model": "Original-domain",
+      "threshold": 0.7,
+      "domains": {
+        "original": {
+          "space_f1": 0.9057072308678534,
+          "adjacency_f1": 0.7894922112251105,
+          "wall_f1": 0.9376629778166053,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 1.0467692307692311
+        },
+        "bsp": {
+          "space_f1": 0.49031858754040203,
+          "adjacency_f1": 0.30487870885831975,
+          "wall_f1": 0.855475200373423,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 2.259214240000003
+        }
+      },
+      "preservation_eligible": false,
+      "worst_domain_space_f1": 0.49031858754040203,
+      "worst_domain_brier": 0.3245664393053733
+    },
+    {
+      "model": "Original-domain",
+      "threshold": 0.8,
+      "domains": {
+        "original": {
+          "space_f1": 0.9041203569761916,
+          "adjacency_f1": 0.7859529833882964,
+          "wall_f1": 0.9374022020327042,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 1.0467692307692311
+        },
+        "bsp": {
+          "space_f1": 0.5073495229400344,
+          "adjacency_f1": 0.323490306781736,
+          "wall_f1": 0.8608740715550689,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 1.2336142400000027
+        }
+      },
+      "preservation_eligible": false,
+      "worst_domain_space_f1": 0.5073495229400344,
+      "worst_domain_brier": 0.3245664393053733
+    },
+    {
+      "model": "Original-domain",
+      "threshold": 0.9,
+      "domains": {
+        "original": {
+          "space_f1": 0.8834510865163975,
+          "adjacency_f1": 0.7433834761113414,
+          "wall_f1": 0.9351201261723922,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 0.0
+        },
+        "bsp": {
+          "space_f1": 0.5272392068370478,
+          "adjacency_f1": 0.3442363347990722,
+          "wall_f1": 0.8646269917541085,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.30081424000000107
+        }
+      },
+      "preservation_eligible": false,
+      "worst_domain_space_f1": 0.5272392068370478,
+      "worst_domain_brier": 0.3245664393053733
+    },
+    {
+      "model": "Source-conditioned",
+      "threshold": 0.5,
+      "domains": {
+        "original": {
+          "space_f1": 0.8805679172389216,
+          "adjacency_f1": 0.7343251649146917,
+          "wall_f1": 0.9307817875229671,
+          "clean_space_f1": 0.9662944623571085,
+          "clean_false_added_area": 59.87249999999999
+        },
+        "bsp": {
+          "space_f1": 0.643643750038696,
+          "adjacency_f1": 0.474977739800569,
+          "wall_f1": 0.8885131730039703,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.643643750038696,
+      "worst_domain_brier": 0.07080070854699712
+    },
+    {
+      "model": "Source-conditioned",
+      "threshold": 0.6,
+      "domains": {
+        "original": {
+          "space_f1": 0.8777359301041143,
+          "adjacency_f1": 0.7274063471240327,
+          "wall_f1": 0.9300807123318908,
+          "clean_space_f1": 0.9724352066323761,
+          "clean_false_added_area": 45.629999999999995
+        },
+        "bsp": {
+          "space_f1": 0.6249502227370612,
+          "adjacency_f1": 0.4554955469065119,
+          "wall_f1": 0.8876613113608955,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.6249502227370612,
+      "worst_domain_brier": 0.07080070854699712
+    },
+    {
+      "model": "Source-conditioned",
+      "threshold": 0.7,
+      "domains": {
+        "original": {
+          "space_f1": 0.8612401688400648,
+          "adjacency_f1": 0.6895635460093688,
+          "wall_f1": 0.9280277615626242,
+          "clean_space_f1": 0.9754420033653244,
+          "clean_false_added_area": 31.780038461538464
+        },
+        "bsp": {
+          "space_f1": 0.6090457380022266,
+          "adjacency_f1": 0.44088529037713037,
+          "wall_f1": 0.8873579803386724,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.6090457380022266,
+      "worst_domain_brier": 0.07080070854699712
+    },
+    {
+      "model": "Source-conditioned",
+      "threshold": 0.8,
+      "domains": {
+        "original": {
+          "space_f1": 0.8557800967200238,
+          "adjacency_f1": 0.681384605675103,
+          "wall_f1": 0.9271991990033984,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 9.969230769230771
+        },
+        "bsp": {
+          "space_f1": 0.5985531946355056,
+          "adjacency_f1": 0.4342203054379976,
+          "wall_f1": 0.8860906668244969,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.5985531946355056,
+      "worst_domain_brier": 0.07080070854699712
+    },
+    {
+      "model": "Source-conditioned",
+      "threshold": 0.9,
+      "domains": {
+        "original": {
+          "space_f1": 0.8164021226634145,
+          "adjacency_f1": 0.5905744481658564,
+          "wall_f1": 0.9244792888091303,
+          "clean_space_f1": 0.9770786645764536,
+          "clean_false_added_area": 0.0
+        },
+        "bsp": {
+          "space_f1": 0.5991624660095796,
+          "adjacency_f1": 0.4343690990088437,
+          "wall_f1": 0.8849943918562844,
+          "clean_space_f1": 1.0,
+          "clean_false_added_area": 0.0
+        }
+      },
+      "preservation_eligible": true,
+      "worst_domain_space_f1": 0.5991624660095796,
+      "worst_domain_brier": 0.07080070854699712
+    }
+  ],
+  "selected": {
+    "model": "BSP-domain",
+    "threshold": 0.7,
+    "domains": {
+      "original": {
+        "space_f1": 0.6892790160580943,
+        "adjacency_f1": 0.42431617031501323,
+        "wall_f1": 0.8928278461064545,
+        "clean_space_f1": 0.6618960439707002,
+        "clean_false_added_area": 1187.6095384615385
+      },
+      "bsp": {
+        "space_f1": 0.6874321062186707,
+        "adjacency_f1": 0.5580066260102912,
+        "wall_f1": 0.8992318080115151,
+        "clean_space_f1": 1.0,
+        "clean_false_added_area": 0.0
+      }
+    },
+    "preservation_eligible": true,
+    "worst_domain_space_f1": 0.6874321062186707,
+    "worst_domain_brier": 0.7163780406176097
+  },
+  "mixed_strong_baseline": {
+    "model": "Balanced-Mixed",
+    "threshold": 0.5,
+    "domains": {
+      "original": {
+        "space_f1": 0.8392137939293577,
+        "adjacency_f1": 0.6532985729600919,
+        "wall_f1": 0.9250211938556193,
+        "clean_space_f1": 0.9262770842621759,
+        "clean_false_added_area": 203.68280769230765
+      },
+      "bsp": {
+        "space_f1": 0.6139184663475823,
+        "adjacency_f1": 0.44593530346218613,
+        "wall_f1": 0.8868707880495265,
+        "clean_space_f1": 1.0,
+        "clean_false_added_area": 0.0
+      }
+    },
+    "preservation_eligible": true,
+    "worst_domain_space_f1": 0.6139184663475823,
+    "worst_domain_brier": 0.09447329339402982
+  },
+  "gate2_preservation_pass": true,
+  "gate2_cross_domain_stability": "requires causal diagnosis and mechanism validation; preservation eligibility alone is insufficient",
+  "selection_rule_predeclared": true
+}

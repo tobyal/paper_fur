@@ -1,0 +1,63 @@
+[
+  {
+    "file": "figures/v6/actual_evidence_stages.png",
+    "case_id": "identifiability_00",
+    "selection": "pre-existing controlled identifiability case 00",
+    "caption": "Observed floor 0 walls (black), shared horizontal seam (orange dashed), adjacent-storey wall projections (purple dotted), aperture (cyan), and actual recomputed fixed-target scores. The final score remains below the acceptance threshold."
+  },
+  {
+    "file": "figures/v6/selective_improvement.png",
+    "input": "v6_test_13__clean__I4",
+    "floor_z0": 0.0,
+    "selection": "largest observed Space improvement",
+    "baseline_directory": "experiments/v6/matrix/v6_test_13__clean__I4/Frozen-V5.1/c24d9bb1e223e797",
+    "selective_directory": "experiments/v6/matrix/v6_test_13__clean__I4/V6-Selective/3c703e56da8e2f18",
+    "caption": "Actual observed walls black, inferred walls red, spaces colored; one selected floor. Labels report whole-building metrics, not floor metrics."
+  },
+  {
+    "file": "figures/v6/preserved_clean.png",
+    "input": "v6_test_00__clean__H0",
+    "floor_z0": 0.0,
+    "selection": "first new clean H0 case",
+    "baseline_directory": "experiments/v6/matrix/v6_test_00__clean__H0/Frozen-V5.1/bed43538f1f3255e",
+    "selective_directory": "experiments/v6/matrix/v6_test_00__clean__H0/V6-Selective/46fca6d0abfa0c2f",
+    "caption": "Actual observed walls black, inferred walls red, spaces colored; one selected floor. Labels report whole-building metrics, not floor metrics."
+  },
+  {
+    "file": "figures/v6/residual_failure.png",
+    "input": "v6_test_06__missing__H5",
+    "floor_z0": 0.0,
+    "selection": "lowest new-test Selective Space F1",
+    "baseline_directory": "experiments/v6/matrix/v6_test_06__missing__H5/Frozen-V5.1/49b83ef6a13de417",
+    "selective_directory": "experiments/v6/matrix/v6_test_06__missing__H5/V6-Selective/43ab38dbf82b9d1f",
+    "caption": "Actual observed walls black, inferred walls red, spaces colored; one selected floor. Labels report whole-building metrics, not floor metrics."
+  },
+  {
+    "file": "figures/v6/clean_h0_regression.png",
+    "input": "v6_test_05__clean__H0",
+    "floor_z0": 3.2,
+    "selection": "first new-test clean H0 case with measured Selective degradation; committed floor shown",
+    "baseline_directory": "experiments/v6/matrix/v6_test_05__clean__H0/Frozen-V5.1/4be5bd4a5297622f",
+    "selective_directory": "experiments/v6/matrix/v6_test_05__clean__H0/V6-Selective/603079cfe123c5fc",
+    "caption": "Actual observed walls black, inferred walls red, spaces colored; one selected floor. Labels report whole-building metrics, not floor metrics."
+  },
+  {
+    "file": "figures/v6/validation_false_wall_retraction.png",
+    "input": "9454_21_61_117_388__clean__H0",
+    "floor_z0": 0.0,
+    "selection": "validation case with greatest removed false inferred-wall area; evaluation-only illustration selection",
+    "baseline_directory": "experiments/v6/matrix/9454_21_61_117_388__clean__H0/Frozen-V5.1/27528b6f37095cbb",
+    "selective_directory": "experiments/v6/matrix/9454_21_61_117_388__clean__H0/V6-Selective/bad67315eed3aa49",
+    "caption": "Actual observed walls black, inferred walls red, spaces colored; one selected floor. Labels report whole-building metrics, not floor metrics.",
+    "evaluation_of_removal": {
+      "id": "9454_21_61_117_388__clean__H0",
+      "case_id": "9454_21_61_117_388",
+      "floor": 0,
+      "chosen": "H0",
+      "removed_true_wall_area_m2": 1.215000000000038,
+      "removed_false_inferred_wall_area_m2": 687.2849999999999,
+      "evaluation_only": true,
+      "physical_union_difference_not_candidate_piece_count": true
+    }
+  }
+]

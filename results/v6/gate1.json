@@ -1,0 +1,150 @@
+{
+  "timestamp_utc": "2026-12-01T07:12:58.034283+00:00",
+  "frozen_files_checked": 23,
+  "changed": [],
+  "actual_regression": [
+    {
+      "input": "independent_bsp_01__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "independent_bsp_02__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "independent_bsp_03__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "independent_bsp_04__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "independent_bsp_05__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "independent_bsp_06__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "independent_bsp_07__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "independent_bsp_08__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "independent_bsp_09__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "independent_bsp_10__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "independent_bsp_11__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "independent_bsp_12__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "v51_validation_00__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "v51_validation_01__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "v51_validation_02__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    },
+    {
+      "input": "v51_validation_03__clean__H0",
+      "space_f1": 1.0,
+      "tiny_spaces": 0,
+      "geometry_valid": true,
+      "semantic_valid": true,
+      "RDF_roundtrip_spaces": true
+    }
+  ],
+  "prior_R1_transaction_audit": {
+    "operation_budget_violations": 0,
+    "hypothesis_budget_violations": 0,
+    "missing_H0_competitor": 0,
+    "invalid_cut_certificates": 0,
+    "existence_topology_bonus_violations": 0,
+    "acquisition_invalidations": 0,
+    "rollback_integrity_failures": 0,
+    "unaffected_geometry_failures": 0,
+    "observation_preservation_failures": 0,
+    "temporary_formal_state_mutations": 0,
+    "rejected_transaction_invalidations": 0,
+    "missing_transaction_RDF_links": 0
+  },
+  "prior_transaction_audit_reused_not_new": true
+}
