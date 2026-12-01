@@ -1,0 +1,82 @@
+[
+  {
+    "input": "v51_development_00__clean__H0",
+    "method": "CCR-Full",
+    "status": "ok",
+    "space_f1": 1.0,
+    "wall_f1": 1.0,
+    "geometry_valid": true
+  },
+  {
+    "input": "v51_development_00__clean__H0",
+    "method": "GeometryEvidence",
+    "status": "ok",
+    "space_f1": 1.0,
+    "wall_f1": 1.0,
+    "geometry_valid": true
+  },
+  {
+    "input": "v51_development_00__clean__H0",
+    "method": "Repaired-Full-V4",
+    "status": "ok",
+    "space_f1": 1.0,
+    "wall_f1": 1.0,
+    "geometry_valid": true
+  },
+  {
+    "input": "v51_development_00__clean__H0",
+    "method": "Adaptive-Routing",
+    "status": "ok",
+    "space_f1": 1.0,
+    "wall_f1": 1.0,
+    "geometry_valid": true
+  },
+  {
+    "input": "v51_development_00__clean__H0",
+    "method": "Repaired-RAEK-V5",
+    "status": "ok",
+    "space_f1": 1.0,
+    "wall_f1": 1.0,
+    "geometry_valid": true
+  },
+  {
+    "input": "v51_development_00__missing__I4",
+    "method": "CCR-Full",
+    "status": "ok",
+    "space_f1": 0.13333333333333333,
+    "wall_f1": 0.7077130932869256,
+    "geometry_valid": true
+  },
+  {
+    "input": "v51_development_00__missing__I4",
+    "method": "GeometryEvidence",
+    "status": "ok",
+    "space_f1": 0.11764705882352941,
+    "wall_f1": 0.7113953809871839,
+    "geometry_valid": true
+  },
+  {
+    "input": "v51_development_00__missing__I4",
+    "method": "Repaired-Full-V4",
+    "status": "ok",
+    "space_f1": 0.45454545454545453,
+    "wall_f1": 0.7086440249736553,
+    "geometry_valid": true
+  },
+  {
+    "input": "v51_development_00__missing__I4",
+    "method": "Adaptive-Routing",
+    "status": "ok",
+    "space_f1": 0.45454545454545453,
+    "wall_f1": 0.7113953809871839,
+    "geometry_valid": true
+  },
+  {
+    "input": "v51_development_00__missing__I4",
+    "method": "Repaired-RAEK-V5",
+    "status": "ok",
+    "space_f1": 0.45454545454545453,
+    "wall_f1": 0.7739011497437693,
+    "geometry_valid": true
+  }
+]

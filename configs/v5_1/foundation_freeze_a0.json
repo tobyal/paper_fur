@@ -1,0 +1,31 @@
+{
+  "phase": "A",
+  "timestamp_utc": "2026-12-01T04:05:12.089192+00:00",
+  "python": "3.10.12",
+  "files": {
+    "src/fur_v5_1/__init__.py": "dfba9151178a31dd490638a97258e6da7715b8849fbe44ca4eeae36e9f1e3aee",
+    "src/fur_v5_1/candidates.py": "aa0ed2353d145e54281738204e3a93c269c4479877363c5afdbd78a609537ed2",
+    "src/fur_v5_1/evidence.py": "c9e740e176bb5bc9a060991468629bfbba2f88da0c1ad53f84a35d0393ca50bb",
+    "src/fur_v5_1/simulation.py": "abdd29d75a4aeea61aa11e4944e45421e62f45e64c6ca5b21e82fec6a9677099",
+    "src/fur_v5_1/canonical.py": "e0da91770ad5fb9b5987bc6f9fc361cf68283912776f8f6ad5f36a0bdd82beed",
+    "src/fur_v5_1/cell_view.py": "452cadfb81f6592b6ba6115c228218c734245cf40997888e6219f235647172cc",
+    "scripts/v5_1/sync_code.ps1": "3866a36ef5f8de358957c922c1b95bd08af795385ccf3f32ea3498c6dee86d69",
+    "scripts/v5_1/boundary_checks.py": "57cf28554c846b0fbc1eaa3cf5726f4132824e074538bbdd58623ad13c55892b",
+    "scripts/v5_1/model_geometry_diagnostics.py": "db33327246b4073c30b2ceb086324e1189fb0695b1afa0c536a509d298089fff",
+    "scripts/v5_1/foundation_energy.py": "cb56830342a1d9fb11d94427d53bc3c4ab850a85428fd0911a356bd9aa76000b",
+    "scripts/v5_1/candidate_diagnostics.py": "9e95aed737795053a432ce83278b5dd7fbf77466166af0078d8f63a22437083e",
+    "scripts/v5_1/data.py": "2ae7bb4f435e4b3bc1b26ef2415510019285f8cc3cf763892a59cde863bf09b7",
+    "scripts/v5_1/train_evidence.py": "c6d3c85e8fad78a5c47a9beceb6be123d805b3abe0a62322633029b30619ff1e",
+    "scripts/v5_1/foundation_report.py": "d8358a072a4a84ee3c5d580572cf74a9c8cfa69e1e6d265c6a85ce0021719429",
+    "scripts/v5_1/foundation_diagnostics.py": "3ada7ffc617fe636f51d83ca8e0abbfb8606799656351e2f58c84bbde5a3a550",
+    "references/v5_1/RESEARCH_BRIEF_V5_1.md": "4db77a81a573d0ddbef2532f09c48fe78de29a05e36f71085060c43c5272b64d",
+    "references/v5_1/EXECUTION_PROTOCOL.md": "5376a31467340a9f5d4e721f32f168f572c83fac1bbddb4aab7f5641ebd39085",
+    "configs/v5_1/evidence_model.json": "0edb0415d2a13f314942679d55d89fbc6c704ecd8df432946c0f41aea1db2deb"
+  },
+  "diagnostic_buildings": 15,
+  "known_bsp_energy_success": 72,
+  "known_bsp_energy_total": 72,
+  "evidence_model_sha256": "0edb0415d2a13f314942679d55d89fbc6c704ecd8df432946c0f41aea1db2deb",
+  "foundation_report_sha256": "97d5ab52bae8a6ac56bc9fb534e8038b7c0fbfca01e8776c1f020074dfe918df",
+  "status": "foundation passed; Phase B may begin"
+}

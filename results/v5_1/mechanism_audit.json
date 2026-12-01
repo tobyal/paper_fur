@@ -1,0 +1,60 @@
+{
+  "invariants": {
+    "successful_new_mechanism_runs": 1757,
+    "operation_budget_violations": 0,
+    "hypothesis_budget_violations": 0,
+    "assessments": 33628,
+    "missing_H0_competitor": 0,
+    "integer_cut_certificates": 23322,
+    "invalid_cut_certificates": 0,
+    "existence_topology_bonus_violations": 0,
+    "transactions": 7430,
+    "rollback_integrity_failures": 0,
+    "unaffected_geometry_failures": 0,
+    "observation_preservation_failures": 0,
+    "temporary_formal_state_mutations": 0,
+    "rejected_transaction_invalidations": 0,
+    "missing_transaction_RDF_links": 0,
+    "acquisition_invalidations": 0
+  },
+  "goal_types": {
+    "StructuralHypothesis": 6369,
+    "ComputationalAdmissibility": 1757,
+    "GeometricConnection": 3090,
+    "EngineeringRelation": 2789,
+    "SpatialSeparation": 1286,
+    "DomainCompatibility": 1071
+  },
+  "decisions": {
+    "Commit": 6296,
+    "Rollback": 1018,
+    "RetainAlternative": 116
+  },
+  "operation_failures": [
+    {
+      "method": "Without-Need",
+      "kind": "canonical",
+      "error": "TypeError('string indices must be integers')",
+      "count": 1002
+    },
+    {
+      "method": "Always-Recovery",
+      "kind": "canonical",
+      "error": "TypeError('string indices must be integers')",
+      "count": 159
+    },
+    {
+      "method": "Availability-aware",
+      "kind": "canonical",
+      "error": "TypeError('string indices must be integers')",
+      "count": 159
+    },
+    {
+      "method": "RAEK-V5.1",
+      "kind": "cross",
+      "error": "required derived knowledge was not acquired",
+      "count": 48
+    }
+  ],
+  "scope": "unique successful versioned runs across formal suites; failures retained separately"
+}

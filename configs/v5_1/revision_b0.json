@@ -1,0 +1,15 @@
+{
+  "revision": "B0",
+  "archived_utc": "2026-12-01T05:39:21.453200+00:00",
+  "freeze_sha256": "252d67136e6deb4f55f922faa73dae40011a7414780f8d5303b0277ed54cecbb",
+  "code_signature": "05d46dd9c6be6ad540a4d7283dbd0afdb9a52aa8ec22f570346cd6ba175543f7",
+  "independent_seed_base": 5301001,
+  "raw_data_preserved": "data/v5_1/test",
+  "raw_inference_preserved": "experiments/v5_1/matrix/*/*/content-signature",
+  "new_revision_reason": [
+    "storey replacement must include every existing storey space",
+    "transaction validation and rollback hashes must cover identical formal scope",
+    "canonical control callback must perform actual validation instead of interpreting its scope dictionary as a candidate list"
+  ],
+  "parameter_retuning": false
+}

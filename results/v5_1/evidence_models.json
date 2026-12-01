@@ -1,0 +1,111 @@
+{
+  "scores": [
+    {
+      "model": "Frozen-V4",
+      "brier": 0.28410014684699797,
+      "group_mean_brier": 0.2905903744134796,
+      "average_precision": 0.09292724719710321,
+      "candidates": 4785,
+      "buildings": 4
+    },
+    {
+      "model": "Unified-C0.1",
+      "brier": 0.022073131409606987,
+      "group_mean_brier": 0.022547635858823335,
+      "average_precision": 0.9328270287676833,
+      "candidates": 4785,
+      "buildings": 4
+    },
+    {
+      "model": "Unified-C1.0",
+      "brier": 0.02210100913741054,
+      "group_mean_brier": 0.023003010517748407,
+      "average_precision": 0.9291293120978197,
+      "candidates": 4785,
+      "buildings": 4
+    },
+    {
+      "model": "Unified-C10.0",
+      "brier": 0.02221102373542964,
+      "group_mean_brier": 0.023268666987041706,
+      "average_precision": 0.9285177734572305,
+      "candidates": 4785,
+      "buildings": 4
+    },
+    {
+      "model": "SourceTarget-C0.1",
+      "brier": 0.02218197269960711,
+      "group_mean_brier": 0.02427282974303558,
+      "average_precision": 0.9212518661415987,
+      "candidates": 4785,
+      "buildings": 4
+    },
+    {
+      "model": "SourceTarget-C1.0",
+      "brier": 0.02285892931607362,
+      "group_mean_brier": 0.02543309520780826,
+      "average_precision": 0.9173295473619494,
+      "candidates": 4785,
+      "buildings": 4
+    },
+    {
+      "model": "SourceTarget-C10.0",
+      "brier": 0.023075747837975707,
+      "group_mean_brier": 0.02592318114842013,
+      "average_precision": 0.9175063055657958,
+      "candidates": 4785,
+      "buildings": 4
+    }
+  ],
+  "thresholds": [
+    {
+      "threshold": 0.5,
+      "precision": 0.8595641646489104,
+      "recall": 0.7768052516411379,
+      "f1": 0.8160919540229885
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.9670658682634731,
+      "recall": 0.7067833698030634,
+      "f1": 0.8166877370417194
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.9929824561403509,
+      "recall": 0.6192560175054704,
+      "f1": 0.7628032345013477
+    },
+    {
+      "threshold": 0.8,
+      "precision": 1.0,
+      "recall": 0.5492341356673961,
+      "f1": 0.7090395480225988
+    },
+    {
+      "threshold": 0.9,
+      "precision": 1.0,
+      "recall": 0.5361050328227571,
+      "f1": 0.698005698005698
+    }
+  ],
+  "selected_model": "Unified-C0.1",
+  "selected_threshold": 0.6,
+  "training_buildings": [
+    "v51_development_00",
+    "v51_development_01",
+    "v51_development_02",
+    "v51_development_03",
+    "v51_development_04",
+    "v51_development_05",
+    "v51_development_06",
+    "v51_development_07"
+  ],
+  "validation_buildings": [
+    "v51_validation_00",
+    "v51_validation_01",
+    "v51_validation_02",
+    "v51_validation_03"
+  ],
+  "known_bsp_training_rows": 0
+}

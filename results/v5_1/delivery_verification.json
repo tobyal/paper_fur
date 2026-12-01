@@ -1,0 +1,87 @@
+{
+  "timestamp_utc": "2026-12-01T05:35:19.318865+00:00",
+  "parent_R3": {
+    "checked_files": 109,
+    "changed": []
+  },
+  "method_V51": {
+    "checked_files": 23,
+    "changed": []
+  },
+  "previous_tracked_files_changed": [],
+  "suites": {
+    "known": {
+      "planned": 1620,
+      "recorded": 1620,
+      "statuses": {
+        "ok": 1581,
+        "failed": 39
+      },
+      "missing": [],
+      "extra": [],
+      "signature_mismatches": []
+    },
+    "independent": {
+      "planned": 960,
+      "recorded": 960,
+      "statuses": {
+        "ok": 952,
+        "failed": 8
+      },
+      "missing": [],
+      "extra": [],
+      "signature_mismatches": []
+    },
+    "mechanisms": {
+      "planned": 480,
+      "recorded": 480,
+      "statuses": {
+        "ok": 480
+      },
+      "missing": [],
+      "extra": [],
+      "signature_mismatches": []
+    },
+    "identifiability": {
+      "planned": 54,
+      "recorded": 54,
+      "statuses": {
+        "ok": 54
+      },
+      "missing": [],
+      "extra": [],
+      "signature_mismatches": []
+    }
+  },
+  "energy": {
+    "planned": 540,
+    "recorded": 540,
+    "statuses": {
+      "ok": 540
+    },
+    "solver_statuses": {
+      "ok": 540
+    },
+    "new_launches": 444,
+    "exact_cache_hits": 96
+  },
+  "successful_run_invariants": {
+    "operation_budget_violations": 0,
+    "hypothesis_budget_violations": 0,
+    "missing_H0_competitor": 0,
+    "invalid_cut_certificates": 0,
+    "existence_topology_bonus_violations": 0,
+    "acquisition_invalidations": 0,
+    "rollback_integrity_failures": 0,
+    "unaffected_geometry_failures": 0,
+    "observation_preservation_failures": 0,
+    "temporary_formal_state_mutations": 0,
+    "rejected_transaction_invalidations": 0,
+    "missing_transaction_RDF_links": 0
+  },
+  "inference_reference_evaluator_imports": [],
+  "shared_pool_inputs": 30,
+  "shared_pool_mismatches": [],
+  "split_leakage": [],
+  "issues": []
+}

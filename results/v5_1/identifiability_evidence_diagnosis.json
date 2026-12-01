@@ -1,0 +1,71 @@
+[
+  {
+    "case_id": "identifiability_00",
+    "same_candidate_geometry": true,
+    "probability_stage2": 0.9871053804739718,
+    "probability_stage3": 0.25950188969751214,
+    "logit_changes": [
+      {
+        "feature": "repetition",
+        "stage2": 0.0,
+        "stage3": 1.0,
+        "coefficient": -2.1471949086137583,
+        "logit_delta": -5.4339898089691525
+      },
+      {
+        "feature": "layout_similarity",
+        "stage2": 0.9608004385964913,
+        "stage3": 0.9470588235294117,
+        "coefficient": -0.4277749462169494,
+        "logit_delta": 0.04746404299361373
+      }
+    ],
+    "interpretation": "exact linear-model contribution decomposition; observational stage comparison, not a retrained model ablation"
+  },
+  {
+    "case_id": "identifiability_01",
+    "same_candidate_geometry": true,
+    "probability_stage2": 0.988466142763614,
+    "probability_stage3": 0.2816114220740601,
+    "logit_changes": [
+      {
+        "feature": "repetition",
+        "stage2": 0.0,
+        "stage3": 1.0,
+        "coefficient": -2.1471949086137583,
+        "logit_delta": -5.4339898089691525
+      },
+      {
+        "feature": "layout_similarity",
+        "stage2": 0.9617788461538462,
+        "stage3": 0.9482758620689655,
+        "coefficient": -0.4277749462169494,
+        "logit_delta": 0.046639802819266905
+      }
+    ],
+    "interpretation": "exact linear-model contribution decomposition; observational stage comparison, not a retrained model ablation"
+  },
+  {
+    "case_id": "identifiability_02",
+    "same_candidate_geometry": true,
+    "probability_stage2": 0.9878120298031547,
+    "probability_stage3": 0.2709223954002641,
+    "logit_changes": [
+      {
+        "feature": "repetition",
+        "stage2": 0.0,
+        "stage3": 1.0,
+        "coefficient": -2.1471949086137583,
+        "logit_delta": -5.4339898089691525
+      },
+      {
+        "feature": "layout_similarity",
+        "stage2": 0.9582538167938932,
+        "stage3": 0.9440677966101696,
+        "coefficient": -0.4277749462169494,
+        "logit_delta": 0.048999034583758455
+      }
+    ],
+    "interpretation": "exact linear-model contribution decomposition; observational stage comparison, not a retrained model ablation"
+  }
+]

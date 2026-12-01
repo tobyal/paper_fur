@@ -1,0 +1,30 @@
+{
+  "name": "config_0",
+  "operation_budget": 48,
+  "hypothesis_budget": 192,
+  "max_dependency_depth": 12,
+  "max_goals_per_floor": 12,
+  "structural_seed_probability": 0.35,
+  "topology_seed_support": 0.5,
+  "cut_budget": 12,
+  "gap_distance": 8.0,
+  "evidence_threshold": 0.6,
+  "minimum_piece_probability": 0.15,
+  "minimum_target_overlap": 0.25,
+  "minimum_space_area": 0.1,
+  "acceptance_margin": 0.0,
+  "competition_margin": 0.0,
+  "preservation_weight": 0.5,
+  "modification_weight": 0.04,
+  "search_rounds": 2,
+  "beam_width": 4,
+  "recomputation_cost": 1.0,
+  "seed": 5151,
+  "selection": "four building-disjoint validation buildings only",
+  "validation_buildings": [
+    "v51_validation_00",
+    "v51_validation_01",
+    "v51_validation_02",
+    "v51_validation_03"
+  ]
+}

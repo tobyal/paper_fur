@@ -1,0 +1,542 @@
+[
+  {
+    "case_id": "identifiability_00",
+    "method": "RAEK-V5.1",
+    "same_preparation": true,
+    "same_output_geometry": true,
+    "unknown_assertions": [
+      3,
+      3
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "truth": "open",
+        "space_f1": 1.0,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 0,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 1,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 2,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 0,
+        "commits": 1,
+        "status": "ok"
+      },
+      {
+        "stage": 3,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 4,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 4,
+        "commits": 0,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "case_id": "identifiability_00",
+    "method": "Without-Need",
+    "same_preparation": true,
+    "same_output_geometry": true,
+    "unknown_assertions": [
+      3,
+      3
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "truth": "open",
+        "space_f1": 1.0,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 0,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 1,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 2,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 1,
+        "commits": 1,
+        "status": "ok"
+      },
+      {
+        "stage": 3,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 4,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "case_id": "identifiability_00",
+    "method": "Without-Transaction",
+    "same_preparation": true,
+    "same_output_geometry": true,
+    "unknown_assertions": [
+      3,
+      3
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "truth": "open",
+        "space_f1": 1.0,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 0,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 1,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 2,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 0,
+        "commits": 1,
+        "status": "ok"
+      },
+      {
+        "stage": 3,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 4,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 4,
+        "commits": 0,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "case_id": "identifiability_01",
+    "method": "RAEK-V5.1",
+    "same_preparation": true,
+    "same_output_geometry": true,
+    "unknown_assertions": [
+      3,
+      3
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "truth": "open",
+        "space_f1": 1.0,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 0,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 1,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 2,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 0,
+        "commits": 1,
+        "status": "ok"
+      },
+      {
+        "stage": 3,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 4,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 4,
+        "commits": 0,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "case_id": "identifiability_01",
+    "method": "Without-Need",
+    "same_preparation": true,
+    "same_output_geometry": true,
+    "unknown_assertions": [
+      3,
+      3
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "truth": "open",
+        "space_f1": 1.0,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 0,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 1,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 2,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 1,
+        "commits": 1,
+        "status": "ok"
+      },
+      {
+        "stage": 3,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 4,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "case_id": "identifiability_01",
+    "method": "Without-Transaction",
+    "same_preparation": true,
+    "same_output_geometry": true,
+    "unknown_assertions": [
+      3,
+      3
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "truth": "open",
+        "space_f1": 1.0,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 0,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 1,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 2,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 0,
+        "commits": 1,
+        "status": "ok"
+      },
+      {
+        "stage": 3,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 4,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 4,
+        "commits": 0,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "case_id": "identifiability_02",
+    "method": "RAEK-V5.1",
+    "same_preparation": true,
+    "same_output_geometry": true,
+    "unknown_assertions": [
+      3,
+      3
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "truth": "open",
+        "space_f1": 1.0,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 0,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 1,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 2,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 0,
+        "commits": 1,
+        "status": "ok"
+      },
+      {
+        "stage": 3,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 4,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 4,
+        "commits": 0,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "case_id": "identifiability_02",
+    "method": "Without-Need",
+    "same_preparation": true,
+    "same_output_geometry": true,
+    "unknown_assertions": [
+      3,
+      3
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "truth": "open",
+        "space_f1": 1.0,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 0,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 1,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 2,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 1,
+        "commits": 1,
+        "status": "ok"
+      },
+      {
+        "stage": 3,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 4,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 2,
+        "commits": 0,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "case_id": "identifiability_02",
+    "method": "Without-Transaction",
+    "same_preparation": true,
+    "same_output_geometry": true,
+    "unknown_assertions": [
+      3,
+      3
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "truth": "open",
+        "space_f1": 1.0,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 0,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 0,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 1,
+        "truth": "partitioned",
+        "space_f1": 0.6666666666666666,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 2,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 0,
+        "commits": 1,
+        "status": "ok"
+      },
+      {
+        "stage": 3,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 1,
+        "commits": 0,
+        "status": "ok"
+      },
+      {
+        "stage": 4,
+        "truth": "partitioned",
+        "space_f1": 0.8571428571428571,
+        "unresolved_goals": 4,
+        "commits": 0,
+        "status": "ok"
+      }
+    ]
+  }
+]

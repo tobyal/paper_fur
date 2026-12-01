@@ -1,0 +1,43 @@
+[
+  {
+    "file": "reports/v5_1/figures/case_clean.png",
+    "description": "v51_test_00__clean__H0：初始、最终与参考，红线为实际提交墙体。",
+    "source": "experiments/v5_1/matrix/v51_test_00__clean__H0/RAEK-V5.1/ec0aa03da2e5f28a"
+  },
+  {
+    "file": "reports/v5_1/figures/case_recovery.png",
+    "description": "v51_test_00__missing__H0：初始、最终与参考，红线为实际提交墙体。",
+    "source": "experiments/v5_1/matrix/v51_test_00__missing__H0/RAEK-V5.1/71857533db1c0544"
+  },
+  {
+    "file": "reports/v5_1/figures/case_difficult.png",
+    "description": "v51_test_00__missing__I4：初始、最终与参考，红线为实际提交墙体。",
+    "source": "experiments/v5_1/matrix/v51_test_00__missing__I4/RAEK-V5.1/b9e7cf86ffea927d"
+  },
+  {
+    "file": "reports/v5_1/figures/transaction_case.png",
+    "description": "橙色为实际目标；提案有益/有害判断仅来自参考侧评价。",
+    "source": {
+      "id": "1072_18_27_468_184__missing_interior_L3_S31__H4",
+      "folder": "experiments/v5_1/matrix/1072_18_27_468_184__missing_interior_L3_S31__H4/RAEK-V5.1/118205ec9d00ad9a",
+      "decision": "Rollback",
+      "quality": "harmful",
+      "transaction": "L1:goal:365e682acaca:transaction:2"
+    }
+  },
+  {
+    "file": "reports/v5_1/figures/identifiability_evidence.png",
+    "description": "同观测双真值采用同一预测；此图展示 stage 0/2/4 的实际证据和残留未恢复结构。",
+    "source": "results/v5_1/identifiability_analysis.json"
+  },
+  {
+    "file": "reports/v5_1/figures/failed_scope_overlap.png",
+    "description": "冻结测试中的真实重叠失败；局部 proposed 合法，但与保留的 outside 空间组合后非法。",
+    "source": "experiments/v5_1/failure_diagnostics/v51_test_02__clean__H5"
+  },
+  {
+    "file": "reports/v5_1/figures/canonical_geometry_change.png",
+    "description": "固定原空间后的实际热工数值修订，显示对称差最大空间而非理想示意。",
+    "source": "experiments/v5_1/boundary_preflight/uniform__independent_bsp_08__clean__H0__Full-V4/state.json"
+  }
+]
