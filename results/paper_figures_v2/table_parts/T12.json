@@ -1,0 +1,18 @@
+{
+  "table_id": "T12",
+  "title": "Reproducibility and denominator audit",
+  "rows": 17,
+  "caption": "170 planned task memberships include 150 successes and 20 upstream public conversion failures. Successful memberships resolve to 72 unique actual solver sources, all verified for 8760 hours. No experiment is rerun for this figure suite.",
+  "source_files": [
+    {
+      "path": "results/paper_figures_v1/tables/T12.csv",
+      "sha256": "fe118c37daf01288cb75fd454e3dff43e4c70d57780969947cfbda8b434fbea3"
+    }
+  ],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "outputs": [
+    "results/paper_figures_v2/tables/T12.csv",
+    "results/paper_figures_v2/tables/T12.md",
+    "results/paper_figures_v2/tables/T12.tex"
+  ]
+}

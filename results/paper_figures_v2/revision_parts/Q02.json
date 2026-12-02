@@ -1,0 +1,23 @@
+{
+  "figure_id": "Q02",
+  "v1_problems": "按建筑 ID 连线暗示连续趋势；十张重复形式子图难比较。",
+  "v2_changes": "三张森林图合并原十张编号连线；H0/H3 保留建筑内真实差值与零/负值；95% CI 只附在原统计定义的建筑内 H 平均行，未将其冒充单 H 条件 CI。",
+  "data_checks": "原始建筑级值、计划/有效样本量、冻结概率和已有 CI；无新显著性检验。",
+  "remaining_limits": "CI 只用于已有建筑内 H 平均统计；图中 C/M 表示 Clean/Missing，GE 表示 GeometryEvidence。",
+  "structural_redesign": true,
+  "scientific_correction": false,
+  "outputs": [
+    "figures/paper_v2/03_recoverability_analysis/Q02.png",
+    "figures/paper_v2/03_recoverability_analysis/Q02.pdf",
+    "figures/paper_v2/03_recoverability_analysis/Q02.svg",
+    "figures/paper_v2/individual_panels/Q02/Q02_01.png",
+    "figures/paper_v2/individual_panels/Q02/Q02_01.pdf",
+    "figures/paper_v2/individual_panels/Q02/Q02_01.svg",
+    "figures/paper_v2/individual_panels/Q02/Q02_02.png",
+    "figures/paper_v2/individual_panels/Q02/Q02_02.pdf",
+    "figures/paper_v2/individual_panels/Q02/Q02_02.svg",
+    "figures/paper_v2/individual_panels/Q02/Q02_03.png",
+    "figures/paper_v2/individual_panels/Q02/Q02_03.pdf",
+    "figures/paper_v2/individual_panels/Q02/Q02_03.svg"
+  ]
+}

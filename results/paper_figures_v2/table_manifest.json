@@ -1,0 +1,464 @@
+[
+  {
+    "table_id": "KG_inventory",
+    "title": "Authoritative RDF node and edge inventory",
+    "rows": 38,
+    "caption": "Counts are inventory, not knowledge quality or independent observations.",
+    "source_files": [
+      {
+        "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "sha256": "99fe706011dacb394110d8a41dc0526230360b7d6114a254226693150a36fe61"
+      },
+      {
+        "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "sha256": "967fe3e2c491dea1fb8b3719739f96e175ed29adf3918cfb91bd8a48772dad09"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/KG_inventory.csv",
+      "results/paper_figures_v2/tables/KG_inventory.md",
+      "results/paper_figures_v2/tables/KG_inventory.tex"
+    ]
+  },
+  {
+    "table_id": "T01",
+    "title": "Dataset and protocol inventory",
+    "rows": 10,
+    "caption": "Unique buildings, grouped once by cohort and recorded family. Experiment subsets overlap and must not be added. Public cases have no independent structural reference.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T01.csv",
+        "sha256": "27830354da3afd1fc69cf4e0a530b712a0b6b1bd6c5221298ef0f6afa4619023"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T01.csv",
+      "results/paper_figures_v2/tables/T01.md",
+      "results/paper_figures_v2/tables/T01.tex"
+    ]
+  },
+  {
+    "table_id": "T01_dataset",
+    "title": "Dataset attributes with corrected public elevation terminology",
+    "rows": 30,
+    "caption": "30 unique study buildings: historical 12, post-freeze 12, stipulated ambiguity 2, public 4. Public elevation counts are not verified physical floors. Full upstream collection size is not inferred from this subset.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/plot_data/dataset_inventory.json",
+        "sha256": "e3ebfd723371f770bb8fb1576c8ca659b87d4a5d8ae7f4db6e3b1ea0a07229bb"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T01_dataset.csv",
+      "results/paper_figures_v2/tables/T01_dataset.md",
+      "results/paper_figures_v2/tables/T01_dataset.tex"
+    ]
+  },
+  {
+    "table_id": "T02",
+    "title": "C1 structural performance",
+    "rows": 16,
+    "caption": "Building means within each fixed condition. Clean missing-wall recall is NA. Full-V4 and Integrated-EGKR are exactly equivalent frozen architectures.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T02.csv",
+        "sha256": "a6c422463456016d68c9b9f1dba0f2e5aca27023559ed9f5a4f392ea76c8e405"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T02.csv",
+      "results/paper_figures_v2/tables/T02.md",
+      "results/paper_figures_v2/tables/T02.tex"
+    ]
+  },
+  {
+    "table_id": "T03",
+    "title": "C1 building-paired comparisons",
+    "rows": 24,
+    "caption": "Existing whole-building paired bootstrap: seed 20261202, 10000 draws; unadjusted descriptive 95% intervals. Eligible conditions are averaged within building before resampling.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T03.csv",
+        "sha256": "90bd8977a689396d196bc3bf24080c3051459fa6f707f203e298c95f4ffc05e1"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T03.csv",
+      "results/paper_figures_v2/tables/T03.md",
+      "results/paper_figures_v2/tables/T03.tex"
+    ]
+  },
+  {
+    "table_id": "T04",
+    "title": "X2 information-condition outcomes",
+    "rows": 4,
+    "caption": "All eleven planned buildings; coverage and recall use nine buildings with a nonzero target missing-wall denominator. R1/R2 use H0, R3/R4 H3; R2/R4 remove remote observed internal walls.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T04.csv",
+        "sha256": "0c9b5a06e51ff8252c422762a5267ce164b7e9637b361c29fbac61168b16c5f5"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T04.csv",
+      "results/paper_figures_v2/tables/T04.md",
+      "results/paper_figures_v2/tables/T04.tex"
+    ]
+  },
+  {
+    "table_id": "T04_contrasts",
+    "title": "X2 building-paired contrasts",
+    "rows": 16,
+    "caption": "Four existing within-building contrast families; unchanged bootstrap and NA policy.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T04_contrasts.csv",
+        "sha256": "3cd5227c7f76004e660ac460f63743309e68d60c387ef1d3f67a91a3d47f0aa6"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T04_contrasts.csv",
+      "results/paper_figures_v2/tables/T04_contrasts.md",
+      "results/paper_figures_v2/tables/T04_contrasts.tex"
+    ]
+  },
+  {
+    "table_id": "T05",
+    "title": "Executed engineering knowledge queries",
+    "rows": 12,
+    "caption": "Actual Q1-Q4 executions on the three C3 buildings. Result rows are query matches, not independent buildings.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T05.csv",
+        "sha256": "8565657ea8bc80e75131a39267d24c7290aaf5fa3c237adbbf53e8abe927e72c"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T05.csv",
+      "results/paper_figures_v2/tables/T05.md",
+      "results/paper_figures_v2/tables/T05.tex"
+    ]
+  },
+  {
+    "table_id": "T05_equivalence",
+    "title": "Common-model equivalence checks",
+    "rows": 3,
+    "caption": "Shared architectural and thermal geometry is verified independently of graph query counts.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T05_equivalence.csv",
+        "sha256": "61af1f4dd8204c3d050ae5b5153f337ec38b4dbb6add1f883086c59a9e1eb509"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T05_equivalence.csv",
+      "results/paper_figures_v2/tables/T05_equivalence.md",
+      "results/paper_figures_v2/tables/T05_equivalence.tex"
+    ]
+  },
+  {
+    "table_id": "T05_interventions",
+    "title": "Actual relation deletion and restoration",
+    "rows": 9,
+    "caption": "All nine real interventions; deletion rejects conversion and restoration reproduces the original IDF.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T05_interventions.csv",
+        "sha256": "36677753fbee59e321fec7004eea7a88ac4db39ae717c62f2515039879fd603a"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T05_interventions.csv",
+      "results/paper_figures_v2/tables/T05_interventions.md",
+      "results/paper_figures_v2/tables/T05_interventions.tex"
+    ]
+  },
+  {
+    "table_id": "T06",
+    "title": "C3 annual task errors",
+    "rows": 20,
+    "caption": "Building averages over H0/H3 followed by the three-building mean. Reference rows are self-comparisons; Full-V4 duplicates are labeled rather than counted as independent evidence. Demand is Ideal Loads thermal demand.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T06.csv",
+        "sha256": "5ce8d26524f66fc7ba21d1d3143da62c442cd04a58d28eba6850474d57c85a26"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T06.csv",
+      "results/paper_figures_v2/tables/T06.md",
+      "results/paper_figures_v2/tables/T06.tex"
+    ]
+  },
+  {
+    "table_id": "T06_hourly",
+    "title": "C3 hourly and peak errors",
+    "rows": 20,
+    "caption": "Saved hourly comparisons; peaks are hourly-average loads, not instantaneous design loads. Repeated conditions are aggregated within building.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T06_hourly.csv",
+        "sha256": "14bff80714b0bc9466c89ab393936e133b5e030c7918593d371ad9e8b26080b2"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T06_hourly.csv",
+      "results/paper_figures_v2/tables/T06_hourly.md",
+      "results/paper_figures_v2/tables/T06_hourly.tex"
+    ]
+  },
+  {
+    "table_id": "T07",
+    "title": "Task-sufficiency transitions",
+    "rows": 18,
+    "caption": "Both baseline transitions to Integrated-EGKR. Forty-eight records per baseline arise from three buildings; tolerances are 5% building and 10% zone annual NMAE.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T07.csv",
+        "sha256": "639c3c6254d6fe2dfeadfbde1ac5efcac222f495d64935e51ff0823f2cc48774"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T07.csv",
+      "results/paper_figures_v2/tables/T07.md",
+      "results/paper_figures_v2/tables/T07.tex"
+    ]
+  },
+  {
+    "table_id": "T08",
+    "title": "Structural ambiguity and task consequences",
+    "rows": 16,
+    "caption": "Each reference direction is named explicitly. The headline C4 effect uses only Reference-Partitioned; averaging both reference directions would change its meaning.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T08.csv",
+        "sha256": "521954232a10694a4029ca324f37e8cee7cee9eaca295ac0621760575e4262e4"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T08.csv",
+      "results/paper_figures_v2/tables/T08.md",
+      "results/paper_figures_v2/tables/T08.tex"
+    ]
+  },
+  {
+    "table_id": "T09",
+    "title": "All public model and energy stages",
+    "rows": 16,
+    "caption": "All 16 planned model conditions and 32 downstream energy tasks. Not reached is distinct from conversion failure, runtime limit and an actual solver failure.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T09.csv",
+        "sha256": "082a1556dad0b344eafef05cda0e169986605e74745ec74ae46f4105ecc95786"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T09.csv",
+      "results/paper_figures_v2/tables/T09.md",
+      "results/paper_figures_v2/tables/T09.tex"
+    ]
+  },
+  {
+    "table_id": "T10",
+    "title": "New-building results by predefined family",
+    "rows": 16,
+    "caption": "Paper actual R3 only; families are generator/protocol labels. CCR candidate coverage is NA. Historical and different access/pool protocols are not pooled.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T10.csv",
+        "sha256": "e64d95b8eecc74697dcc09fe2ff5683b57e4d7f7f830f854e361499babddf62e"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T10.csv",
+      "results/paper_figures_v2/tables/T10.md",
+      "results/paper_figures_v2/tables/T10.tex"
+    ]
+  },
+  {
+    "table_id": "T11",
+    "title": "Conditional extension evidence and limits",
+    "rows": 5,
+    "caption": "Extensions retain their actual positive, zero and negative findings, with explicit scientific scope.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T11.csv",
+        "sha256": "40973a51bfe767c1af2c9f4bba7295aa25100028ea1470e5ba8dac1bc53d136d"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T11.csv",
+      "results/paper_figures_v2/tables/T11.md",
+      "results/paper_figures_v2/tables/T11.tex"
+    ]
+  },
+  {
+    "table_id": "T12",
+    "title": "Reproducibility and denominator audit",
+    "rows": 17,
+    "caption": "170 planned task memberships include 150 successes and 20 upstream public conversion failures. Successful memberships resolve to 72 unique actual solver sources, all verified for 8760 hours. No experiment is rerun for this figure suite.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T12.csv",
+        "sha256": "fe118c37daf01288cb75fd454e3dff43e4c70d57780969947cfbda8b434fbea3"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T12.csv",
+      "results/paper_figures_v2/tables/T12.md",
+      "results/paper_figures_v2/tables/T12.tex"
+    ]
+  },
+  {
+    "table_id": "T12_window_audit",
+    "title": "Window repair calls versus final window objects",
+    "rows": 4,
+    "caption": "New read-only identity audit: 52 setter repairs per public_10 export comprise 26 temporary-template calls and 26 final canonical window repairs; final window count is 1691.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/tables/T12_window_audit.csv",
+        "sha256": "3c270a0f1d6890325ac3f062d205e2c1057153c8c3e0a7c6957c6f96e636f445"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T12_window_audit.csv",
+      "results/paper_figures_v2/tables/T12_window_audit.md",
+      "results/paper_figures_v2/tables/T12_window_audit.tex"
+    ]
+  },
+  {
+    "table_id": "T13_controls",
+    "title": "Fixed-envelope control error identities",
+    "rows": 32,
+    "caption": "All 32 existing metric records retained; 8 fixed-envelope IDFs and 12 V4/Integrated IDF pairs are exact identities, not independent solver confirmations.",
+    "source_files": [
+      {
+        "path": "results/final_consolidation/C3_fixed_envelope_comparison.json",
+        "sha256": "126f6dcca566cd76294411892ddc4d17f3d87897400fb41b43ff8b4fbabdd75f"
+      },
+      {
+        "path": "results/final_consolidation/C3_IDF_equivalence.json",
+        "sha256": "4ff2193e5451cab8306de1c6a9b7eb3a7981a9d77246928b6a6e6db39f59bb4c"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T13_controls.csv",
+      "results/paper_figures_v2/tables/T13_controls.md",
+      "results/paper_figures_v2/tables/T13_controls.tex"
+    ]
+  },
+  {
+    "table_id": "T13_envelope",
+    "title": "Actual common-BEM physical envelope records",
+    "rows": 34,
+    "caption": "Shared exporter/operation does not imply all baseline envelopes are equal.",
+    "source_files": [
+      {
+        "path": "results/final_consolidation/C3_envelope_audit.json",
+        "sha256": "ad9aaafe105a783711607e197dc26828d0e1fc01c899789cfdc987f7508f7f32"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T13_envelope.csv",
+      "results/paper_figures_v2/tables/T13_envelope.md",
+      "results/paper_figures_v2/tables/T13_envelope.tex"
+    ]
+  },
+  {
+    "table_id": "T14_public_failures",
+    "title": "All public conversion failures and runtime limits",
+    "rows": 10,
+    "caption": "Five observed failure classes across ten failed model conditions. Downstream tasks not reached are not EnergyPlus solver failures.",
+    "source_files": [
+      {
+        "path": "results/final_consolidation/C5_models.json",
+        "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+      },
+      {
+        "path": "results/final_consolidation/C5_application_audit.json",
+        "sha256": "cfbf15f3666a29c0f6dd938118e377e3ef0aa77448825c7d4acc9f185e353880"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T14_public_failures.csv",
+      "results/paper_figures_v2/tables/T14_public_failures.md",
+      "results/paper_figures_v2/tables/T14_public_failures.tex"
+    ]
+  },
+  {
+    "table_id": "T15_consistency",
+    "title": "Boolean revision consistency",
+    "rows": 9,
+    "caption": "Geometry, knowledge freshness and export identity are separate checks.",
+    "source_files": [
+      {
+        "path": "results/final_consolidation/X3_revisions.json",
+        "sha256": "fa38af5e64634b3ef14901af3f24b0af1930b208080746c029a4795b5226ed82"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T15_consistency.csv",
+      "results/paper_figures_v2/tables/T15_consistency.md",
+      "results/paper_figures_v2/tables/T15_consistency.tex"
+    ]
+  },
+  {
+    "table_id": "T15_runtime",
+    "title": "Matched runtime and recomputation scope",
+    "rows": 9,
+    "caption": "Recorded shared-server timing; conservative whole-building recomputation. Memory unmeasured (NA); no incremental speedup or controlled scaling claim.",
+    "source_files": [
+      {
+        "path": "results/final_consolidation/X3_revisions.json",
+        "sha256": "fa38af5e64634b3ef14901af3f24b0af1930b208080746c029a4795b5226ed82"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T15_runtime.csv",
+      "results/paper_figures_v2/tables/T15_runtime.md",
+      "results/paper_figures_v2/tables/T15_runtime.tex"
+    ]
+  },
+  {
+    "table_id": "T16_retired_figures",
+    "title": "Retired independent figure evidence transfer",
+    "rows": 12,
+    "caption": "Twelve groups lose independent V2 figure status. Frozen V1 geometry, results, negative evidence and files remain unchanged.",
+    "source_files": [
+      {
+        "path": "results/paper_figures_v1/figure_manifest.json",
+        "sha256": "818658abd676668a920724de4397fa2521c3dd2f690f271b10cab40f844d76aa"
+      }
+    ],
+    "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+    "outputs": [
+      "results/paper_figures_v2/tables/T16_retired_figures.csv",
+      "results/paper_figures_v2/tables/T16_retired_figures.md",
+      "results/paper_figures_v2/tables/T16_retired_figures.tex"
+    ]
+  }
+]

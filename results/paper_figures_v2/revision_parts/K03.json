@@ -1,0 +1,26 @@
+{
+  "figure_id": "K03",
+  "v1_problems": "A/B/C 层割裂；事后验证可能被误读为冻结判别器原始证据。",
+  "v2_changes": "以真实墙断言为中心连接 A、B、C 层；保留三种边语义；冻结特征/概率和实际几何并置；原始观测来源 Unknown 明示。",
+  "data_checks": "每条边核验 authoritative Turtle，节点仅一次显示；几何版本及 URI 记录到 plot_data。",
+  "remaining_limits": "原始 A 来源 Unknown；B 是事后验证，C 是工程依赖，不是单墙热效应。",
+  "structural_redesign": true,
+  "scientific_correction": true,
+  "outputs": [
+    "figures/paper_v2/04_engineering_knowledge/K03.png",
+    "figures/paper_v2/04_engineering_knowledge/K03.pdf",
+    "figures/paper_v2/04_engineering_knowledge/K03.svg",
+    "figures/paper_v2/individual_panels/K03/K03_01.png",
+    "figures/paper_v2/individual_panels/K03/K03_01.pdf",
+    "figures/paper_v2/individual_panels/K03/K03_01.svg",
+    "figures/paper_v2/individual_panels/K03/K03_02.png",
+    "figures/paper_v2/individual_panels/K03/K03_02.pdf",
+    "figures/paper_v2/individual_panels/K03/K03_02.svg",
+    "figures/paper_v2/individual_panels/K03/K03_03.png",
+    "figures/paper_v2/individual_panels/K03/K03_03.pdf",
+    "figures/paper_v2/individual_panels/K03/K03_03.svg",
+    "figures/paper_v2/individual_panels/K03/K03_04.png",
+    "figures/paper_v2/individual_panels/K03/K03_04.pdf",
+    "figures/paper_v2/individual_panels/K03/K03_04.svg"
+  ]
+}

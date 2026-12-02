@@ -1,0 +1,25 @@
+% Requires booktabs, longtable and array. Wide audit tables may be placed in landscape.
+\begin{longtable}{llllllllll}
+\caption{Both baseline transitions to Integrated-EGKR. Forty-eight records per baseline arise from three buildings; tolerances are 5\% building and 10\% zone annual NMAE.}\label{tab:T07}\\
+\toprule
+\shortstack{baseline} & \shortstack{regime} & \shortstack{channel} & \shortstack{scale} & \shortstack{buildings} & \shortstack{records} & \shortstack{S->S} & \shortstack{I->S} & \shortstack{S->I} & \shortstack{I->I}\\
+\midrule\endhead
+CCR-Full & All & All & All & 3 & 48 & 16 & 32 & 0 & 0\\
+CCR-Full & differential & cooling & building\_relative\_error & 3 & 6 & 2 & 4 & 0 & 0\\
+CCR-Full & differential & cooling & crosswalk\_annual\_zone\_nmae & 3 & 6 & 0 & 6 & 0 & 0\\
+CCR-Full & differential & heating & building\_relative\_error & 3 & 6 & 4 & 2 & 0 & 0\\
+CCR-Full & differential & heating & crosswalk\_annual\_zone\_nmae & 3 & 6 & 2 & 4 & 0 & 0\\
+CCR-Full & uniform & cooling & building\_relative\_error & 3 & 6 & 2 & 4 & 0 & 0\\
+CCR-Full & uniform & cooling & crosswalk\_annual\_zone\_nmae & 3 & 6 & 0 & 6 & 0 & 0\\
+CCR-Full & uniform & heating & building\_relative\_error & 3 & 6 & 4 & 2 & 0 & 0\\
+CCR-Full & uniform & heating & crosswalk\_annual\_zone\_nmae & 3 & 6 & 2 & 4 & 0 & 0\\
+Observed-Partial & All & All & All & 3 & 48 & 44 & 4 & 0 & 0\\
+Observed-Partial & differential & cooling & building\_relative\_error & 3 & 6 & 6 & 0 & 0 & 0\\
+Observed-Partial & differential & cooling & crosswalk\_annual\_zone\_nmae & 3 & 6 & 4 & 2 & 0 & 0\\
+Observed-Partial & differential & heating & building\_relative\_error & 3 & 6 & 6 & 0 & 0 & 0\\
+Observed-Partial & differential & heating & crosswalk\_annual\_zone\_nmae & 3 & 6 & 6 & 0 & 0 & 0\\
+Observed-Partial & uniform & cooling & building\_relative\_error & 3 & 6 & 6 & 0 & 0 & 0\\
+Observed-Partial & uniform & cooling & crosswalk\_annual\_zone\_nmae & 3 & 6 & 4 & 2 & 0 & 0\\
+Observed-Partial & uniform & heating & building\_relative\_error & 3 & 6 & 6 & 0 & 0 & 0\\
+Observed-Partial & uniform & heating & crosswalk\_annual\_zone\_nmae & 3 & 6 & 6 & 0 & 0 & 0\\
+\bottomrule\end{longtable}

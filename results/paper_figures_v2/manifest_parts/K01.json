@@ -1,0 +1,49 @@
+{
+  "figure_id": "K01",
+  "title": "A real executable engineering knowledge graph",
+  "priority": "P0",
+  "contribution": "Knowledge / transformation",
+  "experiment": "C2",
+  "source_files": [
+    "configs/final_consolidation/core_inputs.json",
+    "configs/final_consolidation/protocol.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C2_knowledge_checks.json",
+    "results/final_consolidation/C3_local_knowledge_performance_traces.json",
+    "results/paper_figures_v1/manifest_parts/K01.json",
+    "results/paper_figures_v1/plot_data/K01.json"
+  ],
+  "source_cases": [
+    "1196_26_63_131_358"
+  ],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "plot_data_path": "results/paper_figures_v2/plot_data/K01.json",
+  "generation_script": "scripts/paper_figures_v2/build_all.py",
+  "output_paths": [
+    "figures/paper_v2/04_engineering_knowledge/K01.png",
+    "figures/paper_v2/04_engineering_knowledge/K01.pdf",
+    "figures/paper_v2/04_engineering_knowledge/K01.svg",
+    "figures/paper_v2/individual_panels/K01/K01_01.png",
+    "figures/paper_v2/individual_panels/K01/K01_01.pdf",
+    "figures/paper_v2/individual_panels/K01/K01_01.svg",
+    "figures/paper_v2/individual_panels/K01/K01_02.png",
+    "figures/paper_v2/individual_panels/K01/K01_02.pdf",
+    "figures/paper_v2/individual_panels/K01/K01_02.svg"
+  ],
+  "selection_rule": "First C3 building; deterministic stored-order graph neighborhoods.",
+  "statistical_unit": "building",
+  "supported_claim": "Typed engineering relations and task dependencies are persisted and queryable.",
+  "interpretation_limit": "连通性、类型数或边数不是知识质量指标；网络是固定实际局部。",
+  "generation_status": "complete",
+  "caption": "A connected directed neighborhood is extracted from the authoritative RDF graph. Each object identity occurs once, with actual typed nodes and real directed predicates verified against Turtle. Short indices resolve to full URIs and geometry versions in plot data. Type/relation counts move to an inventory table and are not evidence of knowledge quality.",
+  "panel_count": 2,
+  "panel_captions": [
+    "Actual connected engineering network\nIndices resolve to full RDF URIs. ",
+    "Corresponding architectural model. "
+  ],
+  "width_mm": 213.35999999999999,
+  "height_mm": 108.45799999999998
+}

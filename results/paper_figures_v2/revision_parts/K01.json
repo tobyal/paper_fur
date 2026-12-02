@@ -1,0 +1,20 @@
+{
+  "figure_id": "K01",
+  "v1_problems": "逐行三元组重复对象；节点数量不能代替真实工程网络。",
+  "v2_changes": "节点/边数量移表；用 RDF 中真实存在的各类型节点及最短实际路径构成连通网络；单节点单次显示，完整 URI 可追踪。",
+  "data_checks": "每条边核验 authoritative Turtle，节点仅一次显示；几何版本及 URI 记录到 plot_data。",
+  "remaining_limits": "连通性、类型数或边数不是知识质量指标；网络是固定实际局部。",
+  "structural_redesign": true,
+  "scientific_correction": false,
+  "outputs": [
+    "figures/paper_v2/04_engineering_knowledge/K01.png",
+    "figures/paper_v2/04_engineering_knowledge/K01.pdf",
+    "figures/paper_v2/04_engineering_knowledge/K01.svg",
+    "figures/paper_v2/individual_panels/K01/K01_01.png",
+    "figures/paper_v2/individual_panels/K01/K01_01.pdf",
+    "figures/paper_v2/individual_panels/K01/K01_01.svg",
+    "figures/paper_v2/individual_panels/K01/K01_02.png",
+    "figures/paper_v2/individual_panels/K01/K01_02.pdf",
+    "figures/paper_v2/individual_panels/K01/K01_02.svg"
+  ]
+}

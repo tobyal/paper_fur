@@ -1,0 +1,29 @@
+{
+  "figure_id": "Q01",
+  "v1_problems": "完全等价方法重复显示；Clean recall 空板无有效分母。",
+  "v2_changes": "逐建筑散点与均值；图中合并结构完全等价的 Full-V4/Integrated（原表保留两角色）；Clean 的恢复召回分母不存在，在图注直接标 NA。",
+  "data_checks": "原始建筑级值、计划/有效样本量、冻结概率和已有 CI；无新显著性检验。",
+  "remaining_limits": "历史数据不再是新盲测；重复 H 条件不当独立建筑。",
+  "structural_redesign": true,
+  "scientific_correction": true,
+  "outputs": [
+    "figures/paper_v2/03_recoverability_analysis/Q01.png",
+    "figures/paper_v2/03_recoverability_analysis/Q01.pdf",
+    "figures/paper_v2/03_recoverability_analysis/Q01.svg",
+    "figures/paper_v2/individual_panels/Q01/Q01_01.png",
+    "figures/paper_v2/individual_panels/Q01/Q01_01.pdf",
+    "figures/paper_v2/individual_panels/Q01/Q01_01.svg",
+    "figures/paper_v2/individual_panels/Q01/Q01_02.png",
+    "figures/paper_v2/individual_panels/Q01/Q01_02.pdf",
+    "figures/paper_v2/individual_panels/Q01/Q01_02.svg",
+    "figures/paper_v2/individual_panels/Q01/Q01_03.png",
+    "figures/paper_v2/individual_panels/Q01/Q01_03.pdf",
+    "figures/paper_v2/individual_panels/Q01/Q01_03.svg",
+    "figures/paper_v2/individual_panels/Q01/Q01_04.png",
+    "figures/paper_v2/individual_panels/Q01/Q01_04.pdf",
+    "figures/paper_v2/individual_panels/Q01/Q01_04.svg",
+    "figures/paper_v2/individual_panels/Q01/Q01_05.png",
+    "figures/paper_v2/individual_panels/Q01/Q01_05.pdf",
+    "figures/paper_v2/individual_panels/Q01/Q01_05.svg"
+  ]
+}

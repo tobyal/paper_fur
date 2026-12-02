@@ -1,0 +1,416 @@
+{
+  "figure_id": "A04",
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "panels": [
+    {
+      "kind": "heat",
+      "title": "Paper / models 4 of 8; EnergyPlus 8 of 16",
+      "values": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "xlabels": [
+        "Input",
+        "Model",
+        "Geom.",
+        "Semantic",
+        "IDF",
+        "EP\nuniform",
+        "EP\ndiffer."
+      ],
+      "ylabels": [
+        "02 / original",
+        "02 / missing",
+        "04 / original",
+        "04 / missing",
+        "07 / original",
+        "07 / missing",
+        "10 / original",
+        "10 / missing"
+      ],
+      "cell_labels": [
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "Limit",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Limit",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ]
+      ],
+      "colors": [
+        "#be665d",
+        "#e6e9eb",
+        "#dbac65",
+        "#67a5a3"
+      ],
+      "vmin": 0,
+      "vmax": 3
+    },
+    {
+      "kind": "heat",
+      "title": "Integrated / models 2 of 8; EnergyPlus 4 of 16",
+      "values": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "xlabels": [
+        "Input",
+        "Model",
+        "Geom.",
+        "Semantic",
+        "IDF",
+        "EP\nuniform",
+        "EP\ndiffer."
+      ],
+      "ylabels": [
+        "02 / original",
+        "02 / missing",
+        "04 / original",
+        "04 / missing",
+        "07 / original",
+        "07 / missing",
+        "10 / original",
+        "10 / missing"
+      ],
+      "cell_labels": [
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ]
+      ],
+      "colors": [
+        "#be665d",
+        "#e6e9eb",
+        "#dbac65",
+        "#67a5a3"
+      ],
+      "vmin": 0,
+      "vmax": 3
+    }
+  ],
+  "sources": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/model.idf",
+      "sha256": "44880cabf913cd28061f088c7cd2c0081684db3c41e691fb29f2ae01eea969b7"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/geometry_registry.json",
+      "sha256": "a5d01ecd81353aa2b052503103b67caf01ebefbc8af35cf793cddb7ac379de34"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.json",
+      "sha256": "de5eb88bd87c2bebc76b99dd0995bb0437232b462d015b8814b9e4f87d296664"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.ttl",
+      "sha256": "f392739fa030cb16a694ed17ad12bc33a21be7c5bc8a15f036fdc5df6c2d2193"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/state.json",
+      "sha256": "62dab7e7032a7dfe0827185ba120d236ef535e2130e80d4c24ed4187296af3e4"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C5_application_audit.json",
+      "sha256": "cfbf15f3666a29c0f6dd938118e377e3ef0aa77448825c7d4acc9f185e353880"
+    },
+    {
+      "path": "results/final_consolidation/C5_energy_execution.json",
+      "sha256": "5622a34c7360470787d318c70c7553f71c0b91ebdbd42fead47c9bcac1138080"
+    },
+    {
+      "path": "results/final_consolidation/C5_models.json",
+      "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/A04.json",
+      "sha256": "a9406cd0052c671bbc1162dfd9f1344f8903da8d61e111b8ca4ae70b3da337ed"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/A04.json",
+      "sha256": "89578359a4cccc9f80dfe763328f2cddccb5bd7a7eb4fe0396c0e96f1f9b43d1"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

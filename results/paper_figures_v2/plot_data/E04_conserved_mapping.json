@@ -1,0 +1,507 @@
+{
+  "audit": [
+    {
+      "role": "Observed-Partial",
+      "native_sum_MWh": 610.9362955320373,
+      "mapped_sum_MWh": 610.9362955320372,
+      "unallocated_MWh": 1.1368683772161603e-13,
+      "reference_regions": [
+        {
+          "id": "Room_1686_1e7eb3bd",
+          "coverage": 1.0,
+          "mapped_MWh": 21.229586459550113,
+          "signed_error_MWh": -0.004539311809473645
+        },
+        {
+          "id": "Room_1687_d685c558",
+          "coverage": 1.0,
+          "mapped_MWh": 34.81977179000017,
+          "signed_error_MWh": 0.09741600925864446
+        },
+        {
+          "id": "Room_1688_92613e97",
+          "coverage": 1.0,
+          "mapped_MWh": 4.564742233736581,
+          "signed_error_MWh": -2.778904135635119
+        },
+        {
+          "id": "Room_1689_4086e556",
+          "coverage": 1.0,
+          "mapped_MWh": 26.415577594621872,
+          "signed_error_MWh": -0.012419775150391388
+        },
+        {
+          "id": "Room_1690_bf181349",
+          "coverage": 0.8657718120805369,
+          "mapped_MWh": 32.560945838780526,
+          "signed_error_MWh": -11.355122660196379
+        },
+        {
+          "id": "Room_1691_286817d9",
+          "coverage": 1.0,
+          "mapped_MWh": 11.066420595931737,
+          "signed_error_MWh": -0.2811870653259092
+        },
+        {
+          "id": "Room_1692_4b2322f2",
+          "coverage": 1.0,
+          "mapped_MWh": 86.73426279923126,
+          "signed_error_MWh": -0.91044990181706
+        },
+        {
+          "id": "Room_1693_48faf901",
+          "coverage": 1.0,
+          "mapped_MWh": 13.039600560566305,
+          "signed_error_MWh": 0.011863223836058978
+        },
+        {
+          "id": "Room_1694_a1249bc1",
+          "coverage": 1.0,
+          "mapped_MWh": 44.643827905139496,
+          "signed_error_MWh": -0.017505471750951074
+        },
+        {
+          "id": "Room_1695_487c4a90",
+          "coverage": 1.0,
+          "mapped_MWh": 53.40428230657348,
+          "signed_error_MWh": -1.1951589041733683
+        },
+        {
+          "id": "Room_1696_384dee70",
+          "coverage": 1.0,
+          "mapped_MWh": 47.312819169766755,
+          "signed_error_MWh": 0.04291771183342519
+        },
+        {
+          "id": "Room_1697_deee89eb",
+          "coverage": 1.0,
+          "mapped_MWh": 55.60861966713475,
+          "signed_error_MWh": -1.926107483618189
+        },
+        {
+          "id": "Room_1698_28da1774",
+          "coverage": 1.0,
+          "mapped_MWh": 48.98752952668462,
+          "signed_error_MWh": 0.03446919284715477
+        },
+        {
+          "id": "Room_1699_3b04f395",
+          "coverage": 1.0,
+          "mapped_MWh": 27.583895020541227,
+          "signed_error_MWh": -6.340955550592454
+        },
+        {
+          "id": "Room_1700_c1ef994b",
+          "coverage": 1.0,
+          "mapped_MWh": 9.12681480283351,
+          "signed_error_MWh": 1.009047040300521
+        },
+        {
+          "id": "Room_1701_6f650d2b",
+          "coverage": 1.0,
+          "mapped_MWh": 3.777717710678551,
+          "signed_error_MWh": 2.587372004956088
+        },
+        {
+          "id": "Room_1702_5ce3d0d5",
+          "coverage": 1.0,
+          "mapped_MWh": 10.096417314350552,
+          "signed_error_MWh": -0.10396577447171396
+        },
+        {
+          "id": "Room_1703_35852252",
+          "coverage": 1.0,
+          "mapped_MWh": 10.096417314350552,
+          "signed_error_MWh": 7.473715540052458
+        },
+        {
+          "id": "Room_1704_c6d516c3",
+          "coverage": 1.0,
+          "mapped_MWh": 13.811885570038452,
+          "signed_error_MWh": 2.565070282029449
+        },
+        {
+          "id": "Room_1705_5bf214fb",
+          "coverage": 1.0,
+          "mapped_MWh": 3.4991377939945987,
+          "signed_error_MWh": 0.17185673439379912
+        },
+        {
+          "id": "Room_1706_11d21149",
+          "coverage": 1.0,
+          "mapped_MWh": 11.867618290349665,
+          "signed_error_MWh": 0.7129013130830497
+        },
+        {
+          "id": "Room_1707_d5b392bf",
+          "coverage": 1.0,
+          "mapped_MWh": 3.5953532741694714,
+          "signed_error_MWh": 0.12168387690622762
+        },
+        {
+          "id": "Room_1708_7cd9f77a",
+          "coverage": 1.0,
+          "mapped_MWh": 12.357471037141059,
+          "signed_error_MWh": 1.1425807145542333
+        },
+        {
+          "id": "Room_1709_89bf9f96",
+          "coverage": 1.0,
+          "mapped_MWh": 4.073487307526491,
+          "signed_error_MWh": 0.46006265801898616
+        },
+        {
+          "id": "Room_1710_e4f2655a",
+          "coverage": 1.0,
+          "mapped_MWh": 10.331046824172748,
+          "signed_error_MWh": -1.2138952867438562
+        },
+        {
+          "id": "Room_1711_a6c25c39",
+          "coverage": 1.0,
+          "mapped_MWh": 10.331046824172748,
+          "signed_error_MWh": 6.088712478418792
+        }
+      ]
+    },
+    {
+      "role": "CCR-Full",
+      "native_sum_MWh": 570.0895236164087,
+      "mapped_sum_MWh": 570.0895236164087,
+      "unallocated_MWh": 0.0,
+      "reference_regions": [
+        {
+          "id": "Room_1686_1e7eb3bd",
+          "coverage": 1.0,
+          "mapped_MWh": 21.654820860100678,
+          "signed_error_MWh": 0.4206950887410912
+        },
+        {
+          "id": "Room_1687_d685c558",
+          "coverage": 1.0,
+          "mapped_MWh": 34.77194166191671,
+          "signed_error_MWh": 0.04958588117519014
+        },
+        {
+          "id": "Room_1688_92613e97",
+          "coverage": 0.9999999999999998,
+          "mapped_MWh": 4.490928191399561,
+          "signed_error_MWh": -2.8527181779721387
+        },
+        {
+          "id": "Room_1689_4086e556",
+          "coverage": 1.0,
+          "mapped_MWh": 26.750074792547107,
+          "signed_error_MWh": 0.32207742277484286
+        },
+        {
+          "id": "Room_1690_bf181349",
+          "coverage": 0.8657718120805369,
+          "mapped_MWh": 32.57086719240068,
+          "signed_error_MWh": -11.345201306576229
+        },
+        {
+          "id": "Room_1691_286817d9",
+          "coverage": 1.0,
+          "mapped_MWh": 11.096586450409843,
+          "signed_error_MWh": -0.25102121084780293
+        },
+        {
+          "id": "Room_1692_4b2322f2",
+          "coverage": 1.0,
+          "mapped_MWh": 87.36887286831791,
+          "signed_error_MWh": -0.2758398327304121
+        },
+        {
+          "id": "Room_1693_48faf901",
+          "coverage": 1.0,
+          "mapped_MWh": 13.121977990174834,
+          "signed_error_MWh": 0.09424065344458832
+        },
+        {
+          "id": "Room_1694_a1249bc1",
+          "coverage": 1.0,
+          "mapped_MWh": 45.14763101764506,
+          "signed_error_MWh": 0.48629764075461424
+        },
+        {
+          "id": "Room_1695_487c4a90",
+          "coverage": 1.0,
+          "mapped_MWh": 54.37701296908807,
+          "signed_error_MWh": -0.2224282416587755
+        },
+        {
+          "id": "Room_1696_384dee70",
+          "coverage": 1.0,
+          "mapped_MWh": 48.546460971082666,
+          "signed_error_MWh": 1.276559513149337
+        },
+        {
+          "id": "Room_1697_deee89eb",
+          "coverage": 1.0,
+          "mapped_MWh": 57.50872316547908,
+          "signed_error_MWh": -0.026003985273852948
+        },
+        {
+          "id": "Room_1698_28da1774",
+          "coverage": 1.0,
+          "mapped_MWh": 49.452379578602425,
+          "signed_error_MWh": 0.4993192447649619
+        },
+        {
+          "id": "Room_1699_3b04f395",
+          "coverage": 0.0,
+          "mapped_MWh": 0.0,
+          "signed_error_MWh": -33.92485057113368
+        },
+        {
+          "id": "Room_1700_c1ef994b",
+          "coverage": 1.0,
+          "mapped_MWh": 9.141125753237173,
+          "signed_error_MWh": 1.0233579907041843
+        },
+        {
+          "id": "Room_1701_6f650d2b",
+          "coverage": 1.0,
+          "mapped_MWh": 3.716630227365157,
+          "signed_error_MWh": 2.526284521642694
+        },
+        {
+          "id": "Room_1702_5ce3d0d5",
+          "coverage": 1.0,
+          "mapped_MWh": 10.09949370306998,
+          "signed_error_MWh": -0.10088938575228568
+        },
+        {
+          "id": "Room_1703_35852252",
+          "coverage": 1.0,
+          "mapped_MWh": 10.09949370306998,
+          "signed_error_MWh": 7.4767919287718865
+        },
+        {
+          "id": "Room_1704_c6d516c3",
+          "coverage": 1.0,
+          "mapped_MWh": 13.880652573611474,
+          "signed_error_MWh": 2.633837285602471
+        },
+        {
+          "id": "Room_1705_5bf214fb",
+          "coverage": 1.0,
+          "mapped_MWh": 3.506736948404853,
+          "signed_error_MWh": 0.1794558888040534
+        },
+        {
+          "id": "Room_1706_11d21149",
+          "coverage": 1.0,
+          "mapped_MWh": 12.083780659797352,
+          "signed_error_MWh": 0.929063682530737
+        },
+        {
+          "id": "Room_1707_d5b392bf",
+          "coverage": 1.0,
+          "mapped_MWh": 3.6477569227325763,
+          "signed_error_MWh": 0.1740875254693326
+        },
+        {
+          "id": "Room_1708_7cd9f77a",
+          "coverage": 1.0,
+          "mapped_MWh": 12.779716258995355,
+          "signed_error_MWh": 1.5648259364085302
+        },
+        {
+          "id": "Room_1709_89bf9f96",
+          "coverage": 1.0,
+          "mapped_MWh": 4.27585915696017,
+          "signed_error_MWh": 0.6624345074526654
+        },
+        {
+          "id": "Room_1710_e4f2655a",
+          "coverage": 0.0,
+          "mapped_MWh": 0.0,
+          "signed_error_MWh": -11.544942110916605
+        },
+        {
+          "id": "Room_1711_a6c25c39",
+          "coverage": 0.0,
+          "mapped_MWh": 0.0,
+          "signed_error_MWh": -4.242334345753957
+        }
+      ]
+    },
+    {
+      "role": "Integrated-EGKR",
+      "native_sum_MWh": 615.5683900748163,
+      "mapped_sum_MWh": 615.5683900748163,
+      "unallocated_MWh": 0.0,
+      "reference_regions": [
+        {
+          "id": "Room_1686_1e7eb3bd",
+          "coverage": 1.0,
+          "mapped_MWh": 21.322572978785605,
+          "signed_error_MWh": 0.08844720742601808
+        },
+        {
+          "id": "Room_1687_d685c558",
+          "coverage": 1.0,
+          "mapped_MWh": 34.942572508603476,
+          "signed_error_MWh": 0.22021672786195268
+        },
+        {
+          "id": "Room_1688_92613e97",
+          "coverage": 1.0,
+          "mapped_MWh": 7.618869116131804,
+          "signed_error_MWh": 0.27522274676010383
+        },
+        {
+          "id": "Room_1689_4086e556",
+          "coverage": 1.0,
+          "mapped_MWh": 26.390921532929315,
+          "signed_error_MWh": -0.03707583684294846
+        },
+        {
+          "id": "Room_1690_bf181349",
+          "coverage": 0.8657718120805371,
+          "mapped_MWh": 43.09643374000137,
+          "signed_error_MWh": -0.819634758975532
+        },
+        {
+          "id": "Room_1691_286817d9",
+          "coverage": 1.0,
+          "mapped_MWh": 11.579869298204846,
+          "signed_error_MWh": 0.23226163694720015
+        },
+        {
+          "id": "Room_1692_4b2322f2",
+          "coverage": 1.0,
+          "mapped_MWh": 87.6335624712943,
+          "signed_error_MWh": -0.011150229754022689
+        },
+        {
+          "id": "Room_1693_48faf901",
+          "coverage": 1.0,
+          "mapped_MWh": 13.119546480241194,
+          "signed_error_MWh": 0.09180914351094849
+        },
+        {
+          "id": "Room_1694_a1249bc1",
+          "coverage": 1.0,
+          "mapped_MWh": 44.76531573905144,
+          "signed_error_MWh": 0.10398236216099122
+        },
+        {
+          "id": "Room_1695_487c4a90",
+          "coverage": 1.0,
+          "mapped_MWh": 53.50112180074902,
+          "signed_error_MWh": -1.0983194099978277
+        },
+        {
+          "id": "Room_1696_384dee70",
+          "coverage": 1.0,
+          "mapped_MWh": 47.37175185217864,
+          "signed_error_MWh": 0.10185039424531084
+        },
+        {
+          "id": "Room_1697_deee89eb",
+          "coverage": 1.0,
+          "mapped_MWh": 55.528821454264055,
+          "signed_error_MWh": -2.005905696488881
+        },
+        {
+          "id": "Room_1698_28da1774",
+          "coverage": 1.0,
+          "mapped_MWh": 49.00979771826181,
+          "signed_error_MWh": 0.05673738442434484
+        },
+        {
+          "id": "Room_1699_3b04f395",
+          "coverage": 1.0,
+          "mapped_MWh": 33.41701696891079,
+          "signed_error_MWh": -0.5078336022228953
+        },
+        {
+          "id": "Room_1700_c1ef994b",
+          "coverage": 1.0,
+          "mapped_MWh": 8.157771709099938,
+          "signed_error_MWh": 0.04000394656694972
+        },
+        {
+          "id": "Room_1701_6f650d2b",
+          "coverage": 1.0,
+          "mapped_MWh": 1.1969950328122974,
+          "signed_error_MWh": 0.006649327089834456
+        },
+        {
+          "id": "Room_1702_5ce3d0d5",
+          "coverage": 1.0,
+          "mapped_MWh": 10.317321919210633,
+          "signed_error_MWh": 0.11693883038836717
+        },
+        {
+          "id": "Room_1703_35852252",
+          "coverage": 1.0,
+          "mapped_MWh": 2.6324179544570887,
+          "signed_error_MWh": 0.00971618015899578
+        },
+        {
+          "id": "Room_1704_c6d516c3",
+          "coverage": 1.0,
+          "mapped_MWh": 11.680463964943648,
+          "signed_error_MWh": 0.43364867693464504
+        },
+        {
+          "id": "Room_1705_5bf214fb",
+          "coverage": 1.0,
+          "mapped_MWh": 3.332507556393828,
+          "signed_error_MWh": 0.005226496793028446
+        },
+        {
+          "id": "Room_1706_11d21149",
+          "coverage": 1.0,
+          "mapped_MWh": 12.846494117122834,
+          "signed_error_MWh": 1.6917771398562191
+        },
+        {
+          "id": "Room_1707_d5b392bf",
+          "coverage": 1.0,
+          "mapped_MWh": 3.4660405043107656,
+          "signed_error_MWh": -0.00762889295247815
+        },
+        {
+          "id": "Room_1708_7cd9f77a",
+          "coverage": 1.0,
+          "mapped_MWh": 12.33973810094757,
+          "signed_error_MWh": 1.1248477783607456
+        },
+        {
+          "id": "Room_1709_89bf9f96",
+          "coverage": 1.0,
+          "mapped_MWh": 3.5847850592016863,
+          "signed_error_MWh": -0.028639590305818086
+        },
+        {
+          "id": "Room_1710_e4f2655a",
+          "coverage": 1.0,
+          "mapped_MWh": 12.51573669247595,
+          "signed_error_MWh": 0.9707945815593462
+        },
+        {
+          "id": "Room_1711_a6c25c39",
+          "coverage": 1.0,
+          "mapped_MWh": 4.199943804232511,
+          "signed_error_MWh": -0.04239054152144561
+        }
+      ]
+    }
+  ],
+  "shown_z": 13.5,
+  "load_clim": [
+    0,
+    66.46079362888541
+  ],
+  "error_clim": [
+    -1.6917771398562191,
+    1.6917771398562191
+  ],
+  "color_scope": "shared across methods on the shown floor; full-building numbers retained",
+  "hatching": "incomplete/no overlap coverage; not a zero native load"
+}

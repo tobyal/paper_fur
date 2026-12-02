@@ -1,0 +1,26 @@
+{
+  "figure_id": "R05",
+  "v1_problems": "拓扑需要明确孤立节点、参考匹配以及缺失/错误边。",
+  "v2_changes": "绘制所有实际空间节点（含孤立和未匹配节点），平面分区分色；匹配、缺失、错误边区分，保留完整匹配 ID 与实际邻接 F1。",
+  "data_checks": "所有面、候选、选中状态、评价指标从冻结文件读取；只进行渲染和记录一致性检查。",
+  "remaining_limits": "匹配基于保存的 IoU 评价；楼层视图不包含跨层板邻接。",
+  "structural_redesign": true,
+  "scientific_correction": true,
+  "outputs": [
+    "figures/paper_v2/02_reconstruction/R05.png",
+    "figures/paper_v2/02_reconstruction/R05.pdf",
+    "figures/paper_v2/02_reconstruction/R05.svg",
+    "figures/paper_v2/individual_panels/R05/R05_01.png",
+    "figures/paper_v2/individual_panels/R05/R05_01.pdf",
+    "figures/paper_v2/individual_panels/R05/R05_01.svg",
+    "figures/paper_v2/individual_panels/R05/R05_02.png",
+    "figures/paper_v2/individual_panels/R05/R05_02.pdf",
+    "figures/paper_v2/individual_panels/R05/R05_02.svg",
+    "figures/paper_v2/individual_panels/R05/R05_03.png",
+    "figures/paper_v2/individual_panels/R05/R05_03.pdf",
+    "figures/paper_v2/individual_panels/R05/R05_03.svg",
+    "figures/paper_v2/individual_panels/R05/R05_04.png",
+    "figures/paper_v2/individual_panels/R05/R05_04.pdf",
+    "figures/paper_v2/individual_panels/R05/R05_04.svg"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "figure_id": "E03",
+  "v1_problems": "分组柱图掩盖建筑级差异；两种尺度的误差口径需要分开。",
+  "v2_changes": "Observed/CCR/Integrated 同时显示建筑平均点；统一误差范围，加 5%/10% 研究容差参考线；年度相对误差和区域 NMAE 不混为同一指标。",
+  "data_checks": "真实已完成的 8760 小时模拟与保存比较；映射不新建模拟房间；未运行 EnergyPlus。",
+  "remaining_limits": "仅三独立建筑；5%/10%为研究阈值，无工程规范效力。",
+  "structural_redesign": true,
+  "scientific_correction": false,
+  "outputs": [
+    "figures/paper_v2/05_energy_performance/E03.png",
+    "figures/paper_v2/05_energy_performance/E03.pdf",
+    "figures/paper_v2/05_energy_performance/E03.svg",
+    "figures/paper_v2/individual_panels/E03/E03_01.png",
+    "figures/paper_v2/individual_panels/E03/E03_01.pdf",
+    "figures/paper_v2/individual_panels/E03/E03_01.svg",
+    "figures/paper_v2/individual_panels/E03/E03_02.png",
+    "figures/paper_v2/individual_panels/E03/E03_02.pdf",
+    "figures/paper_v2/individual_panels/E03/E03_02.svg",
+    "figures/paper_v2/individual_panels/E03/E03_03.png",
+    "figures/paper_v2/individual_panels/E03/E03_03.pdf",
+    "figures/paper_v2/individual_panels/E03/E03_03.svg",
+    "figures/paper_v2/individual_panels/E03/E03_04.png",
+    "figures/paper_v2/individual_panels/E03/E03_04.pdf",
+    "figures/paper_v2/individual_panels/E03/E03_04.svg"
+  ]
+}

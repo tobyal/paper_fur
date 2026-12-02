@@ -1,0 +1,200 @@
+{
+  "figure_id": "D01",
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "panels": [
+    {
+      "kind": "geom3d",
+      "title": "Historical author models / cohort N=12",
+      "path": "data/processed/1072_18_27_468_184/clean.geo",
+      "case_id": "1072_18_27_468_184",
+      "mode": "whole",
+      "caption": "Visibility cut at 47% of shown storey height; no geometry changes."
+    },
+    {
+      "kind": "geom2d",
+      "title": "1072_18_27_468_184 / controlled reference",
+      "path": "data/ground_truth/1072_18_27_468_184/reference.json",
+      "case_id": "1072_18_27_468_184"
+    },
+    {
+      "kind": "geom3d",
+      "title": "Controlled ambiguity / cohort N=2",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "case_id": "identifiability_00",
+      "mode": "cutaway",
+      "caption": "Visibility cut at 47% of shown storey height; no geometry changes."
+    },
+    {
+      "kind": "geom2d",
+      "title": "identifiability_00 / controlled reference",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "case_id": "identifiability_00"
+    },
+    {
+      "kind": "geom3d",
+      "title": "Public application / cohort N=4",
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "case_id": "public_02",
+      "mode": "cutaway",
+      "caption": "Visibility cut at 47% of shown storey height; no geometry changes."
+    },
+    {
+      "kind": "geom2d",
+      "title": "public_02 / no structural truth",
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "case_id": "public_02"
+    },
+    {
+      "kind": "geom3d",
+      "title": "repeated grid / cohort N=12",
+      "path": "data/paper_validation/independent/paper_test_00/clean.geo",
+      "case_id": "paper_test_00",
+      "mode": "cutaway",
+      "caption": "Visibility cut at 47% of shown storey height; no geometry changes."
+    },
+    {
+      "kind": "geom2d",
+      "title": "paper_test_00 / controlled reference",
+      "path": "data/paper_validation/independent/paper_test_00/reference.json",
+      "case_id": "paper_test_00"
+    },
+    {
+      "kind": "geom3d",
+      "title": "weak grid / cohort N=12",
+      "path": "data/paper_validation/independent/paper_test_10/clean.geo",
+      "case_id": "paper_test_10",
+      "mode": "cutaway",
+      "caption": "Visibility cut at 47% of shown storey height; no geometry changes."
+    },
+    {
+      "kind": "geom2d",
+      "title": "paper_test_10 / controlled reference",
+      "path": "data/paper_validation/independent/paper_test_10/reference.json",
+      "case_id": "paper_test_10"
+    },
+    {
+      "kind": "geom3d",
+      "title": "repeated corridor / cohort N=12",
+      "path": "data/paper_validation/independent/paper_test_04/clean.geo",
+      "case_id": "paper_test_04",
+      "mode": "cutaway",
+      "caption": "Visibility cut at 47% of shown storey height; no geometry changes."
+    },
+    {
+      "kind": "geom2d",
+      "title": "paper_test_04 / controlled reference",
+      "path": "data/paper_validation/independent/paper_test_04/reference.json",
+      "case_id": "paper_test_04"
+    },
+    {
+      "kind": "geom3d",
+      "title": "locally varying corridor / cohort N=12",
+      "path": "data/paper_validation/independent/paper_test_08/clean.geo",
+      "case_id": "paper_test_08",
+      "mode": "cutaway",
+      "caption": "Visibility cut at 47% of shown storey height; no geometry changes."
+    },
+    {
+      "kind": "geom2d",
+      "title": "paper_test_08 / controlled reference",
+      "path": "data/paper_validation/independent/paper_test_08/reference.json",
+      "case_id": "paper_test_08"
+    }
+  ],
+  "sources": [
+    {
+      "path": "configs/final_consolidation/core_inputs.json",
+      "sha256": "1698f3b453c899b7862414e2c90b9348034452c001c69d6fd4a719ac5be19217"
+    },
+    {
+      "path": "configs/final_consolidation/protocol.json",
+      "sha256": "57516e7956b708378bba9b72bf753d0b1a0f6a4c1d925dd388e11ce966fd2f12"
+    },
+    {
+      "path": "data/ground_truth/1072_18_27_468_184/reference.json",
+      "sha256": "9bec379cfd7a5733cc063648f9550903e3c962be0921e359b22204c251280580"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_00/clean.geo",
+      "sha256": "ee2b58bbca43804199825cb66ade325cd2b90f59e772ba05e872a9c44aaf6754"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_00/reference.json",
+      "sha256": "844cc4d9d8fdc658317dfaebab8297d2d7280b2f21b7093e2dbecd267c804d81"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_04/clean.geo",
+      "sha256": "472497971cbea3765a3591a48431afe7119090e3235ce0054337cd71afbe0568"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_04/reference.json",
+      "sha256": "d14ef7ca18a517290ba2f8468d50cc139c6e961c7e4f816f456b5ab44f754b24"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_08/clean.geo",
+      "sha256": "d5ed73a0f402ee044c0238dd18158951cf2c8cded938fe2334ccfa39d4fe5c3e"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_08/reference.json",
+      "sha256": "71a332b29d8cfaa2440566cc6a8a2de0c444e5559ed8925b51c6952a631b7c22"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_10/clean.geo",
+      "sha256": "51b16d5bb103fe63f10b171638c0ed25c62e7b905c403d93ba21c607b7f9cdeb"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_10/reference.json",
+      "sha256": "03fb779912c125044ba305c045972b07b57d004902021bbae2d5925eb31fde72"
+    },
+    {
+      "path": "data/processed/1072_18_27_468_184/clean.geo",
+      "sha256": "9aaf155ecaecc994406bb804d3702e36828659dc7aee5e2e850776471864ba50"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "sha256": "008c49c63380a4b902e9f00bec50bbc924d4b3cc8cd06b9955e95a307a4ad4a3"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "sha256": "0d9c9ae846f0ee5345f35aa925d13b061da5cea180a29c7283d4ade6bf530dc8"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "sha256": "407d6546fe2fb91f9a7f066635aa82717d65e54a53d5b39ad3aea40c4cc9e4bf"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_04/original/observed.geo",
+      "sha256": "5d12d16298ce24ff7aef2ff84d21e31c15da7bd1cdbc4bc0216be81b8f51b539"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_07/original/observed.geo",
+      "sha256": "bfaaeadae960f495319564032ab7f2ff36a01708ba108777aba9e099e8551fbf"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_10/original/observed.geo",
+      "sha256": "14f2c5ec0fe3f9dcad0455dddadcf303103279686e70846441fcfb144d947ade"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/D01.json",
+      "sha256": "398c02f91e1ff5a9c6d4437079373de21621463b99f7041332ec882d5e87f434"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/D01.json",
+      "sha256": "bccd8efa1c28902314e95c42abaaa4964709ee828de3e6b4dcdbff4e8644394b"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/dataset_inventory.json",
+      "sha256": "e3ebfd723371f770bb8fb1576c8ca659b87d4a5d8ae7f4db6e3b1ea0a07229bb"
+    },
+    {
+      "path": "results/paper_validation/compact/e1_independent_cases.json",
+      "sha256": "450fce26542bc65242db415f701d59baf1bb99b23ca755ca180f1f8bd44ba470"
+    }
+  ],
+  "selection_rule": "First case within each recorded family; all ambiguity and public cases.",
+  "statistical_unit": "building"
+}

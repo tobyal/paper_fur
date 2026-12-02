@@ -1,0 +1,49 @@
+{
+  "figure_id": "S04",
+  "title": "Sensitivity to the existing task thresholds",
+  "priority": "P1",
+  "contribution": "Task sufficiency",
+  "experiment": "C3",
+  "source_files": [
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/paper_figures_v1/manifest_parts/S04.json",
+    "results/paper_figures_v1/plot_data/S04.json"
+  ],
+  "source_cases": [],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "plot_data_path": "results/paper_figures_v2/plot_data/S04.json",
+  "generation_script": "scripts/paper_figures_v2/build_all.py",
+  "output_paths": [
+    "figures/paper_v2/06_task_sufficiency/S04.png",
+    "figures/paper_v2/06_task_sufficiency/S04.pdf",
+    "figures/paper_v2/06_task_sufficiency/S04.svg",
+    "figures/paper_v2/individual_panels/S04/S04_01.png",
+    "figures/paper_v2/individual_panels/S04/S04_01.pdf",
+    "figures/paper_v2/individual_panels/S04/S04_01.svg",
+    "figures/paper_v2/individual_panels/S04/S04_02.png",
+    "figures/paper_v2/individual_panels/S04/S04_02.pdf",
+    "figures/paper_v2/individual_panels/S04/S04_02.svg",
+    "figures/paper_v2/individual_panels/S04/S04_03.png",
+    "figures/paper_v2/individual_panels/S04/S04_03.pdf",
+    "figures/paper_v2/individual_panels/S04/S04_03.svg",
+    "figures/paper_v2/individual_panels/S04/S04_04.png",
+    "figures/paper_v2/individual_panels/S04/S04_04.pdf",
+    "figures/paper_v2/individual_panels/S04/S04_04.svg"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Task sufficiency is conditional on tolerance choice.",
+  "interpretation_limit": "已有误差的经验分布，不调容差以追求更高成功率。",
+  "generation_status": "complete",
+  "caption": "Empirical step distributions use the actual raw errors, with twelve repeated task records per method/channel/scale from three buildings. Existing 5% building and 10% zone assumptions are marked. The plot does not interpolate sparse tested thresholds or select a favorable new threshold.",
+  "panel_count": 4,
+  "panel_captions": [
+    "Building / heating\n12 task records / method; 3 buildings. ",
+    "Building / cooling\n12 task records / method; 3 buildings. ",
+    "Zone / heating\n12 task records / method; 3 buildings. ",
+    "Zone / cooling\n12 task records / method; 3 buildings. "
+  ],
+  "width_mm": 213.35999999999999,
+  "height_mm": 201.16799999999998
+}

@@ -1,0 +1,26 @@
+{
+  "figure_id": "S04",
+  "v1_problems": "少数阈值间插值不能代表实际经验通过率。",
+  "v2_changes": "用全部实际误差构建经验阶梯分布，替代四个容差点的插值连线；无重新选择有利阈值。",
+  "data_checks": "从冻结案例、阶段状态、配对成本、空间和模拟记录读取；无新实验或参数调整。",
+  "remaining_limits": "已有误差的经验分布，不调容差以追求更高成功率。",
+  "structural_redesign": true,
+  "scientific_correction": true,
+  "outputs": [
+    "figures/paper_v2/06_task_sufficiency/S04.png",
+    "figures/paper_v2/06_task_sufficiency/S04.pdf",
+    "figures/paper_v2/06_task_sufficiency/S04.svg",
+    "figures/paper_v2/individual_panels/S04/S04_01.png",
+    "figures/paper_v2/individual_panels/S04/S04_01.pdf",
+    "figures/paper_v2/individual_panels/S04/S04_01.svg",
+    "figures/paper_v2/individual_panels/S04/S04_02.png",
+    "figures/paper_v2/individual_panels/S04/S04_02.pdf",
+    "figures/paper_v2/individual_panels/S04/S04_02.svg",
+    "figures/paper_v2/individual_panels/S04/S04_03.png",
+    "figures/paper_v2/individual_panels/S04/S04_03.pdf",
+    "figures/paper_v2/individual_panels/S04/S04_03.svg",
+    "figures/paper_v2/individual_panels/S04/S04_04.png",
+    "figures/paper_v2/individual_panels/S04/S04_04.pdf",
+    "figures/paper_v2/individual_panels/S04/S04_04.svg"
+  ]
+}

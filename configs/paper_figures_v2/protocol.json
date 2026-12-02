@@ -1,0 +1,22 @@
+{
+  "task": "Paper Figures V2",
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "branch": "research/paper-figures-v2",
+  "retained_groups": ["D01","D03","D04","D05","R01","R02","R03","R04","R05","Q01","Q02","Q03","Q04","Q05","Q07","K01","K02","K03","K04","K05","K07","E01","E02","E03","E04","E06","S01","S02","S03","S04","L01","L02","A01","A02","A03","A04","X01","X02","X03","X04"],
+  "retired_independent_groups": ["D02","R06","Q06","K06","E05","E07","S05","L03","L04","A05","X05","X06"],
+  "execution": "Read existing server artifacts; no training, inference, solver, parameter tuning or new statistical resampling",
+  "reference_access": "Evaluation overlays, existing metrics and readonly correspondence checks only",
+  "raw_workspace": "ubuntuA6000:/mnt/sda/ubuntu/lkx/papers/paper_fur",
+  "formats": ["PNG", "PDF", "SVG"],
+  "png_dpi": 300,
+  "font": "DejaVu Sans",
+  "projection": "orthographic; exact equal physical axes; visibility clipping only",
+  "cut_height_fraction": 0.47,
+  "wall_evaluation_display_tolerance_m": 0.03,
+  "rdf_authority": "existing knowledge.ttl verified for every displayed predicate",
+  "determinism": "No random rendering; fixed existing case selections and deterministic categorical display offsets",
+  "vector_scope": "statistical and planar artists; native Graphviz independent graphs. 3D artists and compound graph previews are embedded raster.",
+  "version_requirements": {"python":"3.10.12", "numpy":"2.2.6", "pandas":"2.3.3", "matplotlib":"3.10.9", "shapely":"2.1.2", "rdflib":"7.6.0"},
+  "visual_review": {"groups":40,"critical_high_resolution":["R01","R03","K02","K03","K07","E04","E06"]},
+  "delivery": "V2 code, configuration, compact plot data, figures and reports only; raw experiment directories stay on server"
+}

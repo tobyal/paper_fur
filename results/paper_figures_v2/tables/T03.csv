@@ -1,0 +1,25 @@
+study,variant,comparison,metric,aggregation,planned_buildings,effective_buildings,mean_paired_difference,sd_paired_difference,CI95_low,CI95_high
+C1,clean,Integrated-EGKR minus CCR-Full,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,-0.0004116346282244,0.0073910081567945,-0.0049391212985683,0.0033783783783783
+C1,clean,Integrated-EGKR minus CCR-Full,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,0.0012117463071863,0.0245408342846882,-0.0108695652173912,0.0161985710766198
+C1,clean,Integrated-EGKR minus CCR-Full,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,12,0,NA,NA,NA,NA
+C1,clean,Integrated-EGKR minus CCR-Full,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,12,12,52.99537499999999,107.6374591789758,3.968999999999999,119.25449999999996
+C1,clean,Integrated-EGKR minus GeometryEvidence,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,0.0011261261261261,0.0039010153323623,0.0,0.0033783783783783
+C1,clean,Integrated-EGKR minus GeometryEvidence,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,0.0056818181818181,0.0196823955405554,0.0,0.0170454545454545
+C1,clean,Integrated-EGKR minus GeometryEvidence,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,12,0,NA,NA,NA,NA
+C1,clean,Integrated-EGKR minus GeometryEvidence,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,12,12,3.6461249999999983,8.577973547843335,0.0,8.913374999999995
+C1,clean,Integrated-EGKR minus Full-V4,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,0.0,0.0,0.0,0.0
+C1,clean,Integrated-EGKR minus Full-V4,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,12,12,0.0,0.0,0.0,0.0
+C1,clean,Integrated-EGKR minus Full-V4,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,12,0,NA,NA,NA,NA
+C1,clean,Integrated-EGKR minus Full-V4,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,12,12,0.0,0.0,0.0,0.0
+C1,missing_interior_L3_S31,Integrated-EGKR minus CCR-Full,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,0.1986724666937535,0.0727778260825749,0.1609910664996999,0.2419411061291887
+C1,missing_interior_L3_S31,Integrated-EGKR minus CCR-Full,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,0.4098177428458959,0.1041046290343227,0.3504012543927578,0.4660746984523711
+C1,missing_interior_L3_S31,Integrated-EGKR minus CCR-Full,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,11,11,0.9577981731149872,0.0468047344063245,0.9308691147313852,0.9830289060971894
+C1,missing_interior_L3_S31,Integrated-EGKR minus CCR-Full,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,11,11,58.54336363636362,111.4946645739362,5.2600909090909065,129.82581818181816
+C1,missing_interior_L3_S31,Integrated-EGKR minus GeometryEvidence,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,0.0915147271321465,0.0378100935611749,0.0715483572324541,0.1135766470159405
+C1,missing_interior_L3_S31,Integrated-EGKR minus GeometryEvidence,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,0.2011199355930303,0.0594287725312299,0.1667197837742017,0.2325757547124665
+C1,missing_interior_L3_S31,Integrated-EGKR minus GeometryEvidence,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,11,11,0.3182874486747167,0.0507110135203549,0.289362483020015,0.3459973452181447
+C1,missing_interior_L3_S31,Integrated-EGKR minus GeometryEvidence,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,11,11,2.812909090909089,15.370751970574146,-5.150863636363635,11.380499999999994
+C1,missing_interior_L3_S31,Integrated-EGKR minus Full-V4,space_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,0.0,0.0,0.0,0.0
+C1,missing_interior_L3_S31,Integrated-EGKR minus Full-V4,adjacency_f1,equal average of eligible H0/H3 paired values within each building before resampling,11,11,0.0,0.0,0.0,0.0
+C1,missing_interior_L3_S31,Integrated-EGKR minus Full-V4,missing_wall_recall,equal average of eligible H0/H3 paired values within each building before resampling,11,11,0.0,0.0,0.0,0.0
+C1,missing_interior_L3_S31,Integrated-EGKR minus Full-V4,false_added_wall_area_m2,equal average of eligible H0/H3 paired values within each building before resampling,11,11,0.0,0.0,0.0,0.0

@@ -1,0 +1,90 @@
+[
+  [
+    {
+      "kind": "geom3d",
+      "title": "identifiability_00 / one shared observation",
+      "path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+      "mode": "cutaway"
+    },
+    {
+      "kind": "geom3d",
+      "title": "Reference-Open / stipulated physical alternative",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+      "mode": "cutaway"
+    },
+    {
+      "kind": "adjacency",
+      "title": "Reference-Open / all spaces and topology",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Reference-Open / actual thermal partition",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+      "thermal": true,
+      "labels": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "Reference-Partitioned / stipulated physical alternative",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "mode": "cutaway"
+    },
+    {
+      "kind": "adjacency",
+      "title": "Reference-Partitioned / all spaces and topology",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Reference-Partitioned / actual thermal partition",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "thermal": true,
+      "labels": true
+    }
+  ],
+  [
+    {
+      "kind": "geom3d",
+      "title": "identifiability_01 / one shared observation",
+      "path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+      "mode": "cutaway"
+    },
+    {
+      "kind": "geom3d",
+      "title": "Reference-Open / stipulated physical alternative",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json",
+      "mode": "cutaway"
+    },
+    {
+      "kind": "adjacency",
+      "title": "Reference-Open / all spaces and topology",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Reference-Open / actual thermal partition",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json",
+      "thermal": true,
+      "labels": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "Reference-Partitioned / stipulated physical alternative",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "mode": "cutaway"
+    },
+    {
+      "kind": "adjacency",
+      "title": "Reference-Partitioned / all spaces and topology",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Reference-Partitioned / actual thermal partition",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "thermal": true,
+      "labels": true
+    }
+  ]
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "case_id": "identifiability_00",
+    "observation_sha256": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2",
+    "source_records": [
+      {
+        "case_id": "identifiability_00",
+        "role": "Reconstructed",
+        "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reconstructed",
+        "status": "ok",
+        "semantic_valid": true,
+        "geometry_valid": true,
+        "state_sha256": "23311aeb8eddb3654387e359ed207528e2c720efa704ff345e1aeec29b12b06a",
+        "spaces": 2,
+        "provenance": {
+          "kind": "single identical observed input for both truth explanations",
+          "input_sha256": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2"
+        },
+        "observation_path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+        "study": "E5B"
+      },
+      {
+        "case_id": "identifiability_00",
+        "role": "Reference-Open",
+        "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open",
+        "status": "ok",
+        "semantic_valid": true,
+        "geometry_valid": true,
+        "state_sha256": "ffd0b37149882b42bf0b153f108531527c11c3f9228a98cdf93add7c3442c386",
+        "spaces": 2,
+        "provenance": {
+          "kind": "declared controlled competing physical structure",
+          "reference": "data/v5_1/identifiability/identifiability_00/open_reference.json",
+          "same_observation_sha256": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2",
+          "common_apertures": true
+        },
+        "observation_path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+        "study": "E5B"
+      },
+      {
+        "case_id": "identifiability_00",
+        "role": "Reference-Partitioned",
+        "directory": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned",
+        "status": "ok",
+        "semantic_valid": true,
+        "geometry_valid": true,
+        "state_sha256": "008c49c63380a4b902e9f00bec50bbc924d4b3cc8cd06b9955e95a307a4ad4a3",
+        "spaces": 4,
+        "provenance": {
+          "kind": "declared controlled competing physical structure",
+          "reference": "data/v5_1/identifiability/identifiability_00/partitioned_reference.json",
+          "same_observation_sha256": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2",
+          "common_apertures": true
+        },
+        "observation_path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+        "study": "E5B"
+      }
+    ]
+  },
+  {
+    "case_id": "identifiability_01",
+    "observation_sha256": "26d5501afcc38ea17a0aa7814203468823aa14dfd7cfdd07de8f9b64fd49ad78",
+    "source_records": [
+      {
+        "case_id": "identifiability_01",
+        "role": "Reconstructed",
+        "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reconstructed",
+        "status": "ok",
+        "semantic_valid": true,
+        "geometry_valid": true,
+        "state_sha256": "6e946e9c4d3bbdbe25ca1aeb93909e456847414edc2979fc968a7f819353887f",
+        "spaces": 2,
+        "provenance": {
+          "kind": "single identical observed input for both truth explanations",
+          "input_sha256": "26d5501afcc38ea17a0aa7814203468823aa14dfd7cfdd07de8f9b64fd49ad78"
+        },
+        "observation_path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+        "study": "E5B"
+      },
+      {
+        "case_id": "identifiability_01",
+        "role": "Reference-Open",
+        "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open",
+        "status": "ok",
+        "semantic_valid": true,
+        "geometry_valid": true,
+        "state_sha256": "c14c9ca02b84878728436fdf1ba596c093bc56e6288d964a8143c08a1ae79ece",
+        "spaces": 2,
+        "provenance": {
+          "kind": "declared controlled competing physical structure",
+          "reference": "data/v5_1/identifiability/identifiability_01/open_reference.json",
+          "same_observation_sha256": "26d5501afcc38ea17a0aa7814203468823aa14dfd7cfdd07de8f9b64fd49ad78",
+          "common_apertures": true
+        },
+        "observation_path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+        "study": "E5B"
+      },
+      {
+        "case_id": "identifiability_01",
+        "role": "Reference-Partitioned",
+        "directory": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned",
+        "status": "ok",
+        "semantic_valid": true,
+        "geometry_valid": true,
+        "state_sha256": "0d9c9ae846f0ee5345f35aa925d13b061da5cea180a29c7283d4ade6bf530dc8",
+        "spaces": 4,
+        "provenance": {
+          "kind": "declared controlled competing physical structure",
+          "reference": "data/v5_1/identifiability/identifiability_01/partitioned_reference.json",
+          "same_observation_sha256": "26d5501afcc38ea17a0aa7814203468823aa14dfd7cfdd07de8f9b64fd49ad78",
+          "common_apertures": true
+        },
+        "observation_path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+        "study": "E5B"
+      }
+    ]
+  }
+]

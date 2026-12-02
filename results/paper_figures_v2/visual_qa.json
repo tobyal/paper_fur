@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "Codex visual inspection",
+  "scope": "All 40 compound PNG boards were opened and inspected during iteration; 22 native-resolution independent PNG panels from the seven critical groups were additionally opened. Five complete-case auxiliary boards were inspected separately. Individual PDF/SVG files were checked structurally, not all manually opened.",
+  "groups": [
+    {
+      "figure_id": "D01",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "四类数据以分组几何与真实平面区分；新建筑重复网格、弱网格、走廊形态可辨，公开规模口径已修正。",
+      "board_path": "figures/paper_v2/01_datasets/D01.png",
+      "board_sha256": "8f244f2ec7ab0c5a13e0eda68c14538f572c2d6527f6ee0bc92419809bc16798"
+    },
+    {
+      "figure_id": "D03",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "缺墙评价叠加、水平分片和邻层移除分开显示；目标楼层与局部范围保持一致。",
+      "board_path": "figures/paper_v2/01_datasets/D03.png",
+      "board_sha256": "b35c439887626aa88457bc5144713d10e8d67ac189414a12a6fa37f8319a0631"
+    },
+    {
+      "figure_id": "D04",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "统一范围的水平表达和局部对照可辨；对应物理墙的接缝为青色，非对应接缝为紫色点线，不将任意接缝画成墙。",
+      "board_path": "figures/paper_v2/01_datasets/D04.png",
+      "board_sha256": "409028aeaf1b5937e38c5ef7f2b4a22e913e143061c1a942db5366767a4e6e7e"
+    },
+    {
+      "figure_id": "D05",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "历史与新建筑各自按四条件分组；三层显示窗口和爆炸间距使邻层有无可见，目标层标识清楚。",
+      "board_path": "figures/paper_v2/01_datasets/D05.png",
+      "board_sha256": "194e501c731a718c78c68d5b2feddd8c824f31bac883bb6cf664d029f6dc4dd6"
+    },
+    {
+      "figure_id": "R01",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": true,
+      "high_resolution_files": [
+        {
+          "path": "figures/paper_v2/individual_panels/R01/R01_04.png",
+          "sha256": "a5859b3f83434264f2193fe12d49046ab66f6f4c95cd312d31685b87beffbf0d"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/R01/R01_06.png",
+          "sha256": "e037754052de3b3a89108e60955993aa9da5801b343cbc61adc24e0dbaa88521"
+        }
+      ],
+      "observations": "主板减少重复全楼模型，三案例的分区、缺墙和恢复墙可直接比较；高分辨率查看 CCR 与 Integrated 平面。四完整案例另有附板。",
+      "board_path": "figures/paper_v2/02_reconstruction/R01.png",
+      "board_sha256": "9cad4a1df9464b205ae86ef2ddf1c3088aae668289877b3daf6069430db355bb"
+    },
+    {
+      "figure_id": "R02",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "每类候选都有楼层定位与共同局部范围；接受、拒绝及最终误加状态分开，5273 的实际误加墙保留。",
+      "board_path": "figures/paper_v2/02_reconstruction/R02.png",
+      "board_sha256": "990f6c6339e22a0bb78b36efe278c449a49cdd02afdd15c492a42e99b00c7e1c"
+    },
+    {
+      "figure_id": "R03",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": true,
+      "high_resolution_files": [
+        {
+          "path": "figures/paper_v2/individual_panels/R03/R03_01.png",
+          "sha256": "3771e9d08a0f7e1a98629a066b3064d92b3ac1e6c5fe520f3f385a8cf412f774"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/R03/R03_05.png",
+          "sha256": "1eeeb065777a9296fcba349e5759c17c937c758ed093b5dbd95be7fdcdcc1d26"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/R03/R03_04.png",
+          "sha256": "f46d14b36b1a0a8c449a92cb318ff6ab1aedeb53151aad04ec2014bf84da9b08"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/R03/R03_08.png",
+          "sha256": "e243bfb4ca13d4d666afd50e28ebd0a1f7e24bc0fdabfc375dd0711d5a8cd969"
+        }
+      ],
+      "observations": "高分辨率查看两条路径：金色目标层与上下支持层可辨，R3/R4 候选、最终分区及空间数分别展示。修复了窗口底标高误当楼层造成的过密爆炸。",
+      "board_path": "figures/paper_v2/02_reconstruction/R03.png",
+      "board_sha256": "7bb3065116d547479ac896b98180e7116836fc0a8b1b36f6cbe915f42cd4d2fd"
+    },
+    {
+      "figure_id": "R04",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "历史和新建筑各自呈现观测、候选和最终结果；极低概率采用科学计数，拒绝状态可读。",
+      "board_path": "figures/paper_v2/02_reconstruction/R04.png",
+      "board_sha256": "2eb859bf38b8ef71d03b55a5854947a2059cad8a8d136bb550c5eb1628dbec73"
+    },
+    {
+      "figure_id": "R05",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "空间填色、全部节点及匹配身份同时保留；孤立节点没有省略，正确、缺失及错误邻接线型不同。",
+      "board_path": "figures/paper_v2/02_reconstruction/R05.png",
+      "board_sha256": "383b5bf0ede8f21752d3076eb49a4e5f63e1b9055b2562e8db48752a85540df4"
+    },
+    {
+      "figure_id": "Q01",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "建筑原始点叠加均值，Clean 与 Missing 分面；等价方法合并显示并保留原角色数据，无分母 recall 不再占空板。",
+      "board_path": "figures/paper_v2/03_recoverability_analysis/Q01.png",
+      "board_sha256": "b6fc7f441630ace6e71d30d56c876db17e31dae8005d4ffed415330182f9a86d"
+    },
+    {
+      "figure_id": "Q02",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "离散建筑改为配对差值及已有区间；零参考线清楚，零差及负差保留。",
+      "board_path": "figures/paper_v2/03_recoverability_analysis/Q02.png",
+      "board_sha256": "309d61cd7cf59a840f57c599d8d0acc52d6bcb44223cc4497f6a417b4128e504"
+    },
+    {
+      "figure_id": "Q03",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "历史 H0/H3 配对变化单独表达；新建筑结果已移出，退化和保持能直接比较。",
+      "board_path": "figures/paper_v2/03_recoverability_analysis/Q03.png",
+      "board_sha256": "b0f79d9453e3296a384f9bcc40590e32e2b37903415aaee2ca6f37bcec68535a"
+    },
+    {
+      "figure_id": "Q04",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "四条件使用离散点及计数处理重合；召回与空间指标各自分母明确，没有跨建筑趋势折线。",
+      "board_path": "figures/paper_v2/03_recoverability_analysis/Q04.png",
+      "board_sha256": "e737453e05eeb9d7d388da531a1aedb4c8982836f04ec88ef48a99eb80581ec1"
+    },
+    {
+      "figure_id": "Q05",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "历史与新分布分面；候选覆盖为1但恢复为0的重合记录有数量标识，没有用点遮盖零恢复。",
+      "board_path": "figures/paper_v2/03_recoverability_analysis/Q05.png",
+      "board_sha256": "3536842a10db396779c179a9b2ade9e1bc996f6a7dbb32f206579bb9e4397873"
+    },
+    {
+      "figure_id": "Q07",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "概率分布与守卫集合分开；通过概率但未满足其他条件的候选保留，避免误画串行因果漏斗。",
+      "board_path": "figures/paper_v2/03_recoverability_analysis/Q07.png",
+      "board_sha256": "ad5c7fb7eed5821c7b126b29c6e019497f500234e131e9acab30e22f7e48dd32"
+    },
+    {
+      "figure_id": "K01",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "单一 RDF 身份合并为类型化节点，真实连通局部具有方向；网络规模与有效性不混同。",
+      "board_path": "figures/paper_v2/04_engineering_knowledge/K01.png",
+      "board_sha256": "8191575345801357d2a9d4cdb229734a84c067a5b9fdc690fa303ca3f5d97947"
+    },
+    {
+      "figure_id": "K02",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": true,
+      "high_resolution_files": [
+        {
+          "path": "figures/paper_v2/individual_panels/K02/K02_08.png",
+          "sha256": "0a0a8a178dd4290623d790c6ce97b9411e2550212c897d1fd059fa4297c7191d"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/K02/K02_03.png",
+          "sha256": "5216dd821df9d0f8d32cd95d7607a41ed8c8fbf7f83f0d98589933a11e7370e4"
+        }
+      ],
+      "observations": "高分辨率检查实际 RDF 与四构件独立视图；共享共面对象用共同标签并另列几何，修复遮挡且未移动真实坐标。",
+      "board_path": "figures/paper_v2/04_engineering_knowledge/K02.png",
+      "board_sha256": "07e66620f03ef2b565eebc13b17796fcbf41ddfe1434e6685dfd699a564ee536"
+    },
+    {
+      "figure_id": "K03",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": true,
+      "high_resolution_files": [
+        {
+          "path": "figures/paper_v2/individual_panels/K03/K03_01.png",
+          "sha256": "c82a6618357f9a0c0466b5e15b39253e09c848074022981d764922717d5e0cc1"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/K03/K03_02.png",
+          "sha256": "50628f2ac0609a0de2d3b151b8ad1adda419c9d8652acce829a052722059bd7a"
+        }
+      ],
+      "observations": "高分辨率检查连通 A/B/C 关系和实际候选37几何；Unknown 原始来源与事后几何验证明确区分。",
+      "board_path": "figures/paper_v2/04_engineering_knowledge/K03.png",
+      "board_sha256": "b1e7129bbb48c94091d343943b38c5ad29257f4f842389b171861ac326bdadbd"
+    },
+    {
+      "figure_id": "K04",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "实际返回路径、对应构件和楼层上下文同组排列；图谱不是单独查询计数柱图。",
+      "board_path": "figures/paper_v2/04_engineering_knowledge/K04.png",
+      "board_sha256": "6e380f8b29d5f0132254df09e17f65e7f3df33bd4392e2a94fc9ac5fe52b0ccd"
+    },
+    {
+      "figure_id": "K05",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "实际删除谓词独立红色表示，残留 dependsOn 和反向关系仍为灰色；拒绝与修复状态可对应，不将同端点所有边一并删除。",
+      "board_path": "figures/paper_v2/04_engineering_knowledge/K05.png",
+      "board_sha256": "2612cdb7ca1d9dfe6fb3f0ad934431b717bec0dd617b93c1e4afa25b0d92d051"
+    },
+    {
+      "figure_id": "K07",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": true,
+      "high_resolution_files": [
+        {
+          "path": "figures/paper_v2/individual_panels/K07/K07_05.png",
+          "sha256": "c2f3517894fd8d7bd4daf25806931a82c22e4f4a8c15ddc7802ff0efe0c5251e"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/K07/K07_08.png",
+          "sha256": "a1f1ad90f6c65080a360302b073d3bf7b8508e71f01af6d45e9d73fa89780beb"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/K07/K07_07.png",
+          "sha256": "04cd9a0777fa1d4b9f7dd635c7350c8ebbf07966257a7ddc5e7d3456c1829c7d"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/K07/K07_15.png",
+          "sha256": "49ba67bd71704e4b033c4e88e61dfa9c14c26bb0aa373b3e04da9646f16ad86b"
+        }
+      ],
+      "observations": "两个案例均覆盖八个真实转换阶段；高分辨率检查 RDF、月需求及两张 IDF。修复窗与宿主共面遮挡后窗面为连续浅蓝，3D 仍有轻微抗锯齿接缝。",
+      "board_path": "figures/paper_v2/04_engineering_knowledge/K07.png",
+      "board_sha256": "26b4605b6add33fffeaf3e2c6e159a519e9de74945268ed1ff60c97c252d9dca"
+    },
+    {
+      "figure_id": "E01",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "建筑级年需求与近零残差分开；1:1参考清楚，未对重复条件拟合新的独立证据。",
+      "board_path": "figures/paper_v2/05_energy_performance/E01.png",
+      "board_sha256": "2218f7a4a8693d4cd9c01f9d18447528736072c20713a5369dc3dd16617b5c5c"
+    },
+    {
+      "figure_id": "E02",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "同一参考峰值周的实际小时流与残差可对照；小时、月序列使用有序时间轴。",
+      "board_path": "figures/paper_v2/05_energy_performance/E02.png",
+      "board_sha256": "c5dcb45a89dc77ffe2903366b0286f4276c4e5f1ccfbe9a880245ca27e288f77"
+    },
+    {
+      "figure_id": "E03",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "不同尺度与通道分开呈现原始点、均值和研究阈值，真实零误差保留。",
+      "board_path": "figures/paper_v2/05_energy_performance/E03.png",
+      "board_sha256": "8fe97a105bb9cde8c947fac238e09fbda4021b755ad5470a6388fcd885ebc26d"
+    },
+    {
+      "figure_id": "E04",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": true,
+      "high_resolution_files": [
+        {
+          "path": "figures/paper_v2/individual_panels/E04/E04_03.png",
+          "sha256": "9e30ae37cc7efd757d1405548912758f1e136e91dd5c26d51016f141ff3ea062"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/E04/E04_07.png",
+          "sha256": "34da52bb2121d05b2756697e632525c05cb6d3d37d73380125a3e02c779c5432"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/E04/E04_11.png",
+          "sha256": "d10838c601c2aafd6ea1d9ab02ed09112eb71a041893e00396e3e4672d97cc87"
+        }
+      ],
+      "observations": "高分辨率查看 CCR 原生、映射和误差三层；四方法完整，参考区域 ID 一致，负荷/误差同组共用范围，欠覆盖有纹理。",
+      "board_path": "figures/paper_v2/05_energy_performance/E04.png",
+      "board_sha256": "8781d772ee3d367ec40eef7b7eddbba71263f6f51d8b5fb2f00137deecf890f2"
+    },
+    {
+      "figure_id": "E06",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": true,
+      "high_resolution_files": [
+        {
+          "path": "figures/paper_v2/individual_panels/E06/E06_03.png",
+          "sha256": "4df5e7cdf73fbd5c4625a76e0cdcdf3735976a762e57cdd3435a1fda7b9d492b"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/E06/E06_07.png",
+          "sha256": "6896f1f93b212691d38b7a416fa85700ffdab1a2ad080753709938ffb28ef4f5"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/E06/E06_13.png",
+          "sha256": "e203dde18b3dd1519fb73de75d18aebb859c8e7abeac6aeb0a6d1e1bbb41fbb0"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/E06/E06_14.png",
+          "sha256": "21dcf7279510299fadeed0655b8cb5b184df196bfb51d78a6d0d5d2748b87d57"
+        },
+        {
+          "path": "figures/paper_v2/individual_panels/E06/E06_21.png",
+          "sha256": "8184b2fc28cad5893d3224a88bb253e9b65c0249d7be7401697478fc798daffb"
+        }
+      ],
+      "observations": "三案例按七阶段同列对齐；高分辨率查看真实0.1m候选、混合误差变化及2193零覆盖。短候选只画自身，不将邻近整墙标成单个候选贡献。",
+      "board_path": "figures/paper_v2/05_energy_performance/E06.png",
+      "board_sha256": "f441197e8e0f53ce968484c268088e85c922d39c627d738785d2d4f1239e3ad4"
+    },
+    {
+      "figure_id": "S01",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "方法颜色、建筑形状及充分性四象限同时表达；阈值交点和重合记录未误作独立建筑。",
+      "board_path": "figures/paper_v2/06_task_sufficiency/S01.png",
+      "board_sha256": "de2a818925d58007ce5f668a45c5f4cd3db11085bb7395e92b89ee70da5b7b26"
+    },
+    {
+      "figure_id": "S02",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "两基线四种迁移方向完整显示；32/48与4/48的不足转充分及保持充分状态有实际计数。",
+      "board_path": "figures/paper_v2/06_task_sufficiency/S02.png",
+      "board_sha256": "74260684e7c9df63d7642120c171e5a4c0175be16109a7d9016cf3a75d7c5fb2"
+    },
+    {
+      "figure_id": "S03",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "同模型的 Differential minus Uniform 配对差值显示上升、下降与持平；修正方法颜色后与其余统计图一致。",
+      "board_path": "figures/paper_v2/06_task_sufficiency/S03.png",
+      "board_sha256": "cf42bd35600f3540e6f6ef725181ae0255884e76bc58dbf59d0b898776499eea"
+    },
+    {
+      "figure_id": "S04",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "实际误差绘制经验阶梯，主阈值可定位；无离散阈值间的任意直线插值。",
+      "board_path": "figures/paper_v2/06_task_sufficiency/S04.png",
+      "board_sha256": "9c38d7c9be928a1fba43dc4929e143cb56c859daa828b3ca01fe38f9126f379a"
+    },
+    {
+      "figure_id": "L01",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "一个共同观测对应两个规定物理配置，空间拓扑与热区分别绘制；另一案例另保留附板。",
+      "board_path": "figures/paper_v2/07_identifiability/L01.png",
+      "board_sha256": "f45b5261745d087cacdb8c4a1738863989825ec4e71ccf259f30f7bf4d538c68"
+    },
+    {
+      "figure_id": "L02",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "固定 Partitioned 参考方向，四类实际误差、月需求和共同区域热图彼此对应；两个案例色标口径注明。",
+      "board_path": "figures/paper_v2/07_identifiability/L02.png",
+      "board_sha256": "1a94ff7b470ed003532b7630a456f99d1c9a62807a73bce73f10d302824b6c5b"
+    },
+    {
+      "figure_id": "A01",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "四个实际公开模型均有整体、真实截面及局部；局部选到实际墙而不是空庭院，未给未经验证的楼层数。",
+      "board_path": "figures/paper_v2/08_public_applications/A01.png",
+      "board_sha256": "f4bc250d41fca49d74d719e8f78c01bef194bbb0892cff0cfc15ddfea919df8e"
+    },
+    {
+      "figure_id": "A02",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "四行分别为条件与管线，五阶段同列对齐；30/22/15空间的组织变化可辨。八任务年度热需求独占全宽底行，标签没有挤入单个小格。",
+      "board_path": "figures/paper_v2/08_public_applications/A02.png",
+      "board_sha256": "33d2229d76c4b9d34606712e02b0d59234753926d7e1dbb0b1024bad22d45cbc"
+    },
+    {
+      "figure_id": "A03",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "实际 Paper-compatible 模型、窗口宿主 RDF、IDF 和顶点放大对应；删除共线顶点用叉号，与保留端点区分，覆盖不变没有夸大成结构改进。",
+      "board_path": "figures/paper_v2/08_public_applications/A03.png",
+      "board_sha256": "a6aaef0c9af59b879bca0f446aeb4923fa92df656f7164cb565c55290af88731"
+    },
+    {
+      "figure_id": "A04",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "全量16模型和32任务按阶段显示；转换失败、时间超限及未进入求解状态分色，长 EnergyPlus 标签换行后完整。",
+      "board_path": "figures/paper_v2/08_public_applications/A04.png",
+      "board_sha256": "370d81af64630f78494b8b84982d0fd18e47fdb6273b89fba6d0bfda2d0e8b14"
+    },
+    {
+      "figure_id": "X01",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "恢复与误加墙权衡、已有区间和真实分片局部对应；重合配置用嵌套符号，负改善保留。",
+      "board_path": "figures/paper_v2/09_extensions/X01.png",
+      "board_sha256": "71db48a744fb436e311b1d5546a730ed26444f74e4ab3a41a9769aeadabd0e59"
+    },
+    {
+      "figure_id": "X02",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "真实失效依赖子图与三个事件对应；布尔核验移表，重算数量和同事件运行时间分别表达，保留1:1线。",
+      "board_path": "figures/paper_v2/09_extensions/X02.png",
+      "board_sha256": "b7e887f73f7b3ef79cbc3bc293cd56e5eb299e68c38236b70ae5873e217a5cd9"
+    },
+    {
+      "figure_id": "X03",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "按同预算配对实际长度和任务误差，重合记录明确计数；24改善、32持平、8退化与零在线查询保持一致。",
+      "board_path": "figures/paper_v2/09_extensions/X03.png",
+      "board_sha256": "74cbad672baa23dec57ed963c7337b4f7337552623331da60cc6efedc948f7a6"
+    },
+    {
+      "figure_id": "X04",
+      "inspected": true,
+      "review_mode": "Opened compound PNG preview derived from the final board; selected native-resolution PNG panels additionally opened for critical groups.",
+      "high_resolution_inspected": false,
+      "high_resolution_files": [],
+      "observations": "四类任务曲线对应真实K0–K3有序路径；1196与5914各有四阶段几何，分别表现初始充分与K3首次充分，删除无信息的独立说明面板。",
+      "board_path": "figures/paper_v2/09_extensions/X04.png",
+      "board_sha256": "ddac990236eb47fb49251251fdee3c4d0cd5e95184df53cffb028bea4bdbd3ef"
+    }
+  ],
+  "review_history": [
+    "Viewed all retained V1 boards and source data before redrawing; immutable V1 delivery hashes checked separately.",
+    "Initial V2 review identified title overflow, weak 3D depth ordering, window base elevations misused for display storeys, coincident component occlusion and dense public-task labels; revised the relevant renderers and reopened affected boards.",
+    "Further review corrected D04 seam classification display, K03 candidate identity, K05 predicate-specific edge highlighting, E06 short-candidate scope, S03 method colours and X03 duplicate counts.",
+    "Final review corrected IDF host/window coplanar rendering using actual host-associated window polygons as display masks; reread K07 full-resolution IDF panels and A02/A03 final boards.",
+    "Final auxiliary review found unused last-row cells and misaligned alternatives; rearranged R01 boards into 3+3+4 panels and L01 into shared-input/two-alternative rows, then reopened all five."
+  ],
+  "remaining_visual_limits": [
+    "Large multi-case boards are review layouts. Final journal-sized composition still requires selecting and arranging the supplied independent panels; no claim that every compound board is readable at one-column print size.",
+    "3D layers and knowledge-graph previews in compound boards are rasterized. Independent graph PDF/SVG retain Graphviz vector objects; statistical and planar PDF/SVG retain vector marks.",
+    "Faint antialiasing seams remain on some triangulated 3D surfaces at high magnification; no source coordinates, results or solver models were changed for rendering."
+  ],
+  "auxiliary_boards": [
+    {
+      "path": "figures/paper_v2/auxiliary_boards/R01_case_1.png",
+      "sha256": "07422cbe9fcc5b07970e4392b4df4df3a9314f5d5ac4b94c8b9e0575a7861f79",
+      "inspected": true,
+      "observations": "Reopened final board: R01 uses context/reference/observation, three methods, four aligned details; L01 uses shared input and two aligned physical alternatives. Empty trailing cells removed."
+    },
+    {
+      "path": "figures/paper_v2/auxiliary_boards/R01_case_2.png",
+      "sha256": "c7de52c29f60fe44be8b0595616c4d3dc8700cdfc104e95e2b6061b277c46347",
+      "inspected": true,
+      "observations": "Reopened final board: R01 uses context/reference/observation, three methods, four aligned details; L01 uses shared input and two aligned physical alternatives. Empty trailing cells removed."
+    },
+    {
+      "path": "figures/paper_v2/auxiliary_boards/R01_case_3.png",
+      "sha256": "2b2c311a60597774aa2a7eede737543c3b6c73aa0699c7ee986c250732336a6a",
+      "inspected": true,
+      "observations": "Reopened final board: R01 uses context/reference/observation, three methods, four aligned details; L01 uses shared input and two aligned physical alternatives. Empty trailing cells removed."
+    },
+    {
+      "path": "figures/paper_v2/auxiliary_boards/R01_case_4.png",
+      "sha256": "36db572a72c040fa6fe38dcbbaa3d844de4d060abe1648885399cb8ac3a0c62c",
+      "inspected": true,
+      "observations": "Reopened final board: R01 uses context/reference/observation, three methods, four aligned details; L01 uses shared input and two aligned physical alternatives. Empty trailing cells removed."
+    },
+    {
+      "path": "figures/paper_v2/auxiliary_boards/L01_case_2.png",
+      "sha256": "a0b1c9de6fd821ad196da085310c4aff3c70a324cd289b243cd632c8e4333c9f",
+      "inspected": true,
+      "observations": "Reopened final board: R01 uses context/reference/observation, three methods, four aligned details; L01 uses shared input and two aligned physical alternatives. Empty trailing cells removed."
+    }
+  ]
+}

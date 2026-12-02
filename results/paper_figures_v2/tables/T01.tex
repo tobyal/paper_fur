@@ -1,0 +1,17 @@
+% Requires booktabs, longtable and array. Wide audit tables may be placed in landscape.
+\begin{longtable}{lllp{3cm}p{3cm}p{3cm}p{3cm}}
+\caption{Unique buildings, grouped once by cohort and recorded family. Experiment subsets overlap and must not be added. Public cases have no independent structural reference.}\label{tab:T01}\\
+\toprule
+\shortstack{dataset} & \shortstack{family} & \shortstack{unique\\buildings} & \shortstack{case\\ids} & \shortstack{reference} & \shortstack{freeze\\relation} & \shortstack{purpose}\\
+\midrule\endhead
+Controlled ambiguity & Open / partitioned & 2 & identifiability\_00; identifiability\_01 & Two stipulated physical alternatives & Previously inspected & C4 / Paper E5B\\
+Historical author models & Historical parametric & 12 & 1072\_18\_27\_468\_184; 1082\_33\_71\_166\_497; 1196\_26\_63\_131\_358; 2156\_9\_60\_64\_259; 2193\_19\_54\_128\_409; 2594\_20\_46\_115\_328; 4260\_25\_94\_147\_519; 5273\_26\_87\_753\_219; 5914\_33\_53\_142\_380; 6630\_24\_60\_119\_332; 7067\_8\_9\_32\_96; 9878\_25\_52\_122\_368 & Controlled reference & Previously inspected & C1 / C2 / C3 / X1-X5 (overlapping subsets)\\
+Post-freeze generated & locally\_varying\_corridor & 2 & paper\_test\_08; paper\_test\_09 & Controlled reference & Generated after Paper method freeze & Paper E1 / E5 (overlapping subsets)\\
+Post-freeze generated & repeated\_corridor & 4 & paper\_test\_04; paper\_test\_05; paper\_test\_06; paper\_test\_07 & Controlled reference & Generated after Paper method freeze & Paper E1 / E5 (overlapping subsets)\\
+Post-freeze generated & repeated\_grid & 4 & paper\_test\_00; paper\_test\_01; paper\_test\_02; paper\_test\_03 & Controlled reference & Generated after Paper method freeze & Paper E1 / E5 (overlapping subsets)\\
+Post-freeze generated & weak\_grid & 2 & paper\_test\_10; paper\_test\_11 & Controlled reference & Generated after Paper method freeze & Paper E1 / E5 (overlapping subsets)\\
+Public application & public\_02 & 1 & public\_02 & No independent structural reference & Predeclared public subset; compatibility diagnosed later & C5 / Paper E6\\
+Public application & public\_04 & 1 & public\_04 & No independent structural reference & Predeclared public subset; compatibility diagnosed later & C5 / Paper E6\\
+Public application & public\_07 & 1 & public\_07 & No independent structural reference & Predeclared public subset; compatibility diagnosed later & C5 / Paper E6\\
+Public application & public\_10 & 1 & public\_10 & No independent structural reference & Predeclared public subset; compatibility diagnosed later & C5 / Paper E6\\
+\bottomrule\end{longtable}

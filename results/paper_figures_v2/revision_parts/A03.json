@@ -1,0 +1,32 @@
+{
+  "figure_id": "A03",
+  "v1_problems": "窗口修复顶点差异太小；52 调用与26最终修复不能混称。",
+  "v2_changes": "窗口保留/删除顶点分别标记，增加 0.24 m 局部放大；直接验证修复前后覆盖不变；1691 个最终窗、26 个最终修复与52调用分别记录；Integrated 失败不掩盖。",
+  "data_checks": "从冻结案例、阶段状态、配对成本、空间和模拟记录读取；无新实验或参数调整。",
+  "remaining_limits": "窗口修复仅针对已有共线冗余；Integrated 的 MultiPolygon 失败仍在表。",
+  "structural_redesign": true,
+  "scientific_correction": true,
+  "outputs": [
+    "figures/paper_v2/08_public_applications/A03.png",
+    "figures/paper_v2/08_public_applications/A03.pdf",
+    "figures/paper_v2/08_public_applications/A03.svg",
+    "figures/paper_v2/individual_panels/A03/A03_01.png",
+    "figures/paper_v2/individual_panels/A03/A03_01.pdf",
+    "figures/paper_v2/individual_panels/A03/A03_01.svg",
+    "figures/paper_v2/individual_panels/A03/A03_02.png",
+    "figures/paper_v2/individual_panels/A03/A03_02.pdf",
+    "figures/paper_v2/individual_panels/A03/A03_02.svg",
+    "figures/paper_v2/individual_panels/A03/A03_03.png",
+    "figures/paper_v2/individual_panels/A03/A03_03.pdf",
+    "figures/paper_v2/individual_panels/A03/A03_03.svg",
+    "figures/paper_v2/individual_panels/A03/A03_04.png",
+    "figures/paper_v2/individual_panels/A03/A03_04.pdf",
+    "figures/paper_v2/individual_panels/A03/A03_04.svg",
+    "figures/paper_v2/individual_panels/A03/A03_05.png",
+    "figures/paper_v2/individual_panels/A03/A03_05.pdf",
+    "figures/paper_v2/individual_panels/A03/A03_05.svg",
+    "figures/paper_v2/individual_panels/A03/A03_06.png",
+    "figures/paper_v2/individual_panels/A03/A03_06.pdf",
+    "figures/paper_v2/individual_panels/A03/A03_06.svg"
+  ]
+}

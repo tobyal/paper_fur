@@ -1,0 +1,469 @@
+{
+  "figure_id": "A03",
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "panels": [
+    {
+      "kind": "geom3d",
+      "title": "public_10 / actual Paper model",
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/state.json",
+      "case_id": "public_10",
+      "mode": "cutaway"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Canonical architecture and thermal zones",
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/state.json",
+      "thermal": true,
+      "case_id": "public_10"
+    },
+    {
+      "kind": "graph",
+      "title": "Actual window-host relation",
+      "graph": {
+        "nodes": [
+          {
+            "id": "engineering:Boundary_12adbd3492c8ddd250eb",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_12adbd3492c8ddd250eb@ffdb983a8ef460c1b9665f479757f081b12323fffec98b20fee2c0f7dedbdd98",
+            "geometryVersion": "ffdb983a8ef460c1b9665f479757f081b12323fffec98b20fee2c0f7dedbdd98",
+            "originalId": "Boundary_12adbd3492c8ddd250eb",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_12adbd3492c8ddd250eb",
+                "target": "paper_1_269_0"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_12adbd3492c8ddd250eb",
+                "target": "Interface_7a2cbeb92c8780cfa3e8"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:5d55e118752f6f63%7Cengineering%3ABoundary_12adbd3492c8ddd250eb"
+          },
+          {
+            "id": "engineering:Boundary_3cf40d61c7950fb675f5",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_3cf40d61c7950fb675f5@6f88d54de24760efe0d13821110247269970188c7cebeb3b95ec32c27c4bd9ef",
+            "geometryVersion": "6f88d54de24760efe0d13821110247269970188c7cebeb3b95ec32c27c4bd9ef",
+            "originalId": "Boundary_3cf40d61c7950fb675f5",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_3cf40d61c7950fb675f5",
+                "target": "paper_1_269_0"
+              },
+              {
+                "relation": "pairedWith",
+                "source": "Boundary_3cf40d61c7950fb675f5",
+                "target": "Boundary_540c5a400cc4a7a26017"
+              },
+              {
+                "area": 25.41000000000005,
+                "relation": "correspondsTo",
+                "source": "Boundary_3cf40d61c7950fb675f5",
+                "target": "element:0_440"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_3cf40d61c7950fb675f5",
+                "target": "Interface_355a8e8b4ea7e5fe74b9"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:5d55e118752f6f63%7Cengineering%3ABoundary_3cf40d61c7950fb675f5"
+          },
+          {
+            "id": "engineering:Boundary_e3a35f9d408ae0a3c6c7",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_e3a35f9d408ae0a3c6c7@5ff8b7f9ce5b20dadd1145ca99bd20f88156c39763ae0a93008a26bb27d54483",
+            "geometryVersion": "5ff8b7f9ce5b20dadd1145ca99bd20f88156c39763ae0a93008a26bb27d54483",
+            "originalId": "Boundary_e3a35f9d408ae0a3c6c7",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_e3a35f9d408ae0a3c6c7",
+                "target": "paper_1_269_0"
+              },
+              {
+                "area": 19.20000000000001,
+                "relation": "correspondsTo",
+                "source": "Boundary_e3a35f9d408ae0a3c6c7",
+                "target": "element:0_684"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_e3a35f9d408ae0a3c6c7",
+                "target": "Interface_ded55795845a7f704f20"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:5d55e118752f6f63%7Cengineering%3ABoundary_e3a35f9d408ae0a3c6c7"
+          },
+          {
+            "id": "engineering:Window_0001c2738aaea2d05cd9",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Window",
+            "geometryRef": "engineering:Window_0001c2738aaea2d05cd9@2ffc3eebd6a6a7e410e2ec6000968c47a51921ea69e22d1b9e05d83d46f618af",
+            "geometryVersion": "2ffc3eebd6a6a7e410e2ec6000968c47a51921ea69e22d1b9e05d83d46f618af",
+            "originalId": "Window_0001c2738aaea2d05cd9",
+            "relationAttributes": [
+              {
+                "relation": "hostedBy",
+                "source": "Window_0001c2738aaea2d05cd9",
+                "target": "Boundary_e3a35f9d408ae0a3c6c7"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Window_0001c2738aaea2d05cd9",
+                "target": "element:0_645"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:5d55e118752f6f63%7Cengineering%3AWindow_0001c2738aaea2d05cd9"
+          },
+          {
+            "id": "engineering:Window_4183df48e1d9239776a7",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Window",
+            "geometryRef": "engineering:Window_4183df48e1d9239776a7@953d55ef2aab41dda067fbace0192a4e0be9ae2d7a3f2ea4709f5265e1f24dcd",
+            "geometryVersion": "953d55ef2aab41dda067fbace0192a4e0be9ae2d7a3f2ea4709f5265e1f24dcd",
+            "originalId": "Window_4183df48e1d9239776a7",
+            "relationAttributes": [
+              {
+                "relation": "hostedBy",
+                "source": "Window_4183df48e1d9239776a7",
+                "target": "Boundary_e3a35f9d408ae0a3c6c7"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Window_4183df48e1d9239776a7",
+                "target": "element:0_666"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:5d55e118752f6f63%7Cengineering%3AWindow_4183df48e1d9239776a7"
+          },
+          {
+            "id": "engineering:paper_1_269_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:paper_1_269_0@90ca73b24993eb4b3ca09231c0cf0dcd73ba5d3c053018837976e630b3ce8e83",
+            "geometryVersion": "90ca73b24993eb4b3ca09231c0cf0dcd73ba5d3c053018837976e630b3ce8e83",
+            "originalId": "paper_1_269_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "paper_1_269_0",
+                "target": "storey_1"
+              },
+              {
+                "area": 33.27500000000009,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "paper_1_269_0",
+                "target": "paper_0_258_0"
+              },
+              {
+                "area": 25.41000000000014,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "paper_1_269_0",
+                "target": "paper_1_117_0"
+              },
+              {
+                "area": 33.27500000000009,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "paper_1_269_0",
+                "target": "paper_2_204_0"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:5d55e118752f6f63%7Cengineering%3Apaper_1_269_0"
+          }
+        ],
+        "edges": [
+          {
+            "source": "engineering:Boundary_12adbd3492c8ddd250eb",
+            "relation": "bounds",
+            "target": "engineering:paper_1_269_0"
+          },
+          {
+            "source": "engineering:Boundary_12adbd3492c8ddd250eb",
+            "relation": "dependsOn",
+            "target": "engineering:paper_1_269_0"
+          },
+          {
+            "source": "engineering:Boundary_3cf40d61c7950fb675f5",
+            "relation": "bounds",
+            "target": "engineering:paper_1_269_0"
+          },
+          {
+            "source": "engineering:Boundary_3cf40d61c7950fb675f5",
+            "relation": "dependsOn",
+            "target": "engineering:paper_1_269_0"
+          },
+          {
+            "source": "engineering:Boundary_e3a35f9d408ae0a3c6c7",
+            "relation": "bounds",
+            "target": "engineering:paper_1_269_0"
+          },
+          {
+            "source": "engineering:Boundary_e3a35f9d408ae0a3c6c7",
+            "relation": "dependsOn",
+            "target": "engineering:paper_1_269_0"
+          },
+          {
+            "source": "engineering:Window_0001c2738aaea2d05cd9",
+            "relation": "hostedBy",
+            "target": "engineering:Boundary_e3a35f9d408ae0a3c6c7"
+          },
+          {
+            "source": "engineering:Window_4183df48e1d9239776a7",
+            "relation": "hostedBy",
+            "target": "engineering:Boundary_e3a35f9d408ae0a3c6c7"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/geometry_registry.json",
+        "rdf_verified": true,
+        "connected": true,
+        "omitted_unreachable_seeds": [],
+        "layout": "Graphviz dot; each identity appears once"
+      }
+    },
+    {
+      "kind": "idf",
+      "title": "Successful exported IDF",
+      "idf_path": "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/model.idf",
+      "case_id": "public_10",
+      "mode": "cutaway"
+    },
+    {
+      "kind": "vertices",
+      "title": "Same window coverage / 6 → 4 vertices",
+      "before": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.599999999999998,
+          0.0
+        ],
+        [
+          2.599999999999998,
+          0.056999999999995055
+        ],
+        [
+          2.599999999999998,
+          2.799999999999997
+        ],
+        [
+          0.0,
+          2.799999999999997
+        ],
+        [
+          0.0,
+          0.056999999999995055
+        ]
+      ],
+      "after": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.599999999999998,
+          0.0
+        ],
+        [
+          2.599999999999998,
+          2.799999999999997
+        ],
+        [
+          0.0,
+          2.799999999999997
+        ]
+      ]
+    },
+    {
+      "kind": "vertices",
+      "title": "Redundant collinear vertex / enlarged",
+      "before": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.599999999999998,
+          0.0
+        ],
+        [
+          2.599999999999998,
+          0.056999999999995055
+        ],
+        [
+          2.599999999999998,
+          2.799999999999997
+        ],
+        [
+          0.0,
+          2.799999999999997
+        ],
+        [
+          0.0,
+          0.056999999999995055
+        ]
+      ],
+      "after": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.599999999999998,
+          0.0
+        ],
+        [
+          2.599999999999998,
+          2.799999999999997
+        ],
+        [
+          0.0,
+          2.799999999999997
+        ]
+      ],
+      "xlim": [
+        2.4799999999999978,
+        2.719999999999998
+      ],
+      "ylim": [
+        -0.06300000000000494,
+        0.17699999999999505
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "2f81911cfb8d3f2f1ba2aae651956753b0cacc1e4e35f3eb074cc23f3fb93715"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "99fe706011dacb394110d8a41dc0526230360b7d6114a254226693150a36fe61"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "967fe3e2c491dea1fb8b3719739f96e175ed29adf3918cfb91bd8a48772dad09"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/1196_26_63_131_358__missing_interior_L3_S31__H3__Integrated-EGKR__differential/model.idf",
+      "sha256": "c2f0a9b8a105cbe44b37c8219a884bce1065e624abb6a8f5955362f36f42b19b"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_02__original__Integrated-EGKR__differential/model.idf",
+      "sha256": "737a2396cf1e5619e7f9e09b467ca24819ae714ff970aeaa8e69eb57c1e6717e"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/compatibility.json",
+      "sha256": "a55bae9f92df9e07077bccce2d22a88bc0c05ec7baf704ea1f15dbb03eb7d681"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/model.idf",
+      "sha256": "44880cabf913cd28061f088c7cd2c0081684db3c41e691fb29f2ae01eea969b7"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/geometry_registry.json",
+      "sha256": "f3a246b44afe7006b2ff85b504f48fc192ea94cf02c10126b57115304b8e04c9"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/knowledge.json",
+      "sha256": "c7aba6be5f40571712d323b684c350fb42e354802cde4ab0f8527ee10c9c1d69"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/knowledge.ttl",
+      "sha256": "dc06000de44fc75be0da79277be729b0ba0fd83a4f3cead311b0ac25e3f10fc3"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/state.json",
+      "sha256": "bca15a99a52cd5ea332f6c25b6c51eaf1b07e63c87290699e40a213e601bad94"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/structural/prepared.json",
+      "sha256": "28cf950ad79bd198f98781b96ee98f30b5bec89392b2478b7249ec438840690a"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/geometry_registry.json",
+      "sha256": "a5d01ecd81353aa2b052503103b67caf01ebefbc8af35cf793cddb7ac379de34"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.json",
+      "sha256": "de5eb88bd87c2bebc76b99dd0995bb0437232b462d015b8814b9e4f87d296664"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.ttl",
+      "sha256": "f392739fa030cb16a694ed17ad12bc33a21be7c5bc8a15f036fdc5df6c2d2193"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/state.json",
+      "sha256": "62dab7e7032a7dfe0827185ba120d236ef535e2130e80d4c24ed4187296af3e4"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "sha256": "407d6546fe2fb91f9a7f066635aa82717d65e54a53d5b39ad3aea40c4cc9e4bf"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "b2285766623a950e2251ce6754b373344dd4c52a87c2f0b0cc15dec7aee22d34"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "b4aa31223a437ec1f299ddb5402355ee66defec426ddee954318883c358d7048"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C5_application_audit.json",
+      "sha256": "cfbf15f3666a29c0f6dd938118e377e3ef0aa77448825c7d4acc9f185e353880"
+    },
+    {
+      "path": "results/final_consolidation/C5_energy_execution.json",
+      "sha256": "5622a34c7360470787d318c70c7553f71c0b91ebdbd42fead47c9bcac1138080"
+    },
+    {
+      "path": "results/final_consolidation/C5_models.json",
+      "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/A03.json",
+      "sha256": "ed8d964059a1bc3375fe3f77572e530f159228667309d529939158d837604afa"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/A03.json",
+      "sha256": "57b756423200cf098bc4009138577ca92e944d76657547b2351f5219b3fc3a5c"
+    },
+    {
+      "path": "src/fur_v2/m6_transformation/__init__.py",
+      "sha256": "e7fce69141af6e2a6ed98f54d90c51d6963cf51f08f51acc8a677912a8525ba2"
+    }
+  ],
+  "selection_rule": "public_10 original Paper-compatible; first recorded repair whose ID is a final canonical window.",
+  "statistical_unit": "building"
+}

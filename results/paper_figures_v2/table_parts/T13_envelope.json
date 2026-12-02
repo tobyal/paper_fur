@@ -1,0 +1,18 @@
+{
+  "table_id": "T13_envelope",
+  "title": "Actual common-BEM physical envelope records",
+  "rows": 34,
+  "caption": "Shared exporter/operation does not imply all baseline envelopes are equal.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C3_envelope_audit.json",
+      "sha256": "ad9aaafe105a783711607e197dc26828d0e1fc01c899789cfdc987f7508f7f32"
+    }
+  ],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "outputs": [
+    "results/paper_figures_v2/tables/T13_envelope.csv",
+    "results/paper_figures_v2/tables/T13_envelope.md",
+    "results/paper_figures_v2/tables/T13_envelope.tex"
+  ]
+}

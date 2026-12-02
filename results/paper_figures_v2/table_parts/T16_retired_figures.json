@@ -1,0 +1,18 @@
+{
+  "table_id": "T16_retired_figures",
+  "title": "Retired independent figure evidence transfer",
+  "rows": 12,
+  "caption": "Twelve groups lose independent V2 figure status. Frozen V1 geometry, results, negative evidence and files remain unchanged.",
+  "source_files": [
+    {
+      "path": "results/paper_figures_v1/figure_manifest.json",
+      "sha256": "818658abd676668a920724de4397fa2521c3dd2f690f271b10cab40f844d76aa"
+    }
+  ],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "outputs": [
+    "results/paper_figures_v2/tables/T16_retired_figures.csv",
+    "results/paper_figures_v2/tables/T16_retired_figures.md",
+    "results/paper_figures_v2/tables/T16_retired_figures.tex"
+  ]
+}

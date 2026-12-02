@@ -1,0 +1,18 @@
+{
+  "table_id": "T01_dataset",
+  "title": "Dataset attributes with corrected public elevation terminology",
+  "rows": 30,
+  "caption": "30 unique study buildings: historical 12, post-freeze 12, stipulated ambiguity 2, public 4. Public elevation counts are not verified physical floors. Full upstream collection size is not inferred from this subset.",
+  "source_files": [
+    {
+      "path": "results/paper_figures_v1/plot_data/dataset_inventory.json",
+      "sha256": "e3ebfd723371f770bb8fb1576c8ca659b87d4a5d8ae7f4db6e3b1ea0a07229bb"
+    }
+  ],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "outputs": [
+    "results/paper_figures_v2/tables/T01_dataset.csv",
+    "results/paper_figures_v2/tables/T01_dataset.md",
+    "results/paper_figures_v2/tables/T01_dataset.tex"
+  ]
+}

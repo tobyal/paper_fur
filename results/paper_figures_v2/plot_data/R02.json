@@ -1,0 +1,501 @@
+{
+  "figure_id": "R02",
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "panels": [
+    {
+      "kind": "geom2d",
+      "title": "1072 / c3, 0.1 m / floor locator",
+      "path": "data/v4/observations/1072_18_27_468_184__missing_interior_L3_S31__H3/observed.geo",
+      "locator": [
+        60.0,
+        84.1,
+        2.4000000000000004,
+        26.4
+      ],
+      "z": 0.0,
+      "case_id": "1072_18_27_468_184"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1072 / c3, 0.1 m / Reference",
+      "path": "data/ground_truth/1072_18_27_468_184/reference.json",
+      "crop": [
+        60.0,
+        84.1,
+        2.4000000000000004,
+        26.4
+      ],
+      "candidate_locator": [
+        [
+          72.0,
+          14.4
+        ],
+        [
+          72.1,
+          14.4
+        ]
+      ],
+      "z": 0.0,
+      "case_id": "1072_18_27_468_184"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1072 / c3, 0.1 m / Observed",
+      "path": "data/v4/observations/1072_18_27_468_184__missing_interior_L3_S31__H3/observed.geo",
+      "crop": [
+        60.0,
+        84.1,
+        2.4000000000000004,
+        26.4
+      ],
+      "candidate_locator": [
+        [
+          72.0,
+          14.4
+        ],
+        [
+          72.1,
+          14.4
+        ]
+      ],
+      "z": 0.0,
+      "case_id": "1072_18_27_468_184"
+    },
+    {
+      "kind": "candidate",
+      "title": "1072 / c3, 0.1 m / p=0.971; selected",
+      "path": "data/v4/observations/1072_18_27_468_184__missing_interior_L3_S31__H3/observed.geo",
+      "prepared": "experiments/v4/matrix/1072_18_27_468_184__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "inference": "experiments/v4/matrix/1072_18_27_468_184__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "candidate_ids": [
+        3
+      ],
+      "crop": [
+        60.0,
+        84.1,
+        2.4000000000000004,
+        26.4
+      ],
+      "candidate_locator": [
+        [
+          72.0,
+          14.4
+        ],
+        [
+          72.1,
+          14.4
+        ]
+      ],
+      "evaluate_reference": "data/processed/1072_18_27_468_184/clean.geo",
+      "z": 0.0,
+      "case_id": "1072_18_27_468_184"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1072 / c3, 0.1 m / recovered fragment",
+      "path": "experiments/final_consolidation/core/1072_18_27_468_184__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "crop": [
+        60.0,
+        84.1,
+        2.4000000000000004,
+        26.4
+      ],
+      "candidate_locator": [
+        [
+          72.0,
+          14.4
+        ],
+        [
+          72.1,
+          14.4
+        ]
+      ],
+      "reference": "data/processed/1072_18_27_468_184/clean.geo",
+      "observed": "data/v4/observations/1072_18_27_468_184__missing_interior_L3_S31__H3/observed.geo",
+      "z": 0.0,
+      "case_id": "1072_18_27_468_184"
+    },
+    {
+      "kind": "geom2d",
+      "title": "5273 / c85, 5.4 m / floor locator",
+      "path": "data/v4/observations/5273_26_87_753_219__missing_interior_L3_S31__H3/observed.geo",
+      "locator": [
+        79.8,
+        109.2,
+        7.800000000000001,
+        31.8
+      ],
+      "z": 27.0,
+      "case_id": "5273_26_87_753_219"
+    },
+    {
+      "kind": "geom2d",
+      "title": "5273 / c85, 5.4 m / Reference",
+      "path": "data/ground_truth/5273_26_87_753_219/reference.json",
+      "crop": [
+        79.8,
+        109.2,
+        7.800000000000001,
+        31.8
+      ],
+      "candidate_locator": [
+        [
+          91.8,
+          19.8
+        ],
+        [
+          97.2,
+          19.8
+        ]
+      ],
+      "z": 27.0,
+      "case_id": "5273_26_87_753_219"
+    },
+    {
+      "kind": "geom2d",
+      "title": "5273 / c85, 5.4 m / Observed",
+      "path": "data/v4/observations/5273_26_87_753_219__missing_interior_L3_S31__H3/observed.geo",
+      "crop": [
+        79.8,
+        109.2,
+        7.800000000000001,
+        31.8
+      ],
+      "candidate_locator": [
+        [
+          91.8,
+          19.8
+        ],
+        [
+          97.2,
+          19.8
+        ]
+      ],
+      "z": 27.0,
+      "case_id": "5273_26_87_753_219"
+    },
+    {
+      "kind": "candidate",
+      "title": "5273 / c85, 5.4 m / p=0.961; selected",
+      "path": "data/v4/observations/5273_26_87_753_219__missing_interior_L3_S31__H3/observed.geo",
+      "prepared": "experiments/v4/matrix/5273_26_87_753_219__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "inference": "experiments/v4/matrix/5273_26_87_753_219__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "candidate_ids": [
+        85
+      ],
+      "crop": [
+        79.8,
+        109.2,
+        7.800000000000001,
+        31.8
+      ],
+      "candidate_locator": [
+        [
+          91.8,
+          19.8
+        ],
+        [
+          97.2,
+          19.8
+        ]
+      ],
+      "evaluate_reference": "data/processed/5273_26_87_753_219/clean.geo",
+      "z": 27.0,
+      "case_id": "5273_26_87_753_219"
+    },
+    {
+      "kind": "geom2d",
+      "title": "5273 / c85, 5.4 m / actual false wall",
+      "path": "experiments/final_consolidation/core/5273_26_87_753_219__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "crop": [
+        79.8,
+        109.2,
+        7.800000000000001,
+        31.8
+      ],
+      "candidate_locator": [
+        [
+          91.8,
+          19.8
+        ],
+        [
+          97.2,
+          19.8
+        ]
+      ],
+      "reference": "data/processed/5273_26_87_753_219/clean.geo",
+      "observed": "data/v4/observations/5273_26_87_753_219__missing_interior_L3_S31__H3/observed.geo",
+      "z": 27.0,
+      "case_id": "5273_26_87_753_219"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / c0, 9 m / floor locator",
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "locator": [
+        67.2,
+        91.2,
+        7.800000000000001,
+        40.8
+      ],
+      "z": 0.0,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / c0, 9 m / Reference",
+      "path": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "crop": [
+        67.2,
+        91.2,
+        7.800000000000001,
+        40.8
+      ],
+      "candidate_locator": [
+        [
+          79.2,
+          19.8
+        ],
+        [
+          79.2,
+          28.8
+        ]
+      ],
+      "z": 0.0,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / c0, 9 m / Observed",
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "crop": [
+        67.2,
+        91.2,
+        7.800000000000001,
+        40.8
+      ],
+      "candidate_locator": [
+        [
+          79.2,
+          19.8
+        ],
+        [
+          79.2,
+          28.8
+        ]
+      ],
+      "z": 0.0,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "candidate",
+      "title": "1196 / c0, 9 m / p=1.26e-10; rejected",
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "prepared": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "inference": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "candidate_ids": [
+        0
+      ],
+      "crop": [
+        67.2,
+        91.2,
+        7.800000000000001,
+        40.8
+      ],
+      "candidate_locator": [
+        [
+          79.2,
+          19.8
+        ],
+        [
+          79.2,
+          28.8
+        ]
+      ],
+      "evaluate_reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "z": 0.0,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / c0, 9 m / not in final",
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "crop": [
+        67.2,
+        91.2,
+        7.800000000000001,
+        40.8
+      ],
+      "candidate_locator": [
+        [
+          79.2,
+          19.8
+        ],
+        [
+          79.2,
+          28.8
+        ]
+      ],
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "z": 0.0,
+      "case_id": "1196_26_63_131_358"
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "sha256": "dc92549299525d4b30a017601d89c56ac646a02b5ece1a9fae353031b4a89539"
+    },
+    {
+      "path": "data/ground_truth/1072_18_27_468_184/reference.json",
+      "sha256": "9bec379cfd7a5733cc063648f9550903e3c962be0921e359b22204c251280580"
+    },
+    {
+      "path": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572"
+    },
+    {
+      "path": "data/ground_truth/2193_19_54_128_409/reference.json",
+      "sha256": "6d42db11af9799b31d1f34d2fb83abbbef1d319fe0212a89678696510fb37289"
+    },
+    {
+      "path": "data/ground_truth/5273_26_87_753_219/reference.json",
+      "sha256": "bc3ac0b7bf708be9d37aa428fc50a8b1c231b05df8d225135af959c3b1ecb87d"
+    },
+    {
+      "path": "data/ground_truth/5914_33_53_142_380/reference.json",
+      "sha256": "7339494d4ee8ef8db8faf33b85ed77629f12d4401f80a0017b1a5ebc8e72a7d1"
+    },
+    {
+      "path": "data/processed/1072_18_27_468_184/clean.geo",
+      "sha256": "9aaf155ecaecc994406bb804d3702e36828659dc7aee5e2e850776471864ba50"
+    },
+    {
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "sha256": "dc96d9c4184fc858bbd6fd9d04ba808a205c52efbde14a2a5fa1a372e323f74a"
+    },
+    {
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "sha256": "e979387edc269016d1840bad39d089ec1151b8f07936e43232bdeca85d30d7f9"
+    },
+    {
+      "path": "data/processed/5273_26_87_753_219/clean.geo",
+      "sha256": "b1087012d9a2ef53183d775336adfcf0353a8f66682f8b58add0b29896306622"
+    },
+    {
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "sha256": "5c76c01553c8f3edbfadb160570420f595b846d7e001a1d42a5bdd686bebb535"
+    },
+    {
+      "path": "data/v4/observations/1072_18_27_468_184__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "d20b4ac21122190c119c178ebdffa40e1f535f7dbef621155f225da9e41d8dce"
+    },
+    {
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78"
+    },
+    {
+      "path": "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "7f2fc29aa15533e30c4255461ca12dfc41c997bb2521ebcca4227e6f9eee9d86"
+    },
+    {
+      "path": "data/v4/observations/5273_26_87_753_219__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "6c7404253af0f7c4ec1978b16431e3126fe22fb186769abb60dac7a5368db6f0"
+    },
+    {
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/Statistical-only.json",
+      "sha256": "bef7c8719aca5a365ee21642df5171997b6d0eb99d72173d303b4ee1fc5d813f"
+    },
+    {
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo",
+      "sha256": "7a80592575ea1e73fccef433d1dcec8981904ddad3a5ff5b3cf4786020c13b7f"
+    },
+    {
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/prepared.json",
+      "sha256": "afa056f62c25d605975f841203e9117062d8397ec3fd56d208d3ddfbeb614545"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1072_18_27_468_184__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "ee3cd65fd13b27926fc6eca083f32e127a97f545ecffdbdc69f3ba8c52c0597a"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "2401afb55a12a287a3d75a9b52b57258859466021445c517c91a4e6b2cd0cc6a"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5273_26_87_753_219__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "5da5fd61747a2ea5b2112eb26ef6c591dca673eb87c3713923e6ee25eb976964"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H0/Integrated-EGKR/state.json",
+      "sha256": "6a396531799cede3e4dd4012dec18f94194b8ef744a21cd36ddc028623c6870f"
+    },
+    {
+      "path": "experiments/v4/matrix/1072_18_27_468_184__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "9e677bb3d9048954a06ddc04946e1fbaeefae8ac32f35503901ad2aeda831f1f"
+    },
+    {
+      "path": "experiments/v4/matrix/1072_18_27_468_184__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "0bf6305947a510514ce6d8cdf9ce82a721cf5d255b7da1b34684215a8443b826"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+      "sha256": "06af6b525d35a6d4a8b867f83c210121a764fb5ac208c14c80ea8c33359dfa61"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "b2285766623a950e2251ce6754b373344dd4c52a87c2f0b0cc15dec7aee22d34"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "b4aa31223a437ec1f299ddb5402355ee66defec426ddee954318883c358d7048"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+      "sha256": "b78b4c5f4dbd657d49c2d7cd92b53e215874f2d03f628a1d1511f6b88b59d424"
+    },
+    {
+      "path": "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+      "sha256": "03fc415252f0857391c23d82f247419c40adafb591f50f4052f1bbb6d54fdad1"
+    },
+    {
+      "path": "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+      "sha256": "6a476729b7d8c62b92c6dc70cba0e9e6ae4b9217eb306f08f90e5ddf65816c9a"
+    },
+    {
+      "path": "experiments/v4/matrix/5273_26_87_753_219__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "64eadde7c403392cd5a48912b9b3370f8c1e88b9cf530b63ba93a10a7b10e9b9"
+    },
+    {
+      "path": "experiments/v4/matrix/5273_26_87_753_219__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "b146ae7908b45a462167d22013ba4c9e57b645e2ad092e443cf56412767fe156"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H0/CCR-Full/inference.json",
+      "sha256": "f9fb4428bb3288436b1dd228f86f3ddcdd864cc2f1c181b8593db13d9f9f9f7b"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H0/GeometryEvidence/inference.json",
+      "sha256": "40bef2e4d8166be01de6d4786c189f4162b340dbbdc8d3941d63bcac9a3b6fa9"
+    },
+    {
+      "path": "results/final_consolidation/C1_cases.json",
+      "sha256": "24287fa5a8b5d8bac377e84a6ccf42386269b720fb22d2b6b49b4460b4658986"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/R02.json",
+      "sha256": "2bd86ae1c3ce5c533b2a30fb8c31d0b3025e88640ee974fd96313b096d193e30"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/R02.json",
+      "sha256": "3767beed8ba2b58a6f194a67b83748f32d42c4db7ba25987b79cc937ca3d977a"
+    }
+  ],
+  "selection_rule": "First sorted qualifying C1 candidate; first saved X1 Arbitrary selected candidate with <=10% reference coverage in the first C3 building.",
+  "statistical_unit": "building"
+}

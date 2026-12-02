@@ -1,0 +1,16 @@
+% Requires booktabs, longtable and array. Wide audit tables may be placed in landscape.
+\begin{longtable}{llp{3cm}p{3cm}llp{3cm}}
+\caption{All nine real interventions; deletion rejects conversion and restoration reproduces the original IDF.}\label{tab:T05_interventions}\\
+\toprule
+\shortstack{case\\id} & \shortstack{relation} & \shortstack{source} & \shortstack{target} & \shortstack{conversion\\rejected} & \shortstack{restored\\identical\\IDF} & \shortstack{actual\\error}\\
+\midrule\endhead
+2193\_19\_54\_128\_409 & hostedBy & engineering:Window\_004db7288e9ed4cbacd2 & engineering:Boundary\_84c1b0004e7398b1c949 & True & True & ValueError('KG window requires one boundary host: Window\_004db7288e9ed4cbacd2')\\
+2193\_19\_54\_128\_409 & bounds & engineering:Boundary\_00e2da14aa2b8747ebb5 & engineering:v3\_2\_22\_0 & True & True & ValueError('KG boundary requires one valid space owner: Boundary\_00e2da14aa2b8747ebb5')\\
+2193\_19\_54\_128\_409 & pairedWith & engineering:Boundary\_00e2da14aa2b8747ebb5 & engineering:Boundary\_238303b2b6be5e1550fe & True & True & ValueError('KG pair is missing or nonreciprocal: Boundary\_00e2da14aa2b8747ebb5')\\
+1196\_26\_63\_131\_358 & hostedBy & engineering:Window\_00bd4d705d7b5c6907ae & engineering:Boundary\_e01a6fe768ee5c6f7dbc & True & True & ValueError('KG window requires one boundary host: Window\_00bd4d705d7b5c6907ae')\\
+1196\_26\_63\_131\_358 & bounds & engineering:Boundary\_02204353188ef7614118 & engineering:v3\_3\_0\_0 & True & True & ValueError('KG boundary requires one valid space owner: Boundary\_02204353188ef7614118')\\
+1196\_26\_63\_131\_358 & pairedWith & engineering:Boundary\_02204353188ef7614118 & engineering:Boundary\_56da4eb8364ba99a5d9f & True & True & ValueError('KG pair is missing or nonreciprocal: Boundary\_02204353188ef7614118')\\
+5914\_33\_53\_142\_380 & hostedBy & engineering:Window\_00452904429ae3fdd865 & engineering:Boundary\_5bac62dd133a3b353f43 & True & True & ValueError('KG window requires one boundary host: Window\_00452904429ae3fdd865')\\
+5914\_33\_53\_142\_380 & bounds & engineering:Boundary\_010410a18b9d636debc3 & engineering:v3\_4\_6\_0 & True & True & ValueError('KG boundary requires one valid space owner: Boundary\_010410a18b9d636debc3')\\
+5914\_33\_53\_142\_380 & pairedWith & engineering:Boundary\_0173759d35d47230ba14 & engineering:Boundary\_8a502278dd3beea1338d & True & True & ValueError('KG pair is missing or nonreciprocal: Boundary\_0173759d35d47230ba14')\\
+\bottomrule\end{longtable}

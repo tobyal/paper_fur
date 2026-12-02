@@ -1,0 +1,18 @@
+{
+  "table_id": "T05_interventions",
+  "title": "Actual relation deletion and restoration",
+  "rows": 9,
+  "caption": "All nine real interventions; deletion rejects conversion and restoration reproduces the original IDF.",
+  "source_files": [
+    {
+      "path": "results/paper_figures_v1/tables/T05_interventions.csv",
+      "sha256": "36677753fbee59e321fec7004eea7a88ac4db39ae717c62f2515039879fd603a"
+    }
+  ],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "outputs": [
+    "results/paper_figures_v2/tables/T05_interventions.csv",
+    "results/paper_figures_v2/tables/T05_interventions.md",
+    "results/paper_figures_v2/tables/T05_interventions.tex"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "figure_id": "L02",
+  "v1_problems": "参考方向和建筑级差异不突出；空间色标难横向比较。",
+  "v2_changes": "固定 Partitioned 参考方向；两建筑逐点值和共同误差色标；保留实际月制冷差异及空间对应，不将误差当成统计不确定性。",
+  "data_checks": "从冻结案例、阶段状态、配对成本、空间和模拟记录读取；无新实验或参数调整。",
+  "remaining_limits": "情景差异不是置信区间；Partitioned 参考方向固定。",
+  "structural_redesign": true,
+  "scientific_correction": false,
+  "outputs": [
+    "figures/paper_v2/07_identifiability/L02.png",
+    "figures/paper_v2/07_identifiability/L02.pdf",
+    "figures/paper_v2/07_identifiability/L02.svg",
+    "figures/paper_v2/individual_panels/L02/L02_01.png",
+    "figures/paper_v2/individual_panels/L02/L02_01.pdf",
+    "figures/paper_v2/individual_panels/L02/L02_01.svg",
+    "figures/paper_v2/individual_panels/L02/L02_02.png",
+    "figures/paper_v2/individual_panels/L02/L02_02.pdf",
+    "figures/paper_v2/individual_panels/L02/L02_02.svg",
+    "figures/paper_v2/individual_panels/L02/L02_03.png",
+    "figures/paper_v2/individual_panels/L02/L02_03.pdf",
+    "figures/paper_v2/individual_panels/L02/L02_03.svg",
+    "figures/paper_v2/individual_panels/L02/L02_04.png",
+    "figures/paper_v2/individual_panels/L02/L02_04.pdf",
+    "figures/paper_v2/individual_panels/L02/L02_04.svg",
+    "figures/paper_v2/individual_panels/L02/L02_05.png",
+    "figures/paper_v2/individual_panels/L02/L02_05.pdf",
+    "figures/paper_v2/individual_panels/L02/L02_05.svg",
+    "figures/paper_v2/individual_panels/L02/L02_06.png",
+    "figures/paper_v2/individual_panels/L02/L02_06.pdf",
+    "figures/paper_v2/individual_panels/L02/L02_06.svg"
+  ]
+}

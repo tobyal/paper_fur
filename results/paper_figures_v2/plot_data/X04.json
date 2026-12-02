@@ -1,0 +1,694 @@
+{
+  "figure_id": "X04",
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "panels": [
+    {
+      "kind": "line",
+      "title": "Building error / heating",
+      "series": [
+        {
+          "name": "1196 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            0.07199070974790889,
+            0.07199070974790889,
+            0.04079392917852922,
+            0.030868331554247494
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "1196 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            0.28962899402466014,
+            0.28962899402466014,
+            0.22704639703288787,
+            0.14591956234681117
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "2193 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            0.29998578431005096,
+            0.13257630201058745,
+            0.06704957199262096,
+            0.0516509313523388
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "2193 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            0.16484314980839154,
+            0.018002774781682114,
+            0.008929180220144807,
+            0.03469708117377513
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "5914 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            0.7528196991044558,
+            0.7528196991044558,
+            0.7528196991044558,
+            0.4318072172618375
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "5914 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            1.6449433967346094,
+            1.6449433967346094,
+            1.6449433967346094,
+            0.6873164614858336
+          ],
+          "marker": "o"
+        }
+      ],
+      "xlabel": "Frozen recovery state",
+      "ylabel": "Building error (%)",
+      "xticks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "xticklabels": [
+        "K0",
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "hline": [
+        5
+      ]
+    },
+    {
+      "kind": "line",
+      "title": "Building error / cooling",
+      "series": [
+        {
+          "name": "1196 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            0.34178240214074973,
+            0.34178240214074973,
+            0.2165215782408917,
+            0.010505406781821663
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "1196 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            0.6126272543669053,
+            0.6126272543669053,
+            0.6788022366428466,
+            0.16459860818651315
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "2193 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            0.1606155758385897,
+            0.2001098650669256,
+            0.23771563648436095,
+            0.062327430284826
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "2193 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            0.986338472864024,
+            0.349920857723937,
+            0.011660793894418918,
+            0.0758795054747953
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "5914 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            0.26427368034867754,
+            0.26427368034867754,
+            0.26427368034867754,
+            0.23313844961546987
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "5914 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            2.1248876416783045,
+            2.1248876416783045,
+            2.1248876416783045,
+            1.1045945334162588
+          ],
+          "marker": "o"
+        }
+      ],
+      "xlabel": "Frozen recovery state",
+      "ylabel": "Building error (%)",
+      "xticks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "xticklabels": [
+        "K0",
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "hline": [
+        5
+      ]
+    },
+    {
+      "kind": "line",
+      "title": "Zone NMAE / heating",
+      "series": [
+        {
+          "name": "1196 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            5.669370298819683,
+            5.669370298819683,
+            3.60139715120634,
+            2.5786504957816074
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "1196 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            6.51092686996127,
+            6.51092686996127,
+            4.3790239598967045,
+            2.8856940325721565
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "2193 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            4.872312095251381,
+            3.310504800559156,
+            2.360953322150447,
+            0.3283463996324486
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "2193 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            4.580012481851983,
+            2.9739584161484114,
+            2.216282570535743,
+            0.4096612968689468
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "5914 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            5.834945423275579,
+            5.834945423275579,
+            5.834945423275579,
+            3.0751266739743053
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "5914 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            8.253152446885139,
+            8.253152446885139,
+            8.253152446885139,
+            4.164776905453137
+          ],
+          "marker": "o"
+        }
+      ],
+      "xlabel": "Frozen recovery state",
+      "ylabel": "Zone NMAE (%)",
+      "xticks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "xticklabels": [
+        "K0",
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "hline": [
+        10
+      ]
+    },
+    {
+      "kind": "line",
+      "title": "Zone NMAE / cooling",
+      "series": [
+        {
+          "name": "1196 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            8.974299575911735,
+            8.974299575911735,
+            7.006387117693228,
+            3.924970889272725
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "1196 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            7.957922622393547,
+            7.957922622393547,
+            7.300450224192424,
+            1.648132197482191
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "2193 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            4.4059347608978845,
+            3.8957415884194018,
+            2.6692009431048396,
+            0.25046611457538126
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "2193 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            9.146566859179924,
+            6.00466496255599,
+            4.067502320621142,
+            0.3018150188221843
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "5914 / unif",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            11.985095300578937,
+            11.985095300578937,
+            11.985095300578937,
+            4.234053495308072
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "5914 / diff",
+          "x": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "y": [
+            15.739312336158132,
+            15.739312336158132,
+            15.739312336158132,
+            5.373891603102184
+          ],
+          "marker": "o"
+        }
+      ],
+      "xlabel": "Frozen recovery state",
+      "ylabel": "Zone NMAE (%)",
+      "xticks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "xticklabels": [
+        "K0",
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "hline": [
+        10
+      ]
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / K0 / already sufficient",
+      "path": "experiments/final_consolidation/X5/1196_26_63_131_358__missing_interior_L3_S31__H3/K0/state.json",
+      "z": 13.5,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / K1",
+      "path": "experiments/final_consolidation/X5/1196_26_63_131_358__missing_interior_L3_S31__H3/K1/state.json",
+      "z": 13.5,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / K2",
+      "path": "experiments/final_consolidation/X5/1196_26_63_131_358__missing_interior_L3_S31__H3/K2/state.json",
+      "z": 13.5,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / K3",
+      "path": "experiments/final_consolidation/X5/1196_26_63_131_358__missing_interior_L3_S31__H3/K3/state.json",
+      "z": 13.5,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "geom2d",
+      "title": "5914 / K0",
+      "path": "experiments/final_consolidation/X5/5914_33_53_142_380__missing_interior_L3_S31__H3/K0/state.json",
+      "z": 18.0,
+      "case_id": "5914_33_53_142_380"
+    },
+    {
+      "kind": "geom2d",
+      "title": "5914 / K1",
+      "path": "experiments/final_consolidation/X5/5914_33_53_142_380__missing_interior_L3_S31__H3/K1/state.json",
+      "z": 18.0,
+      "case_id": "5914_33_53_142_380"
+    },
+    {
+      "kind": "geom2d",
+      "title": "5914 / K2",
+      "path": "experiments/final_consolidation/X5/5914_33_53_142_380__missing_interior_L3_S31__H3/K2/state.json",
+      "z": 18.0,
+      "case_id": "5914_33_53_142_380"
+    },
+    {
+      "kind": "geom2d",
+      "title": "5914 / K3 / first sufficient zone cooling",
+      "path": "experiments/final_consolidation/X5/5914_33_53_142_380__missing_interior_L3_S31__H3/K3/state.json",
+      "z": 18.0,
+      "case_id": "5914_33_53_142_380"
+    }
+  ],
+  "sources": [
+    {
+      "path": "experiments/final_consolidation/X5/1196_26_63_131_358__missing_interior_L3_S31__H3/K0/state.json",
+      "sha256": "2ccbfa0091be66fd7f1dc1f7e12631165aae18d3bb2ed7d36945613b5897f699"
+    },
+    {
+      "path": "experiments/final_consolidation/X5/1196_26_63_131_358__missing_interior_L3_S31__H3/K1/state.json",
+      "sha256": "c98bf2d0cb4986750f878e00a0818dc7f056de17d7189976a21e2eaba3cff5f9"
+    },
+    {
+      "path": "experiments/final_consolidation/X5/1196_26_63_131_358__missing_interior_L3_S31__H3/K2/state.json",
+      "sha256": "b9c985f916071b292c87124bab0f4aa1aff38f65dc2293ddef7d4dbba625c8e5"
+    },
+    {
+      "path": "experiments/final_consolidation/X5/1196_26_63_131_358__missing_interior_L3_S31__H3/K3/state.json",
+      "sha256": "6203c46ccef1d20c622fe578c8f7292b2eb76df0cfe27d340d9e7b59ce6773d2"
+    },
+    {
+      "path": "experiments/final_consolidation/X5/5914_33_53_142_380__missing_interior_L3_S31__H3/K0/state.json",
+      "sha256": "5da69efa2dbe39fc462abf207f9153d43dc7da65b76d722146e10cec8da50063"
+    },
+    {
+      "path": "experiments/final_consolidation/X5/5914_33_53_142_380__missing_interior_L3_S31__H3/K1/state.json",
+      "sha256": "675f0dad104e12ca52a55b0872e96df2c9f2a14e175d4fdd7793087272e3a90d"
+    },
+    {
+      "path": "experiments/final_consolidation/X5/5914_33_53_142_380__missing_interior_L3_S31__H3/K2/state.json",
+      "sha256": "3a607c2a1679106bff648fdb92d80a4f388d6c489dd8fc8919231d51bca7b166"
+    },
+    {
+      "path": "experiments/final_consolidation/X5/5914_33_53_142_380__missing_interior_L3_S31__H3/K3/state.json",
+      "sha256": "5b6d499e71e8f395f9ebf694c37e4840e4211dee311911fc5cc3302c23f89088"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "5b6d499e71e8f395f9ebf694c37e4840e4211dee311911fc5cc3302c23f89088"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_02__controlled_missing__Integrated-EGKR__differential/model.idf",
+      "sha256": "346dfc93ca0937828309dc7da877ae2e02d22388ec816e5fb9ba10fb4fd622cb"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_02__controlled_missing__Paper-compatible__differential/model.idf",
+      "sha256": "ca6ec3341ef1bc001757fae7252982807e44256019dbc84039f3f4b506452c41"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_02__original__Integrated-EGKR__differential/model.idf",
+      "sha256": "737a2396cf1e5619e7f9e09b467ca24819ae714ff970aeaa8e69eb57c1e6717e"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_02__original__Paper-compatible__differential/model.idf",
+      "sha256": "db98e0f7d835c6b4fc1e9c3b8eb6f7767cfe66e2fc09df433fe9114a43c041a3"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/graph/geometry_registry.json",
+      "sha256": "ec6cbad9d3e0f10ea44eef3f343fb877cb018d7a962b4e05d82bef91cfb12597"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/graph/knowledge.json",
+      "sha256": "72bdfd54d5926496d853d8511dc3082452bcccb3b0e0aa8ae0c1cfdbfb03e476"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/graph/knowledge.ttl",
+      "sha256": "a04bb551a5424f3b399f1f354a0c369872965a51de5ecb365178aba7caa58f53"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/state.json",
+      "sha256": "301d097ad626b097c05f7c6690e8c436d726f88b5ebdf8c950ccbe1bc8bff944"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/graph/geometry_registry.json",
+      "sha256": "aa98bfdee796956d12c3cfd031d5beadb19f660f269bdc2cae1a934a930617ad"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/graph/knowledge.json",
+      "sha256": "fd86a3fee6d95be8a1d7e2f5791ed534f1daa7cfed7942b0bdbac535f5e785ec"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/graph/knowledge.ttl",
+      "sha256": "ba06a38d3da0855999aee27ca6a8a085232216aac2e23056251011e0746bd7e8"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/state.json",
+      "sha256": "5487b47164d26e3518e0f55d384aac4842a31389e9146732af4b03d3cc62b874"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/geometry_registry.json",
+      "sha256": "f3a246b44afe7006b2ff85b504f48fc192ea94cf02c10126b57115304b8e04c9"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/knowledge.json",
+      "sha256": "c7aba6be5f40571712d323b684c350fb42e354802cde4ab0f8527ee10c9c1d69"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/knowledge.ttl",
+      "sha256": "dc06000de44fc75be0da79277be729b0ba0fd83a4f3cead311b0ac25e3f10fc3"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/state.json",
+      "sha256": "bca15a99a52cd5ea332f6c25b6c51eaf1b07e63c87290699e40a213e601bad94"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/graph/geometry_registry.json",
+      "sha256": "8ba5b7bfeeb8752bad1287cb813b10ddf84b8c59830b6ca63b983dc30acd42da"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/graph/knowledge.json",
+      "sha256": "20c915a2f5c640147e928f06f1c62ba5a23299662d6c0d03f4a5561374106012"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/graph/knowledge.ttl",
+      "sha256": "be6efa5579126f8e22ed41b1125bfadb7e5240b8fe0f00fc0bb0389684c1dc34"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/state.json",
+      "sha256": "cf9e82b6c4fb91205b0858d214faa6e50fa16694178d64ed5df9955040e8ccdf"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_02/controlled_missing/observed.geo",
+      "sha256": "6091942626bee7cefcadc5bad28a0df0493feabae9bab97c78d28794e7332579"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "sha256": "407d6546fe2fb91f9a7f066635aa82717d65e54a53d5b39ad3aea40c4cc9e4bf"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/X5_models.json",
+      "sha256": "57bfd5e75ad189c77a202a11b67bb5f2e6f4fc7a7359600aee52e481a0d2d2a6"
+    },
+    {
+      "path": "results/final_consolidation/X5_paths.csv",
+      "sha256": "7524226f047cfe9b0f91e9b97aba618ab1afe670a4808fb9b77c0d50af36aaca"
+    },
+    {
+      "path": "results/final_consolidation/recovery_group_semantics.json",
+      "sha256": "bb273574690cf216c757dd94bc0be5a54039e4c75a2d516210e715917f9816ba"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/X04.json",
+      "sha256": "aa093c87a8d9fb0f56fb3d2ae3973f2aaebc7ce47d225a242e1dfafc2c0b2047"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/X04.json",
+      "sha256": "878f2429a88dbc4ce6ac231cec5e66ff27b1e2a161c356686262d6f1abf0ff71"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

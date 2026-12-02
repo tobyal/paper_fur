@@ -1,0 +1,22 @@
+{
+  "table_id": "T14_public_failures",
+  "title": "All public conversion failures and runtime limits",
+  "rows": 10,
+  "caption": "Five observed failure classes across ten failed model conditions. Downstream tasks not reached are not EnergyPlus solver failures.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C5_models.json",
+      "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+    },
+    {
+      "path": "results/final_consolidation/C5_application_audit.json",
+      "sha256": "cfbf15f3666a29c0f6dd938118e377e3ef0aa77448825c7d4acc9f185e353880"
+    }
+  ],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "outputs": [
+    "results/paper_figures_v2/tables/T14_public_failures.csv",
+    "results/paper_figures_v2/tables/T14_public_failures.md",
+    "results/paper_figures_v2/tables/T14_public_failures.tex"
+  ]
+}

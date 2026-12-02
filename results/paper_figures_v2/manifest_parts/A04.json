@@ -1,0 +1,49 @@
+{
+  "figure_id": "A04",
+  "title": "Full public-application success and failure accounting",
+  "priority": "P0",
+  "contribution": "Knowledge / transformation",
+  "experiment": "C5",
+  "source_files": [
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/model.idf",
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/geometry_registry.json",
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.json",
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.ttl",
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/state.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C5_application_audit.json",
+    "results/final_consolidation/C5_energy_execution.json",
+    "results/final_consolidation/C5_models.json",
+    "results/paper_figures_v1/manifest_parts/A04.json",
+    "results/paper_figures_v1/plot_data/A04.json"
+  ],
+  "source_cases": [],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "plot_data_path": "results/paper_figures_v2/plot_data/A04.json",
+  "generation_script": "scripts/paper_figures_v2/build_all.py",
+  "output_paths": [
+    "figures/paper_v2/08_public_applications/A04.png",
+    "figures/paper_v2/08_public_applications/A04.pdf",
+    "figures/paper_v2/08_public_applications/A04.svg",
+    "figures/paper_v2/individual_panels/A04/A04_01.png",
+    "figures/paper_v2/individual_panels/A04/A04_01.pdf",
+    "figures/paper_v2/individual_panels/A04/A04_01.svg",
+    "figures/paper_v2/individual_panels/A04/A04_02.png",
+    "figures/paper_v2/individual_panels/A04/A04_02.pdf",
+    "figures/paper_v2/individual_panels/A04/A04_02.svg"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Application reliability is reported with all planned denominators.",
+  "interpretation_limit": "6/16模型、12/32任务成功；20未到达任务不冒充求解失败。",
+  "generation_status": "complete",
+  "caption": "The complete stage matrix retains all sixteen model conditions and thirty-two planned EnergyPlus tasks. Paper completes 4/8 models and 8/16 tasks; Integrated completes 2/8 and 4/16. Fail denotes an observed upstream conversion failure, Limit the documented runtime cap, and a dash an uncompleted downstream stage. An unrun task is not a solver failure or zero demand; actual failure causes remain in the table.",
+  "panel_count": 2,
+  "panel_captions": [
+    "Paper / models 4 of 8; EnergyPlus 8 of 16. ",
+    "Integrated / models 2 of 8; EnergyPlus 4 of 16. "
+  ],
+  "width_mm": 213.35999999999999,
+  "height_mm": 108.45799999999998
+}

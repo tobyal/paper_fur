@@ -1,0 +1,698 @@
+{
+  "figure_id": "S01",
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "panels": [
+    {
+      "kind": "scatter",
+      "title": "Uniform / heating\nColor: method; ○1196 □2193 △5914",
+      "series": [
+        {
+          "name": "Observed-Partial / 1196",
+          "color": "#92999f",
+          "marker": "o",
+          "x": [
+            0.16364389991618145,
+            0.16364389991618145
+          ],
+          "y": [
+            5.680540306146218,
+            5.680540306146218
+          ]
+        },
+        {
+          "name": "Observed-Partial / 2193",
+          "color": "#92999f",
+          "marker": "s",
+          "x": [
+            0.076456579964766,
+            0.076456579964766
+          ],
+          "y": [
+            5.0118616560007245,
+            5.0118616560007245
+          ]
+        },
+        {
+          "name": "Observed-Partial / 5914",
+          "color": "#92999f",
+          "marker": "^",
+          "x": [
+            0.7134087900423149,
+            0.7134087900423149
+          ],
+          "y": [
+            5.825970565591375,
+            5.825970565591375
+          ]
+        },
+        {
+          "name": "CCR-Full / 1196",
+          "color": "#cb872b",
+          "marker": "o",
+          "x": [
+            7.782854052867244,
+            7.782854052867244
+          ],
+          "y": [
+            14.84709482303685,
+            14.84709482303685
+          ]
+        },
+        {
+          "name": "CCR-Full / 2193",
+          "color": "#cb872b",
+          "marker": "s",
+          "x": [
+            1.6800828541002881,
+            1.6800828541002881
+          ],
+          "y": [
+            35.99515875534634,
+            35.99515875534634
+          ]
+        },
+        {
+          "name": "CCR-Full / 5914",
+          "color": "#cb872b",
+          "marker": "^",
+          "x": [
+            0.553279832508819,
+            0.553279832508819
+          ],
+          "y": [
+            6.015377104168913,
+            6.015377104168913
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 1196",
+          "color": "#2176ae",
+          "marker": "o",
+          "x": [
+            0.14086878971333705,
+            0.030868331554247494
+          ],
+          "y": [
+            0.8930840635272003,
+            2.5786504957816074
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 2193",
+          "color": "#2176ae",
+          "marker": "s",
+          "x": [
+            0.052194664053380115,
+            0.0516509313523388
+          ],
+          "y": [
+            0.3306325008541186,
+            0.3283463996324486
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 5914",
+          "color": "#2176ae",
+          "marker": "^",
+          "x": [
+            0.3538089077221739,
+            0.4318072172618375
+          ],
+          "y": [
+            1.5642010518030016,
+            3.0751266739743053
+          ]
+        }
+      ],
+      "xlabel": "Building annual error (%)",
+      "ylabel": "Zone annual NMAE (%)",
+      "hline": [
+        10
+      ],
+      "vline": [
+        5
+      ],
+      "xlim": [
+        -0.5,
+        10
+      ],
+      "ylim": [
+        -1,
+        38.15486828066712
+      ],
+      "quadrants": true,
+      "legend": false,
+      "legend_methods": true
+    },
+    {
+      "kind": "scatter",
+      "title": "Uniform / cooling\nColor: method; ○1196 □2193 △5914",
+      "series": [
+        {
+          "name": "Observed-Partial / 1196",
+          "color": "#92999f",
+          "marker": "o",
+          "x": [
+            0.37511341089617334,
+            0.37511341089617334
+          ],
+          "y": [
+            8.941044814933097,
+            8.941044814933097
+          ]
+        },
+        {
+          "name": "Observed-Partial / 2193",
+          "color": "#92999f",
+          "marker": "s",
+          "x": [
+            0.4460967160990443,
+            0.4460967160990443
+          ],
+          "y": [
+            4.217005838782979,
+            4.217005838782979
+          ]
+        },
+        {
+          "name": "Observed-Partial / 5914",
+          "color": "#92999f",
+          "marker": "^",
+          "x": [
+            0.24525608560880546,
+            0.24525608560880546
+          ],
+          "y": [
+            11.986979924646297,
+            11.986979924646297
+          ]
+        },
+        {
+          "name": "CCR-Full / 1196",
+          "color": "#cb872b",
+          "marker": "o",
+          "x": [
+            6.892991755866848,
+            6.892991755866848
+          ],
+          "y": [
+            14.995212433876965,
+            14.995212433876965
+          ]
+        },
+        {
+          "name": "CCR-Full / 2193",
+          "color": "#cb872b",
+          "marker": "s",
+          "x": [
+            21.63132156473216,
+            21.63132156473216
+          ],
+          "y": [
+            24.53034930916965,
+            24.53034930916965
+          ]
+        },
+        {
+          "name": "CCR-Full / 5914",
+          "color": "#cb872b",
+          "marker": "^",
+          "x": [
+            0.2370292405459144,
+            0.2370292405459144
+          ],
+          "y": [
+            11.928872433608314,
+            11.928872433608314
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 1196",
+          "color": "#2176ae",
+          "marker": "o",
+          "x": [
+            0.2535064526759905,
+            0.010505406781821663
+          ],
+          "y": [
+            0.8565953031278603,
+            3.924970889272725
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 2193",
+          "color": "#2176ae",
+          "marker": "s",
+          "x": [
+            0.05396178737033789,
+            0.062327430284826
+          ],
+          "y": [
+            0.2634124647526559,
+            0.25046611457538126
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 5914",
+          "color": "#2176ae",
+          "marker": "^",
+          "x": [
+            0.42016242964423645,
+            0.23313844961546987
+          ],
+          "y": [
+            1.1200469124345813,
+            4.234053495308072
+          ]
+        }
+      ],
+      "xlabel": "Building annual error (%)",
+      "ylabel": "Zone annual NMAE (%)",
+      "hline": [
+        10
+      ],
+      "vline": [
+        5
+      ],
+      "xlim": [
+        -0.5,
+        22.929200858616092
+      ],
+      "ylim": [
+        -1,
+        26.00217026771983
+      ],
+      "quadrants": true,
+      "legend": false,
+      "legend_methods": true
+    },
+    {
+      "kind": "scatter",
+      "title": "Differential / heating\nColor: method; ○1196 □2193 △5914",
+      "series": [
+        {
+          "name": "Observed-Partial / 1196",
+          "color": "#92999f",
+          "marker": "o",
+          "x": [
+            0.38661091686944005,
+            0.38661091686944005
+          ],
+          "y": [
+            6.51153028637073,
+            6.51153028637073
+          ]
+        },
+        {
+          "name": "Observed-Partial / 2193",
+          "color": "#92999f",
+          "marker": "s",
+          "x": [
+            0.10041778781424114,
+            0.10041778781424114
+          ],
+          "y": [
+            4.749345106518244,
+            4.749345106518244
+          ]
+        },
+        {
+          "name": "Observed-Partial / 5914",
+          "color": "#92999f",
+          "marker": "^",
+          "x": [
+            1.5973675990600245,
+            1.5973675990600245
+          ],
+          "y": [
+            8.244904907582756,
+            8.244904907582756
+          ]
+        },
+        {
+          "name": "CCR-Full / 1196",
+          "color": "#cb872b",
+          "marker": "o",
+          "x": [
+            8.152701133529975,
+            8.152701133529975
+          ],
+          "y": [
+            15.669822757718189,
+            15.669822757718189
+          ]
+        },
+        {
+          "name": "CCR-Full / 2193",
+          "color": "#cb872b",
+          "marker": "s",
+          "x": [
+            0.48297261278982123,
+            0.48297261278982123
+          ],
+          "y": [
+            39.3476526044574,
+            39.3476526044574
+          ]
+        },
+        {
+          "name": "CCR-Full / 5914",
+          "color": "#cb872b",
+          "marker": "^",
+          "x": [
+            1.3748928749877427,
+            1.3748928749877427
+          ],
+          "y": [
+            8.470185185964588,
+            8.470185185964588
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 1196",
+          "color": "#2176ae",
+          "marker": "o",
+          "x": [
+            0.24684539773369613,
+            0.14591956234681117
+          ],
+          "y": [
+            0.8351541063493872,
+            2.8856940325721565
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 2193",
+          "color": "#2176ae",
+          "marker": "s",
+          "x": [
+            0.04118509530227421,
+            0.03469708117377513
+          ],
+          "y": [
+            0.4378604655604653,
+            0.4096612968689468
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 5914",
+          "color": "#2176ae",
+          "marker": "^",
+          "x": [
+            0.37662875143372676,
+            0.6873164614858336
+          ],
+          "y": [
+            1.7517390532495352,
+            4.164776905453137
+          ]
+        }
+      ],
+      "xlabel": "Building annual error (%)",
+      "ylabel": "Zone annual NMAE (%)",
+      "hline": [
+        10
+      ],
+      "vline": [
+        5
+      ],
+      "xlim": [
+        -0.5,
+        10
+      ],
+      "ylim": [
+        -1,
+        41.708511760724846
+      ],
+      "quadrants": true,
+      "legend": false,
+      "legend_methods": true
+    },
+    {
+      "kind": "scatter",
+      "title": "Differential / cooling\nColor: method; ○1196 □2193 △5914",
+      "series": [
+        {
+          "name": "Observed-Partial / 1196",
+          "color": "#92999f",
+          "marker": "o",
+          "x": [
+            0.5891306249475035,
+            0.5891306249475035
+          ],
+          "y": [
+            7.917881160408936,
+            7.917881160408936
+          ]
+        },
+        {
+          "name": "Observed-Partial / 2193",
+          "color": "#92999f",
+          "marker": "s",
+          "x": [
+            0.6322872190473581,
+            0.6322872190473581
+          ],
+          "y": [
+            8.889850599329,
+            8.889850599329
+          ]
+        },
+        {
+          "name": "Observed-Partial / 5914",
+          "color": "#92999f",
+          "marker": "^",
+          "x": [
+            2.1555173372061347,
+            2.1555173372061347
+          ],
+          "y": [
+            15.753055246122688,
+            15.753055246122688
+          ]
+        },
+        {
+          "name": "CCR-Full / 1196",
+          "color": "#cb872b",
+          "marker": "o",
+          "x": [
+            7.2356715769152204,
+            7.2356715769152204
+          ],
+          "y": [
+            13.848213640854617,
+            13.848213640854617
+          ]
+        },
+        {
+          "name": "CCR-Full / 2193",
+          "color": "#cb872b",
+          "marker": "s",
+          "x": [
+            24.354358240581835,
+            24.354358240581835
+          ],
+          "y": [
+            29.236782358625035,
+            29.236782358625035
+          ]
+        },
+        {
+          "name": "CCR-Full / 5914",
+          "color": "#cb872b",
+          "marker": "^",
+          "x": [
+            2.164037138868833,
+            2.164037138868833
+          ],
+          "y": [
+            15.692863984030875,
+            15.692863984030875
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 1196",
+          "color": "#2176ae",
+          "marker": "o",
+          "x": [
+            0.0662387810022942,
+            0.16459860818651315
+          ],
+          "y": [
+            0.3972110382892918,
+            1.648132197482191
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 2193",
+          "color": "#2176ae",
+          "marker": "s",
+          "x": [
+            0.06419307135659509,
+            0.0758795054747953
+          ],
+          "y": [
+            0.3181152818863118,
+            0.3018150188221843
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 5914",
+          "color": "#2176ae",
+          "marker": "^",
+          "x": [
+            0.48205094557144934,
+            1.1045945334162588
+          ],
+          "y": [
+            1.2332399261697897,
+            5.373891603102184
+          ]
+        }
+      ],
+      "xlabel": "Building annual error (%)",
+      "ylabel": "Zone annual NMAE (%)",
+      "hline": [
+        10
+      ],
+      "vline": [
+        5
+      ],
+      "xlim": [
+        -0.5,
+        25.815619735016742
+      ],
+      "ylim": [
+        -1,
+        30.990989300142537
+      ],
+      "quadrants": true,
+      "legend": false,
+      "legend_methods": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572"
+    },
+    {
+      "path": "data/ground_truth/2193_19_54_128_409/reference.json",
+      "sha256": "6d42db11af9799b31d1f34d2fb83abbbef1d319fe0212a89678696510fb37289"
+    },
+    {
+      "path": "data/ground_truth/5914_33_53_142_380/reference.json",
+      "sha256": "7339494d4ee8ef8db8faf33b85ed77629f12d4401f80a0017b1a5ebc8e72a7d1"
+    },
+    {
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "sha256": "dc96d9c4184fc858bbd6fd9d04ba808a205c52efbde14a2a5fa1a372e323f74a"
+    },
+    {
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "sha256": "e979387edc269016d1840bad39d089ec1151b8f07936e43232bdeca85d30d7f9"
+    },
+    {
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "sha256": "5c76c01553c8f3edbfadb160570420f595b846d7e001a1d42a5bdd686bebb535"
+    },
+    {
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78"
+    },
+    {
+      "path": "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "7f2fc29aa15533e30c4255461ca12dfc41c997bb2521ebcca4227e6f9eee9d86"
+    },
+    {
+      "path": "data/v4/observations/5914_33_53_142_380__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "3075aff853750baefc0cbe851dd059c5069e4229ce987bd7832a2f5ec7e4136f"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "2f81911cfb8d3f2f1ba2aae651956753b0cacc1e4e35f3eb074cc23f3fb93715"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "99fe706011dacb394110d8a41dc0526230360b7d6114a254226693150a36fe61"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "967fe3e2c491dea1fb8b3719739f96e175ed29adf3918cfb91bd8a48772dad09"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "b86d0b73af8da5cdb328b9be7eab400d412eb63924b1fa4163cc3f700d82699b"
+    },
+    {
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "65cec5094aa71c302980cf5f43a26d4a9e0faeb7f25e82c8d88feabb37e20b41"
+    },
+    {
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "75d25bb7e492bf9342c4cf6c2c16baada48c72a7e7b7e19fec2a8f779a6e7d82"
+    },
+    {
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "2401afb55a12a287a3d75a9b52b57258859466021445c517c91a4e6b2cd0cc6a"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "05e6a413c3e0ea653474312e7f1e2deb29754f4e8e0ea1ee78af529e4d896e30"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "97949e655418fd08273fc6ebd8fa37ba48121beef48d9a630880b8803c7c1c13"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "3e3256867b72cef4935806caeaecfd5e4a1d16df4aaf7a6ce71ced65f400efe4"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "5b6d499e71e8f395f9ebf694c37e4840e4211dee311911fc5cc3302c23f89088"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "b2285766623a950e2251ce6754b373344dd4c52a87c2f0b0cc15dec7aee22d34"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "b4aa31223a437ec1f299ddb5402355ee66defec426ddee954318883c358d7048"
+    },
+    {
+      "path": "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "7dc43d1b49e6293319937f4defc676b180e302d84ad383fcc795780ac00afccb"
+    },
+    {
+      "path": "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "0644821c9b52a60117f5f96f0b33e0df0513a15e721457fa02b0a3b9c98564b4"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "ff08d72fb5519daf40ab39cb554f7812de41e04000a9d5a993d943429120d5a5"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "d657881a9be571b871772a3bee3608fe7978e1206f8c1ed1a3ca72f13162c4a4"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/S01.json",
+      "sha256": "c63146438c3b3601f7d68c386574a95214c81fb55d11b2f2889e524320514de7"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/S01.json",
+      "sha256": "3204c136d967ed825608ca8fa092ed05cb4653ed5d008465ad1d5f8a30f45338"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

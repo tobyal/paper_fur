@@ -1,0 +1,23 @@
+{
+  "figure_id": "Q07",
+  "v1_problems": "概率精度和通过集合表达不足；并行守卫不能画成串行因果漏斗。",
+  "v2_changes": "每个真实候选保存并显示原始概率，均值改为最大值标记；守卫按并行条件及交集呈现，不构造漏斗；真值只用于事后评价标签，未调用推断/训练。",
+  "data_checks": "原始建筑级值、计划/有效样本量、冻结概率和已有 CI；无新显著性检验。",
+  "remaining_limits": "判别器数值分解不是因果归因；没有改阈值或重拟合。",
+  "structural_redesign": true,
+  "scientific_correction": true,
+  "outputs": [
+    "figures/paper_v2/03_recoverability_analysis/Q07.png",
+    "figures/paper_v2/03_recoverability_analysis/Q07.pdf",
+    "figures/paper_v2/03_recoverability_analysis/Q07.svg",
+    "figures/paper_v2/individual_panels/Q07/Q07_01.png",
+    "figures/paper_v2/individual_panels/Q07/Q07_01.pdf",
+    "figures/paper_v2/individual_panels/Q07/Q07_01.svg",
+    "figures/paper_v2/individual_panels/Q07/Q07_02.png",
+    "figures/paper_v2/individual_panels/Q07/Q07_02.pdf",
+    "figures/paper_v2/individual_panels/Q07/Q07_02.svg",
+    "figures/paper_v2/individual_panels/Q07/Q07_03.png",
+    "figures/paper_v2/individual_panels/Q07/Q07_03.pdf",
+    "figures/paper_v2/individual_panels/Q07/Q07_03.svg"
+  ]
+}

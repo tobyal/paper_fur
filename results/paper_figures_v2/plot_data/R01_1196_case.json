@@ -1,0 +1,250 @@
+{
+  "case_id": "1196_26_63_131_358",
+  "panels": [
+    {
+      "kind": "geom3d",
+      "title": "1196 / complete context",
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          97.2,
+          72.0,
+          27.0
+        ]
+      ],
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": null,
+      "observed": null,
+      "mode": "whole"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / H3 / Reference",
+      "path": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          97.2,
+          72.0,
+          27.0
+        ]
+      ],
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": null,
+      "observed": null
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / H3 / Observed",
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          97.2,
+          72.0,
+          27.0
+        ]
+      ],
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / H3 / CCR-Full\nSpace F1 0.818; Adj. 0.603",
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          97.2,
+          72.0,
+          27.0
+        ]
+      ],
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / H3 / GeometryEvidence\nSpace F1 0.844; Adj. 0.615",
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          97.2,
+          72.0,
+          27.0
+        ]
+      ],
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / H3 / Integrated-EGKR\nSpace F1 0.960; Adj. 0.930",
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          97.2,
+          72.0,
+          27.0
+        ]
+      ],
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / H3 / Observed / detail",
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          97.2,
+          72.0,
+          27.0
+        ]
+      ],
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "crop": [
+        31.0,
+        41.0,
+        31.0,
+        41.1
+      ]
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / H3 / CCR-Full / detail",
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          97.2,
+          72.0,
+          27.0
+        ]
+      ],
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "crop": [
+        31.0,
+        41.0,
+        31.0,
+        41.1
+      ]
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / H3 / GeometryEvidence / detail",
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          97.2,
+          72.0,
+          27.0
+        ]
+      ],
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "crop": [
+        31.0,
+        41.0,
+        31.0,
+        41.1
+      ]
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / H3 / Integrated-EGKR / detail",
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          97.2,
+          72.0,
+          27.0
+        ]
+      ],
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "crop": [
+        31.0,
+        41.0,
+        31.0,
+        41.1
+      ]
+    }
+  ]
+}

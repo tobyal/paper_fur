@@ -1,0 +1,51 @@
+{
+  "figure_id": "Q02",
+  "title": "Building-paired structural differences",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "C1",
+  "source_files": [
+    "data/ground_truth/1196_26_63_131_358/reference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+    "results/final_consolidation/C1_cases.json",
+    "results/final_consolidation/X2_historical.json",
+    "results/final_consolidation/building_paired_statistics.json",
+    "results/paper_figures_v1/manifest_parts/Q02.json",
+    "results/paper_figures_v1/plot_data/Q02.json",
+    "results/paper_validation/compact/e1_independent_cases.json"
+  ],
+  "source_cases": [],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "plot_data_path": "results/paper_figures_v2/plot_data/Q02.json",
+  "generation_script": "scripts/paper_figures_v2/build_all.py",
+  "output_paths": [
+    "figures/paper_v2/03_recoverability_analysis/Q02.png",
+    "figures/paper_v2/03_recoverability_analysis/Q02.pdf",
+    "figures/paper_v2/03_recoverability_analysis/Q02.svg",
+    "figures/paper_v2/individual_panels/Q02/Q02_01.png",
+    "figures/paper_v2/individual_panels/Q02/Q02_01.pdf",
+    "figures/paper_v2/individual_panels/Q02/Q02_01.svg",
+    "figures/paper_v2/individual_panels/Q02/Q02_02.png",
+    "figures/paper_v2/individual_panels/Q02/Q02_02.pdf",
+    "figures/paper_v2/individual_panels/Q02/Q02_02.svg",
+    "figures/paper_v2/individual_panels/Q02/Q02_03.png",
+    "figures/paper_v2/individual_panels/Q02/Q02_03.pdf",
+    "figures/paper_v2/individual_panels/Q02/Q02_03.svg"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Improvement varies across buildings and comparison methods.",
+  "interpretation_limit": "CI 只用于已有建筑内 H 平均统计；图中 C/M 表示 Clean/Missing，GE 表示 GeometryEvidence。",
+  "generation_status": "complete",
+  "caption": "Integrated-minus-baseline within-building differences retain zero and negative outcomes for H0 and H3. Diamonds denote means; individual points retain building identity in plot data. Existing 95% bootstrap intervals apply only to the explicitly H-averaged rows, where eligible conditions were averaged inside each building before resampling. No new bootstrap, multiplicity adjustment or population-generalization claim is added.",
+  "panel_count": 3,
+  "panel_captions": [
+    "Space F1 / paired difference. ",
+    "Adjacency F1 / paired difference. ",
+    "Missing-wall recall / paired difference. "
+  ],
+  "width_mm": 213.35999999999999,
+  "height_mm": 201.16799999999998
+}

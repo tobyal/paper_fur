@@ -1,0 +1,22 @@
+{
+  "table_id": "KG_inventory",
+  "title": "Authoritative RDF node and edge inventory",
+  "rows": 38,
+  "caption": "Counts are inventory, not knowledge quality or independent observations.",
+  "source_files": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "99fe706011dacb394110d8a41dc0526230360b7d6114a254226693150a36fe61"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "967fe3e2c491dea1fb8b3719739f96e175ed29adf3918cfb91bd8a48772dad09"
+    }
+  ],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "outputs": [
+    "results/paper_figures_v2/tables/KG_inventory.csv",
+    "results/paper_figures_v2/tables/KG_inventory.md",
+    "results/paper_figures_v2/tables/KG_inventory.tex"
+  ]
+}

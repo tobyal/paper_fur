@@ -1,0 +1,16 @@
+% Requires booktabs, longtable and array. Wide audit tables may be placed in landscape.
+\begin{longtable}{p{3cm}llllllll}
+\caption{Recorded shared-server timing; conservative whole-building recomputation. Memory unmeasured (NA); no incremental speedup or controlled scaling claim.}\label{tab:T15_runtime}\\
+\toprule
+\shortstack{job\\id} & \shortstack{event} & \shortstack{full\\seconds} & \shortstack{dependency\\seconds} & \shortstack{candidate\\count} & \shortstack{recomputed\\storeys} & \shortstack{unaffected\\storeys} & \shortstack{invalidated\\objects} & \shortstack{memory\\MB}\\
+\midrule\endhead
+1196\_26\_63\_131\_358\_\_missing\_interior\_L3\_S31\_\_H3 & AddDirectWall & 84.696 & 115.54 & 64 & 6 & 5 & 36 & NA\\
+1196\_26\_63\_131\_358\_\_missing\_interior\_L3\_S31\_\_H3 & ChangeCrossStoreyCorrespondence & 102.24 & 81.943 & 75 & 6 & 5 & 36 & NA\\
+1196\_26\_63\_131\_358\_\_missing\_interior\_L3\_S31\_\_H3 & WithdrawEvidenceSupport & 104.35 & 139.29 & 63 & 6 & 6 & 36 & NA\\
+2193\_19\_54\_128\_409\_\_missing\_interior\_L3\_S31\_\_H3 & AddDirectWall & 126.43 & 174.73 & 97 & 7 & 6 & 69 & NA\\
+2193\_19\_54\_128\_409\_\_missing\_interior\_L3\_S31\_\_H3 & ChangeCrossStoreyCorrespondence & 111.94 & 105.5 & 112 & 7 & 6 & 69 & NA\\
+2193\_19\_54\_128\_409\_\_missing\_interior\_L3\_S31\_\_H3 & WithdrawEvidenceSupport & 171.55 & 116.53 & 98 & 7 & 7 & 69 & NA\\
+5914\_33\_53\_142\_380\_\_missing\_interior\_L3\_S31\_\_H3 & AddDirectWall & 98.978 & 118.23 & 95 & 8 & 7 & 23 & NA\\
+5914\_33\_53\_142\_380\_\_missing\_interior\_L3\_S31\_\_H3 & ChangeCrossStoreyCorrespondence & 119.34 & 85.902 & 96 & 8 & 7 & 23 & NA\\
+5914\_33\_53\_142\_380\_\_missing\_interior\_L3\_S31\_\_H3 & WithdrawEvidenceSupport & 177.58 & 127.73 & 96 & 8 & 8 & 23 & NA\\
+\bottomrule\end{longtable}

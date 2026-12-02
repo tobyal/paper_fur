@@ -1,0 +1,22 @@
+{
+  "table_id": "T13_controls",
+  "title": "Fixed-envelope control error identities",
+  "rows": 32,
+  "caption": "All 32 existing metric records retained; 8 fixed-envelope IDFs and 12 V4/Integrated IDF pairs are exact identities, not independent solver confirmations.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C3_fixed_envelope_comparison.json",
+      "sha256": "126f6dcca566cd76294411892ddc4d17f3d87897400fb41b43ff8b4fbabdd75f"
+    },
+    {
+      "path": "results/final_consolidation/C3_IDF_equivalence.json",
+      "sha256": "4ff2193e5451cab8306de1c6a9b7eb3a7981a9d77246928b6a6e6db39f59bb4c"
+    }
+  ],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "outputs": [
+    "results/paper_figures_v2/tables/T13_controls.csv",
+    "results/paper_figures_v2/tables/T13_controls.md",
+    "results/paper_figures_v2/tables/T13_controls.tex"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "figure_id": "A04",
+  "v1_problems": "成功率需要全量分母；上游失败、时间限制及未运行任务要分开。",
+  "v2_changes": "以全部16模型/32任务阶段矩阵为主体；标记转换 Fail、预算 Limit 和下游未到达，不将未运行当成求解器失败；失败原因完整移表。",
+  "data_checks": "从冻结案例、阶段状态、配对成本、空间和模拟记录读取；无新实验或参数调整。",
+  "remaining_limits": "6/16模型、12/32任务成功；20未到达任务不冒充求解失败。",
+  "structural_redesign": true,
+  "scientific_correction": true,
+  "outputs": [
+    "figures/paper_v2/08_public_applications/A04.png",
+    "figures/paper_v2/08_public_applications/A04.pdf",
+    "figures/paper_v2/08_public_applications/A04.svg",
+    "figures/paper_v2/individual_panels/A04/A04_01.png",
+    "figures/paper_v2/individual_panels/A04/A04_01.pdf",
+    "figures/paper_v2/individual_panels/A04/A04_01.svg",
+    "figures/paper_v2/individual_panels/A04/A04_02.png",
+    "figures/paper_v2/individual_panels/A04/A04_02.pdf",
+    "figures/paper_v2/individual_panels/A04/A04_02.svg"
+  ]
+}

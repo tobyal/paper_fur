@@ -1,0 +1,663 @@
+{
+  "figure_id": "Q07",
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "panels": [
+    {
+      "kind": "dots",
+      "title": "Every true-candidate score; diamond = maximum",
+      "labels": [
+        "00",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11"
+      ],
+      "series": [
+        {
+          "name": "Saved probability",
+          "y": [
+            1.3074913391239277e-05,
+            1.969355865341511e-05,
+            1.3910337228124859e-05,
+            2.545323135053777e-05,
+            0.014406308180206764,
+            0.005386579695051939,
+            0.015750932573064428,
+            0.03500385063749527,
+            0.006626385050383926,
+            0.22471053252613102,
+            0.9954288391512212,
+            0.686589501659434
+          ],
+          "points": [
+            [
+              1.3074913391239277e-05,
+              8.763745484376597e-06,
+              1.3074913391239277e-05,
+              8.763745484376597e-06
+            ],
+            [
+              1.969355865341511e-05,
+              1.4642349354481116e-05,
+              1.4642349354481116e-05
+            ],
+            [
+              6.646799107843007e-06,
+              1.3910337228124859e-05,
+              6.646799107843007e-06
+            ],
+            [
+              1.673781879257301e-05,
+              2.545323135053777e-05,
+              5.767511465508068e-06
+            ],
+            [
+              0.00794929791287182,
+              3.022211066377903e-05,
+              0.014406308180206764
+            ],
+            [
+              0.004817133748899998,
+              0.005386579695051939,
+              7.158979151316775e-06
+            ],
+            [
+              1.536968863658791e-05,
+              0.008107243685727503,
+              0.015750932573064428,
+              0.015750932573064428,
+              0.015750932573064428
+            ],
+            [
+              0.033872357799724,
+              5.3057149980727704e-05,
+              0.03500385063749527,
+              0.010359398596906039,
+              0.010359398596906003,
+              0.010359398596906003
+            ],
+            [
+              0.003744756468422824,
+              1.3704225275776006e-05,
+              0.006626385050383926
+            ],
+            [
+              4.8989322024538255e-05,
+              3.458261926786692e-05,
+              0.22471053252613102,
+              0.21459634320887194,
+              0.12171004106856403
+            ],
+            [
+              9.572779137469566e-07,
+              0.2887414626958524,
+              0.02080179510637504,
+              9.572779137469566e-07,
+              0.5139542738329943,
+              0.9954288391512212,
+              0.012699406750128204
+            ],
+            [
+              0.22280590307576728,
+              0.013573182112092616,
+              0.48178219892860846,
+              0.5976106486119749,
+              0.64026653027109,
+              0.5186018990980955,
+              0.686589501659434,
+              0.3161908526198463,
+              0.16006550061697322,
+              0.014928037629363802
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Frozen probability",
+      "hline": [
+        0.6
+      ],
+      "ylim": [
+        -0.02,
+        1.02
+      ]
+    },
+    {
+      "kind": "heat",
+      "title": "Parallel guard tests and intersection",
+      "values": [
+        [
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          6,
+          3,
+          5,
+          7,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          6,
+          3,
+          5,
+          4,
+          4
+        ],
+        [
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          6,
+          3,
+          5,
+          7,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "xlabels": [
+        "00",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11"
+      ],
+      "ylabels": [
+        "True pieces",
+        "p ≥ 0.60",
+        "Support pass",
+        "Conflict pass",
+        "All 3 pass",
+        "Selected"
+      ],
+      "fmt": "{:.0f}",
+      "cmap": "Blues"
+    },
+    {
+      "kind": "heat",
+      "title": "Frozen logit contribution (evaluation-labeled)",
+      "values": [
+        [
+          -3.068426251921976,
+          -2.487419059352375,
+          -3.112969662768558,
+          -2.7050192213800717,
+          -2.336506454323611,
+          -3.154017855677619,
+          -2.3896206201435213,
+          -1.9625649371247686,
+          -3.161581437203805,
+          -1.9777515178416103,
+          -0.5516791961453565,
+          0.22092608763598132
+        ],
+        [
+          -0.3579816496931254,
+          -0.24103587812655566,
+          -0.30172042833350027,
+          -0.2303074892330693,
+          -0.22955892676009268,
+          -0.31500849806038195,
+          -0.20248014335394132,
+          -0.19065852398298677,
+          -0.25474720003329715,
+          -0.17910698230316818,
+          -0.08975209963428829,
+          -0.03601674518822283
+        ],
+        [
+          2.249395651382814,
+          2.25191769057864,
+          2.255903135233773,
+          2.252663737220035,
+          2.2427536853946175,
+          2.255793195794757,
+          2.247471611201174,
+          2.2499325814543387,
+          2.2549372749219425,
+          2.2497855461274576,
+          2.252427061927377,
+          2.260740856297546
+        ],
+        [
+          1.539901522230611,
+          1.5416137487339145,
+          1.5443194893811105,
+          1.5421202439676964,
+          1.535392254405649,
+          1.5442448508816164,
+          1.5385952805996812,
+          1.5402660470565566,
+          1.543663761418142,
+          1.540166223951497,
+          1.5419595637889596,
+          1.5476038452446874
+        ],
+        [
+          -3.928868924887295,
+          -3.933519163622,
+          -3.9408676890299272,
+          -3.93489475484812,
+          -3.9166221970949544,
+          -3.9406649782082126,
+          -3.9253213011253036,
+          -3.929858938452733,
+          -3.939086796392802,
+          -3.9295878287199555,
+          -3.9344583632903327,
+          -3.9497876764415745
+        ],
+        [
+          -3.7842191799586717,
+          -3.7842191799586717,
+          -3.7842191799586717,
+          -3.7842191799586717,
+          -3.7842191799586717,
+          -3.7842191799586717,
+          -3.7842191799586713,
+          -3.7842191799586717,
+          -3.7842191799586717,
+          -2.193147039079034,
+          -1.5112589787020458,
+          -0.6020748981993957
+        ],
+        [
+          -0.10211111319965266,
+          -0.3021492716344902,
+          -0.3021492716344902,
+          -0.2650648704152308,
+          -0.03543172705470682,
+          -0.14221485897048966,
+          -0.05777070951179771,
+          -0.09748221804313684,
+          -0.03543172705470682,
+          -0.20597448531697654,
+          -0.13068799297605804,
+          -0.06210348151268517
+        ],
+        [
+          1.6662460147643656,
+          1.6662460147643656,
+          1.6662460147643656,
+          1.6662460147643656,
+          1.6662460147643656,
+          1.6662460147643656,
+          1.6662460147643656,
+          1.6662460147643656,
+          1.6662460147643656,
+          1.6662460147643656,
+          -1.870625226385752,
+          -2.093297080871378
+        ],
+        [
+          -0.2157100943394601,
+          -0.3097526444380008,
+          -0.2564024345826138,
+          -0.31773623938670775,
+          -0.31802351472426693,
+          -0.2765954716396225,
+          -0.261061176726433,
+          -0.24415947735892576,
+          -0.23486425217048837,
+          -0.19597793611947104,
+          0.7763936007041154,
+          0.8801041898414758
+        ],
+        [
+          -4.229044982838747,
+          -4.229044982838747,
+          -4.229044982838747,
+          -4.229044982838747,
+          -4.229044982838747,
+          -4.229044982838747,
+          -4.229044982838747,
+          -4.229044982838747,
+          -4.229044982838747,
+          -4.229044982838747,
+          -4.229044982838747,
+          -4.229044982838746
+        ],
+        [
+          -0.024771403805310482,
+          -0.01617247872948775,
+          -0.025045619483484178,
+          -0.018736599646332574,
+          -0.026113297299747307,
+          -0.03469715534472762,
+          -0.03330732171964451,
+          -0.028321867386258998,
+          -0.03443707838889002,
+          -0.018581308431286508,
+          0.023030608184975276,
+          0.011607272101206299
+        ],
+        [
+          -0.42288805925711176,
+          -0.42288805925711176,
+          -0.42288805925711176,
+          -0.42288805925711176,
+          -0.42288805925711176,
+          -0.42288805925711176,
+          -0.42288805925711176,
+          -0.42288805925711176,
+          -0.42288805925711176,
+          -0.42288805925711176,
+          -0.4228880592571117,
+          -0.42288805925711176
+        ],
+        [
+          -5.801403652783061,
+          -5.801403652783061,
+          -5.801403652783061,
+          -5.801403652783061,
+          -1.6674172029028378,
+          -1.6674172029028378,
+          -0.8406199129267931,
+          -0.6339205904327819,
+          -1.6674172029028378,
+          -2.0808158478908596,
+          -1.3721324564828214,
+          0.39957602203727405
+        ],
+        [
+          3.284221596829853e-25,
+          3.284221596829853e-25,
+          3.284221596829853e-25,
+          3.284221596829853e-25,
+          3.284221596829853e-25,
+          3.284221596829853e-25,
+          3.284221596829853e-25,
+          3.284221596829853e-25,
+          3.284221596829853e-25,
+          3.284221596829853e-25,
+          3.284221596829853e-25,
+          3.284221596829853e-25
+        ]
+      ],
+      "xlabels": [
+        "00",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11"
+      ],
+      "ylabels": [
+        "log length",
+        "relative length",
+        "floor seam",
+        "ceiling seam",
+        "dual seam",
+        "endpoint support",
+        "continuation",
+        "repetition",
+        "layout similarity",
+        "opening support",
+        "ccr boundary",
+        "ccr reliability",
+        "potential split",
+        "axis alignment"
+      ],
+      "cmap": "RdBu_r",
+      "annotate": false,
+      "colorbar": "Mean additive logit",
+      "vmin": -5.801403652783061,
+      "vmax": 5.801403652783061
+    }
+  ],
+  "sources": [
+    {
+      "path": "configs/paper_validation/independent_inputs.json",
+      "sha256": "785da20c2aa60881b55cc025d8b141f85380081850ffefbd2f79cd3504842ac0"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_00/clean.geo",
+      "sha256": "ee2b58bbca43804199825cb66ade325cd2b90f59e772ba05e872a9c44aaf6754"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_01/clean.geo",
+      "sha256": "66e20999709b886b1fb2048885f259a49cb8931bd215dcf3c522f46969006874"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_02/clean.geo",
+      "sha256": "45f9148258f7199f8d511280c406a2f23863a077e1dec6c62cfff0919cbc920a"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_03/clean.geo",
+      "sha256": "4e6df02505d952ec91f6dd7f0e333d6852d6edbb5edd5b44dc9409f13271a320"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_04/clean.geo",
+      "sha256": "472497971cbea3765a3591a48431afe7119090e3235ce0054337cd71afbe0568"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_05/clean.geo",
+      "sha256": "6d823c1acd04b7c93dad77f46d50c8cac56f3b2da0a764d3e4f29eab8763750e"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_06/clean.geo",
+      "sha256": "03eb024778fbd4c66dce4b3aae5a42e7e0e454d5e3796948e9a83ebf31313da6"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_07/clean.geo",
+      "sha256": "80d64e641b5e4d88d27756b588b76e2d0dabb8f380a89f2b19d9888cc19c728d"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_08/clean.geo",
+      "sha256": "d5ed73a0f402ee044c0238dd18158951cf2c8cded938fe2334ccfa39d4fe5c3e"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_09/clean.geo",
+      "sha256": "6f233f7445f4bc9e504db5c5e18280ff112bf3fd9e3926583a47a8a996549469"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_10/clean.geo",
+      "sha256": "51b16d5bb103fe63f10b171638c0ed25c62e7b905c403d93ba21c607b7f9cdeb"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_11/clean.geo",
+      "sha256": "7c495d27d9bad60cfca2f6d05b213e5242b9ed9f666e453a043c094f715b42ae"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_00__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "9c32753c054eb36fd3ff96c9a6251ee8882df529b09ba2929abd985695c910fb"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_00__actual_R3/prepared.json",
+      "sha256": "afa592e99c6f3d544b4298f945dda48ba40e51833a225bcba2f61b7525851724"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_01__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "743a4d3ec035d2f28bb31abee88af637a908c6d68c178ac67ea3780508062edc"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_01__actual_R3/prepared.json",
+      "sha256": "2e03db73027d9fc75d2b0e6cb902500ea68bf6658704de5c4c341d88b559cab6"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_02__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "f228112a93fd0a935ac090930330278c1b2003109b6fe4f91c6605d9a08e1377"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_02__actual_R3/prepared.json",
+      "sha256": "3bbed23c6fc31367868c141bec370b69f40f1349439de142682bfcff249968cc"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_03__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "5f8688f692e19cdbbf590c71cea7a14521eca500231b8f9c00b28b21fcd5186e"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_03__actual_R3/prepared.json",
+      "sha256": "6887101ec6b4c1aac89b77403d31dd10ff86de8108994f01cd1fcf5d6921a757"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_04__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "dea67ddbd6870762ed29161e9ebb79b5e92e96755b4e811535db395afe786b83"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_04__actual_R3/prepared.json",
+      "sha256": "61e0c5d8058688f56e1b4f959e4461e6ac19159fe94de0995894876953f4d24e"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_05__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "7febd08ad1c931b1953a322158c578696c67edd25e4bd8954a23fb4082f37180"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_05__actual_R3/prepared.json",
+      "sha256": "003cc53560212ead3cab24d1c67f10092d55cef70c31bb215be599af6e7fae5e"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_06__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "596f75a16c9afff3ed5a129eef4b710ba6187040607903fb2ac3b638731d7f84"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_06__actual_R3/prepared.json",
+      "sha256": "70f5d8ff46f8be955a6b6f939da1dbe63f6757e59e0f579458bc27b0b6e57aae"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_07__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "b7dffe56df40376c03a2c96a78642f2b620198983c17e717f6498e8d515aa8de"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_07__actual_R3/prepared.json",
+      "sha256": "8ae7d328ef8ddc1bcfa672d95594d6d1f5be1dbc20ec005b09ea82d70fd5404f"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_08__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "1dbbe9d00525a638f70443a9cbf72432a6796d1b79018dcf02809274944a135b"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_08__actual_R3/prepared.json",
+      "sha256": "064f6f61b9cdc78134f7c56e62d97eea311625a67122557ea3ecbc233c11c0cf"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_09__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "c100ccbf17bd31aa96ac66f5965f8a425b499c99d6a496c4c07e8f49e6402785"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_09__actual_R3/prepared.json",
+      "sha256": "cc3d8d73639e1458334c229160146fbfd0bd38c6e5ef51a2d46d8594a8821085"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_10__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "ccb4dc1b8986aa2c517920232f0ddedc7f201c58868a5eadee51e3ced00d1b13"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_10__actual_R3/prepared.json",
+      "sha256": "beee090c1e08885fbc601de5a3209a570a133ec116a54860f86c8f2c5e5c0699"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_11__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "238e4960fc3442fe3b47522ca67a9824d159d94353ed5f47640455b9ac3e41df"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_11__actual_R3/prepared.json",
+      "sha256": "fe76c55f6010430d54989327fe5aa7e047b1ca4029425ec7a4fb0370ab0c7c75"
+    },
+    {
+      "path": "results/final_consolidation/C1_cases.json",
+      "sha256": "24287fa5a8b5d8bac377e84a6ccf42386269b720fb22d2b6b49b4460b4658986"
+    },
+    {
+      "path": "results/final_consolidation/X2_historical.json",
+      "sha256": "9f8b273b1e57f2de520f2ddea40a94cb8f145620b922e27f6ad30db65f9c52d3"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/Q07.json",
+      "sha256": "8ed9d98c92b543d20f3d8d5dc4528d2baae3b0430df2dd3d9e30d83bcccd7e3a"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/Q07.json",
+      "sha256": "3934fc8abd4c00ddedafa764e7b2db18dfb015b1efd214b556c97c8e5674250b"
+    },
+    {
+      "path": "results/paper_validation/compact/e1_independent_cases.json",
+      "sha256": "450fce26542bc65242db415f701d59baf1bb99b23ca755ca180f1f8bd44ba470"
+    },
+    {
+      "path": "results/paper_validation/compact/frozen_score_diagnostics.json",
+      "sha256": "cd131757528ac7aacfc7922c8bd3d0bcae3ad62c2c0a80faff9db19d7b3b7edf"
+    },
+    {
+      "path": "results/v4/tables/candidate_pool_cases.csv",
+      "sha256": "92ac32935979f492b8bd08d4de00ebd30f677e49e1851ec3d1e9269e544f3316"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

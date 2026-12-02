@@ -1,0 +1,50 @@
+{
+  "figure_id": "S02",
+  "title": "Sufficiency transitions from both baselines",
+  "priority": "P0",
+  "contribution": "Task sufficiency",
+  "experiment": "C3",
+  "source_files": [
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C3_transitions.csv",
+    "results/paper_figures_v1/manifest_parts/S02.json",
+    "results/paper_figures_v1/plot_data/S02.json"
+  ],
+  "source_cases": [],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "plot_data_path": "results/paper_figures_v2/plot_data/S02.json",
+  "generation_script": "scripts/paper_figures_v2/build_all.py",
+  "output_paths": [
+    "figures/paper_v2/06_task_sufficiency/S02.png",
+    "figures/paper_v2/06_task_sufficiency/S02.pdf",
+    "figures/paper_v2/06_task_sufficiency/S02.svg",
+    "figures/paper_v2/individual_panels/S02/S02_01.png",
+    "figures/paper_v2/individual_panels/S02/S02_01.pdf",
+    "figures/paper_v2/individual_panels/S02/S02_01.svg",
+    "figures/paper_v2/individual_panels/S02/S02_02.png",
+    "figures/paper_v2/individual_panels/S02/S02_02.pdf",
+    "figures/paper_v2/individual_panels/S02/S02_02.svg",
+    "figures/paper_v2/individual_panels/S02/S02_03.png",
+    "figures/paper_v2/individual_panels/S02/S02_03.pdf",
+    "figures/paper_v2/individual_panels/S02/S02_03.svg",
+    "figures/paper_v2/individual_panels/S02/S02_04.png",
+    "figures/paper_v2/individual_panels/S02/S02_04.pdf",
+    "figures/paper_v2/individual_panels/S02/S02_04.svg"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Baseline choice changes the apparent transition rate.",
+  "interpretation_limit": "48 为重复任务记录，不能当48独立建筑；所有四种迁移方向保留。",
+  "generation_status": "complete",
+  "caption": "All four sufficiency transitions are retained for both baselines. CCR has 32/48 insufficient-to-sufficient records; Observed has 4/48, arising from zone cooling. Each baseline denominator is 3 buildings × 2 H conditions × 2 regimes × 2 channels × 2 scales. Forty-eight records are not forty-eight independent buildings.",
+  "panel_count": 4,
+  "panel_captions": [
+    "CCR-Full → Integrated\n48 = 3 buildings × 2 H × 2 regimes × 2 channels × 2 scales. ",
+    "Observed-Partial → Integrated\n48 = 3 buildings × 2 H × 2 regimes × 2 channels × 2 scales. ",
+    "CCR-Full / all strata. ",
+    "Observed-Partial / all strata. "
+  ],
+  "width_mm": 213.35999999999999,
+  "height_mm": 201.16799999999998
+}

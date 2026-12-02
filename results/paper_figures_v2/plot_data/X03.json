@@ -1,0 +1,330 @@
+{
+  "figure_id": "X03",
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "panels": [
+    {
+      "kind": "paired",
+      "title": "heating / same-building and same-budget pairs",
+      "series": [
+        {
+          "name": "equal",
+          "x": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "improved",
+          "x": [
+            3.59999999999998,
+            3.59999999999998,
+            3.59999999999998,
+            3.59999999999998,
+            -1.7999999999999972,
+            7.8480000000000025,
+            7.8480000000000025,
+            3.799999999999997,
+            3.799999999999997,
+            -9.648,
+            -9.648
+          ],
+          "y": [
+            -0.06464095555001001,
+            -0.13035440648524999,
+            -1.17703338766488,
+            -0.91588110989172,
+            -0.005986091840207847,
+            -1.6289745975441299,
+            -2.07293503622928,
+            -0.33242983375377,
+            -0.56246821960219,
+            -0.05956773300503,
+            -0.25156246019162004
+          ]
+        },
+        {
+          "name": "worse",
+          "x": [
+            -1.7999999999999972,
+            -5.599999999999994,
+            -1.7999999999999972,
+            -5.599999999999994,
+            -1.7999999999999972
+          ],
+          "y": [
+            0.01044919766011,
+            0.0024992716124612457,
+            0.1434827107878,
+            0.010331130318440001,
+            0.08116516165151
+          ]
+        }
+      ],
+      "xlabel": "Task-aware − baseline actual length (m)",
+      "ylabel": "Task-aware − baseline NMAE (percentage points)",
+      "count_duplicates": true
+    },
+    {
+      "kind": "paired",
+      "title": "cooling / same-building and same-budget pairs",
+      "series": [
+        {
+          "name": "equal",
+          "x": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "improved",
+          "x": [
+            3.59999999999998,
+            -1.7999999999999972,
+            -5.599999999999994,
+            -1.7999999999999972,
+            -5.599999999999994,
+            -1.7999999999999972,
+            7.8480000000000025,
+            -1.7999999999999972,
+            7.8480000000000025,
+            3.799999999999997,
+            3.799999999999997,
+            -9.648,
+            -9.648
+          ],
+          "y": [
+            -0.08979497832424,
+            -0.35951118280988,
+            -0.08275128617133,
+            -1.2471328884106399,
+            -0.18169018645834,
+            -0.35662616754890997,
+            -2.0614816692081197,
+            -1.26467078751149,
+            -0.16388532017419,
+            -2.00047145813632,
+            -3.69329593589066,
+            -1.7020600092314202,
+            -3.68953145921881
+          ]
+        },
+        {
+          "name": "worse",
+          "x": [
+            3.59999999999998,
+            3.59999999999998,
+            3.59999999999998
+          ],
+          "y": [
+            0.36597239463513,
+            0.88940816522636,
+            0.8174540656589899
+          ]
+        }
+      ],
+      "xlabel": "Task-aware − baseline actual length (m)",
+      "ylabel": "Task-aware − baseline NMAE (percentage points)",
+      "count_duplicates": true
+    },
+    {
+      "kind": "dots",
+      "title": "Actual recovered structure",
+      "labels": [
+        "Confidence",
+        "Geometry",
+        "Task-aware",
+        "Full"
+      ],
+      "series": [
+        {
+          "name": "Confidence",
+          "y": [
+            0.8974949060722037,
+            null,
+            null,
+            null
+          ],
+          "points": [
+            [
+              0.8815911193339501,
+              0.9133986928104575
+            ],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "name": "Geometry-Topology",
+          "y": [
+            null,
+            0.9035078570435267,
+            null,
+            null
+          ],
+          "points": [
+            [],
+            [
+              0.8936170212765957,
+              0.9133986928104575
+            ],
+            [],
+            []
+          ]
+        },
+        {
+          "name": "Task-aware",
+          "y": [
+            null,
+            null,
+            0.9005013815578652,
+            null
+          ],
+          "points": [
+            [],
+            [],
+            [
+              0.8876040703052729,
+              0.9133986928104575
+            ],
+            []
+          ]
+        },
+        {
+          "name": "FullReconstruction",
+          "y": [
+            null,
+            null,
+            null,
+            0.98
+          ],
+          "points": [
+            [],
+            [],
+            [],
+            [
+              0.96,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Space F1",
+      "legend": false
+    },
+    {
+      "kind": "note",
+      "title": "Measured allocation outcome",
+      "lines": [
+        "64 pairs: 24 improved; 32 equal; 8 worse.",
+        "11 pairs improve error without increasing actual length.",
+        "Actual online evidence queries: 0.",
+        "Two buildings; candidates precomputed; fixed budget cap ≠ equal actual spending."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo",
+      "sha256": "7a80592575ea1e73fccef433d1dcec8981904ddad3a5ff5b3cf4786020c13b7f"
+    },
+    {
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Fragmented/observed.geo",
+      "sha256": "e44bcb590785d704f0218feeeead1aa3c3658fe1268ca48b6f169160625c062e"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/X4_models.json",
+      "sha256": "7084106a4b78857f9d9469881b8b59e488d7a54c8404c204bf1d2ad2504fe4d2"
+    },
+    {
+      "path": "results/final_consolidation/X4_regional_errors.csv",
+      "sha256": "844354efa9ff725287a519c3afedcd704c51ad44f532bf96df1f5db3b87804fd"
+    },
+    {
+      "path": "results/final_consolidation/X4_task_priority_pairs.csv",
+      "sha256": "cf771a8b5924a7bf2c5f4dd4d4828b61b26bb904f5b5b2673cdb0f0530253d02"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/X03.json",
+      "sha256": "49f1ef7fd2cf66a342b44b14b605e1bcb59d21c748de38a302ced16ef9bb6a09"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/X03.json",
+      "sha256": "5e9a49dfdb6c5b3ebd18758b3d51b38d794ee4e91c2f7b96b1fc37936cb43c6b"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

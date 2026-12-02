@@ -1,0 +1,32 @@
+{
+  "figure_id": "E02",
+  "v1_problems": "月总量不足以表现动态误差；需要同一真实峰值周与逐时残差。",
+  "v2_changes": "移除重复年度柱图与密集全年日曲线；保留真实月负荷、参考峰值周逐小时曲线并加入同小时残差；E05 动态/峰值指标移表。",
+  "data_checks": "真实已完成的 8760 小时模拟与保存比较；映射不新建模拟房间；未运行 EnergyPlus。",
+  "remaining_limits": "8760 小时既有流；小时平均功率不等于瞬时设计负荷。",
+  "structural_redesign": true,
+  "scientific_correction": false,
+  "outputs": [
+    "figures/paper_v2/05_energy_performance/E02.png",
+    "figures/paper_v2/05_energy_performance/E02.pdf",
+    "figures/paper_v2/05_energy_performance/E02.svg",
+    "figures/paper_v2/individual_panels/E02/E02_01.png",
+    "figures/paper_v2/individual_panels/E02/E02_01.pdf",
+    "figures/paper_v2/individual_panels/E02/E02_01.svg",
+    "figures/paper_v2/individual_panels/E02/E02_02.png",
+    "figures/paper_v2/individual_panels/E02/E02_02.pdf",
+    "figures/paper_v2/individual_panels/E02/E02_02.svg",
+    "figures/paper_v2/individual_panels/E02/E02_03.png",
+    "figures/paper_v2/individual_panels/E02/E02_03.pdf",
+    "figures/paper_v2/individual_panels/E02/E02_03.svg",
+    "figures/paper_v2/individual_panels/E02/E02_04.png",
+    "figures/paper_v2/individual_panels/E02/E02_04.pdf",
+    "figures/paper_v2/individual_panels/E02/E02_04.svg",
+    "figures/paper_v2/individual_panels/E02/E02_05.png",
+    "figures/paper_v2/individual_panels/E02/E02_05.pdf",
+    "figures/paper_v2/individual_panels/E02/E02_05.svg",
+    "figures/paper_v2/individual_panels/E02/E02_06.png",
+    "figures/paper_v2/individual_panels/E02/E02_06.pdf",
+    "figures/paper_v2/individual_panels/E02/E02_06.svg"
+  ]
+}

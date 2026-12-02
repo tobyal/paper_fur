@@ -1,0 +1,26 @@
+{
+  "figure_id": "S03",
+  "v1_problems": "混合不同模型的工况变化；简单增加误差的表述忽略改善与持平。",
+  "v2_changes": "同建筑、模型、H 条件配对，纵轴直接呈现差异工况−均匀工况；保留改善、相等和恶化，身份存入数据，去除误导性笼统增误差论述。",
+  "data_checks": "从冻结案例、阶段状态、配对成本、空间和模拟记录读取；无新实验或参数调整。",
+  "remaining_limits": "同模型配对显示，不把不同模型/尺度混成相关性结论。",
+  "structural_redesign": true,
+  "scientific_correction": false,
+  "outputs": [
+    "figures/paper_v2/06_task_sufficiency/S03.png",
+    "figures/paper_v2/06_task_sufficiency/S03.pdf",
+    "figures/paper_v2/06_task_sufficiency/S03.svg",
+    "figures/paper_v2/individual_panels/S03/S03_01.png",
+    "figures/paper_v2/individual_panels/S03/S03_01.pdf",
+    "figures/paper_v2/individual_panels/S03/S03_01.svg",
+    "figures/paper_v2/individual_panels/S03/S03_02.png",
+    "figures/paper_v2/individual_panels/S03/S03_02.pdf",
+    "figures/paper_v2/individual_panels/S03/S03_02.svg",
+    "figures/paper_v2/individual_panels/S03/S03_03.png",
+    "figures/paper_v2/individual_panels/S03/S03_03.pdf",
+    "figures/paper_v2/individual_panels/S03/S03_03.svg",
+    "figures/paper_v2/individual_panels/S03/S03_04.png",
+    "figures/paper_v2/individual_panels/S03/S03_04.pdf",
+    "figures/paper_v2/individual_panels/S03/S03_04.svg"
+  ]
+}

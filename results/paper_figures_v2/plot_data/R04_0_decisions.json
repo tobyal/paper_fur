@@ -1,0 +1,433 @@
+[
+  {
+    "candidate_id": 34,
+    "probability": 3.227980696836343e-09,
+    "selected": false,
+    "eligible": true,
+    "sources": [
+      "collinear_gap"
+    ],
+    "features": {
+      "log_length": 2.734367509419583,
+      "relative_length": 0.2596308078540041,
+      "floor_seam": 0.0034722222222225187,
+      "ceiling_seam": 0.0034722222222225187,
+      "dual_seam": 0.0034722222222225187,
+      "endpoint_support": 1.0,
+      "continuation": 0.5000000000000002,
+      "repetition": 0.0034722222222225187,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 0.0,
+      "ccr_boundary": 0.0034722222222225187,
+      "ccr_reliability": 1.0,
+      "potential_split": 1.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 35,
+    "probability": 0.001611691966349217,
+    "selected": false,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey"
+    ],
+    "features": {
+      "log_length": 1.7619873108943849,
+      "relative_length": 0.08697632063109138,
+      "floor_seam": 0.00518242122719742,
+      "ceiling_seam": 0.00518242122719742,
+      "dual_seam": 0.00518242122719742,
+      "endpoint_support": 0.5,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 0.0,
+      "ccr_boundary": 0.00518242122719742,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 36,
+    "probability": 2.9606686765407305e-09,
+    "selected": false,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey"
+    ],
+    "features": {
+      "log_length": 3.5445470832240162,
+      "relative_length": 0.6062379363390997,
+      "floor_seam": 0.000743516535807714,
+      "ceiling_seam": 0.000743516535807714,
+      "dual_seam": 0.000743516535807714,
+      "endpoint_support": 0.5,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 0.000743516535807714,
+      "ccr_boundary": 0.000743516535807714,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 37,
+    "probability": 0.9777899152557765,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey"
+    ],
+    "features": {
+      "log_length": 0.09531017980432616,
+      "relative_length": 0.0018029917212083878,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.24999999999998224,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.5,
+      "continuation": 1.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 0.0,
+      "ccr_boundary": 0.24999999999998224,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 38,
+    "probability": 0.9999999999998455,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey",
+      "opening_host"
+    ],
+    "features": {
+      "log_length": 0.641853886172394,
+      "relative_length": 0.016226925490875233,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 1.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 39,
+    "probability": 0.9727703443448783,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey"
+    ],
+    "features": {
+      "log_length": 1.8405496333974865,
+      "relative_length": 0.09555856122404315,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 0.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 40,
+    "probability": 0.9999999999998985,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey",
+      "opening_host"
+    ],
+    "features": {
+      "log_length": 0.5877866649021214,
+      "relative_length": 0.014423933769666974,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 1.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 41,
+    "probability": 0.9999999613676912,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey"
+    ],
+    "features": {
+      "log_length": 0.09531017980432616,
+      "relative_length": 0.0018029917212083878,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 0.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 42,
+    "probability": 0.9892586208512202,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey"
+    ],
+    "features": {
+      "log_length": 0.09531017980432616,
+      "relative_length": 0.0018029917212083878,
+      "floor_seam": 0.24999999999998224,
+      "ceiling_seam": 0.24999999999998224,
+      "dual_seam": 0.24999999999998224,
+      "endpoint_support": 0.5,
+      "continuation": 1.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 0.0,
+      "ccr_boundary": 0.24999999999998224,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 43,
+    "probability": 0.9999999999998985,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey",
+      "opening_host"
+    ],
+    "features": {
+      "log_length": 0.5877866649021174,
+      "relative_length": 0.014423933769666846,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 1.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 44,
+    "probability": 0.9992654632326644,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey"
+    ],
+    "features": {
+      "log_length": 1.3671115417031166,
+      "relative_length": 0.0527194779281325,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 0.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 45,
+    "probability": 0.9999999999998455,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey",
+      "opening_host"
+    ],
+    "features": {
+      "log_length": 0.6418538861723959,
+      "relative_length": 0.0162269254908753,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 1.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 46,
+    "probability": 0.9999999240380586,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey"
+    ],
+    "features": {
+      "log_length": 0.18232155679395404,
+      "relative_length": 0.0036059834424167114,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 0.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 47,
+    "probability": 0.9999999999998985,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey",
+      "opening_host"
+    ],
+    "features": {
+      "log_length": 0.5877866649021194,
+      "relative_length": 0.01442393376966691,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 1.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 48,
+    "probability": 0.9992654632326644,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey"
+    ],
+    "features": {
+      "log_length": 1.3671115417031166,
+      "relative_length": 0.0527194779281325,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 0.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 49,
+    "probability": 0.9999999999998455,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey",
+      "opening_host"
+    ],
+    "features": {
+      "log_length": 0.641853886172394,
+      "relative_length": 0.016226925490875233,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 1.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  },
+  {
+    "candidate_id": 50,
+    "probability": 0.9999999613676912,
+    "selected": true,
+    "eligible": true,
+    "sources": [
+      "adjacent_storey"
+    ],
+    "features": {
+      "log_length": 0.09531017980432616,
+      "relative_length": 0.0018029917212083878,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8735692471545342,
+      "opening_support": 0.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    }
+  }
+]

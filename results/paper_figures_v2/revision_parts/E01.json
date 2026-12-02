@@ -1,0 +1,32 @@
+{
+  "figure_id": "E01",
+  "v1_problems": "年需求散点缺少近零误差细节；重复条件不应形成独立拟合证据。",
+  "v2_changes": "1:1 图使用相同物理轴范围及等比例坐标；标明独立建筑/重复记录；增加年误差分布，不用 R² 支持泛化。",
+  "data_checks": "真实已完成的 8760 小时模拟与保存比较；映射不新建模拟房间；未运行 EnergyPlus。",
+  "remaining_limits": "三栋建筑、重复条件；Ideal Loads 热需求不是 HVAC 电耗或实测能耗。",
+  "structural_redesign": true,
+  "scientific_correction": false,
+  "outputs": [
+    "figures/paper_v2/05_energy_performance/E01.png",
+    "figures/paper_v2/05_energy_performance/E01.pdf",
+    "figures/paper_v2/05_energy_performance/E01.svg",
+    "figures/paper_v2/individual_panels/E01/E01_01.png",
+    "figures/paper_v2/individual_panels/E01/E01_01.pdf",
+    "figures/paper_v2/individual_panels/E01/E01_01.svg",
+    "figures/paper_v2/individual_panels/E01/E01_02.png",
+    "figures/paper_v2/individual_panels/E01/E01_02.pdf",
+    "figures/paper_v2/individual_panels/E01/E01_02.svg",
+    "figures/paper_v2/individual_panels/E01/E01_03.png",
+    "figures/paper_v2/individual_panels/E01/E01_03.pdf",
+    "figures/paper_v2/individual_panels/E01/E01_03.svg",
+    "figures/paper_v2/individual_panels/E01/E01_04.png",
+    "figures/paper_v2/individual_panels/E01/E01_04.pdf",
+    "figures/paper_v2/individual_panels/E01/E01_04.svg",
+    "figures/paper_v2/individual_panels/E01/E01_05.png",
+    "figures/paper_v2/individual_panels/E01/E01_05.pdf",
+    "figures/paper_v2/individual_panels/E01/E01_05.svg",
+    "figures/paper_v2/individual_panels/E01/E01_06.png",
+    "figures/paper_v2/individual_panels/E01/E01_06.pdf",
+    "figures/paper_v2/individual_panels/E01/E01_06.svg"
+  ]
+}

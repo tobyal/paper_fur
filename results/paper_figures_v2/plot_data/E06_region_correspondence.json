@@ -1,0 +1,278 @@
+[
+  {
+    "case_id": "1196_26_63_131_358",
+    "candidate_fragment_m": 0.10000000000000142,
+    "candidate_id": 37,
+    "probability": 0.9777899152557765,
+    "selected": true,
+    "reference_ids": [
+      "Room_1695_487c4a90",
+      "Room_1706_11d21149"
+    ],
+    "correspondence": [
+      {
+        "role": "Observed-Partial",
+        "regime": "differential",
+        "reference_zone": "Room_1695_487c4a90",
+        "channel": "cooling",
+        "reference_kwh": 54599.441210746845,
+        "crosswalk_predicted_kwh": 53404.28230657349,
+        "hourly_mae_kwh": 0.813177854965914,
+        "hourly_rmse_kwh": 1.7388741936108174,
+        "reference_peak_hourly_kw": 101.55542193074383,
+        "predicted_peak_hourly_kw": 95.84920297943546,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "Observed-Partial",
+        "regime": "differential",
+        "reference_zone": "Room_1706_11d21149",
+        "channel": "cooling",
+        "reference_kwh": 11154.716977266615,
+        "crosswalk_predicted_kwh": 11867.618290349666,
+        "hourly_mae_kwh": 0.7152570859914353,
+        "hourly_rmse_kwh": 1.7244033426301575,
+        "reference_peak_hourly_kw": 25.41646858118519,
+        "predicted_peak_hourly_kw": 21.299822884318996,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "CCR-Full",
+        "regime": "differential",
+        "reference_zone": "Room_1695_487c4a90",
+        "channel": "cooling",
+        "reference_kwh": 54599.441210746845,
+        "crosswalk_predicted_kwh": 54377.01296908805,
+        "hourly_mae_kwh": 0.8218589340118572,
+        "hourly_rmse_kwh": 1.752460784754625,
+        "reference_peak_hourly_kw": 101.55542193074383,
+        "predicted_peak_hourly_kw": 95.71234381028583,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "CCR-Full",
+        "regime": "differential",
+        "reference_zone": "Room_1706_11d21149",
+        "channel": "cooling",
+        "reference_kwh": 11154.716977266615,
+        "crosswalk_predicted_kwh": 12083.780659797349,
+        "hourly_mae_kwh": 0.7154631754405898,
+        "hourly_rmse_kwh": 1.7292895543604083,
+        "reference_peak_hourly_kw": 25.41646858118519,
+        "predicted_peak_hourly_kw": 21.269409735619078,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "Integrated-EGKR",
+        "regime": "differential",
+        "reference_zone": "Room_1695_487c4a90",
+        "channel": "cooling",
+        "reference_kwh": 54599.441210746845,
+        "crosswalk_predicted_kwh": 53501.12180074902,
+        "hourly_mae_kwh": 0.12693909911921275,
+        "hourly_rmse_kwh": 0.3174025238627908,
+        "reference_peak_hourly_kw": 101.55542193074383,
+        "predicted_peak_hourly_kw": 94.91601408783777,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "Integrated-EGKR",
+        "regime": "differential",
+        "reference_zone": "Room_1706_11d21149",
+        "channel": "cooling",
+        "reference_kwh": 11154.716977266615,
+        "crosswalk_predicted_kwh": 12846.494117122835,
+        "hourly_mae_kwh": 0.19336518826741875,
+        "hourly_rmse_kwh": 0.47405213060846424,
+        "reference_peak_hourly_kw": 25.41646858118519,
+        "predicted_peak_hourly_kw": 25.93073132127719,
+        "overlap_coverage": 1.0
+      }
+    ],
+    "not_single_wall_causal": true
+  },
+  {
+    "case_id": "2193_19_54_128_409",
+    "candidate_fragment_m": 0.09999999999999432,
+    "candidate_id": 77,
+    "probability": 0.9775783615245762,
+    "selected": true,
+    "reference_ids": [
+      "Room_2111_8d50c499",
+      "Room_2122_ebaf6cae"
+    ],
+    "correspondence": [
+      {
+        "role": "Observed-Partial",
+        "regime": "differential",
+        "reference_zone": "Room_2111_8d50c499",
+        "channel": "cooling",
+        "reference_kwh": 30270.187833784534,
+        "crosswalk_predicted_kwh": 32304.81476924804,
+        "hourly_mae_kwh": 1.8003519631433855,
+        "hourly_rmse_kwh": 3.7899282699233905,
+        "reference_peak_hourly_kw": 33.109013037560025,
+        "predicted_peak_hourly_kw": 42.34340312061139,
+        "overlap_coverage": 0.9999999999999999
+      },
+      {
+        "role": "Observed-Partial",
+        "regime": "differential",
+        "reference_zone": "Room_2122_ebaf6cae",
+        "channel": "cooling",
+        "reference_kwh": 4057.389573490722,
+        "crosswalk_predicted_kwh": 11075.936492313616,
+        "hourly_mae_kwh": 0.8525043120755804,
+        "hourly_rmse_kwh": 2.1463199444151106,
+        "reference_peak_hourly_kw": 7.823423990875058,
+        "predicted_peak_hourly_kw": 14.51773821278105,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "CCR-Full",
+        "regime": "differential",
+        "reference_zone": "Room_2111_8d50c499",
+        "channel": "cooling",
+        "reference_kwh": 30270.187833784534,
+        "crosswalk_predicted_kwh": 0.0,
+        "hourly_mae_kwh": 3.4555008942676406,
+        "hourly_rmse_kwh": 7.194648202515239,
+        "reference_peak_hourly_kw": 33.109013037560025,
+        "predicted_peak_hourly_kw": 0.0,
+        "overlap_coverage": 0.0
+      },
+      {
+        "role": "CCR-Full",
+        "regime": "differential",
+        "reference_zone": "Room_2122_ebaf6cae",
+        "channel": "cooling",
+        "reference_kwh": 4057.389573490722,
+        "crosswalk_predicted_kwh": 0.0,
+        "hourly_mae_kwh": 0.46317232574094996,
+        "hourly_rmse_kwh": 1.2863782005631337,
+        "reference_peak_hourly_kw": 7.823423990875058,
+        "predicted_peak_hourly_kw": 0.0,
+        "overlap_coverage": 0.0
+      },
+      {
+        "role": "Integrated-EGKR",
+        "regime": "differential",
+        "reference_zone": "Room_2111_8d50c499",
+        "channel": "cooling",
+        "reference_kwh": 30270.187833784534,
+        "crosswalk_predicted_kwh": 30135.45745500779,
+        "hourly_mae_kwh": 0.03939644503829104,
+        "hourly_rmse_kwh": 0.099023405209996,
+        "reference_peak_hourly_kw": 33.109013037560025,
+        "predicted_peak_hourly_kw": 33.382208324704436,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "Integrated-EGKR",
+        "regime": "differential",
+        "reference_zone": "Room_2122_ebaf6cae",
+        "channel": "cooling",
+        "reference_kwh": 4057.389573490722,
+        "crosswalk_predicted_kwh": 4052.2806650020857,
+        "hourly_mae_kwh": 0.0006727682880529066,
+        "hourly_rmse_kwh": 0.0015240650076701852,
+        "reference_peak_hourly_kw": 7.823423990875058,
+        "predicted_peak_hourly_kw": 7.820165618253309,
+        "overlap_coverage": 1.0
+      }
+    ],
+    "not_single_wall_causal": true
+  },
+  {
+    "case_id": "5914_33_53_142_380",
+    "candidate_fragment_m": 0.09999999999999432,
+    "candidate_id": 82,
+    "probability": 0.9904569138310005,
+    "selected": true,
+    "reference_ids": [
+      "Room_2161_f3f2ec08",
+      "Room_2176_a823b814"
+    ],
+    "correspondence": [
+      {
+        "role": "Observed-Partial",
+        "regime": "differential",
+        "reference_zone": "Room_2161_f3f2ec08",
+        "channel": "cooling",
+        "reference_kwh": 28675.57015681675,
+        "crosswalk_predicted_kwh": 20671.482937637807,
+        "hourly_mae_kwh": 0.9167689146199748,
+        "hourly_rmse_kwh": 2.056156216215333,
+        "reference_peak_hourly_kw": 48.17408485508995,
+        "predicted_peak_hourly_kw": 35.10421933115514,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "Observed-Partial",
+        "regime": "differential",
+        "reference_zone": "Room_2176_a823b814",
+        "channel": "cooling",
+        "reference_kwh": 4845.772467413521,
+        "crosswalk_predicted_kwh": 12396.691416874237,
+        "hourly_mae_kwh": 0.8620882787505303,
+        "hourly_rmse_kwh": 2.0040559475757997,
+        "reference_peak_hourly_kw": 13.103412909925936,
+        "predicted_peak_hourly_kw": 21.052005595895125,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "CCR-Full",
+        "regime": "differential",
+        "reference_zone": "Room_2161_f3f2ec08",
+        "channel": "cooling",
+        "reference_kwh": 28675.57015681675,
+        "crosswalk_predicted_kwh": 20617.169270455306,
+        "hourly_mae_kwh": 0.9226184568495398,
+        "hourly_rmse_kwh": 2.0658319277672827,
+        "reference_peak_hourly_kw": 48.17408485508995,
+        "predicted_peak_hourly_kw": 35.06386410041145,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "CCR-Full",
+        "regime": "differential",
+        "reference_zone": "Room_2176_a823b814",
+        "channel": "cooling",
+        "reference_kwh": 4845.772467413521,
+        "crosswalk_predicted_kwh": 12364.119502521915,
+        "hourly_mae_kwh": 0.8583705558034134,
+        "hourly_rmse_kwh": 1.9973570728197891,
+        "reference_peak_hourly_kw": 13.103412909925936,
+        "predicted_peak_hourly_kw": 21.027804557967873,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "Integrated-EGKR",
+        "regime": "differential",
+        "reference_zone": "Room_2161_f3f2ec08",
+        "channel": "cooling",
+        "reference_kwh": 28675.57015681675,
+        "crosswalk_predicted_kwh": 28845.94142671368,
+        "hourly_mae_kwh": 0.038551750321454026,
+        "hourly_rmse_kwh": 0.20136670012794994,
+        "reference_peak_hourly_kw": 48.17408485508995,
+        "predicted_peak_hourly_kw": 45.00436976787638,
+        "overlap_coverage": 1.0
+      },
+      {
+        "role": "Integrated-EGKR",
+        "regime": "differential",
+        "reference_zone": "Room_2176_a823b814",
+        "channel": "cooling",
+        "reference_kwh": 4845.772467413521,
+        "crosswalk_predicted_kwh": 4841.03725253376,
+        "hourly_mae_kwh": 0.0069517289760786805,
+        "hourly_rmse_kwh": 0.07441105756859517,
+        "reference_peak_hourly_kw": 13.103412909925936,
+        "predicted_peak_hourly_kw": 12.79624499068474,
+        "overlap_coverage": 1.0
+      }
+    ],
+    "not_single_wall_causal": true
+  }
+]

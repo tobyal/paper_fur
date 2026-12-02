@@ -1,0 +1,23 @@
+% Requires booktabs, longtable and array. Wide audit tables may be placed in landscape.
+\begin{longtable}{lllllllllllll}
+\caption{Building means within each fixed condition. Clean missing-wall recall is NA. Full-V4 and Integrated-EGKR are exactly equivalent frozen architectures.}\label{tab:T02}\\
+\toprule
+\shortstack{variant} & \shortstack{condition} & \shortstack{method} & \shortstack{buildings} & \shortstack{records} & \shortstack{space\\f1} & \shortstack{space\\f1\\n} & \shortstack{adjacency\\f1} & \shortstack{adjacency\\f1\\n} & \shortstack{missing\\wall\\recall} & \shortstack{missing\\wall\\recall\\n} & \shortstack{false\\added\\wall\\area\\m2} & \shortstack{false\\added\\wall\\area\\m2\\n}\\
+\midrule\endhead
+Clean & H0 & CCR-Full & 12 & 12 & 0.99731 & 12 & 0.9939 & 12 & NA & 0 & 0 & 12\\
+Clean & H0 & Full-V4 & 12 & 12 & 0.99577 & 12 & 0.98943 & 12 & NA & 0 & 59.132 & 12\\
+Clean & H0 & GeometryEvidence & 12 & 12 & 0.99577 & 12 & 0.98943 & 12 & NA & 0 & 53.865 & 12\\
+Clean & H0 & Integrated-EGKR & 12 & 12 & 0.99577 & 12 & 0.98943 & 12 & NA & 0 & 59.132 & 12\\
+Clean & H3 & CCR-Full & 12 & 12 & 0.99506 & 12 & 0.98254 & 12 & NA & 0 & 0 & 12\\
+Clean & H3 & Full-V4 & 12 & 12 & 0.99577 & 12 & 0.98943 & 12 & NA & 0 & 46.858 & 12\\
+Clean & H3 & GeometryEvidence & 12 & 12 & 0.99352 & 12 & 0.97807 & 12 & NA & 0 & 44.834 & 12\\
+Clean & H3 & Integrated-EGKR & 12 & 12 & 0.99577 & 12 & 0.98943 & 12 & NA & 0 & 46.858 & 12\\
+Missing & H0 & CCR-Full & 11 & 11 & 0.78365 & 11 & 0.55065 & 11 & 0 & 11 & 0 & 11\\
+Missing & H0 & Full-V4 & 11 & 11 & 0.99246 & 11 & 0.98251 & 11 & 0.99765 & 11 & 65.968 & 11\\
+Missing & H0 & GeometryEvidence & 11 & 11 & 0.99001 & 11 & 0.96952 & 11 & 0.99579 & 11 & 62.552 & 11\\
+Missing & H0 & Integrated-EGKR & 11 & 11 & 0.99246 & 11 & 0.98251 & 11 & 0.99765 & 11 & 65.968 & 11\\
+Missing & H3 & CCR-Full & 11 & 11 & 0.78365 & 11 & 0.55065 & 11 & 0 & 11 & 0 & 11\\
+Missing & H3 & Full-V4 & 11 & 11 & 0.97218 & 11 & 0.93842 & 11 & 0.91794 & 11 & 51.118 & 11\\
+Missing & H3 & GeometryEvidence & 11 & 11 & 0.7916 & 11 & 0.54917 & 11 & 0.28323 & 11 & 48.909 & 11\\
+Missing & H3 & Integrated-EGKR & 11 & 11 & 0.97218 & 11 & 0.93842 & 11 & 0.91794 & 11 & 51.118 & 11\\
+\bottomrule\end{longtable}

@@ -1,0 +1,306 @@
+{
+  "figure_id": "L02",
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "panels": [
+    {
+      "kind": "dots",
+      "title": "Cooling / Building annual error (%)",
+      "labels": [
+        "uniform",
+        "differential"
+      ],
+      "series": [
+        {
+          "name": "Reconstructed vs Partitioned",
+          "y": [
+            0.10187711101313984,
+            16.11375411610163
+          ],
+          "points": [
+            [
+              0.10935700943233602,
+              0.09439721259394365
+            ],
+            [
+              15.166027703823609,
+              17.061480528379658
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Building annual error (%)"
+    },
+    {
+      "kind": "dots",
+      "title": "Cooling / Zone annual NMAE (%)",
+      "labels": [
+        "uniform",
+        "differential"
+      ],
+      "series": [
+        {
+          "name": "Reconstructed vs Partitioned",
+          "y": [
+            1.022740947534758,
+            62.202924121996325
+          ],
+          "points": [
+            [
+              1.287157840937991,
+              0.7583240541315248
+            ],
+            [
+              63.35640799334292,
+              61.04944025064973
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Zone annual NMAE (%)"
+    },
+    {
+      "kind": "line",
+      "title": "identifiability_00 / differential cooling",
+      "series": [
+        {
+          "name": "Reference-Open",
+          "x": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "y": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.8782548148773167,
+            2.868304909260781,
+            4.256128564952774,
+            3.4861760470519196,
+            0.8446493828707139,
+            0.03289361010412135,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "Reference-Partitioned",
+          "x": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "y": [
+            0.0,
+            0.0,
+            0.0008823441618888606,
+            0.3050433754688566,
+            1.3221051091960523,
+            3.081031502163393,
+            4.3813283076079585,
+            3.668011830884692,
+            1.3420729781590037,
+            0.4767121983039547,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "xlabel": "Month",
+      "ylabel": "Actual cooling demand (MWh)"
+    },
+    {
+      "kind": "line",
+      "title": "identifiability_01 / differential cooling",
+      "series": [
+        {
+          "name": "Reference-Open",
+          "x": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "y": [
+            0.0,
+            0.0,
+            0.0,
+            0.0006051095415247325,
+            1.1581275946706822,
+            3.6617500611889144,
+            5.408607547894459,
+            4.460730561621924,
+            1.1253548139733078,
+            0.05092354091527258,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "Reference-Partitioned",
+          "x": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "y": [
+            0.0,
+            0.0,
+            0.0004455686612256855,
+            0.4254300762137662,
+            1.8140133532659017,
+            4.002883823339064,
+            5.589791247856876,
+            4.791458128771812,
+            1.8525520887711333,
+            0.6533780330917931,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "xlabel": "Month",
+      "ylabel": "Actual cooling demand (MWh)"
+    },
+    {
+      "kind": "spatial",
+      "title": "identifiability_00 / mapped cooling discrepancy",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "thermal": true,
+      "z": 0,
+      "values": {
+        "reference_0_0": 2.8663858575178183,
+        "reference_0_1": 1.6360967670840587,
+        "reference_1_0": 2.8567955403537297,
+        "reference_1_1": 1.8763043139649958
+      },
+      "unit": "Annual cooling error (MWh)",
+      "case_id": "identifiability_00",
+      "clim": [
+        0,
+        3.789097038752735
+      ],
+      "labels": true
+    },
+    {
+      "kind": "spatial",
+      "title": "identifiability_01 / mapped cooling discrepancy",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "thermal": true,
+      "z": 0,
+      "values": {
+        "reference_0_0": 3.789097038752735,
+        "reference_0_1": 1.858317758655972,
+        "reference_1_0": 3.68219391210681,
+        "reference_1_1": 2.34912010204331
+      },
+      "unit": "Annual cooling error (MWh)",
+      "case_id": "identifiability_01",
+      "clim": [
+        0,
+        3.789097038752735
+      ],
+      "labels": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+      "sha256": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/paper_validation/energy_cache/1631254b9b1cb7bc3d6aa567939dcbfe9b4b7a90ce2e96ee626a4c39f74455c1/hourly.csv",
+      "sha256": "d9980b30117f670ecb325c72df83d63b527abf89f71b97e55b91a0874673f24f"
+    },
+    {
+      "path": "experiments/paper_validation/energy_cache/23bdcd67a259897c3edaa4177c9106fe8aff44912912664d4ab7191f2c112af8/hourly.csv",
+      "sha256": "568e2dc4e19abbac37b199a7f202a0a80346d88d3908823d0edad47d50c1cac2"
+    },
+    {
+      "path": "experiments/paper_validation/energy_cache/90e5ab32122e8f19d0538d26b357370c41c6fa67efe433a1306b597b2cee021f/hourly.csv",
+      "sha256": "47b9b2c9958c082b646dd429867fff7dfb2becfa51e606b828dd9975f51ab66e"
+    },
+    {
+      "path": "experiments/paper_validation/energy_cache/f003aeb2b3593b67d5f8d24db136027684206d329f2501811be813a0a10b183b/hourly.csv",
+      "sha256": "54b8b7b9ebdb373dd606134ed287ead8a37121a5f44a7ec03b0bde8da58295ac"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+      "sha256": "ffd0b37149882b42bf0b153f108531527c11c3f9228a98cdf93add7c3442c386"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "sha256": "008c49c63380a4b902e9f00bec50bbc924d4b3cc8cd06b9955e95a307a4ad4a3"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "sha256": "0d9c9ae846f0ee5345f35aa925d13b061da5cea180a29c7283d4ade6bf530dc8"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C4_reused_evidence.json",
+      "sha256": "edb460e8f7d6be78393dcd7cf61204f532676fabd8dfbd37cb1435ccb2d1f8fa"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/L02.json",
+      "sha256": "4f539340e78be87ed4458c4ec68e5ac47204843fdbd46237d12b0b36333d4d1e"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/L02.json",
+      "sha256": "e8a035b87d962c370b5ed70b35b1d0c7c7369f4bb0a9acc0146b42d1ced2888f"
+    },
+    {
+      "path": "results/paper_validation/compact/task_models.json",
+      "sha256": "58463fcfe427bf77fc22087ec7b976363e08aa6491d6ff74e032e13db190e787"
+    },
+    {
+      "path": "results/paper_validation/compact/task_sufficiency_cases.json",
+      "sha256": "6e9d96e5d5af8c592c5ad8f47e41d5f089aeea8545b94091a331d5db59f32886"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

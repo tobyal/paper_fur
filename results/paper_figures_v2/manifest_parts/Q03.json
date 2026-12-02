@@ -1,0 +1,51 @@
+{
+  "figure_id": "Q03",
+  "title": "Horizontal representation and recovery",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "C1 / Paper E1",
+  "source_files": [
+    "results/final_consolidation/C1_cases.json",
+    "results/final_consolidation/X2_historical.json",
+    "results/paper_figures_v1/manifest_parts/Q03.json",
+    "results/paper_figures_v1/plot_data/Q03.json",
+    "results/paper_validation/compact/e1_independent_cases.json",
+    "results/v4/tables/candidate_pool_cases.csv"
+  ],
+  "source_cases": [],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "plot_data_path": "results/paper_figures_v2/plot_data/Q03.json",
+  "generation_script": "scripts/paper_figures_v2/build_all.py",
+  "output_paths": [
+    "figures/paper_v2/03_recoverability_analysis/Q03.png",
+    "figures/paper_v2/03_recoverability_analysis/Q03.pdf",
+    "figures/paper_v2/03_recoverability_analysis/Q03.svg",
+    "figures/paper_v2/individual_panels/Q03/Q03_01.png",
+    "figures/paper_v2/individual_panels/Q03/Q03_01.pdf",
+    "figures/paper_v2/individual_panels/Q03/Q03_01.svg",
+    "figures/paper_v2/individual_panels/Q03/Q03_02.png",
+    "figures/paper_v2/individual_panels/Q03/Q03_02.pdf",
+    "figures/paper_v2/individual_panels/Q03/Q03_02.svg",
+    "figures/paper_v2/individual_panels/Q03/Q03_03.png",
+    "figures/paper_v2/individual_panels/Q03/Q03_03.pdf",
+    "figures/paper_v2/individual_panels/Q03/Q03_03.svg",
+    "figures/paper_v2/individual_panels/Q03/Q03_04.png",
+    "figures/paper_v2/individual_panels/Q03/Q03_04.pdf",
+    "figures/paper_v2/individual_panels/Q03/Q03_04.svg"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Horizontal representation affects evidence use and final reconstruction.",
+  "interpretation_limit": "原实验配置有差别，不能推成纯知识约束因果效果。",
+  "generation_status": "complete",
+  "caption": "Historical H3-minus-H0 within-building differences are shown separately for GeometryEvidence and frozen Full-V4, with a separate candidate-coverage contrast. New Paper protocol results are kept in Q05. Different scoring configurations are not interpreted as a pure knowledge-constraint effect.",
+  "panel_count": 4,
+  "panel_captions": [
+    "Missing-wall recall / same-building H3 − H0. ",
+    "Space F1 / same-building H3 − H0. ",
+    "Adjacency F1 / same-building H3 − H0. ",
+    "Candidate coverage / H3 − H0. "
+  ],
+  "width_mm": 213.35999999999999,
+  "height_mm": 201.16799999999998
+}

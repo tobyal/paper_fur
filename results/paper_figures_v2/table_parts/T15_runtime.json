@@ -1,0 +1,18 @@
+{
+  "table_id": "T15_runtime",
+  "title": "Matched runtime and recomputation scope",
+  "rows": 9,
+  "caption": "Recorded shared-server timing; conservative whole-building recomputation. Memory unmeasured (NA); no incremental speedup or controlled scaling claim.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/X3_revisions.json",
+      "sha256": "fa38af5e64634b3ef14901af3f24b0af1930b208080746c029a4795b5226ed82"
+    }
+  ],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "outputs": [
+    "results/paper_figures_v2/tables/T15_runtime.csv",
+    "results/paper_figures_v2/tables/T15_runtime.md",
+    "results/paper_figures_v2/tables/T15_runtime.tex"
+  ]
+}

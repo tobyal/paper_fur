@@ -1,0 +1,51 @@
+{
+  "figure_id": "S03",
+  "title": "Operating-regime sensitivity",
+  "priority": "P0",
+  "contribution": "Task sufficiency",
+  "experiment": "C3",
+  "source_files": [
+    "configs/final_consolidation/core_inputs.json",
+    "configs/final_consolidation/protocol.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/paper_figures_v1/manifest_parts/S03.json",
+    "results/paper_figures_v1/plot_data/S03.json"
+  ],
+  "source_cases": [],
+  "source_commit": "d909132c5c9d25c7f37c2208c1c4fe1c486b4d04",
+  "plot_data_path": "results/paper_figures_v2/plot_data/S03.json",
+  "generation_script": "scripts/paper_figures_v2/build_all.py",
+  "output_paths": [
+    "figures/paper_v2/06_task_sufficiency/S03.png",
+    "figures/paper_v2/06_task_sufficiency/S03.pdf",
+    "figures/paper_v2/06_task_sufficiency/S03.svg",
+    "figures/paper_v2/individual_panels/S03/S03_01.png",
+    "figures/paper_v2/individual_panels/S03/S03_01.pdf",
+    "figures/paper_v2/individual_panels/S03/S03_01.svg",
+    "figures/paper_v2/individual_panels/S03/S03_02.png",
+    "figures/paper_v2/individual_panels/S03/S03_02.pdf",
+    "figures/paper_v2/individual_panels/S03/S03_02.svg",
+    "figures/paper_v2/individual_panels/S03/S03_03.png",
+    "figures/paper_v2/individual_panels/S03/S03_03.pdf",
+    "figures/paper_v2/individual_panels/S03/S03_03.svg",
+    "figures/paper_v2/individual_panels/S03/S03_04.png",
+    "figures/paper_v2/individual_panels/S03/S03_04.pdf",
+    "figures/paper_v2/individual_panels/S03/S03_04.svg"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Operating assumptions alter the task impact of geometric loss.",
+  "interpretation_limit": "同模型配对显示，不把不同模型/尺度混成相关性结论。",
+  "generation_status": "complete",
+  "caption": "Each difference compares uniform and differential operation for the same building, physical model, H condition, channel and scale. Negative values denote improved error under differential operation; positive values denote worsening. Equal and adverse outcomes are retained. No universal increase in error is asserted.",
+  "panel_count": 4,
+  "panel_captions": [
+    "Building error / heating\nNegative = differential error improves; ○1196 □2193 △5914. ",
+    "Building error / cooling\nNegative = differential error improves; ○1196 □2193 △5914. ",
+    "Zone NMAE / heating\nNegative = differential error improves; ○1196 □2193 △5914. ",
+    "Zone NMAE / cooling\nNegative = differential error improves; ○1196 □2193 △5914. "
+  ],
+  "width_mm": 213.35999999999999,
+  "height_mm": 201.16799999999998
+}
