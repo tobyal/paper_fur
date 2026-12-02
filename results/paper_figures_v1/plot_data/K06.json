@@ -1,0 +1,97 @@
+{
+  "figure_id": "K06",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "geom3d",
+      "title": "AddDirectWall / actual edited observation",
+      "path": "experiments/final_consolidation/X3/1196_26_63_131_358__missing_interior_L3_S31__H3/AddDirectWall/observed.geo",
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "note",
+      "title": "AddDirectWall / recorded state",
+      "lines": [
+        "Invalidated objects: 36",
+        "Physically unchanged storeys: 5",
+        "Full / dependency IDF equal: True",
+        "NoUpdate IDF equal: True",
+        "Scope: conservative whole-building recomputation."
+      ]
+    },
+    {
+      "kind": "geom3d",
+      "title": "ChangeCrossStoreyCorrespondence / actual edited observation",
+      "path": "experiments/final_consolidation/X3/1196_26_63_131_358__missing_interior_L3_S31__H3/ChangeCrossStoreyCorrespondence/observed.geo",
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "note",
+      "title": "ChangeCrossStoreyCorrespondence / recorded state",
+      "lines": [
+        "Invalidated objects: 36",
+        "Physically unchanged storeys: 5",
+        "Full / dependency IDF equal: True",
+        "NoUpdate IDF equal: False",
+        "Scope: conservative whole-building recomputation."
+      ]
+    },
+    {
+      "kind": "geom3d",
+      "title": "WithdrawEvidenceSupport / actual edited observation",
+      "path": "experiments/final_consolidation/X3/1196_26_63_131_358__missing_interior_L3_S31__H3/WithdrawEvidenceSupport/observed.geo",
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "note",
+      "title": "WithdrawEvidenceSupport / recorded state",
+      "lines": [
+        "Invalidated objects: 36",
+        "Physically unchanged storeys: 6",
+        "Full / dependency IDF equal: True",
+        "NoUpdate IDF equal: True",
+        "Scope: conservative whole-building recomputation."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "experiments/final_consolidation/X3/1196_26_63_131_358__missing_interior_L3_S31__H3/AddDirectWall/observed.geo",
+      "sha256": "acee04e5d81902fba4f5427940ac70e53f4bd4252d60e01ec70f8a2b4d534828"
+    },
+    {
+      "path": "experiments/final_consolidation/X3/1196_26_63_131_358__missing_interior_L3_S31__H3/ChangeCrossStoreyCorrespondence/observed.geo",
+      "sha256": "1e1d70f3befee04d3438f254841eb0547b9afca9314f1abfcbc7859ddb1a0a7a"
+    },
+    {
+      "path": "experiments/final_consolidation/X3/1196_26_63_131_358__missing_interior_L3_S31__H3/WithdrawEvidenceSupport/observed.geo",
+      "sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "2f81911cfb8d3f2f1ba2aae651956753b0cacc1e4e35f3eb074cc23f3fb93715"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "99fe706011dacb394110d8a41dc0526230360b7d6114a254226693150a36fe61"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "967fe3e2c491dea1fb8b3719739f96e175ed29adf3918cfb91bd8a48772dad09"
+    },
+    {
+      "path": "results/final_consolidation/C2_knowledge_checks.json",
+      "sha256": "dcc091d62dae9b214145e8348cf3342378365c945d0bd47283e5e0e418f86830"
+    },
+    {
+      "path": "results/final_consolidation/C3_local_knowledge_performance_traces.json",
+      "sha256": "49b3b70b08b5295a09e5646ee526d6f27b58bd407c5ac8341f18c3d92f5bd604"
+    },
+    {
+      "path": "results/final_consolidation/X3_revisions.json",
+      "sha256": "fa38af5e64634b3ef14901af3f24b0af1930b208080746c029a4795b5226ed82"
+    }
+  ],
+  "selection_rule": "All three events on the first C3 building.",
+  "statistical_unit": "building"
+}

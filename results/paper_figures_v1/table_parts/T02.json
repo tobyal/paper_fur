@@ -1,0 +1,18 @@
+{
+  "table_id": "T02",
+  "title": "C1 structural performance",
+  "rows": 16,
+  "caption": "Building means within each fixed condition. Clean missing-wall recall is NA. Full-V4 and Integrated-EGKR are exactly equivalent frozen architectures.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C1_cases.json",
+      "sha256": "24287fa5a8b5d8bac377e84a6ccf42386269b720fb22d2b6b49b4460b4658986"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T02.csv",
+    "results/paper_figures_v1/tables/T02.md",
+    "results/paper_figures_v1/tables/T02.tex"
+  ]
+}

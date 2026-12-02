@@ -1,0 +1,38 @@
+{
+  "figure_id": "S04",
+  "title": "Sensitivity to the existing task thresholds",
+  "priority": "P1",
+  "contribution": "Task sufficiency",
+  "experiment": "C3",
+  "source_files": [
+    "results/final_consolidation/C3_comparisons.json"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/S04.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/06_task_sufficiency/S04.png",
+    "figures/paper_v1/06_task_sufficiency/S04.pdf",
+    "figures/paper_v1/06_task_sufficiency/S04.svg",
+    "figures/paper_v1/individual_panels/S04/S04_01.png",
+    "figures/paper_v1/individual_panels/S04/S04_02.png",
+    "figures/paper_v1/individual_panels/S04/S04_03.png",
+    "figures/paper_v1/individual_panels/S04/S04_04.png"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Task sufficiency is conditional on tolerance choice.",
+  "interpretation_limit": "Descriptive counts, not independent-case confidence intervals.",
+  "generation_status": "complete",
+  "caption": "Passing counts at the already configured tolerance values; no new favorable threshold was selected. Each method/channel/scale has twelve repeated records from three buildings. Lines connect the discrete evaluated tolerances only.",
+  "panel_count": 4,
+  "panel_captions": [
+    "Building / heating. ",
+    "Building / cooling. ",
+    "Zone / heating. ",
+    "Zone / cooling. "
+  ],
+  "width_mm": 181.864,
+  "height_mm": 170.688
+}

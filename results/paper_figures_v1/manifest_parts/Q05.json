@@ -1,0 +1,45 @@
+{
+  "figure_id": "Q05",
+  "title": "Candidate availability and actual recovery",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "X2 / Paper E1",
+  "source_files": [
+    "results/final_consolidation/C1_cases.json",
+    "results/final_consolidation/X2_historical.json",
+    "results/paper_validation/compact/e1_independent_cases.json",
+    "results/v4/tables/candidate_pool_cases.csv"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/Q05.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/03_recoverability_analysis/Q05.png",
+    "figures/paper_v1/03_recoverability_analysis/Q05.pdf",
+    "figures/paper_v1/03_recoverability_analysis/Q05.svg",
+    "figures/paper_v1/individual_panels/Q05/Q05_01.png",
+    "figures/paper_v1/individual_panels/Q05/Q05_02.png",
+    "figures/paper_v1/individual_panels/Q05/Q05_03.png",
+    "figures/paper_v1/individual_panels/Q05/Q05_04.png",
+    "figures/paper_v1/individual_panels/Q05/Q05_05.png",
+    "figures/paper_v1/individual_panels/Q05/Q05_06.png"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Candidate availability and successful inference are different stages.",
+  "interpretation_limit": "No pooled regression, causal fit or inflated independent sample count.",
+  "generation_status": "complete",
+  "caption": "Historical and new protocols occupy separate panels. Every dot is a building-condition observation; overlapping observations are retained in plot data. New actual R3 has complete candidate coverage yet zero true missing-wall recovery.",
+  "panel_count": 6,
+  "panel_captions": [
+    "Historical X2 / Missing-wall recall. ",
+    "Historical X2 / Space F1. ",
+    "Historical X2 / Adjacency F1. ",
+    "New Paper / Missing-wall recall. ",
+    "New Paper / Space F1. ",
+    "New Paper / Separation recovery. "
+  ],
+  "width_mm": 272.796,
+  "height_mm": 170.688
+}

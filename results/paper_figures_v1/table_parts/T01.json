@@ -1,0 +1,18 @@
+{
+  "table_id": "T01",
+  "title": "Dataset and protocol inventory",
+  "rows": 10,
+  "caption": "Unique buildings, grouped once by cohort and recorded family. Experiment subsets overlap and must not be added. Public cases have no independent structural reference.",
+  "source_files": [
+    {
+      "path": "results/paper_figures_v1/plot_data/dataset_inventory.json",
+      "sha256": "e3ebfd723371f770bb8fb1576c8ca659b87d4a5d8ae7f4db6e3b1ea0a07229bb"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T01.csv",
+    "results/paper_figures_v1/tables/T01.md",
+    "results/paper_figures_v1/tables/T01.tex"
+  ]
+}

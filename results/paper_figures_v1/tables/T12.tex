@@ -1,0 +1,24 @@
+% Requires booktabs, longtable and array. Wide audit tables may be placed in landscape.
+\begin{longtable}{lp{3cm}llllp{3cm}ll}
+\caption{170 planned task memberships include 150 successes and 20 upstream public conversion failures. Successful memberships resolve to 72 unique actual solver sources, all verified for 8760 hours. No experiment is rerun for this figure suite.}\label{tab:T12}\\
+\toprule
+\shortstack{category} & \shortstack{item} & \shortstack{planned} & \shortstack{successful} & \shortstack{upstream\\failed} & \shortstack{unit} & \shortstack{note} & \shortstack{value} & \shortstack{unchanged}\\
+\midrule\endhead
+Memberships & C3 & 54 & 54 & 0 & task membership & Repeated models and exact solver reuse are retained & NA & NA\\
+Memberships & C3\_controls & 8 & 8 & 0 & task membership & Repeated models and exact solver reuse are retained & NA & NA\\
+Memberships & C5 & 32 & 12 & 20 & task membership & Repeated models and exact solver reuse are retained & NA & NA\\
+Memberships & X4 & 52 & 52 & 0 & task membership & Repeated models and exact solver reuse are retained & NA & NA\\
+Memberships & X5 & 24 & 24 & 0 & task membership & Repeated models and exact solver reuse are retained & NA & NA\\
+Audit & task\_memberships & NA & NA & NA & As named; not interchangeable & Frozen final-consolidation audit & 170 & NA\\
+Audit & new\_execution\_memberships & NA & NA & NA & As named; not interchangeable & Frozen final-consolidation audit & 60 & NA\\
+Audit & exact\_reuse\_memberships & NA & NA & NA & As named; not interchangeable & Frozen final-consolidation audit & 90 & NA\\
+Audit & unique\_actual\_sources & NA & NA & NA & As named; not interchangeable & Frozen final-consolidation audit & 72 & NA\\
+Audit & unique\_new\_actual\_sources & NA & NA & NA & As named; not interchangeable & Frozen final-consolidation audit & 60 & NA\\
+Audit & actual\_solver\_successes & NA & NA & NA & As named; not interchangeable & Frozen final-consolidation audit & 72 & NA\\
+Audit & annual\_sql\_verified & NA & NA & NA & As named; not interchangeable & Frozen final-consolidation audit & 72 & NA\\
+Audit & C1\_original\_architectural\_equivalence & NA & NA & NA & As named; not interchangeable & Frozen final-consolidation audit & 46 & NA\\
+Audit & C3\_IDF\_equal\_pairs & NA & NA & NA & As named; not interchangeable & Frozen final-consolidation audit & 12 & NA\\
+Frozen assets & configs/v4/frozen\_protocol.json & NA & NA & NA & files & NA & 71 & True\\
+Frozen assets & configs/paper\_validation/method\_freeze.json & NA & NA & NA & files & NA & 30 & True\\
+Frozen assets & configs/paper\_validation/parent\_assets.json & NA & NA & NA & files & NA & 273 & True\\
+\bottomrule\end{longtable}

@@ -1,0 +1,18 @@
+category,item,planned,successful,upstream_failed,unit,note,value,unchanged
+Memberships,C3,54.0,54.0,0.0,task membership,Repeated models and exact solver reuse are retained,NA,NA
+Memberships,C3_controls,8.0,8.0,0.0,task membership,Repeated models and exact solver reuse are retained,NA,NA
+Memberships,C5,32.0,12.0,20.0,task membership,Repeated models and exact solver reuse are retained,NA,NA
+Memberships,X4,52.0,52.0,0.0,task membership,Repeated models and exact solver reuse are retained,NA,NA
+Memberships,X5,24.0,24.0,0.0,task membership,Repeated models and exact solver reuse are retained,NA,NA
+Audit,task_memberships,NA,NA,NA,As named; not interchangeable,Frozen final-consolidation audit,170.0,NA
+Audit,new_execution_memberships,NA,NA,NA,As named; not interchangeable,Frozen final-consolidation audit,60.0,NA
+Audit,exact_reuse_memberships,NA,NA,NA,As named; not interchangeable,Frozen final-consolidation audit,90.0,NA
+Audit,unique_actual_sources,NA,NA,NA,As named; not interchangeable,Frozen final-consolidation audit,72.0,NA
+Audit,unique_new_actual_sources,NA,NA,NA,As named; not interchangeable,Frozen final-consolidation audit,60.0,NA
+Audit,actual_solver_successes,NA,NA,NA,As named; not interchangeable,Frozen final-consolidation audit,72.0,NA
+Audit,annual_sql_verified,NA,NA,NA,As named; not interchangeable,Frozen final-consolidation audit,72.0,NA
+Audit,C1_original_architectural_equivalence,NA,NA,NA,As named; not interchangeable,Frozen final-consolidation audit,46.0,NA
+Audit,C3_IDF_equal_pairs,NA,NA,NA,As named; not interchangeable,Frozen final-consolidation audit,12.0,NA
+Frozen assets,configs/v4/frozen_protocol.json,NA,NA,NA,files,NA,71.0,True
+Frozen assets,configs/paper_validation/method_freeze.json,NA,NA,NA,files,NA,30.0,True
+Frozen assets,configs/paper_validation/parent_assets.json,NA,NA,NA,files,NA,273.0,True

@@ -1,0 +1,18 @@
+{
+  "table_id": "T10",
+  "title": "New-building results by predefined family",
+  "rows": 16,
+  "caption": "Paper actual R3 only; families are generator/protocol labels. CCR candidate coverage is NA. Historical and different access/pool protocols are not pooled.",
+  "source_files": [
+    {
+      "path": "results/paper_validation/compact/e1_independent_cases.json",
+      "sha256": "450fce26542bc65242db415f701d59baf1bb99b23ca755ca180f1f8bd44ba470"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T10.csv",
+    "results/paper_figures_v1/tables/T10.md",
+    "results/paper_figures_v1/tables/T10.tex"
+  ]
+}

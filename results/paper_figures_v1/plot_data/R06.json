@@ -1,0 +1,104 @@
+{
+  "figure_id": "R06",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "geom2d",
+      "title": "Architectural spaces",
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "z": 13.5,
+      "labels": true,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Canonical thermal zones",
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "z": 13.5,
+      "thermal": true,
+      "labels": true,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "heat",
+      "title": "Actual overlap / architectural area",
+      "values": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "xlabels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ylabels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "vmin": 0,
+      "vmax": 1,
+      "architectural_ids": [
+        "v3_3_0_0",
+        "v3_3_2_0",
+        "v3_3_6_0",
+        "v3_3_25_0"
+      ],
+      "thermal_ids": [
+        "v3_3_0_0",
+        "v3_3_25_0",
+        "v3_3_2_0",
+        "v3_3_6_0"
+      ]
+    },
+    {
+      "kind": "note",
+      "title": "Mapping interpretation",
+      "lines": [
+        "24 architectural spaces; 24 canonical thermal zones (whole building).",
+        "Rows / columns follow stored object order. Full IDs are retained in plot data.",
+        "Thermal normalization does not establish additional real rooms."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "results/final_consolidation/C1_cases.json",
+      "sha256": "24287fa5a8b5d8bac377e84a6ccf42386269b720fb22d2b6b49b4460b4658986"
+    },
+    {
+      "path": "results/final_consolidation/C2_knowledge_checks.json",
+      "sha256": "dcc091d62dae9b214145e8348cf3342378365c945d0bd47283e5e0e418f86830"
+    }
+  ],
+  "selection_rule": "First C3 building; stored middle storey.",
+  "statistical_unit": "building"
+}

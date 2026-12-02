@@ -1,0 +1,21 @@
+{
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "branch": "research/paper-figures-v1",
+  "purpose": "Read-only scientific figure production from stored measured artifacts",
+  "experiment_reexecution": false,
+  "statistical_unit": "building; conditions/regimes/channels remain repeated measurements",
+  "C1_X2_bootstrap": {"source": "results/final_consolidation/building_paired_statistics.json", "seed": 20261202, "draws": 10000, "change": "none"},
+  "raster_dpi": 300,
+  "panel_width_inches": 3.58,
+  "font": "DejaVu Sans",
+  "main_font_points": 8.5,
+  "graph_label_points": 7.5,
+  "orthographic_camera": {"elevation": 29, "azimuth": -53},
+  "physical_aspect": "equal data-unit proportions; minimum 1 m display thickness only for a planar isolated object",
+  "holes": "Planar triangulation filtered by full polygon coverage; no triangulation diagonals drawn",
+  "display_omissions": "Top roof removed in overview unless explicitly disabled; scene manifest stores storey/crop/explosion",
+  "colors": {"observed": "#838d94", "recovered": "#2176ae", "unrecovered": "#d5653b", "false_added": "#b94e91", "candidate": "#d8a052", "horizontal": "#b9d3b6", "shared": "#218c89", "windows": "#77bfdd"},
+  "energy_week_rule": "First predeclared C3 building, H3 differential; seven-day window around complete-reference peak day for each channel, clipped at year boundaries",
+  "large_board_policy": "Boards with more than two columns are review compositions. Reuse independent 90.9 mm panels for journal layouts; do not shrink entire boards below readable font sizes.",
+  "raw_delivery": "Raw geometry, RDF, IDF, SQL and full hourly streams stay on the server. Bounded geometry extracts and compact plotted aggregations are permitted."
+}

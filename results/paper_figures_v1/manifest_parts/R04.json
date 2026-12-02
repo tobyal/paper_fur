@@ -1,0 +1,53 @@
+{
+  "figure_id": "R04",
+  "title": "From candidate generation to accepted geometry",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "C1 / Paper actual R3",
+  "source_files": [
+    "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo",
+    "data/paper_validation/independent/paper_test_00/clean.geo",
+    "data/processed/1196_26_63_131_358/clean.geo",
+    "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+    "experiments/paper_validation/e1/paper_test_00__actual_R3/Paper-RAEK/inference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "results/final_consolidation/C1_cases.json",
+    "results/paper_validation/compact/e1_independent_cases.json"
+  ],
+  "source_cases": [
+    "1196_26_63_131_358",
+    "paper_test_00"
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/R04.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/02_reconstruction/R04.png",
+    "figures/paper_v1/02_reconstruction/R04.pdf",
+    "figures/paper_v1/02_reconstruction/R04.svg",
+    "figures/paper_v1/individual_panels/R04/R04_01.png",
+    "figures/paper_v1/individual_panels/R04/R04_02.png",
+    "figures/paper_v1/individual_panels/R04/R04_03.png",
+    "figures/paper_v1/individual_panels/R04/R04_04.png",
+    "figures/paper_v1/individual_panels/R04/R04_05.png",
+    "figures/paper_v1/individual_panels/R04/R04_06.png"
+  ],
+  "selection_rule": "First C3 building and paper_test_00; fixed middle/target storeys.",
+  "statistical_unit": "building",
+  "supported_claim": "Candidate existence, score and acceptance are separate observable steps.",
+  "interpretation_limit": "Historical success does not establish transfer; exact original A-layer source associations remain unknown.",
+  "generation_status": "complete",
+  "caption": "Saved candidate families, probabilities and selections for one historical case and the first new building. The new case retains true available candidates without recovering them. Family counts overlap when a candidate has multiple sources.",
+  "panel_count": 6,
+  "panel_captions": [
+    "Historical / candidates and scores. ",
+    "Historical / accepted reconstruction. ",
+    "Historical / source families. ",
+    "New R3 / candidates and scores. ",
+    "New R3 / accepted reconstruction. ",
+    "New R3 / source families. "
+  ],
+  "width_mm": 272.796,
+  "height_mm": 170.688
+}

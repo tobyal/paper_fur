@@ -1,0 +1,46 @@
+{
+  "figure_id": "E05",
+  "title": "Hourly and peak-demand deviations",
+  "priority": "P1",
+  "contribution": "Task sufficiency",
+  "experiment": "C3",
+  "source_files": [
+    "experiments/final_consolidation/energy_cache/0fa88a40c93c7cfef59e9b4d7b566b4bf077bf09db4753ee353719d97b371e72/zone_hourly.csv.gz",
+    "experiments/final_consolidation/energy_cache/933e32d0866639ca52a4fbe7dc0a198959d3cbf30476f972f3544f5a8ad4d447/zone_hourly.csv.gz",
+    "experiments/v5_1/energy_cache/dfe1a551d67d8fb8b403ee1632be314760812d345aa8e7f70fb8ab1d46945f49/zone_hourly.csv.gz",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C3_energy_execution.json"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/E05.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/05_energy_performance/E05.png",
+    "figures/paper_v1/05_energy_performance/E05.pdf",
+    "figures/paper_v1/05_energy_performance/E05.svg",
+    "figures/paper_v1/individual_panels/E05/E05_01.png",
+    "figures/paper_v1/individual_panels/E05/E05_02.png",
+    "figures/paper_v1/individual_panels/E05/E05_03.png",
+    "figures/paper_v1/individual_panels/E05/E05_04.png",
+    "figures/paper_v1/individual_panels/E05/E05_05.png",
+    "figures/paper_v1/individual_panels/E05/E05_06.png"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Temporal deviations add information beyond annual totals.",
+  "interpretation_limit": "Hourly-average peaks are not instantaneous design loads; zone records are not independent buildings.",
+  "generation_status": "complete",
+  "caption": "Temporal error metrics reuse the saved hourly comparisons. Bar points are building averages over H0/H3 and operating regimes; the final scatter includes repeated reference-region peak records.",
+  "panel_count": 6,
+  "panel_captions": [
+    "Building hourly MAE (kWh). ",
+    "Building hourly RMSE (kWh). ",
+    "Crosswalk zone hourly RMSE (kWh). ",
+    "Building peak relative error. ",
+    "Crosswalk zone peak MAE (kW). ",
+    "Crosswalk zone peak loads. "
+  ],
+  "width_mm": 272.796,
+  "height_mm": 170.688
+}

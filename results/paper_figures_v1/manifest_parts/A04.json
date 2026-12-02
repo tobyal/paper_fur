@@ -1,0 +1,40 @@
+{
+  "figure_id": "A04",
+  "title": "Full public-application success and failure accounting",
+  "priority": "P0",
+  "contribution": "Knowledge / transformation",
+  "experiment": "C5",
+  "source_files": [
+    "results/final_consolidation/C5_application_audit.json",
+    "results/final_consolidation/C5_energy_execution.json",
+    "results/final_consolidation/C5_models.json"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/A04.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/08_public_applications/A04.png",
+    "figures/paper_v1/08_public_applications/A04.pdf",
+    "figures/paper_v1/08_public_applications/A04.svg",
+    "figures/paper_v1/individual_panels/A04/A04_01.png",
+    "figures/paper_v1/individual_panels/A04/A04_02.png",
+    "figures/paper_v1/individual_panels/A04/A04_03.png",
+    "figures/paper_v1/individual_panels/A04/A04_04.png"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Application reliability is reported with all planned denominators.",
+  "interpretation_limit": "The 1,800-second limit followed diagnosis; unavailable downstream results are not zero demand.",
+  "generation_status": "complete",
+  "caption": "All 16 model conditions and 32 planned energy tasks. “Limit” is the documented end-to-end runtime cap; “—” means no completed downstream stage. An unsuccessful model is not a failed EnergyPlus execution. Stage status is conservatively based on completed saved artifacts.",
+  "panel_count": 4,
+  "panel_captions": [
+    "Paper-compatible / all planned model conditions. ",
+    "Integrated-EGKR / all planned model conditions. ",
+    "Model-generation outcomes. ",
+    "Planned EnergyPlus tasks. "
+  ],
+  "width_mm": 181.864,
+  "height_mm": 170.688
+}

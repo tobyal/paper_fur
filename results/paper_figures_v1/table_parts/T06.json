@@ -1,0 +1,18 @@
+{
+  "table_id": "T06",
+  "title": "C3 annual task errors",
+  "rows": 20,
+  "caption": "Building averages over H0/H3 followed by the three-building mean. Reference rows are self-comparisons; Full-V4 duplicates are labeled rather than counted as independent evidence. Demand is Ideal Loads thermal demand.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T06.csv",
+    "results/paper_figures_v1/tables/T06.md",
+    "results/paper_figures_v1/tables/T06.tex"
+  ]
+}

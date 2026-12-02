@@ -1,0 +1,325 @@
+{
+  "figure_id": "A03",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "geom3d",
+      "title": "public_10 / actual Paper model",
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/state.json",
+      "case_id": "public_10"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Canonical architecture and thermal zones",
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/state.json",
+      "thermal": true,
+      "case_id": "public_10"
+    },
+    {
+      "kind": "graph",
+      "title": "Actual window-host relation",
+      "graph": {
+        "nodes": [
+          {
+            "id": "engineering:Window_0001c2738aaea2d05cd9",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Window",
+            "geometryRef": "engineering:Window_0001c2738aaea2d05cd9@2ffc3eebd6a6a7e410e2ec6000968c47a51921ea69e22d1b9e05d83d46f618af",
+            "geometryVersion": "2ffc3eebd6a6a7e410e2ec6000968c47a51921ea69e22d1b9e05d83d46f618af",
+            "originalId": "Window_0001c2738aaea2d05cd9",
+            "relationAttributes": [
+              {
+                "relation": "hostedBy",
+                "source": "Window_0001c2738aaea2d05cd9",
+                "target": "Boundary_e3a35f9d408ae0a3c6c7"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Window_0001c2738aaea2d05cd9",
+                "target": "element:0_645"
+              }
+            ]
+          },
+          {
+            "id": "engineering:Boundary_e3a35f9d408ae0a3c6c7",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_e3a35f9d408ae0a3c6c7@5ff8b7f9ce5b20dadd1145ca99bd20f88156c39763ae0a93008a26bb27d54483",
+            "geometryVersion": "5ff8b7f9ce5b20dadd1145ca99bd20f88156c39763ae0a93008a26bb27d54483",
+            "originalId": "Boundary_e3a35f9d408ae0a3c6c7",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_e3a35f9d408ae0a3c6c7",
+                "target": "paper_1_269_0"
+              },
+              {
+                "area": 19.20000000000001,
+                "relation": "correspondsTo",
+                "source": "Boundary_e3a35f9d408ae0a3c6c7",
+                "target": "element:0_684"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_e3a35f9d408ae0a3c6c7",
+                "target": "Interface_ded55795845a7f704f20"
+              }
+            ]
+          },
+          {
+            "id": "engineering:Window_4183df48e1d9239776a7",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Window",
+            "geometryRef": "engineering:Window_4183df48e1d9239776a7@953d55ef2aab41dda067fbace0192a4e0be9ae2d7a3f2ea4709f5265e1f24dcd",
+            "geometryVersion": "953d55ef2aab41dda067fbace0192a4e0be9ae2d7a3f2ea4709f5265e1f24dcd",
+            "originalId": "Window_4183df48e1d9239776a7",
+            "relationAttributes": [
+              {
+                "relation": "hostedBy",
+                "source": "Window_4183df48e1d9239776a7",
+                "target": "Boundary_e3a35f9d408ae0a3c6c7"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Window_4183df48e1d9239776a7",
+                "target": "element:0_666"
+              }
+            ]
+          },
+          {
+            "id": "engineering:paper_1_269_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:paper_1_269_0@90ca73b24993eb4b3ca09231c0cf0dcd73ba5d3c053018837976e630b3ce8e83",
+            "geometryVersion": "90ca73b24993eb4b3ca09231c0cf0dcd73ba5d3c053018837976e630b3ce8e83",
+            "originalId": "paper_1_269_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "paper_1_269_0",
+                "target": "storey_1"
+              },
+              {
+                "area": 33.27500000000009,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "paper_1_269_0",
+                "target": "paper_0_258_0"
+              },
+              {
+                "area": 25.41000000000014,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "paper_1_269_0",
+                "target": "paper_1_117_0"
+              },
+              {
+                "area": 33.27500000000009,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "paper_1_269_0",
+                "target": "paper_2_204_0"
+              }
+            ]
+          },
+          {
+            "id": "engineering:Boundary_12adbd3492c8ddd250eb",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_12adbd3492c8ddd250eb@ffdb983a8ef460c1b9665f479757f081b12323fffec98b20fee2c0f7dedbdd98",
+            "geometryVersion": "ffdb983a8ef460c1b9665f479757f081b12323fffec98b20fee2c0f7dedbdd98",
+            "originalId": "Boundary_12adbd3492c8ddd250eb",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_12adbd3492c8ddd250eb",
+                "target": "paper_1_269_0"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_12adbd3492c8ddd250eb",
+                "target": "Interface_7a2cbeb92c8780cfa3e8"
+              }
+            ]
+          },
+          {
+            "id": "engineering:Boundary_3cf40d61c7950fb675f5",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_3cf40d61c7950fb675f5@6f88d54de24760efe0d13821110247269970188c7cebeb3b95ec32c27c4bd9ef",
+            "geometryVersion": "6f88d54de24760efe0d13821110247269970188c7cebeb3b95ec32c27c4bd9ef",
+            "originalId": "Boundary_3cf40d61c7950fb675f5",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_3cf40d61c7950fb675f5",
+                "target": "paper_1_269_0"
+              },
+              {
+                "relation": "pairedWith",
+                "source": "Boundary_3cf40d61c7950fb675f5",
+                "target": "Boundary_540c5a400cc4a7a26017"
+              },
+              {
+                "area": 25.41000000000005,
+                "relation": "correspondsTo",
+                "source": "Boundary_3cf40d61c7950fb675f5",
+                "target": "element:0_440"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_3cf40d61c7950fb675f5",
+                "target": "Interface_355a8e8b4ea7e5fe74b9"
+              }
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source": "engineering:Boundary_12adbd3492c8ddd250eb",
+            "relation": "bounds",
+            "target": "engineering:paper_1_269_0"
+          },
+          {
+            "source": "engineering:Boundary_3cf40d61c7950fb675f5",
+            "relation": "bounds",
+            "target": "engineering:paper_1_269_0"
+          },
+          {
+            "source": "engineering:Boundary_e3a35f9d408ae0a3c6c7",
+            "relation": "bounds",
+            "target": "engineering:paper_1_269_0"
+          },
+          {
+            "source": "engineering:Window_0001c2738aaea2d05cd9",
+            "relation": "hostedBy",
+            "target": "engineering:Boundary_e3a35f9d408ae0a3c6c7"
+          },
+          {
+            "source": "engineering:Window_4183df48e1d9239776a7",
+            "relation": "hostedBy",
+            "target": "engineering:Boundary_e3a35f9d408ae0a3c6c7"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/geometry_registry.json",
+        "rdf_verified": true
+      }
+    },
+    {
+      "kind": "idf",
+      "title": "Successful exported IDF",
+      "idf_path": "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/model.idf",
+      "case_id": "public_10"
+    },
+    {
+      "kind": "line",
+      "title": "Before / 6 stored vertices",
+      "series": [
+        {
+          "name": "Window_06151d3d54f480c27401",
+          "x": [
+            0.0,
+            2.599999999999998,
+            2.599999999999998,
+            2.599999999999998,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            0.056999999999995055,
+            2.799999999999997,
+            2.799999999999997,
+            0.056999999999995055,
+            0.0
+          ],
+          "marker": "o"
+        }
+      ],
+      "xlabel": "Local in-plane u (m)",
+      "ylabel": "Local in-plane v (m)",
+      "equal_aspect": true
+    },
+    {
+      "kind": "line",
+      "title": "Actual IDF / 4 vertices",
+      "series": [
+        {
+          "name": "Window_06151d3d54f480c27401",
+          "x": [
+            0.0,
+            2.599999999999998,
+            2.599999999999998,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            2.799999999999997,
+            2.799999999999997,
+            0.0
+          ],
+          "marker": "o"
+        }
+      ],
+      "xlabel": "Local in-plane u (m)",
+      "ylabel": "Local in-plane v (m)",
+      "equal_aspect": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/compatibility.json",
+      "sha256": "a55bae9f92df9e07077bccce2d22a88bc0c05ec7baf704ea1f15dbb03eb7d681"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/model.idf",
+      "sha256": "44880cabf913cd28061f088c7cd2c0081684db3c41e691fb29f2ae01eea969b7"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/geometry_registry.json",
+      "sha256": "a5d01ecd81353aa2b052503103b67caf01ebefbc8af35cf793cddb7ac379de34"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.json",
+      "sha256": "de5eb88bd87c2bebc76b99dd0995bb0437232b462d015b8814b9e4f87d296664"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.ttl",
+      "sha256": "f392739fa030cb16a694ed17ad12bc33a21be7c5bc8a15f036fdc5df6c2d2193"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/state.json",
+      "sha256": "62dab7e7032a7dfe0827185ba120d236ef535e2130e80d4c24ed4187296af3e4"
+    },
+    {
+      "path": "results/final_consolidation/C5_application_audit.json",
+      "sha256": "cfbf15f3666a29c0f6dd938118e377e3ef0aa77448825c7d4acc9f185e353880"
+    },
+    {
+      "path": "results/final_consolidation/C5_energy_execution.json",
+      "sha256": "5622a34c7360470787d318c70c7553f71c0b91ebdbd42fead47c9bcac1138080"
+    },
+    {
+      "path": "results/final_consolidation/C5_models.json",
+      "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+    },
+    {
+      "path": "src/fur_v2/m6_transformation/__init__.py",
+      "sha256": "e7fce69141af6e2a6ed98f54d90c51d6963cf51f08f51acc8a677912a8525ba2"
+    }
+  ],
+  "selection_rule": "public_10 original Paper-compatible; first recorded repair whose ID is a final canonical window.",
+  "statistical_unit": "building"
+}

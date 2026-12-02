@@ -1,0 +1,22 @@
+{
+  "table_id": "T09",
+  "title": "All public model and energy stages",
+  "rows": 16,
+  "caption": "All 16 planned model conditions and 32 downstream energy tasks. Not reached is distinct from conversion failure, runtime limit and an actual solver failure.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C5_models.json",
+      "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+    },
+    {
+      "path": "results/final_consolidation/C5_energy_execution.json",
+      "sha256": "5622a34c7360470787d318c70c7553f71c0b91ebdbd42fead47c9bcac1138080"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T09.csv",
+    "results/paper_figures_v1/tables/T09.md",
+    "results/paper_figures_v1/tables/T09.tex"
+  ]
+}

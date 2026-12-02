@@ -1,0 +1,501 @@
+{
+  "figure_id": "K01",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "hbars",
+      "title": "Actual RDF entity types",
+      "labels": [
+        "EvidenceAssertion",
+        "ArchitecturalSpace",
+        "Boundary",
+        "SharedInterface",
+        "Window",
+        "Building",
+        "ObservedWall",
+        "Opening",
+        "InferredWall",
+        "Slab",
+        "Storey",
+        "Space",
+        "Face",
+        "EvidenceGroup",
+        "ApplicabilityCondition",
+        "EvidenceValidation",
+        "KnowledgeAssertion",
+        "EvidenceOrigin",
+        "KnowledgeGoal"
+      ],
+      "series": [
+        {
+          "name": "Nodes",
+          "y": [
+            200,
+            24,
+            234,
+            182,
+            422,
+            1,
+            123,
+            358,
+            51,
+            12,
+            6,
+            24,
+            544,
+            137,
+            137,
+            137,
+            557,
+            554,
+            2
+          ]
+        }
+      ],
+      "ylabel": "Count"
+    },
+    {
+      "kind": "graph",
+      "title": "Bounded task-dependency subgraph",
+      "graph": {
+        "nodes": [
+          {
+            "id": "task:annual_cooling",
+            "kind": "KnowledgeGoal",
+            "state": "Unresolved",
+            "evidenceRole": "C",
+            "scope": "whole-building dependency, not individual-wall thermal sensitivity"
+          },
+          {
+            "id": "engineering:v3_0_0_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:v3_0_0_0@0c60f3cd05d2e8fccc26ddaaf32120d6e4a825a8ec1e4ca3dc1c4138e7cda854",
+            "geometryVersion": "0c60f3cd05d2e8fccc26ddaaf32120d6e4a825a8ec1e4ca3dc1c4138e7cda854",
+            "originalId": "v3_0_0_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "v3_0_0_0",
+                "target": "storey_0"
+              },
+              {
+                "area": 569.2032000000002,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_0_0_0",
+                "target": "v3_1_0_0"
+              }
+            ]
+          },
+          {
+            "id": "engineering:v3_0_13_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:v3_0_13_0@cf76e31744a455e61f5bec7ab54c0bb9f1d238dd5d0f2cf33db78325c1f76d48",
+            "geometryVersion": "cf76e31744a455e61f5bec7ab54c0bb9f1d238dd5d0f2cf33db78325c1f76d48",
+            "originalId": "v3_0_13_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "v3_0_13_0",
+                "target": "storey_0"
+              },
+              {
+                "area": 105.30000000000003,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_0_13_0",
+                "target": "v3_0_14_0"
+              },
+              {
+                "area": 64.80000000000003,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_0_13_0",
+                "target": "v3_0_3_0"
+              },
+              {
+                "area": 311.0400000000004,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_0_13_0",
+                "target": "v3_1_13_0"
+              }
+            ]
+          },
+          {
+            "id": "engineering:v3_0_14_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:v3_0_14_0@00e2faee50dffcbc55d13e2348e0545dfca2e2c4a2307f79fbdda381770e50e9",
+            "geometryVersion": "00e2faee50dffcbc55d13e2348e0545dfca2e2c4a2307f79fbdda381770e50e9",
+            "originalId": "v3_0_14_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "v3_0_14_0",
+                "target": "storey_0"
+              },
+              {
+                "area": 105.30000000000003,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_0_14_0",
+                "target": "v3_0_13_0"
+              },
+              {
+                "area": 375.83999999999935,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_0_14_0",
+                "target": "v3_1_14_0"
+              }
+            ]
+          },
+          {
+            "id": "engineering:v3_0_1_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:v3_0_1_0@4d24c94b29a2339d796f9144182499e8381a7623981445247e9fc325aeea9b48",
+            "geometryVersion": "4d24c94b29a2339d796f9144182499e8381a7623981445247e9fc325aeea9b48",
+            "originalId": "v3_0_1_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "v3_0_1_0",
+                "target": "storey_0"
+              },
+              {
+                "area": 129.60000000000002,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_0_1_0",
+                "target": "v3_0_3_0"
+              },
+              {
+                "area": 311.0400000000001,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_0_1_0",
+                "target": "v3_1_1_0"
+              }
+            ]
+          },
+          {
+            "id": "engineering:v3_0_3_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:v3_0_3_0@9727816ef81d7d3ff4b814104bf08cb45ecde7649c2b239782d9881164a05ec8",
+            "geometryVersion": "9727816ef81d7d3ff4b814104bf08cb45ecde7649c2b239782d9881164a05ec8",
+            "originalId": "v3_0_3_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "v3_0_3_0",
+                "target": "storey_0"
+              },
+              {
+                "area": 64.80000000000003,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_0_3_0",
+                "target": "v3_0_13_0"
+              },
+              {
+                "area": 129.60000000000002,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_0_3_0",
+                "target": "v3_0_1_0"
+              },
+              {
+                "area": 1003.1039999999998,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_0_3_0",
+                "target": "v3_1_3_0"
+              }
+            ]
+          },
+          {
+            "id": "engineering:v3_1_0_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:v3_1_0_0@95eb5c0e6388bc0d542ec597f87fb435bc81cac110e1855181ac4721f7ad5f23",
+            "geometryVersion": "95eb5c0e6388bc0d542ec597f87fb435bc81cac110e1855181ac4721f7ad5f23",
+            "originalId": "v3_1_0_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "v3_1_0_0",
+                "target": "storey_1"
+              },
+              {
+                "area": 569.2032000000002,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_1_0_0",
+                "target": "v3_0_0_0"
+              },
+              {
+                "area": 569.2032000000002,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_1_0_0",
+                "target": "v3_2_0_0"
+              }
+            ]
+          },
+          {
+            "id": "engineering:v3_1_13_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:v3_1_13_0@43a41007cc6fa4b26da0418e7250787ff89578d2fe30302f42e105187d0eaecd",
+            "geometryVersion": "43a41007cc6fa4b26da0418e7250787ff89578d2fe30302f42e105187d0eaecd",
+            "originalId": "v3_1_13_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "v3_1_13_0",
+                "target": "storey_1"
+              },
+              {
+                "area": 311.0400000000004,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_1_13_0",
+                "target": "v3_0_13_0"
+              },
+              {
+                "area": 105.30000000000003,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_1_13_0",
+                "target": "v3_1_14_0"
+              },
+              {
+                "area": 64.8,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_1_13_0",
+                "target": "v3_1_3_0"
+              },
+              {
+                "area": 311.0400000000004,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_1_13_0",
+                "target": "v3_2_34_0"
+              }
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source": "task:annual_cooling",
+            "relation": "dependsOn",
+            "target": "engineering:v3_0_0_0"
+          },
+          {
+            "source": "task:annual_cooling",
+            "relation": "dependsOn",
+            "target": "engineering:v3_0_13_0"
+          },
+          {
+            "source": "task:annual_cooling",
+            "relation": "dependsOn",
+            "target": "engineering:v3_0_14_0"
+          },
+          {
+            "source": "task:annual_cooling",
+            "relation": "dependsOn",
+            "target": "engineering:v3_0_1_0"
+          },
+          {
+            "source": "task:annual_cooling",
+            "relation": "dependsOn",
+            "target": "engineering:v3_0_3_0"
+          },
+          {
+            "source": "task:annual_cooling",
+            "relation": "dependsOn",
+            "target": "engineering:v3_1_0_0"
+          },
+          {
+            "source": "task:annual_cooling",
+            "relation": "dependsOn",
+            "target": "engineering:v3_1_13_0"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true
+      }
+    },
+    {
+      "kind": "hbars",
+      "title": "Actual engineering relations",
+      "labels": [
+        "dependsOn",
+        "boundedByPhysical",
+        "bounds",
+        "correspondsTo",
+        "derivedFrom",
+        "pairedWith",
+        "connects",
+        "hostedBy",
+        "hostedByElement",
+        "inBuilding",
+        "adjacentZone",
+        "inStorey",
+        "consistsOf",
+        "supports",
+        "applicableWhen",
+        "sharesOriginWith",
+        "verifiedBy",
+        "usedByDecision",
+        "validatedBy"
+      ],
+      "series": [
+        {
+          "name": "Edges",
+          "y": [
+            2766,
+            92,
+            234,
+            314,
+            2128,
+            104,
+            234,
+            422,
+            358,
+            6,
+            68,
+            24,
+            137,
+            137,
+            137,
+            137,
+            137,
+            63,
+            137
+          ]
+        }
+      ],
+      "ylabel": "Count"
+    },
+    {
+      "kind": "graph",
+      "title": "Building / storey / space view",
+      "graph": {
+        "nodes": [
+          {
+            "id": "engineering:v3_0_0_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:v3_0_0_0@0c60f3cd05d2e8fccc26ddaaf32120d6e4a825a8ec1e4ca3dc1c4138e7cda854",
+            "geometryVersion": "0c60f3cd05d2e8fccc26ddaaf32120d6e4a825a8ec1e4ca3dc1c4138e7cda854",
+            "originalId": "v3_0_0_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "v3_0_0_0",
+                "target": "storey_0"
+              },
+              {
+                "area": 569.2032000000002,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_0_0_0",
+                "target": "v3_1_0_0"
+              }
+            ]
+          },
+          {
+            "id": "engineering:storey_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Storey",
+            "geometryRef": "engineering:storey_0@2146d57f6b10bef9743bdd5fdfa4e297c393f193a4a95044b86ed0529414d54a",
+            "geometryVersion": "2146d57f6b10bef9743bdd5fdfa4e297c393f193a4a95044b86ed0529414d54a",
+            "originalId": "storey_0",
+            "relationAttributes": [
+              {
+                "relation": "inBuilding",
+                "source": "storey_0",
+                "target": "building"
+              }
+            ]
+          },
+          {
+            "id": "engineering:building",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Building",
+            "geometryRef": "engineering:building@44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "geometryVersion": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "originalId": "building"
+          }
+        ],
+        "edges": [
+          {
+            "source": "engineering:v3_0_0_0",
+            "relation": "inStorey",
+            "target": "engineering:storey_0"
+          },
+          {
+            "source": "engineering:storey_0",
+            "relation": "inBuilding",
+            "target": "engineering:building"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true
+      }
+    }
+  ],
+  "sources": [
+    {
+      "path": "configs/final_consolidation/core_inputs.json",
+      "sha256": "1698f3b453c899b7862414e2c90b9348034452c001c69d6fd4a719ac5be19217"
+    },
+    {
+      "path": "configs/final_consolidation/protocol.json",
+      "sha256": "57516e7956b708378bba9b72bf753d0b1a0f6a4c1d925dd388e11ce966fd2f12"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "2f81911cfb8d3f2f1ba2aae651956753b0cacc1e4e35f3eb074cc23f3fb93715"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "99fe706011dacb394110d8a41dc0526230360b7d6114a254226693150a36fe61"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "967fe3e2c491dea1fb8b3719739f96e175ed29adf3918cfb91bd8a48772dad09"
+    },
+    {
+      "path": "results/final_consolidation/C2_knowledge_checks.json",
+      "sha256": "dcc091d62dae9b214145e8348cf3342378365c945d0bd47283e5e0e418f86830"
+    },
+    {
+      "path": "results/final_consolidation/C3_local_knowledge_performance_traces.json",
+      "sha256": "49b3b70b08b5295a09e5646ee526d6f27b58bd407c5ac8341f18c3d92f5bd604"
+    }
+  ],
+  "selection_rule": "First C3 building; deterministic stored-order graph neighborhoods.",
+  "statistical_unit": "building"
+}

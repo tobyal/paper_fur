@@ -1,0 +1,18 @@
+{
+  "table_id": "T06_hourly",
+  "title": "C3 hourly and peak errors",
+  "rows": 20,
+  "caption": "Saved hourly comparisons; peaks are hourly-average loads, not instantaneous design loads. Repeated conditions are aggregated within building.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T06_hourly.csv",
+    "results/paper_figures_v1/tables/T06_hourly.md",
+    "results/paper_figures_v1/tables/T06_hourly.tex"
+  ]
+}

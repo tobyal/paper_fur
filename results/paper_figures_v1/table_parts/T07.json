@@ -1,0 +1,18 @@
+{
+  "table_id": "T07",
+  "title": "Task-sufficiency transitions",
+  "rows": 18,
+  "caption": "Both baseline transitions to Integrated-EGKR. Forty-eight records per baseline arise from three buildings; tolerances are 5% building and 10% zone annual NMAE.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C3_transitions.csv",
+      "sha256": "45ca6042a50bba51f407e9de12c4d460662a5048a0100e9fe540464ff0cf9391"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T07.csv",
+    "results/paper_figures_v1/tables/T07.md",
+    "results/paper_figures_v1/tables/T07.tex"
+  ]
+}

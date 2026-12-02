@@ -1,0 +1,36 @@
+{
+  "figure_id": "X05",
+  "title": "Measured runtime scope and missing cost evidence",
+  "priority": "P2",
+  "contribution": "Knowledge / transformation",
+  "experiment": "X3 runtime audit",
+  "source_files": [
+    "results/final_consolidation/X3_revisions.json"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/X05.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/09_extensions/X05.png",
+    "figures/paper_v1/09_extensions/X05.pdf",
+    "figures/paper_v1/09_extensions/X05.svg",
+    "figures/paper_v1/individual_panels/X05/X05_01.png",
+    "figures/paper_v1/individual_panels/X05/X05_02.png",
+    "figures/paper_v1/individual_panels/X05/X05_03.png"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Actual runtime observations can be audited within their execution scope.",
+  "interpretation_limit": "A controlled scalability/memory benchmark is unavailable; no speedup or asymptotic claim.",
+  "generation_status": "complete_with_documented_unavailable_memory_benchmark",
+  "caption": "Only matched X3 recomputation records are shown. Candidate count is an observed input-size descriptor, not a fitted scaling law. No unmeasured memory curve is supplied.",
+  "panel_count": 3,
+  "panel_captions": [
+    "FullRecomputation / matched event records. ",
+    "Dependency-aware / matched event records. ",
+    "Available and unavailable cost evidence. "
+  ],
+  "width_mm": 181.864,
+  "height_mm": 170.688
+}

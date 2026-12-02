@@ -1,0 +1,60 @@
+{
+  "figure_id": "D05",
+  "title": "Observed information conditions",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "X2 / Paper E1",
+  "source_files": [
+    "configs/final_consolidation/core_inputs.json",
+    "data/paper_validation/independent/paper_test_00/actual_R1/observed.geo",
+    "data/paper_validation/independent/paper_test_00/actual_R2/observed.geo",
+    "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo",
+    "data/paper_validation/independent/paper_test_00/actual_R4/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R1/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R2/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R3/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/observed.geo",
+    "results/paper_validation/compact/e1_independent_cases.json"
+  ],
+  "source_cases": [
+    "1196_26_63_131_358",
+    "paper_test_00"
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/D05.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/01_datasets/D05.png",
+    "figures/paper_v1/01_datasets/D05.pdf",
+    "figures/paper_v1/01_datasets/D05.svg",
+    "figures/paper_v1/individual_panels/D05/D05_01.png",
+    "figures/paper_v1/individual_panels/D05/D05_02.png",
+    "figures/paper_v1/individual_panels/D05/D05_03.png",
+    "figures/paper_v1/individual_panels/D05/D05_04.png",
+    "figures/paper_v1/individual_panels/D05/D05_05.png",
+    "figures/paper_v1/individual_panels/D05/D05_06.png",
+    "figures/paper_v1/individual_panels/D05/D05_07.png",
+    "figures/paper_v1/individual_panels/D05/D05_08.png",
+    "figures/paper_v1/individual_panels/D05/D05_09.png"
+  ],
+  "selection_rule": "First C3 historical building and paper_test_00.",
+  "statistical_unit": "building",
+  "supported_claim": "Historical and new information interventions can be inspected directly.",
+  "interpretation_limit": "The two protocols cannot be treated as one paired experiment.",
+  "generation_status": "complete",
+  "caption": "Exploded views of the stored R1–R4 observations for one historical and one new building. Explosion adds vertical display offsets only. Actual, access and fixed-pool protocols are distinguished in the final panel.",
+  "panel_count": 9,
+  "panel_captions": [
+    "Historical X2 R1. ",
+    "Historical X2 R2. ",
+    "Historical X2 R3. ",
+    "Historical X2 R4. ",
+    "New Paper actual R1. ",
+    "New Paper actual R2. ",
+    "New Paper actual R3. ",
+    "New Paper actual R4. ",
+    "Protocols must remain separate. "
+  ],
+  "width_mm": 272.796,
+  "height_mm": 248.15799999999993
+}

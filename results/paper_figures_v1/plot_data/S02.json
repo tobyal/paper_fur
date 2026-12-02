@@ -1,0 +1,214 @@
+{
+  "figure_id": "S02",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "heat",
+      "title": "Observed-Partial → Integrated",
+      "values": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          44
+        ]
+      ],
+      "xlabels": [
+        "After: insufficient",
+        "After: sufficient"
+      ],
+      "ylabels": [
+        "Before: insufficient",
+        "Before: sufficient"
+      ],
+      "fmt": "{:.0f}",
+      "vmin": 0,
+      "vmax": 48
+    },
+    {
+      "kind": "heat",
+      "title": "Observed-Partial / all strata",
+      "values": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ]
+      ],
+      "xlabels": [
+        "S->S",
+        "I->S",
+        "S->I",
+        "I->I"
+      ],
+      "ylabels": [
+        "diff / cool / building",
+        "diff / cool / zone",
+        "diff / heat / building",
+        "diff / heat / zone",
+        "unif / cool / building",
+        "unif / cool / zone",
+        "unif / heat / building",
+        "unif / heat / zone"
+      ],
+      "fmt": "{:.0f}",
+      "vmin": 0,
+      "vmax": 6
+    },
+    {
+      "kind": "heat",
+      "title": "CCR-Full → Integrated",
+      "values": [
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "xlabels": [
+        "After: insufficient",
+        "After: sufficient"
+      ],
+      "ylabels": [
+        "Before: insufficient",
+        "Before: sufficient"
+      ],
+      "fmt": "{:.0f}",
+      "vmin": 0,
+      "vmax": 48
+    },
+    {
+      "kind": "heat",
+      "title": "CCR-Full / all strata",
+      "values": [
+        [
+          2,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          0,
+          0
+        ]
+      ],
+      "xlabels": [
+        "S->S",
+        "I->S",
+        "S->I",
+        "I->I"
+      ],
+      "ylabels": [
+        "diff / cool / building",
+        "diff / cool / zone",
+        "diff / heat / building",
+        "diff / heat / zone",
+        "unif / cool / building",
+        "unif / cool / zone",
+        "unif / heat / building",
+        "unif / heat / zone"
+      ],
+      "fmt": "{:.0f}",
+      "vmin": 0,
+      "vmax": 6
+    }
+  ],
+  "sources": [
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C3_transitions.csv",
+      "sha256": "45ca6042a50bba51f407e9de12c4d460662a5048a0100e9fe540464ff0cf9391"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

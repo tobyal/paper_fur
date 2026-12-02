@@ -1,0 +1,44 @@
+{
+  "figure_id": "K01",
+  "title": "A real executable engineering knowledge graph",
+  "priority": "P0",
+  "contribution": "Knowledge / transformation",
+  "experiment": "C2",
+  "source_files": [
+    "configs/final_consolidation/core_inputs.json",
+    "configs/final_consolidation/protocol.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "results/final_consolidation/C2_knowledge_checks.json",
+    "results/final_consolidation/C3_local_knowledge_performance_traces.json"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/K01.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/04_engineering_knowledge/K01.png",
+    "figures/paper_v1/04_engineering_knowledge/K01.pdf",
+    "figures/paper_v1/04_engineering_knowledge/K01.svg",
+    "figures/paper_v1/individual_panels/K01/K01_01.png",
+    "figures/paper_v1/individual_panels/K01/K01_02.png",
+    "figures/paper_v1/individual_panels/K01/K01_03.png",
+    "figures/paper_v1/individual_panels/K01/K01_04.png"
+  ],
+  "selection_rule": "First C3 building; deterministic stored-order graph neighborhoods.",
+  "statistical_unit": "building",
+  "supported_claim": "Typed engineering relations and task dependencies are persisted and queryable.",
+  "interpretation_limit": "A bounded view is not the full graph; no invented ontology nodes or accuracy advantage.",
+  "generation_status": "complete",
+  "caption": "Type and relation inventories come from one actual RDF graph. Bounded views contain only existing objects and triples, verified against authoritative Turtle; short display labels map to full IDs in plot data.",
+  "panel_count": 4,
+  "panel_captions": [
+    "Actual RDF entity types. ",
+    "Bounded task-dependency subgraph. ",
+    "Actual engineering relations. ",
+    "Building / storey / space view. "
+  ],
+  "width_mm": 181.864,
+  "height_mm": 170.688
+}

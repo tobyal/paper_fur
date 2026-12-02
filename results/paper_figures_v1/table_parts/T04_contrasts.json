@@ -1,0 +1,18 @@
+{
+  "table_id": "T04_contrasts",
+  "title": "X2 building-paired contrasts",
+  "rows": 16,
+  "caption": "Four existing within-building contrast families; unchanged bootstrap and NA policy.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/building_paired_statistics.json",
+      "sha256": "2388e882c63cad386404b9c72b241068750906e86ca2e536e0a3d966b90332e8"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T04_contrasts.csv",
+    "results/paper_figures_v1/tables/T04_contrasts.md",
+    "results/paper_figures_v1/tables/T04_contrasts.tex"
+  ]
+}

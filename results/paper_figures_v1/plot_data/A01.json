@@ -1,0 +1,130 @@
+{
+  "figure_id": "A01",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "geom3d",
+      "title": "public_02 / original visible geometry",
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "case_id": "public_02"
+    },
+    {
+      "kind": "geom2d",
+      "title": "public_02 / middle observed storey",
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "z": 0.9,
+      "case_id": "public_02"
+    },
+    {
+      "kind": "note",
+      "title": "public_02 / application status",
+      "lines": [
+        "Paper-compatible: complete model",
+        "Integrated-EGKR: complete model",
+        "237 stored observed faces.",
+        "No independent structural ground truth."
+      ]
+    },
+    {
+      "kind": "geom3d",
+      "title": "public_04 / original visible geometry",
+      "path": "experiments/paper_validation/public/public_04/original/observed.geo",
+      "case_id": "public_04"
+    },
+    {
+      "kind": "geom2d",
+      "title": "public_04 / middle observed storey",
+      "path": "experiments/paper_validation/public/public_04/original/observed.geo",
+      "z": 13.758,
+      "case_id": "public_04"
+    },
+    {
+      "kind": "note",
+      "title": "public_04 / application status",
+      "lines": [
+        "Paper-compatible: Runtime budget exceeded",
+        "Integrated-EGKR: GEOS hole / shell topology",
+        "1569 stored observed faces.",
+        "No independent structural ground truth."
+      ]
+    },
+    {
+      "kind": "geom3d",
+      "title": "public_07 / original visible geometry",
+      "path": "experiments/paper_validation/public/public_07/original/observed.geo",
+      "case_id": "public_07"
+    },
+    {
+      "kind": "geom2d",
+      "title": "public_07 / middle observed storey",
+      "path": "experiments/paper_validation/public/public_07/original/observed.geo",
+      "z": 22.4,
+      "case_id": "public_07"
+    },
+    {
+      "kind": "note",
+      "title": "public_07 / application status",
+      "lines": [
+        "Paper-compatible: Canonical topology rejection",
+        "Integrated-EGKR: Duplicate native space IDs",
+        "1130 stored observed faces.",
+        "No independent structural ground truth."
+      ]
+    },
+    {
+      "kind": "geom3d",
+      "title": "public_10 / original visible geometry",
+      "path": "experiments/paper_validation/public/public_10/original/observed.geo",
+      "case_id": "public_10"
+    },
+    {
+      "kind": "geom2d",
+      "title": "public_10 / middle observed storey",
+      "path": "experiments/paper_validation/public/public_10/original/observed.geo",
+      "z": 16.484,
+      "case_id": "public_10"
+    },
+    {
+      "kind": "note",
+      "title": "public_10 / application status",
+      "lines": [
+        "Paper-compatible: complete model",
+        "Integrated-EGKR: Unsupported MultiPolygon",
+        "4018 stored observed faces.",
+        "No independent structural ground truth."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "sha256": "407d6546fe2fb91f9a7f066635aa82717d65e54a53d5b39ad3aea40c4cc9e4bf"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_04/original/observed.geo",
+      "sha256": "5d12d16298ce24ff7aef2ff84d21e31c15da7bd1cdbc4bc0216be81b8f51b539"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_07/original/observed.geo",
+      "sha256": "bfaaeadae960f495319564032ab7f2ff36a01708ba108777aba9e099e8551fbf"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_10/original/observed.geo",
+      "sha256": "14f2c5ec0fe3f9dcad0455dddadcf303103279686e70846441fcfb144d947ade"
+    },
+    {
+      "path": "results/final_consolidation/C5_application_audit.json",
+      "sha256": "cfbf15f3666a29c0f6dd938118e377e3ef0aa77448825c7d4acc9f185e353880"
+    },
+    {
+      "path": "results/final_consolidation/C5_energy_execution.json",
+      "sha256": "5622a34c7360470787d318c70c7553f71c0b91ebdbd42fead47c9bcac1138080"
+    },
+    {
+      "path": "results/final_consolidation/C5_models.json",
+      "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+    }
+  ],
+  "selection_rule": "All four fixed public cases, original condition.",
+  "statistical_unit": "building"
+}

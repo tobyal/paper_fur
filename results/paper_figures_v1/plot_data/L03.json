@@ -1,0 +1,344 @@
+{
+  "figure_id": "L03",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "bars",
+      "title": "Historical / Candidate coverage",
+      "labels": [
+        "R3",
+        "R4"
+      ],
+      "series": [
+        {
+          "name": "Historical X2",
+          "y": [
+            1.0,
+            0.46296892773730797
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              0.5418060200668899,
+              0.2367688022284124,
+              0.3037884203002145,
+              0.23670286828181564,
+              0.5637958532695372,
+              0.23676880222841207,
+              0.23676880222841207,
+              1.0,
+              0.810320781032078
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Candidate coverage",
+      "ylim": [
+        0,
+        1.08
+      ]
+    },
+    {
+      "kind": "bars",
+      "title": "Historical / Missing-wall recall",
+      "labels": [
+        "R3",
+        "R4"
+      ],
+      "series": [
+        {
+          "name": "Historical X2",
+          "y": [
+            1.0,
+            0.46896381351813665
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              0.5418060200668899,
+              0.2367688022284124,
+              0.3037884203002145,
+              0.23670286828181564,
+              0.6177498252969951,
+              0.23676880222841207,
+              0.23676880222841207,
+              1.0,
+              0.810320781032078
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Missing-wall recall",
+      "ylim": [
+        0,
+        1.08
+      ]
+    },
+    {
+      "kind": "bars",
+      "title": "Historical / Space F1",
+      "labels": [
+        "R3",
+        "R4"
+      ],
+      "series": [
+        {
+          "name": "Historical X2",
+          "y": [
+            1.0,
+            0.8584415584415584
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              0.8571428571428571,
+              0.8571428571428571,
+              0.8571428571428571,
+              0.5,
+              0.8,
+              1.0,
+              0.8571428571428571,
+              1.0,
+              0.8571428571428571,
+              1.0,
+              0.8571428571428571
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Space F1",
+      "ylim": [
+        0,
+        1.08
+      ]
+    },
+    {
+      "kind": "bars",
+      "title": "New Paper / Candidate coverage",
+      "labels": [
+        "R3",
+        "R4"
+      ],
+      "series": [
+        {
+          "name": "Paper-RAEK",
+          "y": [
+            1.0,
+            0.7185936437114863
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              0.5,
+              1.0,
+              1.0,
+              1.0,
+              0.35297614367519464,
+              0.6451297153655927,
+              0.4333725784512961,
+              0.34237575668724685,
+              0.34926953035850483,
+              1.0,
+              1.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Candidate coverage",
+      "ylim": [
+        0,
+        1.08
+      ]
+    },
+    {
+      "kind": "bars",
+      "title": "New Paper / Missing-wall recall",
+      "labels": [
+        "R3",
+        "R4"
+      ],
+      "series": [
+        {
+          "name": "Paper-RAEK",
+          "y": [
+            0.0,
+            0.0
+          ],
+          "points": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Missing-wall recall",
+      "ylim": [
+        0,
+        1.08
+      ]
+    },
+    {
+      "kind": "bars",
+      "title": "New Paper / Space F1",
+      "labels": [
+        "R3",
+        "R4"
+      ],
+      "series": [
+        {
+          "name": "Paper-RAEK",
+          "y": [
+            0.5367248492248492,
+            0.5367248492248492
+          ],
+          "points": [
+            [
+              0.625,
+              0.6153846153846154,
+              0.4444444444444444,
+              0.46153846153846156,
+              0.5454545454545454,
+              0.5454545454545454,
+              0.46153846153846156,
+              0.5,
+              0.5454545454545454,
+              0.5714285714285714,
+              0.5,
+              0.625
+            ],
+            [
+              0.625,
+              0.6153846153846154,
+              0.4444444444444444,
+              0.46153846153846156,
+              0.5454545454545454,
+              0.5454545454545454,
+              0.46153846153846156,
+              0.5,
+              0.5454545454545454,
+              0.5714285714285714,
+              0.5,
+              0.625
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Space F1",
+      "ylim": [
+        0,
+        1.08
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "experiments/paper_validation/energy_cache/1631254b9b1cb7bc3d6aa567939dcbfe9b4b7a90ce2e96ee626a4c39f74455c1/hourly.csv",
+      "sha256": "d9980b30117f670ecb325c72df83d63b527abf89f71b97e55b91a0874673f24f"
+    },
+    {
+      "path": "experiments/paper_validation/energy_cache/23bdcd67a259897c3edaa4177c9106fe8aff44912912664d4ab7191f2c112af8/hourly.csv",
+      "sha256": "568e2dc4e19abbac37b199a7f202a0a80346d88d3908823d0edad47d50c1cac2"
+    },
+    {
+      "path": "experiments/paper_validation/energy_cache/90e5ab32122e8f19d0538d26b357370c41c6fa67efe433a1306b597b2cee021f/hourly.csv",
+      "sha256": "47b9b2c9958c082b646dd429867fff7dfb2becfa51e606b828dd9975f51ab66e"
+    },
+    {
+      "path": "experiments/paper_validation/energy_cache/f003aeb2b3593b67d5f8d24db136027684206d329f2501811be813a0a10b183b/hourly.csv",
+      "sha256": "54b8b7b9ebdb373dd606134ed287ead8a37121a5f44a7ec03b0bde8da58295ac"
+    },
+    {
+      "path": "results/final_consolidation/C4_reused_evidence.json",
+      "sha256": "edb460e8f7d6be78393dcd7cf61204f532676fabd8dfbd37cb1435ccb2d1f8fa"
+    },
+    {
+      "path": "results/final_consolidation/X2_historical.json",
+      "sha256": "9f8b273b1e57f2de520f2ddea40a94cb8f145620b922e27f6ad30db65f9c52d3"
+    },
+    {
+      "path": "results/paper_validation/compact/e1_independent_cases.json",
+      "sha256": "450fce26542bc65242db415f701d59baf1bb99b23ca755ca180f1f8bd44ba470"
+    },
+    {
+      "path": "results/paper_validation/compact/task_models.json",
+      "sha256": "58463fcfe427bf77fc22087ec7b976363e08aa6491d6ff74e032e13db190e787"
+    },
+    {
+      "path": "results/paper_validation/compact/task_sufficiency_cases.json",
+      "sha256": "6e9d96e5d5af8c592c5ad8f47e41d5f089aeea8545b94091a331d5db59f32886"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

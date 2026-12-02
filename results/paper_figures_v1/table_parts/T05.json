@@ -1,0 +1,18 @@
+{
+  "table_id": "T05",
+  "title": "Executed engineering knowledge queries",
+  "rows": 12,
+  "caption": "Actual Q1-Q4 executions on the three C3 buildings. Result rows are query matches, not independent buildings.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C2_knowledge_checks.json",
+      "sha256": "dcc091d62dae9b214145e8348cf3342378365c945d0bd47283e5e0e418f86830"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T05.csv",
+    "results/paper_figures_v1/tables/T05.md",
+    "results/paper_figures_v1/tables/T05.tex"
+  ]
+}

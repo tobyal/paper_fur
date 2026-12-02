@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "figure_groups": 52,
+  "independent_panels": 373,
+  "table_families": 12,
+  "table_files": 17,
+  "figure_outputs": 529,
+  "priority_counts": {
+    "P0": 33,
+    "P1": 13,
+    "P2": 6
+  },
+  "source_hash_checks": 349,
+  "all_source_hashes_match": true,
+  "frozen_assets": [
+    {
+      "manifest": "configs/v4/frozen_protocol.json",
+      "files": 71,
+      "unchanged": true
+    },
+    {
+      "manifest": "configs/paper_validation/method_freeze.json",
+      "files": 30,
+      "unchanged": true
+    },
+    {
+      "manifest": "configs/paper_validation/parent_assets.json",
+      "files": 273,
+      "unchanged": true
+    }
+  ],
+  "unchanged_parent_delivery_files": 151,
+  "all_52_requested_groups": true,
+  "raw_experiment_data_exported": false,
+  "experiments_rerun": 0,
+  "scientific_identity_checks": "C1 exact architecture, X2 9/11 valid recovery, C3 both baseline transitions, C4 actual shared observation SHA, public window call/object counts",
+  "figure_file_bytes": 127067245,
+  "warnings": []
+}

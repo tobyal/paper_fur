@@ -1,0 +1,19 @@
+% Requires booktabs, longtable and array. Wide audit tables may be placed in landscape.
+\begin{longtable}{lllp{3cm}}
+\caption{Actual Q1-Q4 executions on the three C3 buildings. Result rows are query matches, not independent buildings.}\label{tab:T05}\\
+\toprule
+\shortstack{case\\id} & \shortstack{query} & \shortstack{result\\rows} & \shortstack{query\\text}\\
+\midrule\endhead
+2193\_19\_54\_128\_409 & Q1 & 79 & SELECT ?wall ?evidence ?role WHERE \{ ?wall k:usedByDecision ?evidence ; k:selectedInCurrentModel ?selected . FILTER(str(?selected)="true") ?evidence k:evidenceRole ?role . \}\\
+2193\_19\_54\_128\_409 & Q2 & 158 & SELECT ?space ?wall WHERE \{ ?space k:boundedByPhysical ?wall . \}\\
+2193\_19\_54\_128\_409 & Q3 & 261 & SELECT ?boundary ?space ?interface WHERE \{ ?boundary k:bounds ?space ; k:derivedFrom ?interface . \}\\
+2193\_19\_54\_128\_409 & Q4 & 316 & SELECT ?task ?thermal ?architectural ?assertion WHERE \{ ?task k:goalType ?kind . ?task k:dependsOn ?thermal . ?thermal k:dependsOn ?architectural . ?architectural k:dependsOn ?assertion . \}\\
+1196\_26\_63\_131\_358 & Q1 & 50 & SELECT ?wall ?evidence ?role WHERE \{ ?wall k:usedByDecision ?evidence ; k:selectedInCurrentModel ?selected . FILTER(str(?selected)="true") ?evidence k:evidenceRole ?role . \}\\
+1196\_26\_63\_131\_358 & Q2 & 92 & SELECT ?space ?wall WHERE \{ ?space k:boundedByPhysical ?wall . \}\\
+1196\_26\_63\_131\_358 & Q3 & 234 & SELECT ?boundary ?space ?interface WHERE \{ ?boundary k:bounds ?space ; k:derivedFrom ?interface . \}\\
+1196\_26\_63\_131\_358 & Q4 & 184 & SELECT ?task ?thermal ?architectural ?assertion WHERE \{ ?task k:goalType ?kind . ?task k:dependsOn ?thermal . ?thermal k:dependsOn ?architectural . ?architectural k:dependsOn ?assertion . \}\\
+5914\_33\_53\_142\_380 & Q1 & 90 & SELECT ?wall ?evidence ?role WHERE \{ ?wall k:usedByDecision ?evidence ; k:selectedInCurrentModel ?selected . FILTER(str(?selected)="true") ?evidence k:evidenceRole ?role . \}\\
+5914\_33\_53\_142\_380 & Q2 & 156 & SELECT ?space ?wall WHERE \{ ?space k:boundedByPhysical ?wall . \}\\
+5914\_33\_53\_142\_380 & Q3 & 242 & SELECT ?boundary ?space ?interface WHERE \{ ?boundary k:bounds ?space ; k:derivedFrom ?interface . \}\\
+5914\_33\_53\_142\_380 & Q4 & 312 & SELECT ?task ?thermal ?architectural ?assertion WHERE \{ ?task k:goalType ?kind . ?task k:dependsOn ?thermal . ?thermal k:dependsOn ?architectural . ?architectural k:dependsOn ?assertion . \}\\
+\bottomrule\end{longtable}

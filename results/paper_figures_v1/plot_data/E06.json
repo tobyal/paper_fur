@@ -1,0 +1,337 @@
+{
+  "figure_id": "E06",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "geom2d",
+      "title": "1196 / Observed",
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "z": 13.5,
+      "crop": [
+        28.0,
+        44.0,
+        28.049999999999997,
+        44.05
+      ],
+      "highlight_segment": [
+        [
+          36.0,
+          36.0
+        ],
+        [
+          36.0,
+          36.1
+        ]
+      ],
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "geom2d",
+      "title": "1196 / Reconstructed",
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "z": 13.5,
+      "crop": [
+        28.0,
+        44.0,
+        28.049999999999997,
+        44.05
+      ],
+      "highlight_segment": [
+        [
+          36.0,
+          36.0
+        ],
+        [
+          36.0,
+          36.1
+        ]
+      ],
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "bars",
+      "title": "1196 / adjacent-region cooling",
+      "labels": [
+        "1",
+        "2"
+      ],
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "y": [
+            53.40428230657349,
+            11.867618290349666
+          ]
+        },
+        {
+          "name": "CCR-Full",
+          "y": [
+            54.37701296908805,
+            12.083780659797348
+          ]
+        },
+        {
+          "name": "Integrated-EGKR",
+          "y": [
+            53.50112180074902,
+            12.846494117122834
+          ]
+        },
+        {
+          "name": "Reference",
+          "y": [
+            54.599441210746846,
+            11.154716977266615
+          ]
+        }
+      ],
+      "ylabel": "Annual cooling demand (MWh)"
+    },
+    {
+      "kind": "geom2d",
+      "title": "2193 / Observed",
+      "path": "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+      "z": 13.5,
+      "crop": [
+        64.05,
+        80.05,
+        35.2,
+        51.2
+      ],
+      "highlight_segment": [
+        [
+          72.0,
+          43.2
+        ],
+        [
+          72.1,
+          43.2
+        ]
+      ],
+      "reference": "data/processed/2193_19_54_128_409/clean.geo",
+      "observed": "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+      "case_id": "2193_19_54_128_409"
+    },
+    {
+      "kind": "geom2d",
+      "title": "2193 / Reconstructed",
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "z": 13.5,
+      "crop": [
+        64.05,
+        80.05,
+        35.2,
+        51.2
+      ],
+      "highlight_segment": [
+        [
+          72.0,
+          43.2
+        ],
+        [
+          72.1,
+          43.2
+        ]
+      ],
+      "reference": "data/processed/2193_19_54_128_409/clean.geo",
+      "observed": "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+      "case_id": "2193_19_54_128_409"
+    },
+    {
+      "kind": "bars",
+      "title": "2193 / adjacent-region cooling",
+      "labels": [
+        "1",
+        "2"
+      ],
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "y": [
+            32.30481476924804,
+            11.075936492313616
+          ]
+        },
+        {
+          "name": "CCR-Full",
+          "y": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "Integrated-EGKR",
+          "y": [
+            30.13545745500779,
+            4.052280665002086
+          ]
+        },
+        {
+          "name": "Reference",
+          "y": [
+            30.270187833784533,
+            4.057389573490722
+          ]
+        }
+      ],
+      "ylabel": "Annual cooling demand (MWh)"
+    },
+    {
+      "kind": "geom2d",
+      "title": "5914 / Observed",
+      "path": "data/v4/observations/5914_33_53_142_380__missing_interior_L3_S31__H3/observed.geo",
+      "z": 18.0,
+      "crop": [
+        64.05,
+        80.05,
+        20.8,
+        36.8
+      ],
+      "highlight_segment": [
+        [
+          72.0,
+          28.8
+        ],
+        [
+          72.1,
+          28.8
+        ]
+      ],
+      "reference": "data/processed/5914_33_53_142_380/clean.geo",
+      "observed": "data/v4/observations/5914_33_53_142_380__missing_interior_L3_S31__H3/observed.geo",
+      "case_id": "5914_33_53_142_380"
+    },
+    {
+      "kind": "geom2d",
+      "title": "5914 / Reconstructed",
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "z": 18.0,
+      "crop": [
+        64.05,
+        80.05,
+        20.8,
+        36.8
+      ],
+      "highlight_segment": [
+        [
+          72.0,
+          28.8
+        ],
+        [
+          72.1,
+          28.8
+        ]
+      ],
+      "reference": "data/processed/5914_33_53_142_380/clean.geo",
+      "observed": "data/v4/observations/5914_33_53_142_380__missing_interior_L3_S31__H3/observed.geo",
+      "case_id": "5914_33_53_142_380"
+    },
+    {
+      "kind": "bars",
+      "title": "5914 / adjacent-region cooling",
+      "labels": [
+        "1",
+        "2"
+      ],
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "y": [
+            20.67148293763781,
+            12.396691416874237
+          ]
+        },
+        {
+          "name": "CCR-Full",
+          "y": [
+            20.617169270455307,
+            12.364119502521914
+          ]
+        },
+        {
+          "name": "Integrated-EGKR",
+          "y": [
+            28.845941426713683,
+            4.84103725253376
+          ]
+        },
+        {
+          "name": "Reference",
+          "y": [
+            28.67557015681675,
+            4.8457724674135205
+          ]
+        }
+      ],
+      "ylabel": "Annual cooling demand (MWh)"
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "sha256": "dc96d9c4184fc858bbd6fd9d04ba808a205c52efbde14a2a5fa1a372e323f74a"
+    },
+    {
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "sha256": "e979387edc269016d1840bad39d089ec1151b8f07936e43232bdeca85d30d7f9"
+    },
+    {
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "sha256": "5c76c01553c8f3edbfadb160570420f595b846d7e001a1d42a5bdd686bebb535"
+    },
+    {
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78"
+    },
+    {
+      "path": "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "7f2fc29aa15533e30c4255461ca12dfc41c997bb2521ebcca4227e6f9eee9d86"
+    },
+    {
+      "path": "data/v4/observations/5914_33_53_142_380__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "3075aff853750baefc0cbe851dd059c5069e4229ce987bd7832a2f5ec7e4136f"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "2401afb55a12a287a3d75a9b52b57258859466021445c517c91a4e6b2cd0cc6a"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "5b6d499e71e8f395f9ebf694c37e4840e4211dee311911fc5cc3302c23f89088"
+    },
+    {
+      "path": "experiments/final_consolidation/energy_cache/0fa88a40c93c7cfef59e9b4d7b566b4bf077bf09db4753ee353719d97b371e72/zone_hourly.csv.gz",
+      "sha256": "d6f6b74600eefe6efec339a5fa1d174a030a5f7bac96fa440610d2c42577443e"
+    },
+    {
+      "path": "experiments/final_consolidation/energy_cache/933e32d0866639ca52a4fbe7dc0a198959d3cbf30476f972f3544f5a8ad4d447/zone_hourly.csv.gz",
+      "sha256": "f6af2a0acf7bfe477cf6c4927c006b838bc517367a9302512ddc8fa6ec8dc9bd"
+    },
+    {
+      "path": "experiments/v5_1/energy_cache/dfe1a551d67d8fb8b403ee1632be314760812d345aa8e7f70fb8ab1d46945f49/zone_hourly.csv.gz",
+      "sha256": "092b23de51af57b253e9aa8bd1899419e4588350732548a9fb48150d454883aa"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C3_energy_execution.json",
+      "sha256": "16062a580ad3998c1997e3e10a8e6f0178856b3e373b00e2a23a55144618a0fd"
+    },
+    {
+      "path": "results/final_consolidation/C3_local_knowledge_performance_traces.json",
+      "sha256": "49b3b70b08b5295a09e5646ee526d6f27b58bd407c5ac8341f18c3d92f5bd604"
+    }
+  ],
+  "selection_rule": "Existing predeclared local trace: first selected middle-storey candidate per C3 building.",
+  "statistical_unit": "building"
+}

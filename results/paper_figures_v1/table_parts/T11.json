@@ -1,0 +1,30 @@
+{
+  "table_id": "T11",
+  "title": "Conditional extension evidence and limits",
+  "rows": 5,
+  "caption": "Extensions retain their actual positive, zero and negative findings, with explicit scientific scope.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/summary.json",
+      "sha256": "b27a027ed005895614489657fa6d4cad21ca25521a36f648988e92828e20069c"
+    },
+    {
+      "path": "results/final_consolidation/X5_paths.csv",
+      "sha256": "7524226f047cfe9b0f91e9b97aba618ab1afe670a4808fb9b77c0d50af36aaca"
+    },
+    {
+      "path": "results/final_consolidation/X4_task_priority_pairs.csv",
+      "sha256": "cf771a8b5924a7bf2c5f4dd4d4828b61b26bb904f5b5b2673cdb0f0530253d02"
+    },
+    {
+      "path": "results/final_consolidation/X2_substitution_pairs.csv",
+      "sha256": "99c390fc7dcb0dc4e35448ea6f9e76e71ec6b3d6e2d8c4569a133be69d19ac01"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T11.csv",
+    "results/paper_figures_v1/tables/T11.md",
+    "results/paper_figures_v1/tables/T11.tex"
+  ]
+}

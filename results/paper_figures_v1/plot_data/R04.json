@@ -1,0 +1,124 @@
+{
+  "figure_id": "R04",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "candidate",
+      "title": "Historical / candidates and scores",
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "prepared": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "inference": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "z": 13.5,
+      "scores": false,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Historical / accepted reconstruction",
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "z": 13.5,
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "bars",
+      "title": "Historical / source families",
+      "labels": [
+        "adjacent_storey",
+        "collinear_gap",
+        "opening_host"
+      ],
+      "series": [
+        {
+          "name": "Candidates",
+          "y": [
+            16,
+            1,
+            6
+          ]
+        }
+      ],
+      "ylabel": "Candidate count",
+      "rotation": 25
+    },
+    {
+      "kind": "candidate",
+      "title": "New R3 / candidates and scores",
+      "path": "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo",
+      "prepared": null,
+      "inference": "experiments/paper_validation/e1/paper_test_00__actual_R3/Paper-RAEK/inference.json",
+      "z": 3.2,
+      "scores": true,
+      "case_id": "paper_test_00"
+    },
+    {
+      "kind": "geom2d",
+      "title": "New R3 / accepted reconstruction",
+      "path": "experiments/paper_validation/e1/paper_test_00__actual_R3/Paper-RAEK/inference.json",
+      "z": 3.2,
+      "reference": "data/paper_validation/independent/paper_test_00/clean.geo",
+      "observed": "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo",
+      "case_id": "paper_test_00"
+    },
+    {
+      "kind": "bars",
+      "title": "New R3 / source families",
+      "labels": [
+        "continuity",
+        "cross"
+      ],
+      "series": [
+        {
+          "name": "Candidates",
+          "y": [
+            2,
+            4
+          ]
+        }
+      ],
+      "ylabel": "Candidate count",
+      "rotation": 25
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo",
+      "sha256": "3011c434abb38343009e02c19decb3b5f3020b9210590d24b81d61b12b3d1062"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_00/clean.geo",
+      "sha256": "ee2b58bbca43804199825cb66ade325cd2b90f59e772ba05e872a9c44aaf6754"
+    },
+    {
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "sha256": "dc96d9c4184fc858bbd6fd9d04ba808a205c52efbde14a2a5fa1a372e323f74a"
+    },
+    {
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78"
+    },
+    {
+      "path": "experiments/paper_validation/e1/paper_test_00__actual_R3/Paper-RAEK/inference.json",
+      "sha256": "9c32753c054eb36fd3ff96c9a6251ee8882df529b09ba2929abd985695c910fb"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "b2285766623a950e2251ce6754b373344dd4c52a87c2f0b0cc15dec7aee22d34"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "b4aa31223a437ec1f299ddb5402355ee66defec426ddee954318883c358d7048"
+    },
+    {
+      "path": "results/final_consolidation/C1_cases.json",
+      "sha256": "24287fa5a8b5d8bac377e84a6ccf42386269b720fb22d2b6b49b4460b4658986"
+    },
+    {
+      "path": "results/paper_validation/compact/e1_independent_cases.json",
+      "sha256": "450fce26542bc65242db415f701d59baf1bb99b23ca755ca180f1f8bd44ba470"
+    }
+  ],
+  "selection_rule": "First C3 building and paper_test_00; fixed middle/target storeys.",
+  "statistical_unit": "building"
+}

@@ -1,0 +1,42 @@
+{
+  "figure_id": "A05",
+  "title": "Preserved public conversion failure evidence",
+  "priority": "P1",
+  "contribution": "Knowledge / transformation",
+  "experiment": "C5",
+  "source_files": [
+    "results/final_consolidation/C5_application_audit.json",
+    "results/final_consolidation/C5_energy_execution.json",
+    "results/final_consolidation/C5_models.json"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/A05.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/08_public_applications/A05.png",
+    "figures/paper_v1/08_public_applications/A05.pdf",
+    "figures/paper_v1/08_public_applications/A05.svg",
+    "figures/paper_v1/individual_panels/A05/A05_01.png",
+    "figures/paper_v1/individual_panels/A05/A05_02.png",
+    "figures/paper_v1/individual_panels/A05/A05_03.png",
+    "figures/paper_v1/individual_panels/A05/A05_04.png",
+    "figures/paper_v1/individual_panels/A05/A05_05.png"
+  ],
+  "selection_rule": "First original-condition record of every distinct failure class.",
+  "statistical_unit": "building",
+  "supported_claim": "Known compatibility and computability limits remain auditable.",
+  "interpretation_limit": "Failure logs do not uniquely identify a physical polygon; local causal geometry diagnosis is unavailable.",
+  "generation_status": "complete",
+  "caption": "Five distinct recorded failure classes, with pipeline, actual error and available project traceback location. Runtime failure is separated from geometry/topology rejection. No geometry is marked as the failure location without an artifact-level correspondence.",
+  "panel_count": 5,
+  "panel_captions": [
+    "public_04 / Runtime budget exceeded. ",
+    "public_04 / GEOS hole / shell topology. ",
+    "public_07 / Canonical topology rejection. ",
+    "public_07 / Duplicate native space IDs. ",
+    "public_10 / Unsupported MultiPolygon. "
+  ],
+  "width_mm": 181.864,
+  "height_mm": 248.15799999999993
+}

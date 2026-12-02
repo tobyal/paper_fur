@@ -1,0 +1,436 @@
+{
+  "figure_id": "A04",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "heat",
+      "title": "Paper-compatible / all planned model conditions",
+      "values": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "xlabels": [
+        "Input",
+        "Model",
+        "Geom.",
+        "Semantic",
+        "IDF",
+        "EP uniform",
+        "EP differ."
+      ],
+      "ylabels": [
+        "02 / original",
+        "02 / missing",
+        "04 / original",
+        "04 / missing",
+        "07 / original",
+        "07 / missing",
+        "10 / original",
+        "10 / missing"
+      ],
+      "cell_labels": [
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "Limit",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Limit",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ]
+      ],
+      "colors": [
+        "#be665d",
+        "#e6e9eb",
+        "#dbac65",
+        "#67a5a3"
+      ],
+      "vmin": 0,
+      "vmax": 3,
+      "rotation": 35
+    },
+    {
+      "kind": "heat",
+      "title": "Integrated-EGKR / all planned model conditions",
+      "values": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "xlabels": [
+        "Input",
+        "Model",
+        "Geom.",
+        "Semantic",
+        "IDF",
+        "EP uniform",
+        "EP differ."
+      ],
+      "ylabels": [
+        "02 / original",
+        "02 / missing",
+        "04 / original",
+        "04 / missing",
+        "07 / original",
+        "07 / missing",
+        "10 / original",
+        "10 / missing"
+      ],
+      "cell_labels": [
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ]
+      ],
+      "colors": [
+        "#be665d",
+        "#e6e9eb",
+        "#dbac65",
+        "#67a5a3"
+      ],
+      "vmin": 0,
+      "vmax": 3,
+      "rotation": 35
+    },
+    {
+      "kind": "bars",
+      "title": "Model-generation outcomes",
+      "labels": [
+        "Paper-compatible",
+        "Integrated-EGKR"
+      ],
+      "series": [
+        {
+          "name": "Complete",
+          "y": [
+            4,
+            2
+          ]
+        },
+        {
+          "name": "Failed / budget-limited",
+          "y": [
+            4,
+            6
+          ]
+        }
+      ],
+      "ylabel": "Models (8 planned / pipeline)",
+      "annotate": true,
+      "fmt": "{:.0f}"
+    },
+    {
+      "kind": "bars",
+      "title": "Planned EnergyPlus tasks",
+      "labels": [
+        "Paper-compatible",
+        "Integrated-EGKR"
+      ],
+      "series": [
+        {
+          "name": "Actual successful solver",
+          "y": [
+            8,
+            4
+          ]
+        },
+        {
+          "name": "Upstream failure / not run",
+          "y": [
+            8,
+            12
+          ]
+        }
+      ],
+      "ylabel": "Tasks (16 planned / pipeline)",
+      "annotate": true,
+      "fmt": "{:.0f}"
+    }
+  ],
+  "sources": [
+    {
+      "path": "results/final_consolidation/C5_application_audit.json",
+      "sha256": "cfbf15f3666a29c0f6dd938118e377e3ef0aa77448825c7d4acc9f185e353880"
+    },
+    {
+      "path": "results/final_consolidation/C5_energy_execution.json",
+      "sha256": "5622a34c7360470787d318c70c7553f71c0b91ebdbd42fead47c9bcac1138080"
+    },
+    {
+      "path": "results/final_consolidation/C5_models.json",
+      "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

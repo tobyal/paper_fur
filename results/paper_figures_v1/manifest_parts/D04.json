@@ -1,0 +1,49 @@
+{
+  "figure_id": "D04",
+  "title": "Equal coverage, different horizontal evidence",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "X1 / V4",
+  "source_files": [
+    "configs/final_consolidation/core_inputs.json",
+    "data/processed/1196_26_63_131_358/clean.geo",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Merged/observed.geo",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Room/observed.geo",
+    "results/paper_validation/compact/e1_independent_cases.json"
+  ],
+  "source_cases": [
+    "1196_26_63_131_358"
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/D04.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/01_datasets/D04.png",
+    "figures/paper_v1/01_datasets/D04.pdf",
+    "figures/paper_v1/01_datasets/D04.svg",
+    "figures/paper_v1/individual_panels/D04/D04_01.png",
+    "figures/paper_v1/individual_panels/D04/D04_02.png",
+    "figures/paper_v1/individual_panels/D04/D04_03.png",
+    "figures/paper_v1/individual_panels/D04/D04_04.png",
+    "figures/paper_v1/individual_panels/D04/D04_05.png",
+    "figures/paper_v1/individual_panels/D04/D04_06.png"
+  ],
+  "selection_rule": "First predeclared C3 building and middle storey.",
+  "statistical_unit": "building",
+  "supported_claim": "Representation changes do not automatically add physical information.",
+  "interpretation_limit": "X1 uses a classifier–Cell adapter, not a new Full-V4 joint inference.",
+  "generation_status": "complete",
+  "caption": "Actual Room, Merged and Arbitrary horizontal representations from one stored X1 input. Green shows horizontal polygons in projection; orange dashed reference walls are evaluation-only locators. Identical physical coverage does not imply identical seams or evidence.",
+  "panel_count": 6,
+  "panel_captions": [
+    "Room horizontal representation. ",
+    "Merged horizontal representation. ",
+    "Arbitrary horizontal representation. ",
+    "Room horizontal representation. ",
+    "Merged horizontal representation. ",
+    "Arbitrary horizontal representation. "
+  ],
+  "width_mm": 272.796,
+  "height_mm": 170.688
+}

@@ -1,0 +1,50 @@
+{
+  "figure_id": "L03",
+  "title": "Historical mechanism evidence and transfer failure",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "X2 / Paper E1",
+  "source_files": [
+    "experiments/paper_validation/energy_cache/1631254b9b1cb7bc3d6aa567939dcbfe9b4b7a90ce2e96ee626a4c39f74455c1/hourly.csv",
+    "experiments/paper_validation/energy_cache/23bdcd67a259897c3edaa4177c9106fe8aff44912912664d4ab7191f2c112af8/hourly.csv",
+    "experiments/paper_validation/energy_cache/90e5ab32122e8f19d0538d26b357370c41c6fa67efe433a1306b597b2cee021f/hourly.csv",
+    "experiments/paper_validation/energy_cache/f003aeb2b3593b67d5f8d24db136027684206d329f2501811be813a0a10b183b/hourly.csv",
+    "results/final_consolidation/C4_reused_evidence.json",
+    "results/final_consolidation/X2_historical.json",
+    "results/paper_validation/compact/e1_independent_cases.json",
+    "results/paper_validation/compact/task_models.json",
+    "results/paper_validation/compact/task_sufficiency_cases.json"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/L03.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/07_identifiability/L03.png",
+    "figures/paper_v1/07_identifiability/L03.pdf",
+    "figures/paper_v1/07_identifiability/L03.svg",
+    "figures/paper_v1/individual_panels/L03/L03_01.png",
+    "figures/paper_v1/individual_panels/L03/L03_02.png",
+    "figures/paper_v1/individual_panels/L03/L03_03.png",
+    "figures/paper_v1/individual_panels/L03/L03_04.png",
+    "figures/paper_v1/individual_panels/L03/L03_05.png",
+    "figures/paper_v1/individual_panels/L03/L03_06.png"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Historical positive mechanisms coexist with a new-distribution inference boundary.",
+  "interpretation_limit": "Different models/protocols prohibit a cross-dataset paired causal comparison.",
+  "generation_status": "complete",
+  "caption": "The conditional historical cross-storey result is placed beside the independent Paper protocol, retaining its zero true recovery despite candidate availability. Building points remain separated by source protocol.",
+  "panel_count": 6,
+  "panel_captions": [
+    "Historical / Candidate coverage. ",
+    "Historical / Missing-wall recall. ",
+    "Historical / Space F1. ",
+    "New Paper / Candidate coverage. ",
+    "New Paper / Missing-wall recall. ",
+    "New Paper / Space F1. "
+  ],
+  "width_mm": 272.796,
+  "height_mm": 170.688
+}

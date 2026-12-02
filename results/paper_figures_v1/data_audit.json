@@ -1,0 +1,102 @@
+{
+  "parent_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "unique_buildings": 30,
+  "counts_by_dataset": {
+    "Controlled ambiguity": 2,
+    "Historical author models": 12,
+    "Post-freeze generated": 12,
+    "Public application": 4
+  },
+  "C1_inputs": 46,
+  "C3_buildings": [
+    "1196_26_63_131_358",
+    "2193_19_54_128_409",
+    "5914_33_53_142_380"
+  ],
+  "source_delivery_audit": {
+    "completed_utc": "2026-12-01T18:28:57.593472+00:00",
+    "frozen_assets": [
+      {
+        "manifest": "configs/v4/frozen_protocol.json",
+        "files": 71,
+        "unchanged": true
+      },
+      {
+        "manifest": "configs/paper_validation/method_freeze.json",
+        "files": 30,
+        "unchanged": true
+      },
+      {
+        "manifest": "configs/paper_validation/parent_assets.json",
+        "files": 273,
+        "unchanged": true
+      }
+    ],
+    "C1_original_architectural_equivalence": 46,
+    "C1_all_assertion_checks": true,
+    "studies": {
+      "C3": {
+        "memberships": 54,
+        "statuses": {
+          "ok": 54
+        }
+      },
+      "C3_controls": {
+        "memberships": 8,
+        "statuses": {
+          "ok": 8
+        }
+      },
+      "C5": {
+        "memberships": 32,
+        "statuses": {
+          "ok": 12,
+          "conversion_failed": 20
+        }
+      },
+      "X4": {
+        "memberships": 52,
+        "statuses": {
+          "ok": 52
+        }
+      },
+      "X5": {
+        "memberships": 24,
+        "statuses": {
+          "ok": 24
+        }
+      }
+    },
+    "task_memberships": 170,
+    "new_execution_memberships": 60,
+    "exact_reuse_memberships": 90,
+    "unique_actual_sources": 72,
+    "unique_new_actual_sources": 60,
+    "actual_solver_successes": 72,
+    "annual_sql_verified": 72,
+    "C3_IDF_equal_pairs": 12,
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "shapely": "2.1.2",
+      "pandas": "2.3.3",
+      "rdflib": "7.6.0",
+      "eppy": "0.5.69",
+      "matplotlib": "3.10.9"
+    },
+    "python": "3.10.12",
+    "engine_version": "EnergyPlus, Version 23.1.0-87ed9199d4, YMD=2026.12.02 02:28",
+    "engine_sha256": "f9e02e4835a039820205290708fa781a7e84d5b7d808bd8b972192ecdeb66949",
+    "weather_sha256": "b1b95ec63f7bf79e196fd91a6d4c7147e72a5b9bacd2219e7a41042d62314bde",
+    "raw_data_synced_to_local": false
+  },
+  "no_experiments_rerun": true,
+  "drawing_only": true,
+  "all_buildings_counted_once": true,
+  "missing_fields_policy": "NA; public geometry has no independent structural truth. Internal-wall count absent without documented classification.",
+  "notes": [
+    "C4_reused_evidence.json compares multiple corruption files in its legacy identical field; this is not the same-input Open/Partitioned check. Figure L01 independently checks the actual task-model observation path and hash.",
+    "Native zone annual energy and conservative reference-region crosswalk accounting are separate.",
+    "Large overview boards require panel reuse at journal size; independent panels have >=8 pt labels."
+  ]
+}

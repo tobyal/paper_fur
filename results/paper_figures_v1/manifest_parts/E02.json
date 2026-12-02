@@ -1,0 +1,51 @@
+{
+  "figure_id": "E02",
+  "title": "Thermal demand from annual to hourly scales",
+  "priority": "P0",
+  "contribution": "Task sufficiency",
+  "experiment": "C3",
+  "source_files": [
+    "experiments/final_consolidation/energy_cache/0fa88a40c93c7cfef59e9b4d7b566b4bf077bf09db4753ee353719d97b371e72/hourly.csv",
+    "experiments/final_consolidation/energy_cache/5b493e44b2b219844bba19a40246420a10d237593ade091685af56a892567e99/hourly.csv",
+    "experiments/final_consolidation/energy_cache/933e32d0866639ca52a4fbe7dc0a198959d3cbf30476f972f3544f5a8ad4d447/hourly.csv",
+    "experiments/v5_1/energy_cache/dfe1a551d67d8fb8b403ee1632be314760812d345aa8e7f70fb8ab1d46945f49/hourly.csv",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C3_energy_execution.json"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/E02.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/05_energy_performance/E02.png",
+    "figures/paper_v1/05_energy_performance/E02.pdf",
+    "figures/paper_v1/05_energy_performance/E02.svg",
+    "figures/paper_v1/individual_panels/E02/E02_01.png",
+    "figures/paper_v1/individual_panels/E02/E02_02.png",
+    "figures/paper_v1/individual_panels/E02/E02_03.png",
+    "figures/paper_v1/individual_panels/E02/E02_04.png",
+    "figures/paper_v1/individual_panels/E02/E02_05.png",
+    "figures/paper_v1/individual_panels/E02/E02_06.png",
+    "figures/paper_v1/individual_panels/E02/E02_07.png",
+    "figures/paper_v1/individual_panels/E02/E02_08.png"
+  ],
+  "selection_rule": "First predeclared C3 building, H3, differential; reference peak-day window.",
+  "statistical_unit": "building",
+  "supported_claim": "Annual agreement can be checked against temporal demand patterns.",
+  "interpretation_limit": "One fixed historical building; hourly peaks are hourly averages, not instantaneous design loads.",
+  "generation_status": "complete",
+  "caption": "Actual 8760-hour source streams are summed by calendar month and day; a seven-day window is centered on the complete-reference peak day for each channel (clipped at year ends). The same hours are shown for all models. No favorable week selection or smoothing is used.",
+  "panel_count": 8,
+  "panel_captions": [
+    "Heating / annual. ",
+    "Heating / Monthly demand. ",
+    "Heating / Daily demand. ",
+    "Heating / Reference-peak week. ",
+    "Cooling / annual. ",
+    "Cooling / Monthly demand. ",
+    "Cooling / Daily demand. ",
+    "Cooling / Reference-peak week. "
+  ],
+  "width_mm": 363.728,
+  "height_mm": 170.688
+}

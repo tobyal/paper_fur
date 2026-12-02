@@ -1,0 +1,17 @@
+case_id,role,reference,regime,channel,building_relative_error,zone_annual_nmae,building_sufficient,zone_sufficient
+identifiability_00,Reconstructed,Reference-Open,uniform,heating,5.5057824615577164e-14,7.551226783868265e-14,True,True
+identifiability_00,Reconstructed,Reference-Open,uniform,cooling,9.316336792575116e-13,9.315552457098389e-13,True,True
+identifiability_00,Reconstructed,Reference-Partitioned,uniform,heating,0.0017047240896273426,0.01570925223954935,True,True
+identifiability_00,Reconstructed,Reference-Partitioned,uniform,cooling,0.0010935700943233602,0.012871578409379908,True,True
+identifiability_00,Reconstructed,Reference-Open,differential,heating,3.3314403004270964e-13,3.3320352004807443e-13,True,True
+identifiability_00,Reconstructed,Reference-Open,differential,cooling,4.595128354940511e-13,4.593657443175165e-13,True,True
+identifiability_00,Reconstructed,Reference-Partitioned,differential,heating,0.024577541762576215,0.05384290943861097,True,True
+identifiability_00,Reconstructed,Reference-Partitioned,differential,cooling,0.1516602770382361,0.6335640799334292,False,False
+identifiability_01,Reconstructed,Reference-Open,uniform,heating,2.1803321476196066e-14,1.7630616848855097e-13,True,True
+identifiability_01,Reconstructed,Reference-Open,uniform,cooling,7.665624796250986e-14,1.285155467039203e-13,True,True
+identifiability_01,Reconstructed,Reference-Partitioned,uniform,heating,0.0019053310304740884,0.015774550129974065,True,True
+identifiability_01,Reconstructed,Reference-Partitioned,uniform,cooling,0.0009439721259394365,0.007583240541315248,True,True
+identifiability_01,Reconstructed,Reference-Open,differential,heating,5.136845892328173e-14,3.643337358556804e-13,True,True
+identifiability_01,Reconstructed,Reference-Open,differential,cooling,3.293787893731153e-13,3.2932146622842805e-13,True,True
+identifiability_01,Reconstructed,Reference-Partitioned,differential,heating,0.028183167094431746,0.11555711540133015,True,False
+identifiability_01,Reconstructed,Reference-Partitioned,differential,cooling,0.17061480528379658,0.6104944025064973,False,False

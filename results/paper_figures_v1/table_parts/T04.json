@@ -1,0 +1,18 @@
+{
+  "table_id": "T04",
+  "title": "X2 information-condition outcomes",
+  "rows": 4,
+  "caption": "All eleven planned buildings; coverage and recall use nine buildings with a nonzero target missing-wall denominator. R1/R2 use H0, R3/R4 H3; R2/R4 remove remote observed internal walls.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/X2_historical.json",
+      "sha256": "9f8b273b1e57f2de520f2ddea40a94cb8f145620b922e27f6ad30db65f9c52d3"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T04.csv",
+    "results/paper_figures_v1/tables/T04.md",
+    "results/paper_figures_v1/tables/T04.tex"
+  ]
+}

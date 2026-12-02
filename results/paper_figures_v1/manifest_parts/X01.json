@@ -1,0 +1,47 @@
+{
+  "figure_id": "X01",
+  "title": "Evidence guards and representation sensitivity",
+  "priority": "P2",
+  "contribution": "Recoverability",
+  "experiment": "X1",
+  "source_files": [
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Fragmented/observed.geo",
+    "results/final_consolidation/X1_cases.csv",
+    "results/final_consolidation/X1_physical_metric_revision.json"
+  ],
+  "source_cases": [
+    "1196_26_63_131_358"
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/X01.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/09_extensions/X01.png",
+    "figures/paper_v1/09_extensions/X01.pdf",
+    "figures/paper_v1/09_extensions/X01.svg",
+    "figures/paper_v1/individual_panels/X01/X01_01.png",
+    "figures/paper_v1/individual_panels/X01/X01_02.png",
+    "figures/paper_v1/individual_panels/X01/X01_03.png",
+    "figures/paper_v1/individual_panels/X01/X01_04.png",
+    "figures/paper_v1/individual_panels/X01/X01_05.png",
+    "figures/paper_v1/individual_panels/X01/X01_06.png"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Some false additions decrease at the cost of true recovery.",
+  "interpretation_limit": "Classifier–Cell mechanism adapter, not Full-V4; no universal fragmentation robustness.",
+  "generation_status": "complete",
+  "caption": "All eleven historical buildings under four stored expressions and four frozen guards. Physical wall metrics use the documented common-height union correction; predictions and selections are unchanged. The actual representation examples are from a fixed building.",
+  "panel_count": 6,
+  "panel_captions": [
+    "Missing-wall recall. ",
+    "False-added wall area (m²). ",
+    "Space F1. ",
+    "Adjacency F1. ",
+    "Actual Arbitrary representation. ",
+    "Actual Fragmented representation. "
+  ],
+  "width_mm": 272.796,
+  "height_mm": 170.688
+}

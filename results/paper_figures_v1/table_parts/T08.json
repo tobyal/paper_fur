@@ -1,0 +1,18 @@
+{
+  "table_id": "T08",
+  "title": "Structural ambiguity and task consequences",
+  "rows": 16,
+  "caption": "Each reference direction is named explicitly. The headline C4 effect uses only Reference-Partitioned; averaging both reference directions would change its meaning.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C4_reused_evidence.json",
+      "sha256": "edb460e8f7d6be78393dcd7cf61204f532676fabd8dfbd37cb1435ccb2d1f8fa"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T08.csv",
+    "results/paper_figures_v1/tables/T08.md",
+    "results/paper_figures_v1/tables/T08.tex"
+  ]
+}

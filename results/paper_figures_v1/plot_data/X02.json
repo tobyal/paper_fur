@@ -1,0 +1,195 @@
+{
+  "figure_id": "X02",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "heat",
+      "title": "All nine revision events",
+      "values": [
+        [
+          1,
+          1,
+          0,
+          5
+        ],
+        [
+          1,
+          1,
+          0,
+          5
+        ],
+        [
+          1,
+          1,
+          0,
+          6
+        ],
+        [
+          1,
+          1,
+          0,
+          6
+        ],
+        [
+          1,
+          1,
+          0,
+          6
+        ],
+        [
+          1,
+          1,
+          0,
+          7
+        ],
+        [
+          1,
+          1,
+          0,
+          7
+        ],
+        [
+          1,
+          1,
+          0,
+          7
+        ],
+        [
+          1,
+          1,
+          0,
+          8
+        ]
+      ],
+      "xlabels": [
+        "Geometry\nequal",
+        "IDF\nequal",
+        "Stale\nedges",
+        "Unaffected\nstoreys"
+      ],
+      "ylabels": [
+        "1196 / Add wall",
+        "1196 / Cross-storey",
+        "1196 / Withdraw support",
+        "2193 / Add wall",
+        "2193 / Cross-storey",
+        "2193 / Withdraw support",
+        "5914 / Add wall",
+        "5914 / Cross-storey",
+        "5914 / Withdraw support"
+      ],
+      "fmt": "{:.0f}"
+    },
+    {
+      "kind": "scatter",
+      "title": "Matched recorded recomputation time",
+      "series": [
+        {
+          "name": "Add wall",
+          "x": [
+            84.69646812789142,
+            126.43278880044818,
+            98.97750004380941
+          ],
+          "y": [
+            115.53776879236102,
+            174.72663728892803,
+            118.22943946532905
+          ]
+        },
+        {
+          "name": "Cross-storey edit",
+          "x": [
+            102.24191950075328,
+            111.93756267055869,
+            119.34178583323956
+          ],
+          "y": [
+            81.94286319240928,
+            105.50374332256615,
+            85.90223873406649
+          ]
+        },
+        {
+          "name": "Withdraw support",
+          "x": [
+            104.35322445817292,
+            171.54922276362777,
+            177.57667793147266
+          ],
+          "y": [
+            139.28577466867864,
+            116.5281564667821,
+            127.72716815397143
+          ]
+        }
+      ],
+      "xlabel": "Full recomputation (s)",
+      "ylabel": "Dependency-aware recomputation (s)",
+      "diagonal": true
+    },
+    {
+      "kind": "bars",
+      "title": "Actual recomputation scope",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "series": [
+        {
+          "name": "Recomputed storeys",
+          "y": [
+            6,
+            6,
+            6,
+            7,
+            7,
+            7,
+            8,
+            8,
+            8
+          ]
+        },
+        {
+          "name": "Physically unaffected",
+          "y": [
+            5,
+            5,
+            6,
+            6,
+            6,
+            7,
+            7,
+            7,
+            8
+          ]
+        }
+      ],
+      "ylabel": "Storeys"
+    },
+    {
+      "kind": "note",
+      "title": "No incremental speedup claim",
+      "lines": [
+        "Three buildings × three controlled events.",
+        "The dependency method conservatively recomputes the whole building.",
+        "Matched IDFs verify consistency; they do not demonstrate computation savings."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "results/final_consolidation/X3_revisions.json",
+      "sha256": "fa38af5e64634b3ef14901af3f24b0af1930b208080746c029a4795b5226ed82"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

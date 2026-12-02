@@ -1,0 +1,266 @@
+{
+  "figure_id": "S04",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "line",
+      "title": "Building / heating",
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "x": [
+            1.0,
+            2.0,
+            5.0,
+            10.0
+          ],
+          "y": [
+            10,
+            12,
+            12,
+            12
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "CCR-Full",
+          "x": [
+            1.0,
+            2.0,
+            5.0,
+            10.0
+          ],
+          "y": [
+            4,
+            8,
+            8,
+            12
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "Integrated-EGKR",
+          "x": [
+            1.0,
+            2.0,
+            5.0,
+            10.0
+          ],
+          "y": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "marker": "o"
+        }
+      ],
+      "xlabel": "Error tolerance (%)",
+      "ylabel": "Passing records (of 12)",
+      "vline": [
+        5
+      ],
+      "ylim": [
+        -0.3,
+        12.7
+      ]
+    },
+    {
+      "kind": "line",
+      "title": "Building / cooling",
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "x": [
+            1.0,
+            2.0,
+            5.0,
+            10.0
+          ],
+          "y": [
+            10,
+            10,
+            12,
+            12
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "CCR-Full",
+          "x": [
+            1.0,
+            2.0,
+            5.0,
+            10.0
+          ],
+          "y": [
+            2,
+            2,
+            4,
+            8
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "Integrated-EGKR",
+          "x": [
+            1.0,
+            2.0,
+            5.0,
+            10.0
+          ],
+          "y": [
+            11,
+            12,
+            12,
+            12
+          ],
+          "marker": "o"
+        }
+      ],
+      "xlabel": "Error tolerance (%)",
+      "ylabel": "Passing records (of 12)",
+      "vline": [
+        5
+      ],
+      "ylim": [
+        -0.3,
+        12.7
+      ]
+    },
+    {
+      "kind": "line",
+      "title": "Zone / heating",
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "x": [
+            5.0,
+            10.0,
+            20.0,
+            30.0
+          ],
+          "y": [
+            2,
+            12,
+            12,
+            12
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "CCR-Full",
+          "x": [
+            5.0,
+            10.0,
+            20.0,
+            30.0
+          ],
+          "y": [
+            0,
+            4,
+            8,
+            8
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "Integrated-EGKR",
+          "x": [
+            5.0,
+            10.0,
+            20.0,
+            30.0
+          ],
+          "y": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "marker": "o"
+        }
+      ],
+      "xlabel": "Error tolerance (%)",
+      "ylabel": "Passing records (of 12)",
+      "vline": [
+        10
+      ],
+      "ylim": [
+        -0.3,
+        12.7
+      ]
+    },
+    {
+      "kind": "line",
+      "title": "Zone / cooling",
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "x": [
+            5.0,
+            10.0,
+            20.0,
+            30.0
+          ],
+          "y": [
+            2,
+            8,
+            12,
+            12
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "CCR-Full",
+          "x": [
+            5.0,
+            10.0,
+            20.0,
+            30.0
+          ],
+          "y": [
+            0,
+            0,
+            8,
+            12
+          ],
+          "marker": "o"
+        },
+        {
+          "name": "Integrated-EGKR",
+          "x": [
+            5.0,
+            10.0,
+            20.0,
+            30.0
+          ],
+          "y": [
+            11,
+            12,
+            12,
+            12
+          ],
+          "marker": "o"
+        }
+      ],
+      "xlabel": "Error tolerance (%)",
+      "ylabel": "Passing records (of 12)",
+      "vline": [
+        10
+      ],
+      "ylim": [
+        -0.3,
+        12.7
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

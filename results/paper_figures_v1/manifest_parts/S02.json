@@ -1,0 +1,39 @@
+{
+  "figure_id": "S02",
+  "title": "Sufficiency transitions from both baselines",
+  "priority": "P0",
+  "contribution": "Task sufficiency",
+  "experiment": "C3",
+  "source_files": [
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C3_transitions.csv"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/S02.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/06_task_sufficiency/S02.png",
+    "figures/paper_v1/06_task_sufficiency/S02.pdf",
+    "figures/paper_v1/06_task_sufficiency/S02.svg",
+    "figures/paper_v1/individual_panels/S02/S02_01.png",
+    "figures/paper_v1/individual_panels/S02/S02_02.png",
+    "figures/paper_v1/individual_panels/S02/S02_03.png",
+    "figures/paper_v1/individual_panels/S02/S02_04.png"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Baseline choice changes the apparent transition rate.",
+  "interpretation_limit": "48 records are not 48 independent buildings.",
+  "generation_status": "complete",
+  "caption": "All 48 scale/channel/regime/condition records per baseline, from three buildings. The matrix retains sufficient-to-sufficient and any adverse transitions; detailed strata each contain six records (three buildings × H0/H3).",
+  "panel_count": 4,
+  "panel_captions": [
+    "Observed-Partial → Integrated. ",
+    "Observed-Partial / all strata. ",
+    "CCR-Full → Integrated. ",
+    "CCR-Full / all strata. "
+  ],
+  "width_mm": 181.864,
+  "height_mm": 170.688
+}

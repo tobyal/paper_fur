@@ -1,0 +1,114 @@
+{
+  "figure_id": "D03",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "geom3d",
+      "title": "Complete reference\n1196_26_63_131_358",
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": null,
+      "observed": null
+    },
+    {
+      "kind": "geom3d",
+      "title": "Missing interior / H0\n1196_26_63_131_358",
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": null,
+      "observed": null
+    },
+    {
+      "kind": "geom3d",
+      "title": "Missing interior / H3\n1196_26_63_131_358",
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": null,
+      "observed": null
+    },
+    {
+      "kind": "geom3d",
+      "title": "H3 / remote walls removed\n1196_26_63_131_358",
+      "path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": null,
+      "observed": null
+    },
+    {
+      "kind": "geom2d",
+      "title": "Complete reference\n1196_26_63_131_358",
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Missing interior / H0\n1196_26_63_131_358",
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Missing interior / H3\n1196_26_63_131_358",
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo"
+    },
+    {
+      "kind": "geom2d",
+      "title": "H3 / remote walls removed\n1196_26_63_131_358",
+      "path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo"
+    }
+  ],
+  "sources": [
+    {
+      "path": "configs/final_consolidation/core_inputs.json",
+      "sha256": "1698f3b453c899b7862414e2c90b9348034452c001c69d6fd4a719ac5be19217"
+    },
+    {
+      "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+      "sha256": "ec699bfe7666c263ebb7461360e285073c1376b8db93c01e64fd3c58e318d187"
+    },
+    {
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "sha256": "dc96d9c4184fc858bbd6fd9d04ba808a205c52efbde14a2a5fa1a372e323f74a"
+    },
+    {
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78"
+    },
+    {
+      "path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/observed.geo",
+      "sha256": "2072f3642bf4797ac94e952fcda8ede1b6a0208835ae7e70f0980804dd2c54f7"
+    },
+    {
+      "path": "results/paper_validation/compact/e1_independent_cases.json",
+      "sha256": "450fce26542bc65242db415f701d59baf1bb99b23ca755ca180f1f8bd44ba470"
+    }
+  ],
+  "selection_rule": "First predeclared C3 building; middle observed storey.",
+  "statistical_unit": "building"
+}

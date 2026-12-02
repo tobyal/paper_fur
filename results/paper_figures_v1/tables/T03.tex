@@ -1,0 +1,31 @@
+% Requires booktabs, longtable and array. Wide audit tables may be placed in landscape.
+\begin{longtable}{llp{3cm}lp{3cm}llllll}
+\caption{Existing whole-building paired bootstrap: seed 20261202, 10000 draws; unadjusted descriptive 95\% intervals. Eligible conditions are averaged within building before resampling.}\label{tab:T03}\\
+\toprule
+\shortstack{study} & \shortstack{variant} & \shortstack{comparison} & \shortstack{metric} & \shortstack{aggregation} & \shortstack{planned\\buildings} & \shortstack{effective\\buildings} & \shortstack{mean\\paired\\difference} & \shortstack{sd\\paired\\difference} & \shortstack{CI95\\low} & \shortstack{CI95\\high}\\
+\midrule\endhead
+C1 & clean & Integrated-EGKR minus CCR-Full & space\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 12 & -0.00041163 & 0.007391 & -0.0049391 & 0.0033784\\
+C1 & clean & Integrated-EGKR minus CCR-Full & adjacency\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 12 & 0.0012117 & 0.024541 & -0.01087 & 0.016199\\
+C1 & clean & Integrated-EGKR minus CCR-Full & missing\_wall\_recall & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 0 & NA & NA & NA & NA\\
+C1 & clean & Integrated-EGKR minus CCR-Full & false\_added\_wall\_area\_m2 & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 12 & 52.995 & 107.64 & 3.969 & 119.25\\
+C1 & clean & Integrated-EGKR minus GeometryEvidence & space\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 12 & 0.0011261 & 0.003901 & 0 & 0.0033784\\
+C1 & clean & Integrated-EGKR minus GeometryEvidence & adjacency\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 12 & 0.0056818 & 0.019682 & 0 & 0.017045\\
+C1 & clean & Integrated-EGKR minus GeometryEvidence & missing\_wall\_recall & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 0 & NA & NA & NA & NA\\
+C1 & clean & Integrated-EGKR minus GeometryEvidence & false\_added\_wall\_area\_m2 & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 12 & 3.6461 & 8.578 & 0 & 8.9134\\
+C1 & clean & Integrated-EGKR minus Full-V4 & space\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 12 & 0 & 0 & 0 & 0\\
+C1 & clean & Integrated-EGKR minus Full-V4 & adjacency\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 12 & 0 & 0 & 0 & 0\\
+C1 & clean & Integrated-EGKR minus Full-V4 & missing\_wall\_recall & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 0 & NA & NA & NA & NA\\
+C1 & clean & Integrated-EGKR minus Full-V4 & false\_added\_wall\_area\_m2 & equal average of eligible H0/H3 paired values within each building before resampling & 12 & 12 & 0 & 0 & 0 & 0\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus CCR-Full & space\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 0.19867 & 0.072778 & 0.16099 & 0.24194\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus CCR-Full & adjacency\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 0.40982 & 0.1041 & 0.3504 & 0.46607\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus CCR-Full & missing\_wall\_recall & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 0.9578 & 0.046805 & 0.93087 & 0.98303\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus CCR-Full & false\_added\_wall\_area\_m2 & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 58.543 & 111.49 & 5.2601 & 129.83\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus GeometryEvidence & space\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 0.091515 & 0.03781 & 0.071548 & 0.11358\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus GeometryEvidence & adjacency\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 0.20112 & 0.059429 & 0.16672 & 0.23258\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus GeometryEvidence & missing\_wall\_recall & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 0.31829 & 0.050711 & 0.28936 & 0.346\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus GeometryEvidence & false\_added\_wall\_area\_m2 & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 2.8129 & 15.371 & -5.1509 & 11.38\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus Full-V4 & space\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 0 & 0 & 0 & 0\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus Full-V4 & adjacency\_f1 & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 0 & 0 & 0 & 0\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus Full-V4 & missing\_wall\_recall & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 0 & 0 & 0 & 0\\
+C1 & missing\_interior\_L3\_S31 & Integrated-EGKR minus Full-V4 & false\_added\_wall\_area\_m2 & equal average of eligible H0/H3 paired values within each building before resampling & 11 & 11 & 0 & 0 & 0 & 0\\
+\bottomrule\end{longtable}

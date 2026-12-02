@@ -1,0 +1,100 @@
+{
+  "figure_id": "D04",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "geom3d",
+      "title": "Room horizontal representation",
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Room/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "horizontal": true,
+      "storey_only": true,
+      "reference": null,
+      "observed": null
+    },
+    {
+      "kind": "geom3d",
+      "title": "Merged horizontal representation",
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Merged/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "horizontal": true,
+      "storey_only": true,
+      "reference": null,
+      "observed": null
+    },
+    {
+      "kind": "geom3d",
+      "title": "Arbitrary horizontal representation",
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "horizontal": true,
+      "storey_only": true,
+      "reference": null,
+      "observed": null
+    },
+    {
+      "kind": "geom2d",
+      "title": "Room horizontal representation",
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Room/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "horizontal": true,
+      "storey_only": false,
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Room/observed.geo"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Merged horizontal representation",
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Merged/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "horizontal": true,
+      "storey_only": false,
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Merged/observed.geo"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Arbitrary horizontal representation",
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo",
+      "case_id": "1196_26_63_131_358",
+      "z": 13.5,
+      "horizontal": true,
+      "storey_only": false,
+      "reference": "data/processed/1196_26_63_131_358/clean.geo",
+      "observed": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo"
+    }
+  ],
+  "sources": [
+    {
+      "path": "configs/final_consolidation/core_inputs.json",
+      "sha256": "1698f3b453c899b7862414e2c90b9348034452c001c69d6fd4a719ac5be19217"
+    },
+    {
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "sha256": "dc96d9c4184fc858bbd6fd9d04ba808a205c52efbde14a2a5fa1a372e323f74a"
+    },
+    {
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo",
+      "sha256": "7a80592575ea1e73fccef433d1dcec8981904ddad3a5ff5b3cf4786020c13b7f"
+    },
+    {
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Merged/observed.geo",
+      "sha256": "8a0f0538ffcb343ece168b5c1edcdb47f6fb0106c80341bac95a2b9da9c1fb34"
+    },
+    {
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Room/observed.geo",
+      "sha256": "ec699bfe7666c263ebb7461360e285073c1376b8db93c01e64fd3c58e318d187"
+    },
+    {
+      "path": "results/paper_validation/compact/e1_independent_cases.json",
+      "sha256": "450fce26542bc65242db415f701d59baf1bb99b23ca755ca180f1f8bd44ba470"
+    }
+  ],
+  "selection_rule": "First predeclared C3 building and middle storey.",
+  "statistical_unit": "building"
+}

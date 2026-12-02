@@ -1,0 +1,43 @@
+{
+  "figure_id": "Q03",
+  "title": "Horizontal representation and recovery",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "C1 / Paper E1",
+  "source_files": [
+    "results/final_consolidation/C1_cases.json",
+    "results/final_consolidation/X2_historical.json",
+    "results/paper_validation/compact/e1_independent_cases.json",
+    "results/v4/tables/candidate_pool_cases.csv"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/Q03.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/03_recoverability_analysis/Q03.png",
+    "figures/paper_v1/03_recoverability_analysis/Q03.pdf",
+    "figures/paper_v1/03_recoverability_analysis/Q03.svg",
+    "figures/paper_v1/individual_panels/Q03/Q03_01.png",
+    "figures/paper_v1/individual_panels/Q03/Q03_02.png",
+    "figures/paper_v1/individual_panels/Q03/Q03_03.png",
+    "figures/paper_v1/individual_panels/Q03/Q03_04.png",
+    "figures/paper_v1/individual_panels/Q03/Q03_05.png"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Horizontal representation affects evidence use and final reconstruction.",
+  "interpretation_limit": "Paper R conditions are not V4 H conditions; candidate coverage is not recovered-wall recall.",
+  "generation_status": "complete",
+  "caption": "Historical H0/H3 outcomes are separated from the new Paper actual R1–R4 candidate-coverage panel. GeometryEvidence and Full-V4 use different frozen scoring/inference configurations.",
+  "panel_count": 5,
+  "panel_captions": [
+    "Historical / Space F1. ",
+    "Historical / Adjacency F1. ",
+    "Historical / Missing-wall recall. ",
+    "Historical / candidate coverage. ",
+    "New / candidate coverage. "
+  ],
+  "width_mm": 181.864,
+  "height_mm": 248.15799999999993
+}

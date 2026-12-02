@@ -1,0 +1,372 @@
+{
+  "figure_id": "R05",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "adjacency",
+      "title": "Reference adjacency at actual centroids",
+      "path": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "z": 13.5,
+      "case_id": "1196_26_63_131_358"
+    },
+    {
+      "kind": "adjacency",
+      "title": "CCR-Full",
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+      "z": 13.5,
+      "case_id": "1196_26_63_131_358",
+      "reference_state": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "matching": [
+        {
+          "prediction": "0x5200fjdg3075c1",
+          "reference": "Room_1687_d685c558",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xb200defe307j59",
+          "reference": "Room_1688_92613e97",
+          "iou": 0.5471698113207546
+        },
+        {
+          "prediction": "0xe2001bgh3051d9",
+          "reference": "Room_1700_c1ef994b",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0x6200d682304e53",
+          "reference": "Room_1686_1e7eb3bd",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xe220c1d8339f04",
+          "reference": "Room_1690_bf181349",
+          "iou": 0.5633187772925765
+        },
+        {
+          "prediction": "0xh220ehei336f6c",
+          "reference": "Room_1691_286817d9",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0x6220d682334e53",
+          "reference": "Room_1689_4086e556",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xh240ehei366f6c",
+          "reference": "Room_1693_48faf901",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xe2401bhh366hg3",
+          "reference": "Room_1704_c6d516c3",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xe2401bgh365if9",
+          "reference": "Room_1705_5bf214fb",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0x2240ffk036eb7f",
+          "reference": "Room_1692_4b2322f2",
+          "iou": 1.0000000000000004
+        },
+        {
+          "prediction": "0x8260d734394eh9",
+          "reference": "Room_1694_a1249bc1",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xe2601ahh3951b3",
+          "reference": "Room_1707_d5b392bf",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xi2606d2939dji4",
+          "reference": "Room_1695_487c4a90",
+          "iou": 0.8181818181818183
+        },
+        {
+          "prediction": "0x8280d7343c4eh9",
+          "reference": "Room_1696_384dee70",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xe2801ahh3c51b3",
+          "reference": "Room_1709_89bf9f96",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xi2806d293cdji4",
+          "reference": "Room_1697_deee89eb",
+          "iou": 0.8181818181818183
+        },
+        {
+          "prediction": "0x82a0d7343f4eh9",
+          "reference": "Room_1698_28da1774",
+          "iou": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "adjacency",
+      "title": "GeometryEvidence",
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+      "z": 13.5,
+      "case_id": "1196_26_63_131_358",
+      "reference_state": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "matching": [
+        {
+          "prediction": "0x5200fjdg3075c1",
+          "reference": "Room_1687_d685c558",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xb200defe307j59",
+          "reference": "Room_1688_92613e97",
+          "iou": 0.5471698113207546
+        },
+        {
+          "prediction": "0xe2001bgh3051d9",
+          "reference": "Room_1700_c1ef994b",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0x6200d682304e53",
+          "reference": "Room_1686_1e7eb3bd",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xe220c1d8339f04",
+          "reference": "Room_1690_bf181349",
+          "iou": 0.5633187772925765
+        },
+        {
+          "prediction": "0xh220ehei336f6c",
+          "reference": "Room_1691_286817d9",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0x6220d682334e53",
+          "reference": "Room_1689_4086e556",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xh240ehei366f6c",
+          "reference": "Room_1693_48faf901",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xe2401bhh366hg3",
+          "reference": "Room_1704_c6d516c3",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xe2401bgh365if9",
+          "reference": "Room_1705_5bf214fb",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0x2240ffk036eb7f",
+          "reference": "Room_1692_4b2322f2",
+          "iou": 1.0000000000000004
+        },
+        {
+          "prediction": "0x8260d734394eh9",
+          "reference": "Room_1694_a1249bc1",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xe2601ahh3951b3",
+          "reference": "Room_1707_d5b392bf",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xi2606d2939dji4",
+          "reference": "Room_1695_487c4a90",
+          "iou": 0.8181818181818183
+        },
+        {
+          "prediction": "0x8280d7343c4eh9",
+          "reference": "Room_1696_384dee70",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xe2801ahh3c51b3",
+          "reference": "Room_1709_89bf9f96",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0xi2806d293cdji4",
+          "reference": "Room_1697_deee89eb",
+          "iou": 0.8181818181818183
+        },
+        {
+          "prediction": "0x82a0d7343f4eh9",
+          "reference": "Room_1698_28da1774",
+          "iou": 1.0
+        },
+        {
+          "prediction": "0x62a0e0j33fc4a9",
+          "reference": "Room_1699_3b04f395",
+          "iou": 0.5717344753747321
+        }
+      ]
+    },
+    {
+      "kind": "adjacency",
+      "title": "Integrated-EGKR",
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "z": 13.5,
+      "case_id": "1196_26_63_131_358",
+      "reference_state": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "matching": [
+        {
+          "prediction": "v3_0_0_0",
+          "reference": "Room_1686_1e7eb3bd",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_1_0",
+          "reference": "Room_1700_c1ef994b",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_3_0",
+          "reference": "Room_1687_d685c558",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_13_0",
+          "reference": "Room_1701_6f650d2b",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_0_14_0",
+          "reference": "Room_1688_92613e97",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_0_0",
+          "reference": "Room_1689_4086e556",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_1_0",
+          "reference": "Room_1702_5ce3d0d5",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_1_3_0",
+          "reference": "Room_1690_bf181349",
+          "iou": 0.8657718120805372
+        },
+        {
+          "prediction": "v3_1_13_0",
+          "reference": "Room_1703_35852252",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_1_14_0",
+          "reference": "Room_1691_286817d9",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_0_0",
+          "reference": "Room_1692_4b2322f2",
+          "iou": 0.9999999999999997
+        },
+        {
+          "prediction": "v3_2_2_0",
+          "reference": "Room_1704_c6d516c3",
+          "iou": 0.9999999999999997
+        },
+        {
+          "prediction": "v3_2_34_0",
+          "reference": "Room_1705_5bf214fb",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_2_36_0",
+          "reference": "Room_1693_48faf901",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_3_0_0",
+          "reference": "Room_1695_487c4a90",
+          "iou": 1.0000000000000002
+        },
+        {
+          "prediction": "v3_3_2_0",
+          "reference": "Room_1706_11d21149",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_3_6_0",
+          "reference": "Room_1694_a1249bc1",
+          "iou": 1.0000000000000004
+        },
+        {
+          "prediction": "v3_3_25_0",
+          "reference": "Room_1707_d5b392bf",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_4_0_0",
+          "reference": "Room_1697_deee89eb",
+          "iou": 0.8181818181818181
+        },
+        {
+          "prediction": "v3_4_6_0",
+          "reference": "Room_1696_384dee70",
+          "iou": 1.0000000000000004
+        },
+        {
+          "prediction": "v3_4_21_0",
+          "reference": "Room_1709_89bf9f96",
+          "iou": 1.0
+        },
+        {
+          "prediction": "v3_5_0_0",
+          "reference": "Room_1699_3b04f395",
+          "iou": 0.7275204359673025
+        },
+        {
+          "prediction": "v3_5_2_0",
+          "reference": "Room_1698_28da1774",
+          "iou": 1.0000000000000004
+        },
+        {
+          "prediction": "v3_5_13_0",
+          "reference": "Room_1711_a6c25c39",
+          "iou": 1.0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+      "sha256": "06af6b525d35a6d4a8b867f83c210121a764fb5ac208c14c80ea8c33359dfa61"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "b2285766623a950e2251ce6754b373344dd4c52a87c2f0b0cc15dec7aee22d34"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+      "sha256": "b78b4c5f4dbd657d49c2d7cd92b53e215874f2d03f628a1d1511f6b88b59d424"
+    },
+    {
+      "path": "results/final_consolidation/C1_cases.json",
+      "sha256": "24287fa5a8b5d8bac377e84a6ccf42386269b720fb22d2b6b49b4460b4658986"
+    }
+  ],
+  "selection_rule": "First C3 building and middle storey.",
+  "statistical_unit": "building"
+}

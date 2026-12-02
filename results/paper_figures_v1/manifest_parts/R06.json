@@ -1,0 +1,42 @@
+{
+  "figure_id": "R06",
+  "title": "Architectural and thermal space mapping",
+  "priority": "P1",
+  "contribution": "Knowledge / transformation",
+  "experiment": "C2",
+  "source_files": [
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C1_cases.json",
+    "results/final_consolidation/C2_knowledge_checks.json"
+  ],
+  "source_cases": [
+    "1196_26_63_131_358"
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/R06.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/02_reconstruction/R06.png",
+    "figures/paper_v1/02_reconstruction/R06.pdf",
+    "figures/paper_v1/02_reconstruction/R06.svg",
+    "figures/paper_v1/individual_panels/R06/R06_01.png",
+    "figures/paper_v1/individual_panels/R06/R06_02.png",
+    "figures/paper_v1/individual_panels/R06/R06_03.png",
+    "figures/paper_v1/individual_panels/R06/R06_04.png"
+  ],
+  "selection_rule": "First C3 building; stored middle storey.",
+  "statistical_unit": "building",
+  "supported_claim": "Engineering normalization retains explicit space correspondence.",
+  "interpretation_limit": "Thermal-zone count is not independent structural ground truth.",
+  "generation_status": "complete",
+  "caption": "Actual architectural and canonical thermal polygons with their area-overlap matrix on the middle storey. The example may preserve one-to-one correspondence; no artificial splitting is introduced for illustration.",
+  "panel_count": 4,
+  "panel_captions": [
+    "Architectural spaces. ",
+    "Canonical thermal zones. ",
+    "Actual overlap / architectural area. ",
+    "Mapping interpretation. "
+  ],
+  "width_mm": 181.864,
+  "height_mm": 170.688
+}

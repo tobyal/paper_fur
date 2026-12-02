@@ -1,0 +1,49 @@
+{
+  "figure_id": "E07",
+  "title": "Common BEM basis and envelope controls",
+  "priority": "P1",
+  "contribution": "Knowledge / Task sufficiency",
+  "experiment": "C3 controls",
+  "source_files": [
+    "experiments/final_consolidation/energy_cache/0fa88a40c93c7cfef59e9b4d7b566b4bf077bf09db4753ee353719d97b371e72/zone_hourly.csv.gz",
+    "experiments/final_consolidation/energy_cache/933e32d0866639ca52a4fbe7dc0a198959d3cbf30476f972f3544f5a8ad4d447/zone_hourly.csv.gz",
+    "experiments/v5_1/energy_cache/dfe1a551d67d8fb8b403ee1632be314760812d345aa8e7f70fb8ab1d46945f49/zone_hourly.csv.gz",
+    "results/final_consolidation/C3_IDF_equivalence.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C3_energy_execution.json",
+    "results/final_consolidation/C3_envelope_audit.json",
+    "results/final_consolidation/C3_fixed_envelope_comparison.json"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/E07.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/05_energy_performance/E07.png",
+    "figures/paper_v1/05_energy_performance/E07.pdf",
+    "figures/paper_v1/05_energy_performance/E07.svg",
+    "figures/paper_v1/individual_panels/E07/E07_01.png",
+    "figures/paper_v1/individual_panels/E07/E07_02.png",
+    "figures/paper_v1/individual_panels/E07/E07_03.png",
+    "figures/paper_v1/individual_panels/E07/E07_04.png",
+    "figures/paper_v1/individual_panels/E07/E07_05.png",
+    "figures/paper_v1/individual_panels/E07/E07_06.png"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Engineering-basis equality and envelope differences are explicitly audited.",
+  "interpretation_limit": "Equivalent IDFs are not independent simulation confirmations; control equality does not isolate one physical wall.",
+  "generation_status": "complete",
+  "caption": "Actual geometry inventories and already completed control comparisons. The common exporter does not make every baseline envelope identical: deviations remain visible. All eight required fixed-envelope control IDFs equal their Integrated counterpart.",
+  "panel_count": 6,
+  "panel_captions": [
+    "Floor area (m²). ",
+    "Volume (m³). ",
+    "Outdoor boundary area (m²). ",
+    "Window area (m²). ",
+    "Actual fixed-envelope control. ",
+    "Exact common-basis checks. "
+  ],
+  "width_mm": 272.796,
+  "height_mm": 170.688
+}

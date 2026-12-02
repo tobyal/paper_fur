@@ -1,0 +1,53 @@
+{
+  "figure_id": "Q02",
+  "title": "Building-paired structural differences",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "C1",
+  "source_files": [
+    "results/final_consolidation/C1_cases.json",
+    "results/final_consolidation/X2_historical.json",
+    "results/final_consolidation/building_paired_statistics.json",
+    "results/paper_validation/compact/e1_independent_cases.json"
+  ],
+  "source_cases": [],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/Q02.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/03_recoverability_analysis/Q02.png",
+    "figures/paper_v1/03_recoverability_analysis/Q02.pdf",
+    "figures/paper_v1/03_recoverability_analysis/Q02.svg",
+    "figures/paper_v1/individual_panels/Q02/Q02_01.png",
+    "figures/paper_v1/individual_panels/Q02/Q02_02.png",
+    "figures/paper_v1/individual_panels/Q02/Q02_03.png",
+    "figures/paper_v1/individual_panels/Q02/Q02_04.png",
+    "figures/paper_v1/individual_panels/Q02/Q02_05.png",
+    "figures/paper_v1/individual_panels/Q02/Q02_06.png",
+    "figures/paper_v1/individual_panels/Q02/Q02_07.png",
+    "figures/paper_v1/individual_panels/Q02/Q02_08.png",
+    "figures/paper_v1/individual_panels/Q02/Q02_09.png",
+    "figures/paper_v1/individual_panels/Q02/Q02_10.png"
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building",
+  "supported_claim": "Improvement varies across buildings and comparison methods.",
+  "interpretation_limit": "Unadjusted historical descriptive comparisons, not fresh-population significance.",
+  "generation_status": "complete",
+  "caption": "Each point is the within-building Integrated-EGKR minus baseline difference for a fixed H condition. Zero and negative changes are retained. Existing building-bootstrap estimates (seed 20261202, 10,000 draws) accompany the figure as plot data and T03.",
+  "panel_count": 10,
+  "panel_captions": [
+    "Missing / Space F1 / vs CCR-Full. ",
+    "Missing / Adjacency F1 / vs CCR-Full. ",
+    "Missing / Missing-wall recall / vs CCR-Full. ",
+    "Missing / Space F1 / vs GeometryEvidence. ",
+    "Missing / Adjacency F1 / vs GeometryEvidence. ",
+    "Missing / Missing-wall recall / vs GeometryEvidence. ",
+    "Clean / Space F1 / vs CCR-Full. ",
+    "Clean / Adjacency F1 / vs CCR-Full. ",
+    "Clean / Space F1 / vs GeometryEvidence. ",
+    "Clean / Adjacency F1 / vs GeometryEvidence. "
+  ],
+  "width_mm": 272.796,
+  "height_mm": 325.62799999999993
+}

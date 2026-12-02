@@ -1,0 +1,53 @@
+{
+  "figure_id": "D03",
+  "title": "Actual geometry interventions",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "C1 / X2",
+  "source_files": [
+    "configs/final_consolidation/core_inputs.json",
+    "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+    "data/processed/1196_26_63_131_358/clean.geo",
+    "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/observed.geo",
+    "results/paper_validation/compact/e1_independent_cases.json"
+  ],
+  "source_cases": [
+    "1196_26_63_131_358"
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/D03.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/01_datasets/D03.png",
+    "figures/paper_v1/01_datasets/D03.pdf",
+    "figures/paper_v1/01_datasets/D03.svg",
+    "figures/paper_v1/individual_panels/D03/D03_01.png",
+    "figures/paper_v1/individual_panels/D03/D03_02.png",
+    "figures/paper_v1/individual_panels/D03/D03_03.png",
+    "figures/paper_v1/individual_panels/D03/D03_04.png",
+    "figures/paper_v1/individual_panels/D03/D03_05.png",
+    "figures/paper_v1/individual_panels/D03/D03_06.png",
+    "figures/paper_v1/individual_panels/D03/D03_07.png",
+    "figures/paper_v1/individual_panels/D03/D03_08.png"
+  ],
+  "selection_rule": "First predeclared C3 building; middle observed storey.",
+  "statistical_unit": "building",
+  "supported_claim": "Information interventions alter distinct observed structures.",
+  "interpretation_limit": "Reference geometry is an evaluation overlay and never enters inference.",
+  "generation_status": "complete",
+  "caption": "The same building is shown at each intervention, in an orthographic view and the fixed middle-storey plan. Orange dashed lines are missing reference walls (evaluation only); blue is recovered overlap when present. Remote-storey removal changes actual observed geometry.",
+  "panel_count": 8,
+  "panel_captions": [
+    "Complete reference\n1196_26_63_131_358. ",
+    "Missing interior / H0\n1196_26_63_131_358. ",
+    "Missing interior / H3\n1196_26_63_131_358. ",
+    "H3 / remote walls removed\n1196_26_63_131_358. ",
+    "Complete reference\n1196_26_63_131_358. ",
+    "Missing interior / H0\n1196_26_63_131_358. ",
+    "Missing interior / H3\n1196_26_63_131_358. ",
+    "H3 / remote walls removed\n1196_26_63_131_358. "
+  ],
+  "width_mm": 363.728,
+  "height_mm": 170.688
+}

@@ -1,0 +1,44 @@
+{
+  "figure_id": "R05",
+  "title": "Spatial adjacency correspondence",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "C1",
+  "source_files": [
+    "data/ground_truth/1196_26_63_131_358/reference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+    "results/final_consolidation/C1_cases.json"
+  ],
+  "source_cases": [
+    "1196_26_63_131_358"
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/R05.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/02_reconstruction/R05.png",
+    "figures/paper_v1/02_reconstruction/R05.pdf",
+    "figures/paper_v1/02_reconstruction/R05.svg",
+    "figures/paper_v1/individual_panels/R05/R05_01.png",
+    "figures/paper_v1/individual_panels/R05/R05_02.png",
+    "figures/paper_v1/individual_panels/R05/R05_03.png",
+    "figures/paper_v1/individual_panels/R05/R05_04.png"
+  ],
+  "selection_rule": "First C3 building and middle storey.",
+  "statistical_unit": "building",
+  "supported_claim": "Topology losses are spatially localized.",
+  "interpretation_limit": "This is a storey view; cross-storey slab edges are omitted and unmatched nodes remain unmatched.",
+  "generation_status": "complete",
+  "caption": "Edges connect actual space centroids on the fixed target storey. Teal is matched adjacency, orange dashed is missing reference adjacency, and magenta is unmatched/false predicted adjacency under saved IoU matching. Reference matches are evaluation-only.",
+  "panel_count": 4,
+  "panel_captions": [
+    "Reference adjacency at actual centroids. ",
+    "CCR-Full. ",
+    "GeometryEvidence. ",
+    "Integrated-EGKR. "
+  ],
+  "width_mm": 181.864,
+  "height_mm": 170.688
+}

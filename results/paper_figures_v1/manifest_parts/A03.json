@@ -1,0 +1,53 @@
+{
+  "figure_id": "A03",
+  "title": "Complex public geometry and a scoped window fix",
+  "priority": "P1",
+  "contribution": "Knowledge / transformation",
+  "experiment": "C5 public_10",
+  "source_files": [
+    "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/compatibility.json",
+    "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/model.idf",
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/geometry_registry.json",
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.json",
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.ttl",
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/state.json",
+    "results/final_consolidation/C5_application_audit.json",
+    "results/final_consolidation/C5_energy_execution.json",
+    "results/final_consolidation/C5_models.json",
+    "src/fur_v2/m6_transformation/__init__.py"
+  ],
+  "source_cases": [
+    "public_10"
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/A03.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/08_public_applications/A03.png",
+    "figures/paper_v1/08_public_applications/A03.pdf",
+    "figures/paper_v1/08_public_applications/A03.svg",
+    "figures/paper_v1/individual_panels/A03/A03_01.png",
+    "figures/paper_v1/individual_panels/A03/A03_02.png",
+    "figures/paper_v1/individual_panels/A03/A03_03.png",
+    "figures/paper_v1/individual_panels/A03/A03_04.png",
+    "figures/paper_v1/individual_panels/A03/A03_05.png",
+    "figures/paper_v1/individual_panels/A03/A03_06.png"
+  ],
+  "selection_rule": "public_10 original Paper-compatible; first recorded repair whose ID is a final canonical window.",
+  "statistical_unit": "building",
+  "supported_claim": "A scoped export repair preserves window geometry and enables real simulation.",
+  "interpretation_limit": "The older report counted repair calls; this figure clarifies object identity without rewriting frozen results.",
+  "generation_status": "complete",
+  "caption": "The successful Paper-compatible model and actual IDF retain 1,691 canonical windows. The 52 recorded setter repairs comprise 26 temporary-template and 26 final canonical windows; only the latter count represents unique repaired final windows. The first canonical repair is shown directly before export and from the actual IDF. Integrated-EGKR failed on MultiPolygon handling.",
+  "panel_count": 6,
+  "panel_captions": [
+    "public_10 / actual Paper model. ",
+    "Canonical architecture and thermal zones. ",
+    "Actual window-host relation. ",
+    "Successful exported IDF. ",
+    "Before / 6 stored vertices. ",
+    "Actual IDF / 4 vertices. "
+  ],
+  "width_mm": 272.796,
+  "height_mm": 170.688
+}

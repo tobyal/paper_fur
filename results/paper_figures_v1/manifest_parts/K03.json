@@ -1,0 +1,49 @@
+{
+  "figure_id": "K03",
+  "title": "Three distinct evidence and dependency roles",
+  "priority": "P0",
+  "contribution": "Knowledge / transformation",
+  "experiment": "C2",
+  "source_files": [
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C2_knowledge_checks.json",
+    "results/final_consolidation/C3_local_knowledge_performance_traces.json"
+  ],
+  "source_cases": [
+    "1196_26_63_131_358"
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/K03.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/04_engineering_knowledge/K03.png",
+    "figures/paper_v1/04_engineering_knowledge/K03.pdf",
+    "figures/paper_v1/04_engineering_knowledge/K03.svg",
+    "figures/paper_v1/individual_panels/K03/K03_01.png",
+    "figures/paper_v1/individual_panels/K03/K03_02.png",
+    "figures/paper_v1/individual_panels/K03/K03_03.png",
+    "figures/paper_v1/individual_panels/K03/K03_04.png",
+    "figures/paper_v1/individual_panels/K03/K03_05.png",
+    "figures/paper_v1/individual_panels/K03/K03_06.png"
+  ],
+  "selection_rule": "first selected candidate on predeclared middle observed storey; no error-based selection",
+  "statistical_unit": "building",
+  "supported_claim": "The graph preserves decision provenance without retroactively attributing B to A.",
+  "interpretation_limit": "Acceptance is not truth, and a dependency is not a causal thermal sensitivity.",
+  "generation_status": "complete",
+  "caption": "The saved local trace separates A (actual frozen features/probability), B (post-hoc observed-geometry validation), and C (engineering/task dependencies). The displayed object is the first accepted middle-storey candidate under the saved selection rule.",
+  "panel_count": 6,
+  "panel_captions": [
+    "A / saved frozen decision features. ",
+    "A / used by reconstruction decision. ",
+    "B / later geometric validation. ",
+    "C / engineering dependencies. ",
+    "Actual recovered-wall locator. ",
+    "Decision status is not ground truth. "
+  ],
+  "width_mm": 272.796,
+  "height_mm": 170.688
+}

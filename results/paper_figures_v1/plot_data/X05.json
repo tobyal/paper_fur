@@ -1,0 +1,204 @@
+{
+  "figure_id": "X05",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "scatter",
+      "title": "FullRecomputation / matched event records",
+      "series": [
+        {
+          "name": "AddDirectWall",
+          "x": [
+            64
+          ],
+          "y": [
+            84.69646812789142
+          ]
+        },
+        {
+          "name": "ChangeCrossStoreyCorrespondence",
+          "x": [
+            75
+          ],
+          "y": [
+            102.24191950075328
+          ]
+        },
+        {
+          "name": "WithdrawEvidenceSupport",
+          "x": [
+            63
+          ],
+          "y": [
+            104.35322445817292
+          ]
+        },
+        {
+          "name": "AddDirectWall",
+          "x": [
+            97
+          ],
+          "y": [
+            126.43278880044818
+          ]
+        },
+        {
+          "name": "ChangeCrossStoreyCorrespondence",
+          "x": [
+            112
+          ],
+          "y": [
+            111.93756267055869
+          ]
+        },
+        {
+          "name": "WithdrawEvidenceSupport",
+          "x": [
+            98
+          ],
+          "y": [
+            171.54922276362777
+          ]
+        },
+        {
+          "name": "AddDirectWall",
+          "x": [
+            95
+          ],
+          "y": [
+            98.97750004380941
+          ]
+        },
+        {
+          "name": "ChangeCrossStoreyCorrespondence",
+          "x": [
+            96
+          ],
+          "y": [
+            119.34178583323956
+          ]
+        },
+        {
+          "name": "WithdrawEvidenceSupport",
+          "x": [
+            96
+          ],
+          "y": [
+            177.57667793147266
+          ]
+        }
+      ],
+      "xlabel": "Candidate count",
+      "ylabel": "Recorded total recomputation (s)",
+      "legend": false
+    },
+    {
+      "kind": "scatter",
+      "title": "Dependency-aware / matched event records",
+      "series": [
+        {
+          "name": "AddDirectWall",
+          "x": [
+            64
+          ],
+          "y": [
+            115.53776879236102
+          ]
+        },
+        {
+          "name": "ChangeCrossStoreyCorrespondence",
+          "x": [
+            75
+          ],
+          "y": [
+            81.94286319240928
+          ]
+        },
+        {
+          "name": "WithdrawEvidenceSupport",
+          "x": [
+            63
+          ],
+          "y": [
+            139.28577466867864
+          ]
+        },
+        {
+          "name": "AddDirectWall",
+          "x": [
+            97
+          ],
+          "y": [
+            174.72663728892803
+          ]
+        },
+        {
+          "name": "ChangeCrossStoreyCorrespondence",
+          "x": [
+            112
+          ],
+          "y": [
+            105.50374332256615
+          ]
+        },
+        {
+          "name": "WithdrawEvidenceSupport",
+          "x": [
+            98
+          ],
+          "y": [
+            116.5281564667821
+          ]
+        },
+        {
+          "name": "AddDirectWall",
+          "x": [
+            95
+          ],
+          "y": [
+            118.22943946532905
+          ]
+        },
+        {
+          "name": "ChangeCrossStoreyCorrespondence",
+          "x": [
+            96
+          ],
+          "y": [
+            85.90223873406649
+          ]
+        },
+        {
+          "name": "WithdrawEvidenceSupport",
+          "x": [
+            96
+          ],
+          "y": [
+            127.72716815397143
+          ]
+        }
+      ],
+      "xlabel": "Candidate count",
+      "ylabel": "Recorded total recomputation (s)",
+      "legend": false
+    },
+    {
+      "kind": "note",
+      "title": "Available and unavailable cost evidence",
+      "lines": [
+        "Comparable input pairs: X3 controlled events.",
+        "Shared machine and software; concurrent load was not controlled.",
+        "Memory: NA (no comparable per-task measurement).",
+        "Cached, failed and complete runtimes are not pooled."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "results/final_consolidation/X3_revisions.json",
+      "sha256": "fa38af5e64634b3ef14901af3f24b0af1930b208080746c029a4795b5226ed82"
+    }
+  ],
+  "selection_rule": "All planned cases; repeated measurements retained within building.",
+  "statistical_unit": "building"
+}

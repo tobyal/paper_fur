@@ -1,0 +1,18 @@
+{
+  "table_id": "T03",
+  "title": "C1 building-paired comparisons",
+  "rows": 24,
+  "caption": "Existing whole-building paired bootstrap: seed 20261202, 10000 draws; unadjusted descriptive 95% intervals. Eligible conditions are averaged within building before resampling.",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/building_paired_statistics.json",
+      "sha256": "2388e882c63cad386404b9c72b241068750906e86ca2e536e0a3d966b90332e8"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T03.csv",
+    "results/paper_figures_v1/tables/T03.md",
+    "results/paper_figures_v1/tables/T03.tex"
+  ]
+}

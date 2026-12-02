@@ -1,0 +1,56 @@
+{
+  "figure_id": "R02",
+  "title": "Local recovery and failure details",
+  "priority": "P0",
+  "contribution": "Recoverability",
+  "experiment": "C1 / X1 diagnostic",
+  "source_files": [
+    "data/processed/1072_18_27_468_184/clean.geo",
+    "data/processed/1196_26_63_131_358/clean.geo",
+    "data/processed/5273_26_87_753_219/clean.geo",
+    "data/v4/observations/1072_18_27_468_184__missing_interior_L3_S31__H3/observed.geo",
+    "data/v4/observations/5273_26_87_753_219__missing_interior_L3_S31__H3/observed.geo",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/Statistical-only.json",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/prepared.json",
+    "experiments/final_consolidation/core/1072_18_27_468_184__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/core/5273_26_87_753_219__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C1_cases.json"
+  ],
+  "source_cases": [
+    "1072_18_27_468_184",
+    "1196_26_63_131_358",
+    "5273_26_87_753_219"
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "plot_data_path": "results/paper_figures_v1/plot_data/R02.json",
+  "generation_script": "scripts/paper_figures_v1/build_all.py",
+  "output_paths": [
+    "figures/paper_v1/02_reconstruction/R02.png",
+    "figures/paper_v1/02_reconstruction/R02.pdf",
+    "figures/paper_v1/02_reconstruction/R02.svg",
+    "figures/paper_v1/individual_panels/R02/R02_01.png",
+    "figures/paper_v1/individual_panels/R02/R02_02.png",
+    "figures/paper_v1/individual_panels/R02/R02_03.png",
+    "figures/paper_v1/individual_panels/R02/R02_04.png",
+    "figures/paper_v1/individual_panels/R02/R02_05.png",
+    "figures/paper_v1/individual_panels/R02/R02_06.png"
+  ],
+  "selection_rule": "First sorted qualifying C1 candidate; first saved X1 Arbitrary selected candidate with <=10% reference coverage in the first C3 building.",
+  "statistical_unit": "building",
+  "supported_claim": "Local success and failure coexist in stored outputs.",
+  "interpretation_limit": "Outcome-conditioned illustrations; the X1 mechanism adapter is explicitly separate from C1.",
+  "generation_status": "complete",
+  "caption": "Gray: observed geometry; blue: recovered reference overlap; orange dashed: unrecovered reference wall; magenta: predicted wall outside reference coverage. Evaluation overlays use 0.03 m plan tolerance at the shown storey. Each C1 example is the first sorted stored candidate satisfying the diagnostic category; orange solid locators mark inspected candidates. The final pair separately shows an actual selected false wall in X1 Arbitrary, reconstructed for display from saved candidate coordinates and selected IDs only.",
+  "panel_count": 6,
+  "panel_captions": [
+    "Recovered reference wall\n1072 / Observed. ",
+    "Recovered reference wall\n1072 / Integrated. ",
+    "False-added candidate\n5273 / Observed. ",
+    "False-added candidate\n5273 / Integrated. ",
+    "Arbitrary expression / observed detail. ",
+    "Actual false-added selected wall / X1. "
+  ],
+  "width_mm": 181.864,
+  "height_mm": 248.15799999999993
+}

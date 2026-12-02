@@ -1,0 +1,29 @@
+from data import *
+def make(which=None):
+ rows=overview();j=job();p=load(raw(j,file='prepared.json'));z=p['levels'][len(p['levels'])//2]['z0'];src=['configs/final_consolidation/core_inputs.json',PAPER/'e1_independent_cases.json']
+ if which in (None,'D01'):
+  selected=[rows[0]]+[next(r for r in rows if r['family']==f) for f in ['repeated_grid','weak_grid','repeated_corridor','locally_varying_corridor'] if any(r['family']==f for r in rows)]+[r for r in rows if r['dataset'] in ['Controlled ambiguity','Public application']]
+  panels=[panel('geom3d',r['case_id']+'\n'+r['family'].replace('_',' '),path=r['geometry'],case_id=r['case_id'],caption=r['truth']+'; '+r['freeze_relation'],roof_off=True) for r in selected]
+  figure('D01','Datasets and research roles','P0','All','C1-C5 / Paper',panels,'Representative actual geometries from the dataset inventory. Roofs are omitted for visibility; surfaces and holes are preserved. Counts refer to unique buildings, not repeated experiment memberships. Controlled references are used for evaluation only; public IDs have no independent structural truth.','Four evidence cohorts are distinct.','Representatives show geometry and provenance, not performance rank.','First case within each recorded family; all ambiguity and public cases.',sources=src)
+ if which in (None,'D02'):
+  df=pd.DataFrame(rows);df['cohort']=df.dataset.str.replace('Historical author models','Historical').str.replace('Post-freeze generated','New').str.replace('Controlled ambiguity','Ambiguity').str.replace('Public application','Public');df['series']='Unique buildings'
+  panels=[summary_bars(df,m,'cohort','series',title,ylabel=title) for m,title in [('storeys','Storeys'),('spaces','Reference spaces (NA for public)'),('surfaces','Stored physical surfaces'),('floor_area_m2','Reference floor area (m²)'),('volume_m3','Reference volume (m³)'),('graph_nodes','Historical clean RDF nodes')]]
+  figure('D02','Dataset characteristics','P1','All','Inventory',panels,'Dots show individual buildings; bars show means within each cohort. Missing measurements remain NA. Surface counts describe stored representations and are not counts of independent physical evidence.','Building complexity and missing inventory fields are visible.','Geometry representations differ; no pooled complexity ranking.',sources=src+[OUT/'plot_data/dataset_inventory.json'])
+ if which in (None,'D03'):
+  j0=job(j['case_id'],'H0');xr=BASE/'X2/historical'/j0['id']/'R4/observed.geo'
+  paths=[('Complete reference',j['clean']),('Missing interior / H0',j0['path']),('Missing interior / H3',j['path']),('H3 / remote walls removed',xr)]
+  panels=[panel(kind,label+f'\n{j["case_id"]}',path=path,case_id=j['case_id'],z=z,bounds_path=j['clean'],reference=j['clean'] if kind=='geom2d' else None,observed=j0['path'] if kind=='geom2d' else None) for kind in ['geom3d','geom2d'] for label,path in paths]
+  figure('D03','Actual geometry interventions','P0','Recoverability','C1 / X2',panels,'The same building is shown at each intervention, in an orthographic view and the fixed middle-storey plan. Orange dashed lines are missing reference walls (evaluation only); blue is recovered overlap when present. Remote-storey removal changes actual observed geometry.','Information interventions alter distinct observed structures.','Reference geometry is an evaluation overlay and never enters inference.',ncols=4,selection='First predeclared C3 building; middle observed storey.',sources=src)
+ if which in (None,'D04'):
+  j0=job(j['case_id'],'H0');root=BASE/'X1/historical'/j0['id'];panels=[]
+  for kind in ['geom3d','geom2d']:
+   for expression in ['Room','Merged','Arbitrary']:
+    panels.append(panel(kind,expression+' horizontal representation',path=root/expression/'observed.geo',case_id=j['case_id'],z=z,horizontal=True,storey_only=kind=='geom3d',reference=j['clean'] if kind=='geom2d' else None,observed=root/expression/'observed.geo' if kind=='geom2d' else None))
+  figure('D04','Equal coverage, different horizontal evidence','P0','Recoverability','X1 / V4',panels,'Actual Room, Merged and Arbitrary horizontal representations from one stored X1 input. Green shows horizontal polygons in projection; orange dashed reference walls are evaluation-only locators. Identical physical coverage does not imply identical seams or evidence.','Representation changes do not automatically add physical information.','X1 uses a classifier–Cell adapter, not a new Full-V4 joint inference.',ncols=3,selection='First predeclared C3 building and middle storey.',sources=src)
+ if which in (None,'D05'):
+  j0=job(j['case_id'],'H0');panels=[]
+  for c in ['R1','R2','R3','R4']:
+   q=BASE/'X2/historical'/j0['id']/c/'observed.geo';q= q if q.exists() else (j0['path'] if c=='R1' else j['path']);panels.append(panel('geom3d','Historical X2 '+c,path=q,case_id=j['case_id'],explode=True))
+  for c in ['R1','R2','R3','R4']:panels.append(panel('geom3d','New Paper actual '+c,path=f'data/paper_validation/independent/paper_test_00/actual_{c}/observed.geo',case_id='paper_test_00',explode=True,height=3.2,gap=2))
+  panels.append(note('Protocols must remain separate',['Historical X2: H0/H3 and actual remote-wall removal.','Paper actual: geometry intervention; access: evidence-access control; FixedPool: candidate-pool control.','R1–R4 labels are protocol-specific, not identical treatments.']))
+  figure('D05','Observed information conditions','P0','Recoverability','X2 / Paper E1',panels,'Exploded views of the stored R1–R4 observations for one historical and one new building. Explosion adds vertical display offsets only. Actual, access and fixed-pool protocols are distinguished in the final panel.','Historical and new information interventions can be inspected directly.','The two protocols cannot be treated as one paired experiment.',ncols=3,selection='First C3 historical building and paper_test_00.',sources=src)

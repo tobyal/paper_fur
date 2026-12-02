@@ -1,0 +1,77 @@
+{
+  "figure_id": "A05",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "note",
+      "title": "public_04 / Runtime budget exceeded",
+      "lines": [
+        "Paper-compatible",
+        "RuntimeBudgetExceeded: final compatibility attempt exceeded 1800 seconds",
+        "No completed output / see preserved runtime logs.",
+        "No verified local failure polygon is available; no spatial marker is invented."
+      ],
+      "wrap": 43
+    },
+    {
+      "kind": "note",
+      "title": "public_04 / GEOS hole / shell topology",
+      "lines": [
+        "Integrated-EGKR",
+        "GEOSException('TopologyException: unable to assign free hole to a shell at 0.00049999999998817657 -1.9254000000000033 0')",
+        "['/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v2/m3_space/native.py', '48', 'reconstruct']",
+        "No verified local failure polygon is available; no spatial marker is invented."
+      ],
+      "wrap": 43
+    },
+    {
+      "kind": "note",
+      "title": "public_07 / Canonical topology rejection",
+      "lines": [
+        "Paper-compatible",
+        "ValueError('Thermal reconciliation would collapse topology: paper_2_463_0')",
+        "['/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v5_1/canonical.py', '70', 'thermal_spaces']",
+        "No verified local failure polygon is available; no spatial marker is invented."
+      ],
+      "wrap": 43
+    },
+    {
+      "kind": "note",
+      "title": "public_07 / Duplicate native space IDs",
+      "lines": [
+        "Integrated-EGKR",
+        "ValueError('Invalid MoosasModel: space IDs must be unique')",
+        "['/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur_v2/m3_space/native.py', '48', 'reconstruct']",
+        "No verified local failure polygon is available; no spatial marker is invented."
+      ],
+      "wrap": 43
+    },
+    {
+      "kind": "note",
+      "title": "public_10 / Unsupported MultiPolygon",
+      "lines": [
+        "Integrated-EGKR",
+        "AttributeError(\"'MultiPolygon' object has no attribute 'exterior'\")",
+        "['/mnt/sda/ubuntu/lkx/papers/paper_fur/src/fur/knowledge.py', '79', 'candidates_from_geometry']",
+        "No verified local failure polygon is available; no spatial marker is invented."
+      ],
+      "wrap": 43
+    }
+  ],
+  "sources": [
+    {
+      "path": "results/final_consolidation/C5_application_audit.json",
+      "sha256": "cfbf15f3666a29c0f6dd938118e377e3ef0aa77448825c7d4acc9f185e353880"
+    },
+    {
+      "path": "results/final_consolidation/C5_energy_execution.json",
+      "sha256": "5622a34c7360470787d318c70c7553f71c0b91ebdbd42fead47c9bcac1138080"
+    },
+    {
+      "path": "results/final_consolidation/C5_models.json",
+      "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+    }
+  ],
+  "selection_rule": "First original-condition record of every distinct failure class.",
+  "statistical_unit": "building"
+}

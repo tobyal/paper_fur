@@ -1,0 +1,18 @@
+{
+  "table_id": "T12_window_audit",
+  "title": "Window repair calls versus final window objects",
+  "rows": 4,
+  "caption": "New read-only identity audit: 52 setter repairs per public_10 export comprise 26 temporary-template calls and 26 final canonical window repairs; final window count is 1691.",
+  "source_files": [
+    {
+      "path": "results/paper_figures_v1/plot_data/public_window_fix_count_audit.json",
+      "sha256": "00a411350997b2fb6722606a5b742d892064d58338a2a36503db781051a4921d"
+    }
+  ],
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "outputs": [
+    "results/paper_figures_v1/tables/T12_window_audit.csv",
+    "results/paper_figures_v1/tables/T12_window_audit.md",
+    "results/paper_figures_v1/tables/T12_window_audit.tex"
+  ]
+}

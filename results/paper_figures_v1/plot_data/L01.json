@@ -1,0 +1,126 @@
+{
+  "figure_id": "L01",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "geom3d",
+      "title": "identifiability_00 / common observation",
+      "path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+      "case_id": "identifiability_00"
+    },
+    {
+      "kind": "geom3d",
+      "title": "identifiability_00 / Open",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+      "case_id": "identifiability_00"
+    },
+    {
+      "kind": "adjacency",
+      "title": "identifiability_00 / Open topology",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+      "case_id": "identifiability_00"
+    },
+    {
+      "kind": "geom3d",
+      "title": "identifiability_00 / Partitioned",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "case_id": "identifiability_00"
+    },
+    {
+      "kind": "adjacency",
+      "title": "identifiability_00 / Partitioned topology",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "case_id": "identifiability_00"
+    },
+    {
+      "kind": "note",
+      "title": "identifiability_00 / same-input verification",
+      "lines": [
+        "All three model roles read the same observation path.",
+        "01db2c4df94aa55910fdc8d2c4c8d0a2…",
+        "Open and Partitioned are stipulated physical scenarios.",
+        "Common envelope / materials / operation; no windows."
+      ]
+    },
+    {
+      "kind": "geom3d",
+      "title": "identifiability_01 / common observation",
+      "path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+      "case_id": "identifiability_01"
+    },
+    {
+      "kind": "geom3d",
+      "title": "identifiability_01 / Open",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json",
+      "case_id": "identifiability_01"
+    },
+    {
+      "kind": "adjacency",
+      "title": "identifiability_01 / Open topology",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json",
+      "case_id": "identifiability_01"
+    },
+    {
+      "kind": "geom3d",
+      "title": "identifiability_01 / Partitioned",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "case_id": "identifiability_01"
+    },
+    {
+      "kind": "adjacency",
+      "title": "identifiability_01 / Partitioned topology",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "case_id": "identifiability_01"
+    },
+    {
+      "kind": "note",
+      "title": "identifiability_01 / same-input verification",
+      "lines": [
+        "All three model roles read the same observation path.",
+        "26d5501afcc38ea17a0aa78142034688…",
+        "Open and Partitioned are stipulated physical scenarios.",
+        "Common envelope / materials / operation; no windows."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+      "sha256": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2"
+    },
+    {
+      "path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+      "sha256": "26d5501afcc38ea17a0aa7814203468823aa14dfd7cfdd07de8f9b64fd49ad78"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+      "sha256": "ffd0b37149882b42bf0b153f108531527c11c3f9228a98cdf93add7c3442c386"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "sha256": "008c49c63380a4b902e9f00bec50bbc924d4b3cc8cd06b9955e95a307a4ad4a3"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json",
+      "sha256": "c14c9ca02b84878728436fdf1ba596c093bc56e6288d964a8143c08a1ae79ece"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "sha256": "0d9c9ae846f0ee5345f35aa925d13b061da5cea180a29c7283d4ade6bf530dc8"
+    },
+    {
+      "path": "results/final_consolidation/C4_reused_evidence.json",
+      "sha256": "edb460e8f7d6be78393dcd7cf61204f532676fabd8dfbd37cb1435ccb2d1f8fa"
+    },
+    {
+      "path": "results/paper_validation/compact/task_models.json",
+      "sha256": "58463fcfe427bf77fc22087ec7b976363e08aa6491d6ff74e032e13db190e787"
+    },
+    {
+      "path": "results/paper_validation/compact/task_sufficiency_cases.json",
+      "sha256": "6e9d96e5d5af8c592c5ad8f47e41d5f089aeea8545b94091a331d5db59f32886"
+    }
+  ],
+  "selection_rule": "Both predeclared ambiguity cases and both physical reference alternatives.",
+  "statistical_unit": "building"
+}

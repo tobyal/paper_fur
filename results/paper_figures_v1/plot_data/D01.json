@@ -1,0 +1,150 @@
+{
+  "figure_id": "D01",
+  "source_commit": "38ad39323fa75721ab5f61a4780fe66c16a12220",
+  "panels": [
+    {
+      "kind": "geom3d",
+      "title": "1072_18_27_468_184\nHistorical parametric",
+      "path": "data/processed/1072_18_27_468_184/clean.geo",
+      "case_id": "1072_18_27_468_184",
+      "caption": "Controlled reference; Previously inspected",
+      "roof_off": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "paper_test_00\nrepeated grid",
+      "path": "data/paper_validation/independent/paper_test_00/clean.geo",
+      "case_id": "paper_test_00",
+      "caption": "Controlled reference; Generated after Paper method freeze",
+      "roof_off": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "paper_test_10\nweak grid",
+      "path": "data/paper_validation/independent/paper_test_10/clean.geo",
+      "case_id": "paper_test_10",
+      "caption": "Controlled reference; Generated after Paper method freeze",
+      "roof_off": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "paper_test_04\nrepeated corridor",
+      "path": "data/paper_validation/independent/paper_test_04/clean.geo",
+      "case_id": "paper_test_04",
+      "caption": "Controlled reference; Generated after Paper method freeze",
+      "roof_off": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "paper_test_08\nlocally varying corridor",
+      "path": "data/paper_validation/independent/paper_test_08/clean.geo",
+      "case_id": "paper_test_08",
+      "caption": "Controlled reference; Generated after Paper method freeze",
+      "roof_off": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "identifiability_00\nOpen / partitioned",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "case_id": "identifiability_00",
+      "caption": "Two stipulated physical alternatives; Previously inspected",
+      "roof_off": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "identifiability_01\nOpen / partitioned",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "case_id": "identifiability_01",
+      "caption": "Two stipulated physical alternatives; Previously inspected",
+      "roof_off": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "public_02\npublic 02",
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "case_id": "public_02",
+      "caption": "No independent structural reference; Predeclared public subset; compatibility diagnosed later",
+      "roof_off": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "public_04\npublic 04",
+      "path": "experiments/paper_validation/public/public_04/original/observed.geo",
+      "case_id": "public_04",
+      "caption": "No independent structural reference; Predeclared public subset; compatibility diagnosed later",
+      "roof_off": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "public_07\npublic 07",
+      "path": "experiments/paper_validation/public/public_07/original/observed.geo",
+      "case_id": "public_07",
+      "caption": "No independent structural reference; Predeclared public subset; compatibility diagnosed later",
+      "roof_off": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "public_10\npublic 10",
+      "path": "experiments/paper_validation/public/public_10/original/observed.geo",
+      "case_id": "public_10",
+      "caption": "No independent structural reference; Predeclared public subset; compatibility diagnosed later",
+      "roof_off": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "configs/final_consolidation/core_inputs.json",
+      "sha256": "1698f3b453c899b7862414e2c90b9348034452c001c69d6fd4a719ac5be19217"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_00/clean.geo",
+      "sha256": "ee2b58bbca43804199825cb66ade325cd2b90f59e772ba05e872a9c44aaf6754"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_04/clean.geo",
+      "sha256": "472497971cbea3765a3591a48431afe7119090e3235ce0054337cd71afbe0568"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_08/clean.geo",
+      "sha256": "d5ed73a0f402ee044c0238dd18158951cf2c8cded938fe2334ccfa39d4fe5c3e"
+    },
+    {
+      "path": "data/paper_validation/independent/paper_test_10/clean.geo",
+      "sha256": "51b16d5bb103fe63f10b171638c0ed25c62e7b905c403d93ba21c607b7f9cdeb"
+    },
+    {
+      "path": "data/processed/1072_18_27_468_184/clean.geo",
+      "sha256": "9aaf155ecaecc994406bb804d3702e36828659dc7aee5e2e850776471864ba50"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "sha256": "008c49c63380a4b902e9f00bec50bbc924d4b3cc8cd06b9955e95a307a4ad4a3"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "sha256": "0d9c9ae846f0ee5345f35aa925d13b061da5cea180a29c7283d4ade6bf530dc8"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "sha256": "407d6546fe2fb91f9a7f066635aa82717d65e54a53d5b39ad3aea40c4cc9e4bf"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_04/original/observed.geo",
+      "sha256": "5d12d16298ce24ff7aef2ff84d21e31c15da7bd1cdbc4bc0216be81b8f51b539"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_07/original/observed.geo",
+      "sha256": "bfaaeadae960f495319564032ab7f2ff36a01708ba108777aba9e099e8551fbf"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_10/original/observed.geo",
+      "sha256": "14f2c5ec0fe3f9dcad0455dddadcf303103279686e70846441fcfb144d947ade"
+    },
+    {
+      "path": "results/paper_validation/compact/e1_independent_cases.json",
+      "sha256": "450fce26542bc65242db415f701d59baf1bb99b23ca755ca180f1f8bd44ba470"
+    }
+  ],
+  "selection_rule": "First case within each recorded family; all ambiguity and public cases.",
+  "statistical_unit": "building"
+}
