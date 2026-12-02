@@ -1,0 +1,1886 @@
+{
+  "figure_id": "Fig_10",
+  "title": "Cross-storey evidence and its realized structural recovery",
+  "section": "Results",
+  "experiment_id": "Historical X2",
+  "source_v2_figures": [
+    "R03"
+  ],
+  "source_experiment": "Historical X2",
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "1196_26_63_131_358"
+  ],
+  "conditions": [
+    "R1: H0 retained",
+    "R2: H0 removed",
+    "R3: H3 retained",
+    "R4: H3 removed"
+  ],
+  "method_roles": [],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 1,
+  "effective_N": 1,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+    "data/ground_truth/1196_26_63_131_358/reference.json",
+    "data/ground_truth/2193_19_54_128_409/reference.json",
+    "data/ground_truth/5914_33_53_142_380/reference.json",
+    "data/processed/1196_26_63_131_358/clean.geo",
+    "data/processed/2193_19_54_128_409/clean.geo",
+    "data/processed/5914_33_53_142_380/clean.geo",
+    "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+    "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R3/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/structural/inference/inference.json",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/structural/prepared.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H0/Integrated-EGKR/state.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+    "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+    "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+    "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H0/CCR-Full/inference.json",
+    "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H0/GeometryEvidence/inference.json",
+    "results/final_consolidation/C1_cases.json",
+    "results/final_consolidation/X2_historical.json",
+    "results/paper_figures_v1/manifest_parts/R03.json",
+    "results/paper_figures_v1/plot_data/R03.json",
+    "results/paper_figures_v2/plot_data/R03.json"
+  ],
+  "caption": "Realized cross-storey structural recovery in the prespecified historical building 1196 at z = 13.5 m. R3 retains remote observed walls and R4 removes them, while target-layer observed walls are identical. Views connect multi-storey context, adjacent observations, actual target candidates and saved recovered partitions. Target-layer Space F1/Adjacency F1 are 1.000/1.000 for R3 and 0.857/0.667 for R4. R3 reuses the exact frozen V4 measurement; R4 uses its own saved preparation and inference. Geometric support shown for interpretation is not a fabricated original A-layer object association. Orange remote segments are geometric overlaps with saved selected target candidates, resolved after inference for display. Their identity is not asserted as the original A evidence association. Dashed candidates are unselected; all target panels share physical coordinates.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 3,
+  "height_mm": 155,
+  "geometry_legend": true,
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v4/build_all.py",
+  "figure_title": "Cross-storey evidence and its realized structural recovery",
+  "planned_sample_size": 1,
+  "effective_sample_size": 1,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_10.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Cross-storey evidence and its realized structural recovery",
+  "rows": 2,
+  "remote_support_legend": true,
+  "source_files": [
+    {
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "sha256": "dc92549299525d4b30a017601d89c56ac646a02b5ece1a9fae353031b4a89539"
+    },
+    {
+      "path": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572"
+    },
+    {
+      "path": "data/ground_truth/2193_19_54_128_409/reference.json",
+      "sha256": "6d42db11af9799b31d1f34d2fb83abbbef1d319fe0212a89678696510fb37289"
+    },
+    {
+      "path": "data/ground_truth/5914_33_53_142_380/reference.json",
+      "sha256": "7339494d4ee8ef8db8faf33b85ed77629f12d4401f80a0017b1a5ebc8e72a7d1"
+    },
+    {
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "sha256": "dc96d9c4184fc858bbd6fd9d04ba808a205c52efbde14a2a5fa1a372e323f74a"
+    },
+    {
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "sha256": "e979387edc269016d1840bad39d089ec1151b8f07936e43232bdeca85d30d7f9"
+    },
+    {
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "sha256": "5c76c01553c8f3edbfadb160570420f595b846d7e001a1d42a5bdd686bebb535"
+    },
+    {
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78"
+    },
+    {
+      "path": "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "7f2fc29aa15533e30c4255461ca12dfc41c997bb2521ebcca4227e6f9eee9d86"
+    },
+    {
+      "path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R3/observed.geo",
+      "sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78"
+    },
+    {
+      "path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/observed.geo",
+      "sha256": "2072f3642bf4797ac94e952fcda8ede1b6a0208835ae7e70f0980804dd2c54f7"
+    },
+    {
+      "path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/structural/inference/inference.json",
+      "sha256": "e921a45ac067e8cbc058003595056d4461ac370b530605eaed0ace3b64061c2b"
+    },
+    {
+      "path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/structural/prepared.json",
+      "sha256": "51e2f9abb8ad1abd884c6ff49c086d30979a363278cc833ca36dbee63320a673"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "2401afb55a12a287a3d75a9b52b57258859466021445c517c91a4e6b2cd0cc6a"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H0/Integrated-EGKR/state.json",
+      "sha256": "6a396531799cede3e4dd4012dec18f94194b8ef744a21cd36ddc028623c6870f"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+      "sha256": "06af6b525d35a6d4a8b867f83c210121a764fb5ac208c14c80ea8c33359dfa61"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "b2285766623a950e2251ce6754b373344dd4c52a87c2f0b0cc15dec7aee22d34"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "b4aa31223a437ec1f299ddb5402355ee66defec426ddee954318883c358d7048"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+      "sha256": "b78b4c5f4dbd657d49c2d7cd92b53e215874f2d03f628a1d1511f6b88b59d424"
+    },
+    {
+      "path": "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+      "sha256": "03fc415252f0857391c23d82f247419c40adafb591f50f4052f1bbb6d54fdad1"
+    },
+    {
+      "path": "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+      "sha256": "6a476729b7d8c62b92c6dc70cba0e9e6ae4b9217eb306f08f90e5ddf65816c9a"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H0/CCR-Full/inference.json",
+      "sha256": "f9fb4428bb3288436b1dd228f86f3ddcdd864cc2f1c181b8593db13d9f9f9f7b"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H0/GeometryEvidence/inference.json",
+      "sha256": "40bef2e4d8166be01de6d4786c189f4162b340dbbdc8d3941d63bcac9a3b6fa9"
+    },
+    {
+      "path": "results/final_consolidation/C1_cases.json",
+      "sha256": "24287fa5a8b5d8bac377e84a6ccf42386269b720fb22d2b6b49b4460b4658986"
+    },
+    {
+      "path": "results/final_consolidation/X2_historical.json",
+      "sha256": "9f8b273b1e57f2de520f2ddea40a94cb8f145620b922e27f6ad30db65f9c52d3"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/R03.json",
+      "sha256": "fb54597ba7d47421cf8dfe3037070b214b4172447ae942b7e3fcb8c69b1100f9"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/R03.json",
+      "sha256": "bb7c53acff9928e9b089a0c2ed58e3c8f303134dc9bf8dad3fb394a7b2215b3d"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/R03.json",
+      "sha256": "1b03ef00a214ba09ae5918235dd6e8383d10f44b3d0bc20768a64f2a1ae503c4"
+    },
+    {
+      "path": "results/paper_figures_v3/plot_data/Fig_10.json",
+      "sha256": "0093899216038898ae03a3ff1b28055c8fdc2b5e089d83d2575dc15409471888"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v4/main/Fig_10.png",
+    "figures/paper_v4/main/Fig_10.pdf",
+    "figures/paper_v4/main/Fig_10.svg",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_a.png",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_a.pdf",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_a.svg",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_b.png",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_b.pdf",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_b.svg",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_c.png",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_c.pdf",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_c.svg",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_d.png",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_d.pdf",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_d.svg",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_e.png",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_e.pdf",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_e.svg",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_f.png",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_f.pdf",
+    "figures/paper_v4/individual_panels/Fig_10/Fig_10_f.svg"
+  ],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "R3 / observed remote support",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "b",
+      "title": "R3 / target candidates",
+      "kind": "candidate"
+    },
+    {
+      "letter": "c",
+      "title": "R3 / recovered partition",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "d",
+      "title": "R4 / observed remote support",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "e",
+      "title": "R4 / target candidates",
+      "kind": "candidate"
+    },
+    {
+      "letter": "f",
+      "title": "R4 / recovered partition",
+      "kind": "geom2d"
+    }
+  ],
+  "source_protocol": "Historical X2",
+  "case_selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "geometry_identity_mapping": {
+    "display_spaces": [
+      {
+        "prediction_path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R3/observed.geo",
+        "anchor_path": "data/ground_truth/1196_26_63_131_358/reference.json",
+        "prediction_sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78",
+        "anchor_sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572",
+        "spatial_object": "architectural space",
+        "correspondence_scope": "Reference comparison for evaluation/display only",
+        "matching_rule": "Maximum summed volume IoU; retained IoU >= 0.5",
+        "overlap_rule": "intersection volume > max(0.01 m3, 0.01 * min volumes)",
+        "anchor_identities": {
+          "Room_1687_d685c558": {
+            "display_id": "S1",
+            "color": "#c9e4dc"
+          },
+          "Room_1688_92613e97": {
+            "display_id": "S2",
+            "color": "#e8d7b7"
+          },
+          "Room_1700_c1ef994b": {
+            "display_id": "S3",
+            "color": "#d7d9ee"
+          },
+          "Room_1701_6f650d2b": {
+            "display_id": "S4",
+            "color": "#e8cbd6"
+          },
+          "Room_1686_1e7eb3bd": {
+            "display_id": "S5",
+            "color": "#c9e0ed"
+          },
+          "Room_1690_bf181349": {
+            "display_id": "S6",
+            "color": "#dfe4b8"
+          },
+          "Room_1691_286817d9": {
+            "display_id": "S7",
+            "color": "#e4c7b8"
+          },
+          "Room_1702_5ce3d0d5": {
+            "display_id": "S8",
+            "color": "#cad6bd"
+          },
+          "Room_1703_35852252": {
+            "display_id": "S9",
+            "color": "#cdd1e2"
+          },
+          "Room_1689_4086e556": {
+            "display_id": "S10",
+            "color": "#eadcb9"
+          },
+          "Room_1693_48faf901": {
+            "display_id": "S11",
+            "color": "#d6e6dc"
+          },
+          "Room_1704_c6d516c3": {
+            "display_id": "S12",
+            "color": "#decbe4"
+          },
+          "Room_1705_5bf214fb": {
+            "display_id": "S13",
+            "color": "#c9e4dc"
+          },
+          "Room_1692_4b2322f2": {
+            "display_id": "S14",
+            "color": "#e8d7b7"
+          },
+          "Room_1694_a1249bc1": {
+            "display_id": "S15",
+            "color": "#d7d9ee"
+          },
+          "Room_1706_11d21149": {
+            "display_id": "S16",
+            "color": "#e8cbd6"
+          },
+          "Room_1707_d5b392bf": {
+            "display_id": "S17",
+            "color": "#c9e0ed"
+          },
+          "Room_1695_487c4a90": {
+            "display_id": "S18",
+            "color": "#dfe4b8"
+          },
+          "Room_1696_384dee70": {
+            "display_id": "S19",
+            "color": "#e4c7b8"
+          },
+          "Room_1708_7cd9f77a": {
+            "display_id": "S20",
+            "color": "#cad6bd"
+          },
+          "Room_1709_89bf9f96": {
+            "display_id": "S21",
+            "color": "#cdd1e2"
+          },
+          "Room_1697_deee89eb": {
+            "display_id": "S22",
+            "color": "#eadcb9"
+          },
+          "Room_1698_28da1774": {
+            "display_id": "S23",
+            "color": "#d6e6dc"
+          },
+          "Room_1710_e4f2655a": {
+            "display_id": "S24",
+            "color": "#decbe4"
+          },
+          "Room_1711_a6c25c39": {
+            "display_id": "S25",
+            "color": "#c9e4dc"
+          },
+          "Room_1699_3b04f395": {
+            "display_id": "S26",
+            "color": "#e8d7b7"
+          }
+        },
+        "rows": []
+      },
+      {
+        "prediction_path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R3/observed.geo",
+        "anchor_path": "data/ground_truth/1196_26_63_131_358/reference.json",
+        "prediction_sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78",
+        "anchor_sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572",
+        "spatial_object": "architectural space",
+        "correspondence_scope": "Reference comparison for evaluation/display only",
+        "matching_rule": "Maximum summed volume IoU; retained IoU >= 0.5",
+        "overlap_rule": "intersection volume > max(0.01 m3, 0.01 * min volumes)",
+        "anchor_identities": {
+          "Room_1687_d685c558": {
+            "display_id": "S1",
+            "color": "#c9e4dc"
+          },
+          "Room_1688_92613e97": {
+            "display_id": "S2",
+            "color": "#e8d7b7"
+          },
+          "Room_1700_c1ef994b": {
+            "display_id": "S3",
+            "color": "#d7d9ee"
+          },
+          "Room_1701_6f650d2b": {
+            "display_id": "S4",
+            "color": "#e8cbd6"
+          },
+          "Room_1686_1e7eb3bd": {
+            "display_id": "S5",
+            "color": "#c9e0ed"
+          },
+          "Room_1690_bf181349": {
+            "display_id": "S6",
+            "color": "#dfe4b8"
+          },
+          "Room_1691_286817d9": {
+            "display_id": "S7",
+            "color": "#e4c7b8"
+          },
+          "Room_1702_5ce3d0d5": {
+            "display_id": "S8",
+            "color": "#cad6bd"
+          },
+          "Room_1703_35852252": {
+            "display_id": "S9",
+            "color": "#cdd1e2"
+          },
+          "Room_1689_4086e556": {
+            "display_id": "S10",
+            "color": "#eadcb9"
+          },
+          "Room_1693_48faf901": {
+            "display_id": "S11",
+            "color": "#d6e6dc"
+          },
+          "Room_1704_c6d516c3": {
+            "display_id": "S12",
+            "color": "#decbe4"
+          },
+          "Room_1705_5bf214fb": {
+            "display_id": "S13",
+            "color": "#c9e4dc"
+          },
+          "Room_1692_4b2322f2": {
+            "display_id": "S14",
+            "color": "#e8d7b7"
+          },
+          "Room_1694_a1249bc1": {
+            "display_id": "S15",
+            "color": "#d7d9ee"
+          },
+          "Room_1706_11d21149": {
+            "display_id": "S16",
+            "color": "#e8cbd6"
+          },
+          "Room_1707_d5b392bf": {
+            "display_id": "S17",
+            "color": "#c9e0ed"
+          },
+          "Room_1695_487c4a90": {
+            "display_id": "S18",
+            "color": "#dfe4b8"
+          },
+          "Room_1696_384dee70": {
+            "display_id": "S19",
+            "color": "#e4c7b8"
+          },
+          "Room_1708_7cd9f77a": {
+            "display_id": "S20",
+            "color": "#cad6bd"
+          },
+          "Room_1709_89bf9f96": {
+            "display_id": "S21",
+            "color": "#cdd1e2"
+          },
+          "Room_1697_deee89eb": {
+            "display_id": "S22",
+            "color": "#eadcb9"
+          },
+          "Room_1698_28da1774": {
+            "display_id": "S23",
+            "color": "#d6e6dc"
+          },
+          "Room_1710_e4f2655a": {
+            "display_id": "S24",
+            "color": "#decbe4"
+          },
+          "Room_1711_a6c25c39": {
+            "display_id": "S25",
+            "color": "#c9e4dc"
+          },
+          "Room_1699_3b04f395": {
+            "display_id": "S26",
+            "color": "#e8d7b7"
+          }
+        },
+        "rows": []
+      },
+      {
+        "prediction_path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+        "anchor_path": "data/ground_truth/1196_26_63_131_358/reference.json",
+        "prediction_sha256": "b2285766623a950e2251ce6754b373344dd4c52a87c2f0b0cc15dec7aee22d34",
+        "anchor_sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572",
+        "spatial_object": "architectural space",
+        "correspondence_scope": "Reference comparison for evaluation/display only",
+        "matching_rule": "Maximum summed volume IoU; retained IoU >= 0.5",
+        "overlap_rule": "intersection volume > max(0.01 m3, 0.01 * min volumes)",
+        "anchor_identities": {
+          "Room_1687_d685c558": {
+            "display_id": "S1",
+            "color": "#c9e4dc"
+          },
+          "Room_1688_92613e97": {
+            "display_id": "S2",
+            "color": "#e8d7b7"
+          },
+          "Room_1700_c1ef994b": {
+            "display_id": "S3",
+            "color": "#d7d9ee"
+          },
+          "Room_1701_6f650d2b": {
+            "display_id": "S4",
+            "color": "#e8cbd6"
+          },
+          "Room_1686_1e7eb3bd": {
+            "display_id": "S5",
+            "color": "#c9e0ed"
+          },
+          "Room_1690_bf181349": {
+            "display_id": "S6",
+            "color": "#dfe4b8"
+          },
+          "Room_1691_286817d9": {
+            "display_id": "S7",
+            "color": "#e4c7b8"
+          },
+          "Room_1702_5ce3d0d5": {
+            "display_id": "S8",
+            "color": "#cad6bd"
+          },
+          "Room_1703_35852252": {
+            "display_id": "S9",
+            "color": "#cdd1e2"
+          },
+          "Room_1689_4086e556": {
+            "display_id": "S10",
+            "color": "#eadcb9"
+          },
+          "Room_1693_48faf901": {
+            "display_id": "S11",
+            "color": "#d6e6dc"
+          },
+          "Room_1704_c6d516c3": {
+            "display_id": "S12",
+            "color": "#decbe4"
+          },
+          "Room_1705_5bf214fb": {
+            "display_id": "S13",
+            "color": "#c9e4dc"
+          },
+          "Room_1692_4b2322f2": {
+            "display_id": "S14",
+            "color": "#e8d7b7"
+          },
+          "Room_1694_a1249bc1": {
+            "display_id": "S15",
+            "color": "#d7d9ee"
+          },
+          "Room_1706_11d21149": {
+            "display_id": "S16",
+            "color": "#e8cbd6"
+          },
+          "Room_1707_d5b392bf": {
+            "display_id": "S17",
+            "color": "#c9e0ed"
+          },
+          "Room_1695_487c4a90": {
+            "display_id": "S18",
+            "color": "#dfe4b8"
+          },
+          "Room_1696_384dee70": {
+            "display_id": "S19",
+            "color": "#e4c7b8"
+          },
+          "Room_1708_7cd9f77a": {
+            "display_id": "S20",
+            "color": "#cad6bd"
+          },
+          "Room_1709_89bf9f96": {
+            "display_id": "S21",
+            "color": "#cdd1e2"
+          },
+          "Room_1697_deee89eb": {
+            "display_id": "S22",
+            "color": "#eadcb9"
+          },
+          "Room_1698_28da1774": {
+            "display_id": "S23",
+            "color": "#d6e6dc"
+          },
+          "Room_1710_e4f2655a": {
+            "display_id": "S24",
+            "color": "#decbe4"
+          },
+          "Room_1711_a6c25c39": {
+            "display_id": "S25",
+            "color": "#c9e4dc"
+          },
+          "Room_1699_3b04f395": {
+            "display_id": "S26",
+            "color": "#e8d7b7"
+          }
+        },
+        "rows": [
+          {
+            "actual_id": "v3_0_0_0",
+            "display_id": "S5",
+            "color": "#c9e0ed",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1686_1e7eb3bd",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1686_1e7eb3bd",
+                "display_id": "S5",
+                "volume_m3": 2561.4144,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_1_0",
+            "display_id": "S3",
+            "color": "#d7d9ee",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1700_c1ef994b",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1700_c1ef994b",
+                "display_id": "S3",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_3_0",
+            "display_id": "S1",
+            "color": "#c9e4dc",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1687_d685c558",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1687_d685c558",
+                "display_id": "S1",
+                "volume_m3": 4513.968,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_13_0",
+            "display_id": "S4",
+            "color": "#e8cbd6",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1701_6f650d2b",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1701_6f650d2b",
+                "display_id": "S4",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_14_0",
+            "display_id": "S2",
+            "color": "#e8d7b7",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1688_92613e97",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1688_92613e97",
+                "display_id": "S2",
+                "volume_m3": 1691.2799999999997,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_0_0",
+            "display_id": "S10",
+            "color": "#eadcb9",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1689_4086e556",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1689_4086e556",
+                "display_id": "S10",
+                "volume_m3": 2561.4144,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_1_0",
+            "display_id": "S8",
+            "color": "#cad6bd",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1702_5ce3d0d5",
+            "matching_iou": 1.0000000000000002,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1702_5ce3d0d5",
+                "display_id": "S8",
+                "volume_m3": 1399.6800000000005,
+                "iou": 1.0000000000000002
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_3_0",
+            "display_id": "S6",
+            "color": "#dfe4b8",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1690_bf181349",
+            "matching_iou": 0.8657718120805372,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1690_bf181349",
+                "display_id": "S6",
+                "volume_m3": 4513.968,
+                "iou": 0.8657718120805372
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_13_0",
+            "display_id": "S9",
+            "color": "#cdd1e2",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1703_35852252",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1703_35852252",
+                "display_id": "S9",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_14_0",
+            "display_id": "S7",
+            "color": "#e4c7b8",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1691_286817d9",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1691_286817d9",
+                "display_id": "S7",
+                "volume_m3": 1691.2799999999997,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_0_0",
+            "display_id": "S14",
+            "color": "#e8d7b7",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1692_4b2322f2",
+            "matching_iou": 0.9999999999999997,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1692_4b2322f2",
+                "display_id": "S14",
+                "volume_m3": 10112.687999999996,
+                "iou": 0.9999999999999997
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_2_0",
+            "display_id": "S12",
+            "color": "#decbe4",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1704_c6d516c3",
+            "matching_iou": 0.9999999999999997,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1704_c6d516c3",
+                "display_id": "S12",
+                "volume_m3": 1399.68,
+                "iou": 0.9999999999999997
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_34_0",
+            "display_id": "S13",
+            "color": "#c9e4dc",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1705_5bf214fb",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1705_5bf214fb",
+                "display_id": "S13",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_36_0",
+            "display_id": "S11",
+            "color": "#d6e6dc",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1693_48faf901",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1693_48faf901",
+                "display_id": "S11",
+                "volume_m3": 1691.2799999999997,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_0_0",
+            "display_id": "S18",
+            "color": "#dfe4b8",
+            "hatch": null,
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1695_487c4a90",
+            "matching_iou": 1.0000000000000002,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1695_487c4a90",
+                "display_id": "S18",
+                "volume_m3": 6298.560000000002,
+                "iou": 1.0000000000000002
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_2_0",
+            "display_id": "S16",
+            "color": "#e8cbd6",
+            "hatch": null,
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1706_11d21149",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1706_11d21149",
+                "display_id": "S16",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_6_0",
+            "display_id": "S15",
+            "color": "#d7d9ee",
+            "hatch": null,
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1694_a1249bc1",
+            "matching_iou": 1.0000000000000004,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1694_a1249bc1",
+                "display_id": "S15",
+                "volume_m3": 4744.915200000001,
+                "iou": 1.0000000000000004
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_25_0",
+            "display_id": "S17",
+            "color": "#c9e0ed",
+            "hatch": null,
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1707_d5b392bf",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1707_d5b392bf",
+                "display_id": "S17",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_4_0_0",
+            "display_id": "M19",
+            "color": "#dedee0",
+            "hatch": "//",
+            "z0": 18.0,
+            "z1": 22.5,
+            "matched_anchor": "Room_1697_deee89eb",
+            "matching_iou": 0.8181818181818181,
+            "merge": true,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1697_deee89eb",
+                "display_id": "S22",
+                "volume_m3": 6298.5599999999995,
+                "iou": 0.8181818181818181
+              },
+              {
+                "anchor_id": "Room_1708_7cd9f77a",
+                "display_id": "S20",
+                "volume_m3": 1399.6800000000003,
+                "iou": 0.1818181818181819
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_4_6_0",
+            "display_id": "S19",
+            "color": "#e4c7b8",
+            "hatch": null,
+            "z0": 18.0,
+            "z1": 22.5,
+            "matched_anchor": "Room_1696_384dee70",
+            "matching_iou": 1.0000000000000004,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1696_384dee70",
+                "display_id": "S19",
+                "volume_m3": 4744.9152,
+                "iou": 1.0000000000000004
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_4_21_0",
+            "display_id": "S21",
+            "color": "#cdd1e2",
+            "hatch": null,
+            "z0": 18.0,
+            "z1": 22.5,
+            "matched_anchor": "Room_1709_89bf9f96",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1709_89bf9f96",
+                "display_id": "S21",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_5_0_0",
+            "display_id": "M22",
+            "color": "#dedee0",
+            "hatch": "//",
+            "z0": 22.5,
+            "z1": 27.0,
+            "matched_anchor": "Room_1699_3b04f395",
+            "matching_iou": 0.7275204359673025,
+            "merge": true,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1699_3b04f395",
+                "display_id": "S26",
+                "volume_m3": 3737.1456000000003,
+                "iou": 0.7275204359673025
+              },
+              {
+                "anchor_id": "Room_1710_e4f2655a",
+                "display_id": "S24",
+                "volume_m3": 1399.68,
+                "iou": 0.2724795640326976
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_5_2_0",
+            "display_id": "S23",
+            "color": "#d6e6dc",
+            "hatch": null,
+            "z0": 22.5,
+            "z1": 27.0,
+            "matched_anchor": "Room_1698_28da1774",
+            "matching_iou": 1.0000000000000004,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1698_28da1774",
+                "display_id": "S23",
+                "volume_m3": 4744.9152,
+                "iou": 1.0000000000000004
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_5_13_0",
+            "display_id": "S25",
+            "color": "#c9e4dc",
+            "hatch": null,
+            "z0": 22.5,
+            "z1": 27.0,
+            "matched_anchor": "Room_1711_a6c25c39",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1711_a6c25c39",
+                "display_id": "S25",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "prediction_path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/observed.geo",
+        "anchor_path": "data/ground_truth/1196_26_63_131_358/reference.json",
+        "prediction_sha256": "2072f3642bf4797ac94e952fcda8ede1b6a0208835ae7e70f0980804dd2c54f7",
+        "anchor_sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572",
+        "spatial_object": "architectural space",
+        "correspondence_scope": "Reference comparison for evaluation/display only",
+        "matching_rule": "Maximum summed volume IoU; retained IoU >= 0.5",
+        "overlap_rule": "intersection volume > max(0.01 m3, 0.01 * min volumes)",
+        "anchor_identities": {
+          "Room_1687_d685c558": {
+            "display_id": "S1",
+            "color": "#c9e4dc"
+          },
+          "Room_1688_92613e97": {
+            "display_id": "S2",
+            "color": "#e8d7b7"
+          },
+          "Room_1700_c1ef994b": {
+            "display_id": "S3",
+            "color": "#d7d9ee"
+          },
+          "Room_1701_6f650d2b": {
+            "display_id": "S4",
+            "color": "#e8cbd6"
+          },
+          "Room_1686_1e7eb3bd": {
+            "display_id": "S5",
+            "color": "#c9e0ed"
+          },
+          "Room_1690_bf181349": {
+            "display_id": "S6",
+            "color": "#dfe4b8"
+          },
+          "Room_1691_286817d9": {
+            "display_id": "S7",
+            "color": "#e4c7b8"
+          },
+          "Room_1702_5ce3d0d5": {
+            "display_id": "S8",
+            "color": "#cad6bd"
+          },
+          "Room_1703_35852252": {
+            "display_id": "S9",
+            "color": "#cdd1e2"
+          },
+          "Room_1689_4086e556": {
+            "display_id": "S10",
+            "color": "#eadcb9"
+          },
+          "Room_1693_48faf901": {
+            "display_id": "S11",
+            "color": "#d6e6dc"
+          },
+          "Room_1704_c6d516c3": {
+            "display_id": "S12",
+            "color": "#decbe4"
+          },
+          "Room_1705_5bf214fb": {
+            "display_id": "S13",
+            "color": "#c9e4dc"
+          },
+          "Room_1692_4b2322f2": {
+            "display_id": "S14",
+            "color": "#e8d7b7"
+          },
+          "Room_1694_a1249bc1": {
+            "display_id": "S15",
+            "color": "#d7d9ee"
+          },
+          "Room_1706_11d21149": {
+            "display_id": "S16",
+            "color": "#e8cbd6"
+          },
+          "Room_1707_d5b392bf": {
+            "display_id": "S17",
+            "color": "#c9e0ed"
+          },
+          "Room_1695_487c4a90": {
+            "display_id": "S18",
+            "color": "#dfe4b8"
+          },
+          "Room_1696_384dee70": {
+            "display_id": "S19",
+            "color": "#e4c7b8"
+          },
+          "Room_1708_7cd9f77a": {
+            "display_id": "S20",
+            "color": "#cad6bd"
+          },
+          "Room_1709_89bf9f96": {
+            "display_id": "S21",
+            "color": "#cdd1e2"
+          },
+          "Room_1697_deee89eb": {
+            "display_id": "S22",
+            "color": "#eadcb9"
+          },
+          "Room_1698_28da1774": {
+            "display_id": "S23",
+            "color": "#d6e6dc"
+          },
+          "Room_1710_e4f2655a": {
+            "display_id": "S24",
+            "color": "#decbe4"
+          },
+          "Room_1711_a6c25c39": {
+            "display_id": "S25",
+            "color": "#c9e4dc"
+          },
+          "Room_1699_3b04f395": {
+            "display_id": "S26",
+            "color": "#e8d7b7"
+          }
+        },
+        "rows": []
+      },
+      {
+        "prediction_path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/observed.geo",
+        "anchor_path": "data/ground_truth/1196_26_63_131_358/reference.json",
+        "prediction_sha256": "2072f3642bf4797ac94e952fcda8ede1b6a0208835ae7e70f0980804dd2c54f7",
+        "anchor_sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572",
+        "spatial_object": "architectural space",
+        "correspondence_scope": "Reference comparison for evaluation/display only",
+        "matching_rule": "Maximum summed volume IoU; retained IoU >= 0.5",
+        "overlap_rule": "intersection volume > max(0.01 m3, 0.01 * min volumes)",
+        "anchor_identities": {
+          "Room_1687_d685c558": {
+            "display_id": "S1",
+            "color": "#c9e4dc"
+          },
+          "Room_1688_92613e97": {
+            "display_id": "S2",
+            "color": "#e8d7b7"
+          },
+          "Room_1700_c1ef994b": {
+            "display_id": "S3",
+            "color": "#d7d9ee"
+          },
+          "Room_1701_6f650d2b": {
+            "display_id": "S4",
+            "color": "#e8cbd6"
+          },
+          "Room_1686_1e7eb3bd": {
+            "display_id": "S5",
+            "color": "#c9e0ed"
+          },
+          "Room_1690_bf181349": {
+            "display_id": "S6",
+            "color": "#dfe4b8"
+          },
+          "Room_1691_286817d9": {
+            "display_id": "S7",
+            "color": "#e4c7b8"
+          },
+          "Room_1702_5ce3d0d5": {
+            "display_id": "S8",
+            "color": "#cad6bd"
+          },
+          "Room_1703_35852252": {
+            "display_id": "S9",
+            "color": "#cdd1e2"
+          },
+          "Room_1689_4086e556": {
+            "display_id": "S10",
+            "color": "#eadcb9"
+          },
+          "Room_1693_48faf901": {
+            "display_id": "S11",
+            "color": "#d6e6dc"
+          },
+          "Room_1704_c6d516c3": {
+            "display_id": "S12",
+            "color": "#decbe4"
+          },
+          "Room_1705_5bf214fb": {
+            "display_id": "S13",
+            "color": "#c9e4dc"
+          },
+          "Room_1692_4b2322f2": {
+            "display_id": "S14",
+            "color": "#e8d7b7"
+          },
+          "Room_1694_a1249bc1": {
+            "display_id": "S15",
+            "color": "#d7d9ee"
+          },
+          "Room_1706_11d21149": {
+            "display_id": "S16",
+            "color": "#e8cbd6"
+          },
+          "Room_1707_d5b392bf": {
+            "display_id": "S17",
+            "color": "#c9e0ed"
+          },
+          "Room_1695_487c4a90": {
+            "display_id": "S18",
+            "color": "#dfe4b8"
+          },
+          "Room_1696_384dee70": {
+            "display_id": "S19",
+            "color": "#e4c7b8"
+          },
+          "Room_1708_7cd9f77a": {
+            "display_id": "S20",
+            "color": "#cad6bd"
+          },
+          "Room_1709_89bf9f96": {
+            "display_id": "S21",
+            "color": "#cdd1e2"
+          },
+          "Room_1697_deee89eb": {
+            "display_id": "S22",
+            "color": "#eadcb9"
+          },
+          "Room_1698_28da1774": {
+            "display_id": "S23",
+            "color": "#d6e6dc"
+          },
+          "Room_1710_e4f2655a": {
+            "display_id": "S24",
+            "color": "#decbe4"
+          },
+          "Room_1711_a6c25c39": {
+            "display_id": "S25",
+            "color": "#c9e4dc"
+          },
+          "Room_1699_3b04f395": {
+            "display_id": "S26",
+            "color": "#e8d7b7"
+          }
+        },
+        "rows": []
+      },
+      {
+        "prediction_path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/structural/inference/inference.json",
+        "anchor_path": "data/ground_truth/1196_26_63_131_358/reference.json",
+        "prediction_sha256": "e921a45ac067e8cbc058003595056d4461ac370b530605eaed0ace3b64061c2b",
+        "anchor_sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572",
+        "spatial_object": "architectural space",
+        "correspondence_scope": "Reference comparison for evaluation/display only",
+        "matching_rule": "Maximum summed volume IoU; retained IoU >= 0.5",
+        "overlap_rule": "intersection volume > max(0.01 m3, 0.01 * min volumes)",
+        "anchor_identities": {
+          "Room_1687_d685c558": {
+            "display_id": "S1",
+            "color": "#c9e4dc"
+          },
+          "Room_1688_92613e97": {
+            "display_id": "S2",
+            "color": "#e8d7b7"
+          },
+          "Room_1700_c1ef994b": {
+            "display_id": "S3",
+            "color": "#d7d9ee"
+          },
+          "Room_1701_6f650d2b": {
+            "display_id": "S4",
+            "color": "#e8cbd6"
+          },
+          "Room_1686_1e7eb3bd": {
+            "display_id": "S5",
+            "color": "#c9e0ed"
+          },
+          "Room_1690_bf181349": {
+            "display_id": "S6",
+            "color": "#dfe4b8"
+          },
+          "Room_1691_286817d9": {
+            "display_id": "S7",
+            "color": "#e4c7b8"
+          },
+          "Room_1702_5ce3d0d5": {
+            "display_id": "S8",
+            "color": "#cad6bd"
+          },
+          "Room_1703_35852252": {
+            "display_id": "S9",
+            "color": "#cdd1e2"
+          },
+          "Room_1689_4086e556": {
+            "display_id": "S10",
+            "color": "#eadcb9"
+          },
+          "Room_1693_48faf901": {
+            "display_id": "S11",
+            "color": "#d6e6dc"
+          },
+          "Room_1704_c6d516c3": {
+            "display_id": "S12",
+            "color": "#decbe4"
+          },
+          "Room_1705_5bf214fb": {
+            "display_id": "S13",
+            "color": "#c9e4dc"
+          },
+          "Room_1692_4b2322f2": {
+            "display_id": "S14",
+            "color": "#e8d7b7"
+          },
+          "Room_1694_a1249bc1": {
+            "display_id": "S15",
+            "color": "#d7d9ee"
+          },
+          "Room_1706_11d21149": {
+            "display_id": "S16",
+            "color": "#e8cbd6"
+          },
+          "Room_1707_d5b392bf": {
+            "display_id": "S17",
+            "color": "#c9e0ed"
+          },
+          "Room_1695_487c4a90": {
+            "display_id": "S18",
+            "color": "#dfe4b8"
+          },
+          "Room_1696_384dee70": {
+            "display_id": "S19",
+            "color": "#e4c7b8"
+          },
+          "Room_1708_7cd9f77a": {
+            "display_id": "S20",
+            "color": "#cad6bd"
+          },
+          "Room_1709_89bf9f96": {
+            "display_id": "S21",
+            "color": "#cdd1e2"
+          },
+          "Room_1697_deee89eb": {
+            "display_id": "S22",
+            "color": "#eadcb9"
+          },
+          "Room_1698_28da1774": {
+            "display_id": "S23",
+            "color": "#d6e6dc"
+          },
+          "Room_1710_e4f2655a": {
+            "display_id": "S24",
+            "color": "#decbe4"
+          },
+          "Room_1711_a6c25c39": {
+            "display_id": "S25",
+            "color": "#c9e4dc"
+          },
+          "Room_1699_3b04f395": {
+            "display_id": "S26",
+            "color": "#e8d7b7"
+          }
+        },
+        "rows": [
+          {
+            "actual_id": "v3_0_0_0",
+            "display_id": "S5",
+            "color": "#c9e0ed",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1686_1e7eb3bd",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1686_1e7eb3bd",
+                "display_id": "S5",
+                "volume_m3": 2561.4144,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_1_0",
+            "display_id": "M2",
+            "color": "#dedee0",
+            "hatch": "//",
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1687_d685c558",
+            "matching_iou": 0.5012953367875648,
+            "merge": true,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1687_d685c558",
+                "display_id": "S1",
+                "volume_m3": 4513.968,
+                "iou": 0.5012953367875648
+              },
+              {
+                "anchor_id": "Room_1688_92613e97",
+                "display_id": "S2",
+                "volume_m3": 1691.2799999999993,
+                "iou": 0.18782383419689103
+              },
+              {
+                "anchor_id": "Room_1700_c1ef994b",
+                "display_id": "S3",
+                "volume_m3": 1399.6800000000003,
+                "iou": 0.15544041450777202
+              },
+              {
+                "anchor_id": "Room_1701_6f650d2b",
+                "display_id": "S4",
+                "volume_m3": 1399.6800000000003,
+                "iou": 0.15544041450777202
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_0_0",
+            "display_id": "S10",
+            "color": "#eadcb9",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1689_4086e556",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1689_4086e556",
+                "display_id": "S10",
+                "volume_m3": 2561.4144,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_1_0",
+            "display_id": "M4",
+            "color": "#dedee0",
+            "hatch": "//",
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": null,
+            "matching_iou": null,
+            "merge": true,
+            "split": false,
+            "unmatched": true,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1690_bf181349",
+                "display_id": "S6",
+                "volume_m3": 4513.968,
+                "iou": 0.4651442307692307
+              },
+              {
+                "anchor_id": "Room_1691_286817d9",
+                "display_id": "S7",
+                "volume_m3": 1691.2799999999993,
+                "iou": 0.18782383419689103
+              },
+              {
+                "anchor_id": "Room_1702_5ce3d0d5",
+                "display_id": "S8",
+                "volume_m3": 1399.6800000000003,
+                "iou": 0.15544041450777202
+              },
+              {
+                "anchor_id": "Room_1703_35852252",
+                "display_id": "S9",
+                "volume_m3": 1399.6800000000003,
+                "iou": 0.15544041450777202
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_0_0",
+            "display_id": "M5",
+            "color": "#dedee0",
+            "hatch": "//",
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1692_4b2322f2",
+            "matching_iou": 0.8784194528875374,
+            "merge": true,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1692_4b2322f2",
+                "display_id": "S14",
+                "volume_m3": 10112.687999999996,
+                "iou": 0.8784194528875374
+              },
+              {
+                "anchor_id": "Room_1704_c6d516c3",
+                "display_id": "S12",
+                "volume_m3": 1399.6800000000003,
+                "iou": 0.12158054711246202
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_34_0",
+            "display_id": "S13",
+            "color": "#c9e4dc",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1705_5bf214fb",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1705_5bf214fb",
+                "display_id": "S13",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_36_0",
+            "display_id": "S11",
+            "color": "#d6e6dc",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1693_48faf901",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1693_48faf901",
+                "display_id": "S11",
+                "volume_m3": 1691.2799999999997,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_0_0",
+            "display_id": "M8",
+            "color": "#dedee0",
+            "hatch": "//",
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1695_487c4a90",
+            "matching_iou": 0.8181818181818181,
+            "merge": true,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1695_487c4a90",
+                "display_id": "S18",
+                "volume_m3": 6298.5599999999995,
+                "iou": 0.8181818181818181
+              },
+              {
+                "anchor_id": "Room_1706_11d21149",
+                "display_id": "S16",
+                "volume_m3": 1399.68,
+                "iou": 0.18181818181818188
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_6_0",
+            "display_id": "S15",
+            "color": "#d7d9ee",
+            "hatch": null,
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1694_a1249bc1",
+            "matching_iou": 1.0000000000000004,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1694_a1249bc1",
+                "display_id": "S15",
+                "volume_m3": 4744.915200000001,
+                "iou": 1.0000000000000004
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_25_0",
+            "display_id": "S17",
+            "color": "#c9e0ed",
+            "hatch": null,
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1707_d5b392bf",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1707_d5b392bf",
+                "display_id": "S17",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_4_0_0",
+            "display_id": "M11",
+            "color": "#dedee0",
+            "hatch": "//",
+            "z0": 18.0,
+            "z1": 22.5,
+            "matched_anchor": "Room_1697_deee89eb",
+            "matching_iou": 0.8181818181818181,
+            "merge": true,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1697_deee89eb",
+                "display_id": "S22",
+                "volume_m3": 6298.5599999999995,
+                "iou": 0.8181818181818181
+              },
+              {
+                "anchor_id": "Room_1708_7cd9f77a",
+                "display_id": "S20",
+                "volume_m3": 1399.6800000000003,
+                "iou": 0.1818181818181819
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_4_6_0",
+            "display_id": "S19",
+            "color": "#e4c7b8",
+            "hatch": null,
+            "z0": 18.0,
+            "z1": 22.5,
+            "matched_anchor": "Room_1696_384dee70",
+            "matching_iou": 1.0000000000000004,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1696_384dee70",
+                "display_id": "S19",
+                "volume_m3": 4744.9152,
+                "iou": 1.0000000000000004
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_4_21_0",
+            "display_id": "S21",
+            "color": "#cdd1e2",
+            "hatch": null,
+            "z0": 18.0,
+            "z1": 22.5,
+            "matched_anchor": "Room_1709_89bf9f96",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1709_89bf9f96",
+                "display_id": "S21",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_5_0_0",
+            "display_id": "M14",
+            "color": "#dedee0",
+            "hatch": "//",
+            "z0": 22.5,
+            "z1": 27.0,
+            "matched_anchor": "Room_1699_3b04f395",
+            "matching_iou": 0.7275204359673025,
+            "merge": true,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1699_3b04f395",
+                "display_id": "S26",
+                "volume_m3": 3737.1456000000003,
+                "iou": 0.7275204359673025
+              },
+              {
+                "anchor_id": "Room_1710_e4f2655a",
+                "display_id": "S24",
+                "volume_m3": 1399.68,
+                "iou": 0.2724795640326976
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_5_2_0",
+            "display_id": "S23",
+            "color": "#d6e6dc",
+            "hatch": null,
+            "z0": 22.5,
+            "z1": 27.0,
+            "matched_anchor": "Room_1698_28da1774",
+            "matching_iou": 1.0000000000000004,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1698_28da1774",
+                "display_id": "S23",
+                "volume_m3": 4744.9152,
+                "iou": 1.0000000000000004
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_5_13_0",
+            "display_id": "S25",
+            "color": "#c9e4dc",
+            "hatch": null,
+            "z0": 22.5,
+            "z1": 27.0,
+            "matched_anchor": "Room_1711_a6c25c39",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1711_a6c25c39",
+                "display_id": "S25",
+                "volume_m3": 1399.6800000000003,
+                "iou": 1.0
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "engineering_objects": "Exact IDs, geometry references and directed RDF edges are embedded in panel records; evaluation correspondences are separately identified."
+  }
+}

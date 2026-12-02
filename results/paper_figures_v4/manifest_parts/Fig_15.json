@@ -1,0 +1,144 @@
+{
+  "figure_id": "Fig_15",
+  "title": "Effects of representation-aware engineering evidence interpretation",
+  "section": "Results",
+  "experiment_id": "V4 common-pool classifier comparison",
+  "source_v2_figures": [
+    "Q03"
+  ],
+  "source_experiment": "V4 common-pool classifier comparison",
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "1072_18_27_468_184",
+    "1082_33_71_166_497",
+    "1196_26_63_131_358",
+    "2156_9_60_64_259",
+    "2193_19_54_128_409",
+    "2594_20_46_115_328",
+    "4260_25_94_147_519",
+    "5273_26_87_753_219",
+    "5914_33_53_142_380",
+    "6630_24_60_119_332",
+    "9878_25_52_122_368"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [
+    "Classifier-Cell",
+    "Classifier-Cell-Adapted",
+    "GEKR-Adapted"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 11,
+  "effective_N": 11,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "results/paper_figures_v3/extracted/Fig_15_16_severe_common_pool.csv"
+  ],
+  "caption": "Effects of representation-aware evidence interpretation in a strict common-candidate, common-cell comparison. Frozen Classifier-Cell and adapted Classifier-Cell differ in the evidence model; adapted joint recovery is shown as context. Each H0/H3 comparison contains the same 11 severe-missing historical buildings. Under H3, Space F1 changes from 0.79160 to 0.96972 after classifier adaptation and to 0.97218 with joint evaluation. Paired plots compare actual values for the same buildings; multiplicities identify coincident observations. Full EGKR exterior handling is outside this strict mechanism contrast. The severe H3 Space F1 macro means are 0.79160 (FrozenClassifier-Cell), 0.96972 (V4-Classifier-Cell) and 0.97218 (GEKR-Adapted); classifier adaptation and joint coupling answer separate questions.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 3,
+  "height_mm": 150,
+  "method_legend": [
+    "Classifier-Cell",
+    "V4-Classifier-Cell",
+    "GEKR-Adapted"
+  ],
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v4/build_all.py",
+  "figure_title": "Effects of representation-aware engineering evidence interpretation",
+  "planned_sample_size": 11,
+  "effective_sample_size": 11,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_15.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Effects of representation-aware engineering evidence interpretation",
+  "rows": 2,
+  "source_files": [
+    {
+      "path": "results/paper_figures_v3/extracted/Fig_15_16_severe_common_pool.csv",
+      "sha256": "bd1c5636cd0f227e52438eb664c487ff1c09fc7a16edac54a3dd64df370af29e"
+    },
+    {
+      "path": "results/paper_figures_v3/plot_data/Fig_15.json",
+      "sha256": "1eb0b9eaf5ff14302215a728888100529856dd1b0a7e616f7464209117635d1c"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v4/main/Fig_15.png",
+    "figures/paper_v4/main/Fig_15.pdf",
+    "figures/paper_v4/main/Fig_15.svg",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_a.png",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_a.pdf",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_a.svg",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_b.png",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_b.pdf",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_b.svg",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_c.png",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_c.pdf",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_c.svg",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_d.png",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_d.pdf",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_d.svg",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_e.png",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_e.pdf",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_e.svg",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_f.png",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_f.pdf",
+    "figures/paper_v4/individual_panels/Fig_15/Fig_15_f.svg"
+  ],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Missing-wall recall",
+      "kind": "dots"
+    },
+    {
+      "letter": "b",
+      "title": "Space F1",
+      "kind": "dots"
+    },
+    {
+      "letter": "c",
+      "title": "Adjacency F1",
+      "kind": "dots"
+    },
+    {
+      "letter": "d",
+      "title": "Missing-wall recall / paired",
+      "kind": "paired"
+    },
+    {
+      "letter": "e",
+      "title": "Space F1 / paired",
+      "kind": "paired"
+    },
+    {
+      "letter": "f",
+      "title": "Adjacency F1 / paired",
+      "kind": "paired"
+    }
+  ],
+  "source_protocol": "V4 common-pool classifier comparison",
+  "case_selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "geometry_identity_mapping": {
+    "display_spaces": [],
+    "engineering_objects": "Exact IDs, geometry references and directed RDF edges are embedded in panel records; evaluation correspondences are separately identified."
+  }
+}

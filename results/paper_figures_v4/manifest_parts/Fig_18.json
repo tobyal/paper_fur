@@ -1,0 +1,185 @@
+{
+  "figure_id": "Fig_18",
+  "title": "Evidence roles and engineering dependencies of reconstructed structural assertions",
+  "section": "Results",
+  "experiment_id": "C2",
+  "source_v2_figures": [
+    "K03"
+  ],
+  "source_experiment": "C2",
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "1196_26_63_131_358"
+  ],
+  "conditions": [
+    "H3 / severe missing"
+  ],
+  "method_roles": [
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 1,
+  "effective_N": 1,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "configs/final_consolidation/core_inputs.json",
+    "configs/final_consolidation/protocol.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "results/final_consolidation/C2_knowledge_checks.json",
+    "results/final_consolidation/C3_local_knowledge_performance_traces.json",
+    "results/paper_figures_v1/manifest_parts/K03.json",
+    "results/paper_figures_v1/plot_data/K03.json",
+    "results/paper_figures_v2/plot_data/K03.json"
+  ],
+  "caption": "Decision evidence, subsequent verification and engineering dependency for saved candidate c44 in building 1196/H3. A records the adjacent-storey source family, fourteen frozen feature values and selection probability 0.99926546. The main table highlights relevant raw features; the complete vector is supplied in the auxiliary board and data. B resolves actual observed surfaces and their typed EvidenceOrigin, with local similarity 0.853974 outside a 0.1 m excluded target and minimum context length 0.5 m, compared with threshold 0.5. This record is applicable and was not used in original inference. C contains the actual wall, recovered face, architectural spaces, thermal zones and cooling-task dependencies. Exact original A source-object associations remain unknown where they were not persisted. The original c37 case is retained.",
+  "limitations": "A is saved decision evidence, B is post-hoc verification, and C is engineering dependency. Graph size is not a quality metric.",
+  "cols": 2,
+  "height_mm": 215,
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v4/build_all.py",
+  "figure_title": "Evidence roles and engineering dependencies of reconstructed structural assertions",
+  "planned_sample_size": 1,
+  "effective_sample_size": 1,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_18.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Evidence roles and engineering dependencies of reconstructed structural assertions",
+  "rows": 3,
+  "source_files": [
+    {
+      "path": "configs/final_consolidation/core_inputs.json",
+      "sha256": "1698f3b453c899b7862414e2c90b9348034452c001c69d6fd4a719ac5be19217"
+    },
+    {
+      "path": "configs/final_consolidation/protocol.json",
+      "sha256": "57516e7956b708378bba9b72bf753d0b1a0f6a4c1d925dd388e11ce966fd2f12"
+    },
+    {
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "2f81911cfb8d3f2f1ba2aae651956753b0cacc1e4e35f3eb074cc23f3fb93715"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "99fe706011dacb394110d8a41dc0526230360b7d6114a254226693150a36fe61"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "967fe3e2c491dea1fb8b3719739f96e175ed29adf3918cfb91bd8a48772dad09"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "b2285766623a950e2251ce6754b373344dd4c52a87c2f0b0cc15dec7aee22d34"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "b4aa31223a437ec1f299ddb5402355ee66defec426ddee954318883c358d7048"
+    },
+    {
+      "path": "results/final_consolidation/C2_knowledge_checks.json",
+      "sha256": "dcc091d62dae9b214145e8348cf3342378365c945d0bd47283e5e0e418f86830"
+    },
+    {
+      "path": "results/final_consolidation/C3_local_knowledge_performance_traces.json",
+      "sha256": "49b3b70b08b5295a09e5646ee526d6f27b58bd407c5ac8341f18c3d92f5bd604"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/K03.json",
+      "sha256": "aceeb17d6382672fb79709ceea17ea1abd62e80442c7e29d811c7588171afd36"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/K03.json",
+      "sha256": "58459c84f3363e33aad6d224704a66d0502a7535c2864a79f28cc8ebf8d0528c"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/K03.json",
+      "sha256": "336c256e3b72d4f6cca4b0437cdf7db7edf048d6dc6041ae733ecdee88108845"
+    },
+    {
+      "path": "results/paper_figures_v3/plot_data/Fig_18.json",
+      "sha256": "39257472f44f8b9da63856419d918a912c0c2db3553d3f97cdd5a6b45b9b66ee"
+    },
+    {
+      "path": "results/paper_figures_v4/extracted/Fig_18_assertion.json",
+      "sha256": "32896badc0a898f9ff864a94e4a6c1ce83341a1b91e387c13ed13baf823d5458"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v4/main/Fig_18.png",
+    "figures/paper_v4/main/Fig_18.pdf",
+    "figures/paper_v4/main/Fig_18.svg",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_a.png",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_a.pdf",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_a.svg",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_b.png",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_b.pdf",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_b.svg",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_c.png",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_c.pdf",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_c.svg",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_d.png",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_d.pdf",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_d.svg",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_e.png",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_e.pdf",
+    "figures/paper_v4/individual_panels/Fig_18/Fig_18_e.svg"
+  ],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Selected c44 / 2.924 m",
+      "kind": "candidate"
+    },
+    {
+      "letter": "b",
+      "title": "A / actual frozen decision",
+      "kind": "values"
+    },
+    {
+      "letter": "c",
+      "title": "B / actual observed support geometry",
+      "kind": "evidencecontext"
+    },
+    {
+      "letter": "d",
+      "title": "B / post-hoc applicability and reliability",
+      "kind": "values"
+    },
+    {
+      "letter": "e",
+      "title": "C / actual engineering dependencies",
+      "kind": "graph"
+    }
+  ],
+  "source_protocol": "C2",
+  "case_selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "geometry_identity_mapping": {
+    "display_spaces": [],
+    "engineering_objects": "Exact IDs, geometry references and directed RDF edges are embedded in panel records; evaluation correspondences are separately identified."
+  }
+}

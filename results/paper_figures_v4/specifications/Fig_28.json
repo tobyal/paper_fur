@@ -1,0 +1,308 @@
+{
+  "figure_id": "Fig_28",
+  "title": "Structural information requirements under different building operating regimes",
+  "section": "Results",
+  "experiment_id": "C4",
+  "source_v2_figures": [
+    "L01",
+    "L02"
+  ],
+  "source_experiment": "C4",
+  "panels": [
+    {
+      "kind": "alternatives",
+      "title": "Shared observation → stipulated physical alternatives",
+      "short_title": "Shared observation → stipulated physical alternatives",
+      "children": [
+        {
+          "kind": "geom3d",
+          "title": "identifiability_00 / one shared observation",
+          "path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+          "mode": "cutaway",
+          "short_title": "Same observed geometry"
+        },
+        {
+          "kind": "adjacency",
+          "title": "Reference-Open / all spaces and topology",
+          "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+          "short_title": "Stipulated open structure"
+        },
+        {
+          "kind": "adjacency",
+          "title": "Reference-Partitioned / all spaces and topology",
+          "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+          "short_title": "Stipulated partitioned structure"
+        }
+      ],
+      "independent_width_mm": 180,
+      "independent_height_mm": 110,
+      "slot": [
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "operating",
+      "title": "Actual controlled operating assumptions",
+      "short_title": "Actual controlled operating assumptions",
+      "rows": [
+        [
+          "Heat / cool (°C)",
+          "20 / 26",
+          "16–21 / 24–30"
+        ],
+        [
+          "Daily occupancy",
+          "Weekdays 08–18",
+          "Four spatial programmes"
+        ],
+        [
+          "Lights / equipment",
+          "8 / 10 W m⁻²",
+          "2–12 / 3–15 W m⁻²"
+        ],
+        [
+          "Merged zones",
+          "Shared controls",
+          "Area / density weighting"
+        ]
+      ],
+      "slot": [
+        1,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "dots",
+      "title": "Cooling / Building annual error (%)",
+      "labels": [
+        "uniform",
+        "differential"
+      ],
+      "series": [
+        {
+          "name": "Reconstructed vs Partitioned",
+          "y": [
+            0.10187711101313984,
+            16.11375411610163
+          ],
+          "points": [
+            [
+              0.10935700943233602,
+              0.09439721259394365
+            ],
+            [
+              15.166027703823609,
+              17.061480528379658
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Building annual error (%)",
+      "short_title": "Cooling / building error",
+      "legend": false,
+      "annotate": true,
+      "fmt": "{:.2f}",
+      "slot": [
+        2,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "dots",
+      "title": "Cooling / Zone annual NMAE (%)",
+      "labels": [
+        "uniform",
+        "differential"
+      ],
+      "series": [
+        {
+          "name": "Reconstructed vs Partitioned",
+          "y": [
+            1.022740947534758,
+            62.202924121996325
+          ],
+          "points": [
+            [
+              1.287157840937991,
+              0.7583240541315248
+            ],
+            [
+              63.35640799334292,
+              61.04944025064973
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Zone annual NMAE (%)",
+      "short_title": "Cooling / zone error",
+      "legend": false,
+      "annotate": true,
+      "fmt": "{:.2f}",
+      "slot": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "spatial",
+      "title": "identifiability_00 / mapped cooling discrepancy",
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "thermal": true,
+      "z": 0,
+      "values": {
+        "reference_0_0": 2.8663858575178183,
+        "reference_0_1": 1.6360967670840587,
+        "reference_1_0": 2.8567955403537297,
+        "reference_1_1": 1.8763043139649958
+      },
+      "unit": "Annual cooling error (MWh)",
+      "case_id": "identifiability_00",
+      "clim": [
+        0,
+        3.789097038752735
+      ],
+      "labels": true,
+      "short_title": "Ambiguity 00 / mapped error",
+      "slot": [
+        3,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "spatial",
+      "title": "identifiability_01 / mapped cooling discrepancy",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "thermal": true,
+      "z": 0,
+      "values": {
+        "reference_0_0": 3.789097038752735,
+        "reference_0_1": 1.858317758655972,
+        "reference_1_0": 3.68219391210681,
+        "reference_1_1": 2.34912010204331
+      },
+      "unit": "Annual cooling error (MWh)",
+      "case_id": "identifiability_01",
+      "clim": [
+        0,
+        3.789097038752735
+      ],
+      "labels": true,
+      "short_title": "Ambiguity 01 / mapped error",
+      "slot": [
+        3,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "identifiability_00",
+    "identifiability_01"
+  ],
+  "conditions": [
+    "identical observed input",
+    "uniform",
+    "differential"
+  ],
+  "method_roles": [
+    "Reference-Open",
+    "Reference-Partitioned",
+    "Reconstructed"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 2,
+  "effective_N": 2,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "data/ground_truth/1196_26_63_131_358/reference.json",
+    "data/ground_truth/2193_19_54_128_409/reference.json",
+    "data/ground_truth/5914_33_53_142_380/reference.json",
+    "data/processed/1196_26_63_131_358/clean.geo",
+    "data/processed/2193_19_54_128_409/clean.geo",
+    "data/processed/5914_33_53_142_380/clean.geo",
+    "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+    "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+    "data/v4/observations/5914_33_53_142_380__missing_interior_L3_S31__H3/observed.geo",
+    "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+    "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/paper_validation/energy_cache/1631254b9b1cb7bc3d6aa567939dcbfe9b4b7a90ce2e96ee626a4c39f74455c1/hourly.csv",
+    "experiments/paper_validation/energy_cache/23bdcd67a259897c3edaa4177c9106fe8aff44912912664d4ab7191f2c112af8/hourly.csv",
+    "experiments/paper_validation/energy_cache/90e5ab32122e8f19d0538d26b357370c41c6fa67efe433a1306b597b2cee021f/hourly.csv",
+    "experiments/paper_validation/energy_cache/f003aeb2b3593b67d5f8d24db136027684206d329f2501811be813a0a10b183b/hourly.csv",
+    "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+    "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+    "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json",
+    "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C4_reused_evidence.json",
+    "results/paper_figures_v1/manifest_parts/L01.json",
+    "results/paper_figures_v1/manifest_parts/L02.json",
+    "results/paper_figures_v1/plot_data/L01.json",
+    "results/paper_figures_v1/plot_data/L02.json",
+    "results/paper_figures_v2/plot_data/L01.json",
+    "results/paper_figures_v2/plot_data/L02.json",
+    "results/paper_validation/compact/task_models.json",
+    "results/paper_validation/compact/task_sufficiency_cases.json",
+    "src/fur/simulation.py",
+    "src/fur_v3/simulation.py"
+  ],
+  "caption": "Structural-information requirements under alternative operating regimes. Two predefined ambiguity buildings share identical observed-input hashes across the stipulated Open, Partitioned and Reconstructed roles; the branches are controlled physical alternatives, not competing outputs generated by EGKR. Comparisons use the fixed Partitioned reference direction. For reconstructed cooling, the two-building means are approximately 0.102% building error and 1.023% zone NMAE under uniform operation, versus 16.114% and 62.203% under differential operation. Individual building values and common-scale spatial discrepancies remain visible. Monthly traces and both complete geometric cases are retained in auxiliary material. The regime panel gives the implemented schedules, densities and setpoints; differential programmes are defined from observed-coordinate quadrants. Merged spaces use area/density weighting and shared control, without reference-based splitting. These C4 tasks reuse the original Paper protocol.",
+  "limitations": "Three independent C3 buildings; repeated H/regime/channel/scale records do not increase independent sample size. Simulated ideal-load thermal demand, not field electricity.",
+  "cols": 2,
+  "height_mm": 230,
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Structural information requirements under different building operating regimes",
+  "planned_sample_size": 2,
+  "effective_sample_size": 2,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_28.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Structural information requirements under different building operating regimes",
+  "rows": 4
+}

@@ -1,0 +1,199 @@
+{
+  "figure_id": "Fig_08",
+  "title": "Controlled structural incompleteness and geometric information interventions",
+  "section": "Experimental design",
+  "experiment_id": "Controlled interventions",
+  "source_v2_figures": [
+    "D03",
+    "D05"
+  ],
+  "source_experiment": "Controlled interventions",
+  "panels": [
+    {
+      "kind": "facets",
+      "title": "Structural deletion and horizontal representation",
+      "short_title": "Structural deletion and horizontal representation",
+      "children": [
+        {
+          "kind": "geom2d",
+          "title": "Complete reference\n1196_26_63_131_358",
+          "path": "data/processed/1196_26_63_131_358/clean.geo",
+          "case_id": "1196_26_63_131_358",
+          "z": 13.5,
+          "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+          "reference": null,
+          "observed": null,
+          "horizontal": false,
+          "horizontal_z": 13.5,
+          "short_title": "Complete reference",
+          "labels": false
+        },
+        {
+          "kind": "geom2d",
+          "title": "Missing interior / H0\n1196_26_63_131_358",
+          "path": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+          "case_id": "1196_26_63_131_358",
+          "z": 13.5,
+          "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+          "reference": "data/processed/1196_26_63_131_358/clean.geo",
+          "observed": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+          "horizontal": true,
+          "horizontal_z": 13.5,
+          "short_title": "Missing walls / H0",
+          "labels": false
+        },
+        {
+          "kind": "geom2d",
+          "title": "Missing interior / H3\n1196_26_63_131_358",
+          "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+          "case_id": "1196_26_63_131_358",
+          "z": 13.5,
+          "bounds_path": "data/processed/1196_26_63_131_358/clean.geo",
+          "reference": "data/processed/1196_26_63_131_358/clean.geo",
+          "observed": "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+          "horizontal": true,
+          "horizontal_z": 13.5,
+          "short_title": "Missing walls / H3",
+          "labels": false
+        }
+      ],
+      "facet_cols": 3,
+      "slot": [
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "intervention",
+      "title": "R1 / H0, remote retained",
+      "short_title": "R1 / H0, remote retained",
+      "path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R1/observed.geo",
+      "retained_path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R1/observed.geo",
+      "slot": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "intervention",
+      "title": "R2 / H0, remote removed",
+      "short_title": "R2 / H0, remote removed",
+      "path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R2/observed.geo",
+      "retained_path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R1/observed.geo",
+      "slot": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "intervention",
+      "title": "R3 / H3, remote retained",
+      "short_title": "R3 / H3, remote retained",
+      "path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R3/observed.geo",
+      "retained_path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R3/observed.geo",
+      "slot": [
+        2,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "intervention",
+      "title": "R4 / H3, remote removed",
+      "short_title": "R4 / H3, remote removed",
+      "path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/observed.geo",
+      "retained_path": "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R3/observed.geo",
+      "slot": [
+        2,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "1196_26_63_131_358"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 1,
+  "effective_N": 1,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "configs/final_consolidation/core_inputs.json",
+    "data/corrupted/1196_26_63_131_358/missing_interior_L3_S31/observed.geo",
+    "data/ground_truth/1072_18_27_468_184/reference.json",
+    "data/paper_validation/independent/paper_test_00/actual_R1/observed.geo",
+    "data/paper_validation/independent/paper_test_00/actual_R2/observed.geo",
+    "data/paper_validation/independent/paper_test_00/actual_R3/observed.geo",
+    "data/paper_validation/independent/paper_test_00/actual_R4/observed.geo",
+    "data/paper_validation/independent/paper_test_00/clean.geo",
+    "data/paper_validation/independent/paper_test_00/reference.json",
+    "data/paper_validation/independent/paper_test_04/clean.geo",
+    "data/paper_validation/independent/paper_test_04/reference.json",
+    "data/paper_validation/independent/paper_test_08/clean.geo",
+    "data/paper_validation/independent/paper_test_08/reference.json",
+    "data/paper_validation/independent/paper_test_10/clean.geo",
+    "data/paper_validation/independent/paper_test_10/reference.json",
+    "data/processed/1072_18_27_468_184/clean.geo",
+    "data/processed/1196_26_63_131_358/clean.geo",
+    "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Merged/observed.geo",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Room/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R1/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R2/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R3/observed.geo",
+    "experiments/final_consolidation/X2/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/R4/observed.geo",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+    "experiments/paper_validation/public/public_02/original/observed.geo",
+    "results/paper_figures_v1/manifest_parts/D03.json",
+    "results/paper_figures_v1/manifest_parts/D05.json",
+    "results/paper_figures_v1/plot_data/D03.json",
+    "results/paper_figures_v1/plot_data/D05.json",
+    "results/paper_figures_v2/plot_data/D03.json",
+    "results/paper_figures_v2/plot_data/D05.json",
+    "results/paper_validation/compact/e1_independent_cases.json"
+  ],
+  "caption": "Controlled structural incompleteness and geometric information interventions for the fixed historical building. Complete and wall-deleted observations distinguish H0 and H3 horizontal representations. The four historical X2 inputs cross H0/H3 with retained/removed remote walls, while preserving the actual target observation. The shown H0/H3 floor unions have zero symmetric-difference area in the read-only audit. This design figure does not report recovery performance. Historical R1–R4 and the separate Paper intervention protocol retain their own definitions. R1–R4 form the actual 2 × 2 intervention: H0/H3 by retained/removed remote walls. Dashed magenta segments are the difference between saved retained and removed observations. Target geometry is shown at 13.5 m and remote support at 9 m. Fourteen H0 horizontal polygons and one H3 polygon have identical union area (4137.407424 m²; symmetric difference zero).",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 2,
+  "height_mm": 205,
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Controlled structural incompleteness and geometric information interventions",
+  "planned_sample_size": 1,
+  "effective_sample_size": 1,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_08.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Experimental design",
+  "scientific_question": "Controlled structural incompleteness and geometric information interventions",
+  "rows": 3
+}

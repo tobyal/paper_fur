@@ -1,0 +1,736 @@
+{
+  "figure_id": "Fig_27",
+  "title": "Changes in engineering task sufficiency after structural knowledge reconstruction",
+  "section": "Results",
+  "experiment_id": "C3",
+  "source_v2_figures": [
+    "S02"
+  ],
+  "source_experiment": "C3",
+  "panels": [
+    {
+      "kind": "transition",
+      "title": "CCR-Full → Integrated\n48 = 3 buildings × 2 H × 2 regimes × 2 channels × 2 scales",
+      "counts": [
+        32,
+        16,
+        0,
+        0
+      ],
+      "short_title": "CCR-Full → EGKR"
+    },
+    {
+      "kind": "transition",
+      "title": "Observed-Partial → Integrated\n48 = 3 buildings × 2 H × 2 regimes × 2 channels × 2 scales",
+      "counts": [
+        4,
+        44,
+        0,
+        0
+      ],
+      "short_title": "Observed-Partial → EGKR"
+    },
+    {
+      "kind": "strata",
+      "title": "CCR-Full / metric",
+      "short_title": "CCR-Full / metric",
+      "rows": [
+        {
+          "label": "Building",
+          "counts": [
+            12,
+            12,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Zone",
+          "counts": [
+            20,
+            4,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strata",
+      "title": "Observed-Partial / metric",
+      "short_title": "Observed-Partial / metric",
+      "rows": [
+        {
+          "label": "Building",
+          "counts": [
+            0,
+            24,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Zone",
+          "counts": [
+            4,
+            20,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strata",
+      "title": "CCR-Full / channel",
+      "short_title": "CCR-Full / channel",
+      "rows": [
+        {
+          "label": "Heating",
+          "counts": [
+            12,
+            12,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Cooling",
+          "counts": [
+            20,
+            4,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strata",
+      "title": "Observed-Partial / channel",
+      "short_title": "Observed-Partial / channel",
+      "rows": [
+        {
+          "label": "Heating",
+          "counts": [
+            0,
+            24,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Cooling",
+          "counts": [
+            4,
+            20,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strata",
+      "title": "CCR-Full / regime",
+      "short_title": "CCR-Full / regime",
+      "rows": [
+        {
+          "label": "Uniform",
+          "counts": [
+            16,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Differential",
+          "counts": [
+            16,
+            8,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strata",
+      "title": "Observed-Partial / regime",
+      "short_title": "Observed-Partial / regime",
+      "rows": [
+        {
+          "label": "Uniform",
+          "counts": [
+            2,
+            22,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Differential",
+          "counts": [
+            2,
+            22,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "1196_26_63_131_358",
+    "2193_19_54_128_409",
+    "5914_33_53_142_380"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [
+    "Reference",
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 48,
+  "effective_N": {
+    "repeated_task_records_per_baseline": 48,
+    "independent_buildings": 3
+  },
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C3_transitions.csv",
+    "results/paper_figures_v1/manifest_parts/S02.json",
+    "results/paper_figures_v1/plot_data/S02.json",
+    "results/paper_figures_v2/plot_data/S02.json"
+  ],
+  "caption": "Recorded changes in task sufficiency from each baseline to EGKR. Each baseline has 48 repeated task records: three buildings × two information conditions × two regimes × two channels × two evaluation scales. CCR-Full has 32 insufficient-to-sufficient and 16 sufficient-to-sufficient transitions; Observed-Partial has four and 44, respectively. The other two transition types are zero for both baselines. Common count axes and complete H0/H3-stratified counts retain the denominator. Matrix labels use U/D for uniform/differential, H/C for heating/cooling and B/Z for building/zone; each row contains three building records. The four observed-baseline improvements concern zone-level cooling; 48 is not the number of independent buildings. Stratified views separate evaluation scale, load channel and operating regime; each stratum has 24 repeated records. All four observed-only improvements occur in zone cooling. Zero I→I and S→I outcomes remain recorded, and the full 16-stratum matrices are supplied in an auxiliary board.",
+  "limitations": "Three independent C3 buildings; repeated H/regime/channel/scale records do not increase independent sample size. Simulated ideal-load thermal demand, not field electricity.",
+  "cols": 2,
+  "height_mm": 235,
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v4/build_all.py",
+  "figure_title": "Changes in engineering task sufficiency after structural knowledge reconstruction",
+  "planned_sample_size": 48,
+  "effective_sample_size": {
+    "repeated_task_records_per_baseline": 48,
+    "independent_buildings": 3
+  },
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_27.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Changes in engineering task sufficiency after structural knowledge reconstruction",
+  "rows": 4,
+  "source_files": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C3_transitions.csv",
+      "sha256": "45ca6042a50bba51f407e9de12c4d460662a5048a0100e9fe540464ff0cf9391"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/S02.json",
+      "sha256": "640f54fd7304f7b780ed90a8ffe0cba391562eb5582b9cdc5ffdadf3bb880930"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/S02.json",
+      "sha256": "e9b2ad3aa4e99511893f339627828a89e43e0c3b9adc4e4122b51c0832bb423b"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/S02.json",
+      "sha256": "5399a520aea99bcf7b784d5959745ae598335ca2e68550af0b463c637d2d0683"
+    },
+    {
+      "path": "results/paper_figures_v3/plot_data/Fig_27.json",
+      "sha256": "6384e2c6e250f0af013e8a04648fcfb9f18b96c0d785266413a927fa5107e13a"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v4/main/Fig_27.png",
+    "figures/paper_v4/main/Fig_27.pdf",
+    "figures/paper_v4/main/Fig_27.svg",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_a.png",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_a.pdf",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_a.svg",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_b.png",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_b.pdf",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_b.svg",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_c.png",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_c.pdf",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_c.svg",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_d.png",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_d.pdf",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_d.svg",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_e.png",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_e.pdf",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_e.svg",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_f.png",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_f.pdf",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_f.svg",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_g.png",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_g.pdf",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_g.svg",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_h.png",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_h.pdf",
+    "figures/paper_v4/individual_panels/Fig_27/Fig_27_h.svg"
+  ],
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "CCR-Full → Integrated\n48 = 3 buildings × 2 H × 2 regimes × 2 channels × 2 scales",
+      "kind": "transition"
+    },
+    {
+      "letter": "b",
+      "title": "Observed-Partial → Integrated\n48 = 3 buildings × 2 H × 2 regimes × 2 channels × 2 scales",
+      "kind": "transition"
+    },
+    {
+      "letter": "c",
+      "title": "CCR-Full / metric",
+      "kind": "strata"
+    },
+    {
+      "letter": "d",
+      "title": "Observed-Partial / metric",
+      "kind": "strata"
+    },
+    {
+      "letter": "e",
+      "title": "CCR-Full / channel",
+      "kind": "strata"
+    },
+    {
+      "letter": "f",
+      "title": "Observed-Partial / channel",
+      "kind": "strata"
+    },
+    {
+      "letter": "g",
+      "title": "CCR-Full / regime",
+      "kind": "strata"
+    },
+    {
+      "letter": "h",
+      "title": "Observed-Partial / regime",
+      "kind": "strata"
+    }
+  ],
+  "rendered_text_audit": [
+    {
+      "text": "(a) CCR-Full → EGKR",
+      "font_pt": 8.5,
+      "bbox_px": [
+        76.09722222222223,
+        906.196850393701,
+        132.125,
+        13.0
+      ]
+    },
+    {
+      "text": "32 (66.7%)",
+      "font_pt": 8.2,
+      "bbox_px": [
+        185.854786380869,
+        871.2840694554332,
+        62.75,
+        10.0
+      ]
+    },
+    {
+      "text": "16 (33.3%)",
+      "font_pt": 8.2,
+      "bbox_px": [
+        167.9157644356955,
+        831.9780377333218,
+        63.0,
+        10.0
+      ]
+    },
+    {
+      "text": "0 (0.0%)",
+      "font_pt": 8.2,
+      "bbox_px": [
+        78.87960228929718,
+        792.6720060112104,
+        48.625,
+        10.0
+      ]
+    },
+    {
+      "text": "0 (0.0%)",
+      "font_pt": 8.2,
+      "bbox_px": [
+        78.87960228929718,
+        753.3659742890992,
+        48.625,
+        10.0
+      ]
+    },
+    {
+      "text": "(b) Observed-Partial → EGKR",
+      "font_pt": 8.5,
+      "bbox_px": [
+        430.4279308836395,
+        906.196850393701,
+        189.24999999999994,
+        13.0
+      ]
+    },
+    {
+      "text": "4 (8.3%)",
+      "font_pt": 8.2,
+      "bbox_px": [
+        455.46935148731404,
+        871.2840694554332,
+        48.5,
+        10.0
+      ]
+    },
+    {
+      "text": "44 (91.7%)",
+      "font_pt": 8.2,
+      "bbox_px": [
+        606.8376166520852,
+        831.9780377333218,
+        62.875,
+        10.0
+      ]
+    },
+    {
+      "text": "0 (0.0%)",
+      "font_pt": 8.2,
+      "bbox_px": [
+        433.2103109507144,
+        792.6720060112104,
+        48.625,
+        10.0
+      ]
+    },
+    {
+      "text": "0 (0.0%)",
+      "font_pt": 8.2,
+      "bbox_px": [
+        433.2103109507144,
+        753.3659742890992,
+        48.625,
+        10.0
+      ]
+    },
+    {
+      "text": "(c) CCR-Full / metric",
+      "font_pt": 8.5,
+      "bbox_px": [
+        76.09722222222223,
+        674.8976377952758,
+        132.125,
+        13.0
+      ]
+    },
+    {
+      "text": "12",
+      "font_pt": 8.0,
+      "bbox_px": [
+        135.811843832021,
+        626.2873003477873,
+        14.125,
+        10.0
+      ]
+    },
+    {
+      "text": "20",
+      "font_pt": 8.0,
+      "bbox_px": [
+        180.32992490522014,
+        535.7643181998944,
+        14.125,
+        10.0
+      ]
+    },
+    {
+      "text": "12",
+      "font_pt": 8.0,
+      "bbox_px": [
+        269.3660870516185,
+        626.2873003477873,
+        14.125,
+        10.0
+      ]
+    },
+    {
+      "text": "4",
+      "font_pt": 8.0,
+      "bbox_px": [
+        317.3841681248177,
+        535.7643181998944,
+        7.125,
+        10.0
+      ]
+    },
+    {
+      "text": "(d) Observed-Partial / metric",
+      "font_pt": 8.5,
+      "bbox_px": [
+        430.4279308836395,
+        674.8976377952758,
+        190.24999999999994,
+        13.0
+      ]
+    },
+    {
+      "text": "4",
+      "font_pt": 8.0,
+      "bbox_px": [
+        449.1244714202391,
+        535.7643181998944,
+        7.125,
+        10.0
+      ]
+    },
+    {
+      "text": "24",
+      "font_pt": 8.0,
+      "bbox_px": [
+        556.8571741032371,
+        626.2873003477873,
+        14.25,
+        10.0
+      ]
+    },
+    {
+      "text": "20",
+      "font_pt": 8.0,
+      "bbox_px": [
+        579.1787146398367,
+        535.7643181998944,
+        14.125,
+        10.0
+      ]
+    },
+    {
+      "text": "(e) CCR-Full / channel",
+      "font_pt": 8.5,
+      "bbox_px": [
+        76.09722222222223,
+        443.59842519685026,
+        142.625,
+        13.0
+      ]
+    },
+    {
+      "text": "12",
+      "font_pt": 8.0,
+      "bbox_px": [
+        135.811843832021,
+        394.98808774936174,
+        14.125,
+        10.0
+      ]
+    },
+    {
+      "text": "20",
+      "font_pt": 8.0,
+      "bbox_px": [
+        180.32992490522014,
+        304.46510560146896,
+        14.125,
+        10.0
+      ]
+    },
+    {
+      "text": "12",
+      "font_pt": 8.0,
+      "bbox_px": [
+        269.3660870516185,
+        394.98808774936174,
+        14.125,
+        10.0
+      ]
+    },
+    {
+      "text": "4",
+      "font_pt": 8.0,
+      "bbox_px": [
+        317.3841681248177,
+        304.46510560146896,
+        7.125,
+        10.0
+      ]
+    },
+    {
+      "text": "(f) Observed-Partial / channel",
+      "font_pt": 8.5,
+      "bbox_px": [
+        430.4279308836395,
+        443.59842519685026,
+        196.62499999999994,
+        13.0
+      ]
+    },
+    {
+      "text": "4",
+      "font_pt": 8.0,
+      "bbox_px": [
+        449.1244714202391,
+        304.46510560146896,
+        7.125,
+        10.0
+      ]
+    },
+    {
+      "text": "24",
+      "font_pt": 8.0,
+      "bbox_px": [
+        556.8571741032371,
+        394.98808774936174,
+        14.25,
+        10.0
+      ]
+    },
+    {
+      "text": "20",
+      "font_pt": 8.0,
+      "bbox_px": [
+        579.1787146398367,
+        304.46510560146896,
+        14.125,
+        10.0
+      ]
+    },
+    {
+      "text": "(g) CCR-Full / regime",
+      "font_pt": 8.5,
+      "bbox_px": [
+        76.09722222222223,
+        212.29921259842527,
+        137.25,
+        13.0
+      ]
+    },
+    {
+      "text": "16",
+      "font_pt": 8.0,
+      "bbox_px": [
+        158.13338436862057,
+        163.68887515093678,
+        14.0,
+        10.0
+      ]
+    },
+    {
+      "text": "16",
+      "font_pt": 8.0,
+      "bbox_px": [
+        158.13338436862057,
+        73.16589300304409,
+        14.0,
+        10.0
+      ]
+    },
+    {
+      "text": "8",
+      "font_pt": 8.0,
+      "bbox_px": [
+        295.1251275882181,
+        163.68887515093678,
+        7.125,
+        10.0
+      ]
+    },
+    {
+      "text": "8",
+      "font_pt": 8.0,
+      "bbox_px": [
+        295.1251275882181,
+        73.16589300304409,
+        7.125,
+        10.0
+      ]
+    },
+    {
+      "text": "(h) Observed-Partial / regime",
+      "font_pt": 8.5,
+      "bbox_px": [
+        430.4279308836395,
+        212.29921259842527,
+        193.99999999999994,
+        13.0
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 8.0,
+      "bbox_px": [
+        437.9949511519393,
+        163.68887515093678,
+        7.125,
+        10.0
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 8.0,
+      "bbox_px": [
+        437.9949511519393,
+        73.16589300304409,
+        7.125,
+        10.0
+      ]
+    },
+    {
+      "text": "22",
+      "font_pt": 8.0,
+      "bbox_px": [
+        567.9866943715369,
+        163.68887515093678,
+        14.25,
+        10.0
+      ]
+    },
+    {
+      "text": "22",
+      "font_pt": 8.0,
+      "bbox_px": [
+        567.9866943715369,
+        73.16589300304409,
+        14.25,
+        10.0
+      ]
+    }
+  ],
+  "source_protocol": "C3",
+  "case_selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "geometry_identity_mapping": {
+    "display_spaces": [],
+    "engineering_objects": "Exact IDs, geometry references and directed RDF edges are embedded in panel records; evaluation correspondences are separately identified."
+  }
+}

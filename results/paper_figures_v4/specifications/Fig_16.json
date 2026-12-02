@@ -1,0 +1,3294 @@
+{
+  "figure_id": "Fig_16",
+  "title": "Effects of structural–spatial coupling and joint hypothesis evaluation",
+  "section": "Results",
+  "experiment_id": "V4 common-pool joint inference",
+  "source_v2_figures": [],
+  "source_experiment": "V4 common-pool joint inference",
+  "panels": [
+    {
+      "kind": "atomic",
+      "title": "Shared cells / c50 between cells 2 and 7",
+      "arrangement": {
+        "z0": 13.5,
+        "z1": 18.0,
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                50.4,
+                50.4
+              ],
+              [
+                72.0,
+                50.4
+              ],
+              [
+                72.0,
+                55.152
+              ],
+              [
+                93.6,
+                55.152
+              ],
+              [
+                93.6,
+                36.0
+              ],
+              [
+                106.2,
+                36.0
+              ],
+              [
+                106.2,
+                0.0
+              ],
+              [
+                72.0,
+                0.0
+              ],
+              [
+                72.0,
+                28.8
+              ],
+              [
+                50.4,
+                28.8
+              ],
+              [
+                50.4,
+                36.0
+              ],
+              [
+                50.4,
+                50.4
+              ]
+            ],
+            [
+              [
+                83.58595,
+                8.98595
+              ],
+              [
+                94.61405,
+                8.98595
+              ],
+              [
+                94.61405,
+                20.01405
+              ],
+              [
+                83.58595,
+                20.01405
+              ],
+              [
+                83.58595,
+                8.98595
+              ]
+            ]
+          ]
+        },
+        "candidate_ids": [
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "cells": [
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  50.4,
+                  28.8
+                ],
+                [
+                  50.4,
+                  36.0
+                ],
+                [
+                  72.0,
+                  36.0
+                ],
+                [
+                  72.0,
+                  28.8
+                ],
+                [
+                  50.4,
+                  28.8
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  72.0,
+                  50.4
+                ],
+                [
+                  72.0,
+                  36.0
+                ],
+                [
+                  50.4,
+                  36.0
+                ],
+                [
+                  50.4,
+                  50.4
+                ],
+                [
+                  72.0,
+                  50.4
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  72.0,
+                  14.4
+                ],
+                [
+                  72.1,
+                  14.4
+                ],
+                [
+                  73.0,
+                  14.4
+                ],
+                [
+                  78.3,
+                  14.4
+                ],
+                [
+                  79.1,
+                  14.4
+                ],
+                [
+                  79.3,
+                  14.4
+                ],
+                [
+                  80.2,
+                  14.4
+                ],
+                [
+                  83.58595,
+                  14.4
+                ],
+                [
+                  83.58595,
+                  8.98595
+                ],
+                [
+                  72.0,
+                  8.98595
+                ],
+                [
+                  72.0,
+                  14.4
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  72.0,
+                  28.8
+                ],
+                [
+                  83.58595,
+                  28.8
+                ],
+                [
+                  83.58595,
+                  20.01405
+                ],
+                [
+                  72.0,
+                  20.01405
+                ],
+                [
+                  72.0,
+                  28.8
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  83.58595,
+                  36.0
+                ],
+                [
+                  83.58595,
+                  28.8
+                ],
+                [
+                  72.0,
+                  28.8
+                ],
+                [
+                  72.0,
+                  36.0
+                ],
+                [
+                  83.58595,
+                  36.0
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  72.0,
+                  36.0
+                ],
+                [
+                  72.0,
+                  50.4
+                ],
+                [
+                  83.58595,
+                  50.4
+                ],
+                [
+                  83.58595,
+                  36.0
+                ],
+                [
+                  72.0,
+                  36.0
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  72.0,
+                  0.0
+                ],
+                [
+                  72.0,
+                  8.98595
+                ],
+                [
+                  83.58595,
+                  8.98595
+                ],
+                [
+                  83.58595,
+                  0.0
+                ],
+                [
+                  72.0,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  72.0,
+                  20.01405
+                ],
+                [
+                  83.58595,
+                  20.01405
+                ],
+                [
+                  83.58595,
+                  14.4
+                ],
+                [
+                  80.2,
+                  14.4
+                ],
+                [
+                  79.3,
+                  14.4
+                ],
+                [
+                  79.1,
+                  14.4
+                ],
+                [
+                  78.3,
+                  14.4
+                ],
+                [
+                  73.0,
+                  14.4
+                ],
+                [
+                  72.1,
+                  14.4
+                ],
+                [
+                  72.0,
+                  14.4
+                ],
+                [
+                  72.0,
+                  20.01405
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  72.0,
+                  55.152
+                ],
+                [
+                  83.58595,
+                  55.152
+                ],
+                [
+                  83.58595,
+                  50.4
+                ],
+                [
+                  72.0,
+                  50.4
+                ],
+                [
+                  72.0,
+                  55.152
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  83.58595,
+                  0.0
+                ],
+                [
+                  83.58595,
+                  8.98595
+                ],
+                [
+                  93.6,
+                  8.98595
+                ],
+                [
+                  93.6,
+                  0.0
+                ],
+                [
+                  83.58595,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  83.58595,
+                  20.01405
+                ],
+                [
+                  83.58595,
+                  28.8
+                ],
+                [
+                  93.6,
+                  28.8
+                ],
+                [
+                  93.6,
+                  20.01405
+                ],
+                [
+                  83.58595,
+                  20.01405
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  93.6,
+                  28.8
+                ],
+                [
+                  83.58595,
+                  28.8
+                ],
+                [
+                  83.58595,
+                  36.0
+                ],
+                [
+                  93.6,
+                  36.0
+                ],
+                [
+                  93.6,
+                  28.8
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  93.6,
+                  36.0
+                ],
+                [
+                  83.58595,
+                  36.0
+                ],
+                [
+                  83.58595,
+                  50.4
+                ],
+                [
+                  93.6,
+                  50.4
+                ],
+                [
+                  93.6,
+                  36.0
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  93.6,
+                  55.152
+                ],
+                [
+                  93.6,
+                  50.4
+                ],
+                [
+                  83.58595,
+                  50.4
+                ],
+                [
+                  83.58595,
+                  55.152
+                ],
+                [
+                  93.6,
+                  55.152
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  93.6,
+                  0.0
+                ],
+                [
+                  93.6,
+                  8.98595
+                ],
+                [
+                  94.61405,
+                  8.98595
+                ],
+                [
+                  94.61405,
+                  0.0
+                ],
+                [
+                  93.6,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  93.6,
+                  20.01405
+                ],
+                [
+                  93.6,
+                  28.8
+                ],
+                [
+                  94.61405,
+                  28.8
+                ],
+                [
+                  94.61405,
+                  20.01405
+                ],
+                [
+                  93.6,
+                  20.01405
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  94.61405,
+                  36.0
+                ],
+                [
+                  94.61405,
+                  28.8
+                ],
+                [
+                  93.6,
+                  28.8
+                ],
+                [
+                  93.6,
+                  36.0
+                ],
+                [
+                  94.61405,
+                  36.0
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  106.2,
+                  0.0
+                ],
+                [
+                  94.61405,
+                  0.0
+                ],
+                [
+                  94.61405,
+                  8.98595
+                ],
+                [
+                  106.2,
+                  8.98595
+                ],
+                [
+                  106.2,
+                  0.0
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  106.2,
+                  8.98595
+                ],
+                [
+                  94.61405,
+                  8.98595
+                ],
+                [
+                  94.61405,
+                  14.4
+                ],
+                [
+                  106.2,
+                  14.4
+                ],
+                [
+                  106.2,
+                  8.98595
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  106.2,
+                  14.4
+                ],
+                [
+                  94.61405,
+                  14.4
+                ],
+                [
+                  94.61405,
+                  20.01405
+                ],
+                [
+                  106.2,
+                  20.01405
+                ],
+                [
+                  106.2,
+                  14.4
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  106.2,
+                  20.01405
+                ],
+                [
+                  94.61405,
+                  20.01405
+                ],
+                [
+                  94.61405,
+                  28.8
+                ],
+                [
+                  106.2,
+                  28.8
+                ],
+                [
+                  106.2,
+                  20.01405
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  106.2,
+                  36.0
+                ],
+                [
+                  106.2,
+                  28.8
+                ],
+                [
+                  94.61405,
+                  28.8
+                ],
+                [
+                  94.61405,
+                  36.0
+                ],
+                [
+                  106.2,
+                  36.0
+                ]
+              ]
+            ]
+          }
+        ],
+        "areas": [
+          155.51999999999998,
+          311.03999999999996,
+          62.726912597499975,
+          101.79357740249996,
+          83.41883999999997,
+          166.83767999999995,
+          104.11076740249997,
+          65.04410259749999,
+          55.056434400000015,
+          89.98575259749998,
+          87.98294259749997,
+          72.10115999999998,
+          144.20231999999996,
+          47.586765600000014,
+          9.112202597500106,
+          8.909392597500101,
+          7.301160000000083,
+          104.11076740249997,
+          62.726912597499975,
+          65.04410259749999,
+          101.79357740249996,
+          83.41883999999997
+        ],
+        "perimeters": [
+          57.6,
+          72.0,
+          33.99999999999999,
+          40.74379999999999,
+          37.57189999999999,
+          51.97189999999999,
+          41.1438,
+          34.39999999999999,
+          32.6759,
+          38.0,
+          37.599999999999994,
+          34.42809999999999,
+          48.82809999999999,
+          29.5321,
+          20.000000000000025,
+          19.600000000000023,
+          16.428100000000022,
+          41.1438,
+          33.99999999999999,
+          34.39999999999999,
+          40.74379999999999,
+          37.57189999999999
+        ],
+        "parents": [
+          "0xk2600dkj398a65",
+          "0xk2600dkj398a65",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i",
+          "0xk2600dkj398a65",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i",
+          "0xk2600dkj398a65",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i",
+          "0xk2600dkj398a65",
+          "0xk2600dkj398a65",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i",
+          "0xa260dkah39b09i"
+        ],
+        "initial_reliability": {
+          "0xa260dkah39b09i": 1.0,
+          "0xk2600dkj398a65": 1.0
+        },
+        "edges": [
+          {
+            "a": 0,
+            "b": 1,
+            "length": 21.6,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  50.4,
+                  36.0
+                ],
+                [
+                  72.0,
+                  36.0
+                ]
+              ]
+            }
+          },
+          {
+            "a": 0,
+            "b": 4,
+            "length": 7.199999999999999,
+            "observed": true,
+            "candidate_ids": [],
+            "kind": "observed",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  72.0,
+                  36.0
+                ],
+                [
+                  72.0,
+                  28.8
+                ]
+              ]
+            }
+          },
+          {
+            "a": 1,
+            "b": 5,
+            "length": 14.399999999999999,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  72.0,
+                  50.4
+                ],
+                [
+                  72.0,
+                  36.0
+                ]
+              ]
+            }
+          },
+          {
+            "a": 2,
+            "b": 6,
+            "length": 11.585949999999997,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  83.58595,
+                  8.98595
+                ],
+                [
+                  72.0,
+                  8.98595
+                ]
+              ]
+            }
+          },
+          {
+            "a": 2,
+            "b": 7,
+            "length": 0.09999999999999432,
+            "observed": false,
+            "candidate_ids": [
+              44
+            ],
+            "kind": "candidate",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  72.0,
+                  14.4
+                ],
+                [
+                  72.1,
+                  14.4
+                ]
+              ]
+            }
+          },
+          {
+            "a": 2,
+            "b": 7,
+            "length": 0.9000000000000057,
+            "observed": false,
+            "candidate_ids": [
+              45
+            ],
+            "kind": "candidate",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  72.1,
+                  14.4
+                ],
+                [
+                  73.0,
+                  14.4
+                ]
+              ]
+            }
+          },
+          {
+            "a": 2,
+            "b": 7,
+            "length": 5.299999999999997,
+            "observed": false,
+            "candidate_ids": [
+              46
+            ],
+            "kind": "candidate",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  73.0,
+                  14.4
+                ],
+                [
+                  78.3,
+                  14.4
+                ]
+              ]
+            }
+          },
+          {
+            "a": 2,
+            "b": 7,
+            "length": 0.7999999999999972,
+            "observed": false,
+            "candidate_ids": [
+              47
+            ],
+            "kind": "candidate",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  78.3,
+                  14.4
+                ],
+                [
+                  79.1,
+                  14.4
+                ]
+              ]
+            }
+          },
+          {
+            "a": 2,
+            "b": 7,
+            "length": 0.20000000000000284,
+            "observed": false,
+            "candidate_ids": [
+              48
+            ],
+            "kind": "candidate",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  79.1,
+                  14.4
+                ],
+                [
+                  79.3,
+                  14.4
+                ]
+              ]
+            }
+          },
+          {
+            "a": 2,
+            "b": 7,
+            "length": 0.9000000000000057,
+            "observed": false,
+            "candidate_ids": [
+              49
+            ],
+            "kind": "candidate",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  79.3,
+                  14.4
+                ],
+                [
+                  80.2,
+                  14.4
+                ]
+              ]
+            }
+          },
+          {
+            "a": 2,
+            "b": 7,
+            "length": 3.385949999999994,
+            "observed": false,
+            "candidate_ids": [
+              50
+            ],
+            "kind": "candidate",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  80.2,
+                  14.4
+                ],
+                [
+                  83.58595,
+                  14.4
+                ]
+              ]
+            }
+          },
+          {
+            "a": 3,
+            "b": 4,
+            "length": 11.585949999999997,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  72.0,
+                  28.8
+                ],
+                [
+                  83.58595,
+                  28.8
+                ]
+              ]
+            }
+          },
+          {
+            "a": 3,
+            "b": 7,
+            "length": 11.585949999999997,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  83.58595,
+                  20.01405
+                ],
+                [
+                  72.0,
+                  20.01405
+                ]
+              ]
+            }
+          },
+          {
+            "a": 3,
+            "b": 10,
+            "length": 8.78595,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  83.58595,
+                  28.8
+                ],
+                [
+                  83.58595,
+                  20.01405
+                ]
+              ]
+            }
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "length": 11.585949999999997,
+            "observed": true,
+            "candidate_ids": [],
+            "kind": "observed",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  72.0,
+                  36.0
+                ],
+                [
+                  83.58595,
+                  36.0
+                ]
+              ]
+            }
+          },
+          {
+            "a": 4,
+            "b": 11,
+            "length": 7.199999999999999,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  83.58595,
+                  36.0
+                ],
+                [
+                  83.58595,
+                  28.8
+                ]
+              ]
+            }
+          },
+          {
+            "a": 5,
+            "b": 8,
+            "length": 11.585949999999997,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  72.0,
+                  50.4
+                ],
+                [
+                  83.58595,
+                  50.4
+                ]
+              ]
+            }
+          },
+          {
+            "a": 5,
+            "b": 12,
+            "length": 14.399999999999999,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  83.58595,
+                  50.4
+                ],
+                [
+                  83.58595,
+                  36.0
+                ]
+              ]
+            }
+          },
+          {
+            "a": 6,
+            "b": 9,
+            "length": 8.98595,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  83.58595,
+                  8.98595
+                ],
+                [
+                  83.58595,
+                  0.0
+                ]
+              ]
+            }
+          },
+          {
+            "a": 8,
+            "b": 13,
+            "length": 4.7520000000000024,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  83.58595,
+                  55.152
+                ],
+                [
+                  83.58595,
+                  50.4
+                ]
+              ]
+            }
+          },
+          {
+            "a": 9,
+            "b": 14,
+            "length": 8.98595,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  93.6,
+                  8.98595
+                ],
+                [
+                  93.6,
+                  0.0
+                ]
+              ]
+            }
+          },
+          {
+            "a": 10,
+            "b": 11,
+            "length": 10.014049999999997,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  83.58595,
+                  28.8
+                ],
+                [
+                  93.6,
+                  28.8
+                ]
+              ]
+            }
+          },
+          {
+            "a": 10,
+            "b": 15,
+            "length": 8.78595,
+            "observed": true,
+            "candidate_ids": [],
+            "kind": "observed",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  93.6,
+                  28.8
+                ],
+                [
+                  93.6,
+                  20.01405
+                ]
+              ]
+            }
+          },
+          {
+            "a": 11,
+            "b": 12,
+            "length": 10.014049999999997,
+            "observed": true,
+            "candidate_ids": [],
+            "kind": "observed",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  83.58595,
+                  36.0
+                ],
+                [
+                  93.6,
+                  36.0
+                ]
+              ]
+            }
+          },
+          {
+            "a": 11,
+            "b": 16,
+            "length": 7.199999999999999,
+            "observed": true,
+            "candidate_ids": [],
+            "kind": "observed",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  93.6,
+                  36.0
+                ],
+                [
+                  93.6,
+                  28.8
+                ]
+              ]
+            }
+          },
+          {
+            "a": 12,
+            "b": 13,
+            "length": 10.014049999999997,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  83.58595,
+                  50.4
+                ],
+                [
+                  93.6,
+                  50.4
+                ]
+              ]
+            }
+          },
+          {
+            "a": 14,
+            "b": 17,
+            "length": 8.98595,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  94.61405,
+                  8.98595
+                ],
+                [
+                  94.61405,
+                  0.0
+                ]
+              ]
+            }
+          },
+          {
+            "a": 15,
+            "b": 16,
+            "length": 1.0140500000000117,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  93.6,
+                  28.8
+                ],
+                [
+                  94.61405,
+                  28.8
+                ]
+              ]
+            }
+          },
+          {
+            "a": 15,
+            "b": 20,
+            "length": 8.78595,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  94.61405,
+                  28.8
+                ],
+                [
+                  94.61405,
+                  20.01405
+                ]
+              ]
+            }
+          },
+          {
+            "a": 16,
+            "b": 21,
+            "length": 7.199999999999999,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  94.61405,
+                  36.0
+                ],
+                [
+                  94.61405,
+                  28.8
+                ]
+              ]
+            }
+          },
+          {
+            "a": 17,
+            "b": 18,
+            "length": 11.585949999999997,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  94.61405,
+                  8.98595
+                ],
+                [
+                  106.2,
+                  8.98595
+                ]
+              ]
+            }
+          },
+          {
+            "a": 18,
+            "b": 19,
+            "length": 11.585949999999997,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  94.61405,
+                  14.4
+                ],
+                [
+                  106.2,
+                  14.4
+                ]
+              ]
+            }
+          },
+          {
+            "a": 19,
+            "b": 20,
+            "length": 11.585949999999997,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  94.61405,
+                  20.01405
+                ],
+                [
+                  106.2,
+                  20.01405
+                ]
+              ]
+            }
+          },
+          {
+            "a": 20,
+            "b": 21,
+            "length": 11.585949999999997,
+            "observed": false,
+            "candidate_ids": [],
+            "kind": "auxiliary",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  94.61405,
+                  28.8
+                ],
+                [
+                  106.2,
+                  28.8
+                ]
+              ]
+            }
+          }
+        ],
+        "closure_groups": [
+          {
+            "candidate_ids": [
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50
+            ],
+            "area": 699.2403877925,
+            "dual_support": 0.035714285714295864
+          },
+          {
+            "candidate_ids": [
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50
+            ],
+            "area": 410.3406225974999,
+            "dual_support": 0.035714285714295864
+          }
+        ],
+        "coverage_error_m2": 4.547473508864641e-13
+      },
+      "candidates": [
+        {
+          "id": 44,
+          "a": [
+            72.0,
+            14.4
+          ],
+          "b": [
+            72.1,
+            14.4
+          ],
+          "z0": 13.5,
+          "z1": 18.0,
+          "length": 0.09999999999999432,
+          "sources": [
+            "adjacent_storey"
+          ],
+          "features": {
+            "log_length": 0.09531017980431969,
+            "relative_length": 0.002241778290451316,
+            "floor_seam": 0.25000000000007105,
+            "ceiling_seam": 0.25000000000007105,
+            "dual_seam": 0.25000000000007105,
+            "endpoint_support": 0.5,
+            "continuation": 0.0,
+            "repetition": 1.0,
+            "layout_similarity": 0.7701654153119255,
+            "opening_support": 0.0,
+            "ccr_boundary": 0.25000000000007105,
+            "ccr_reliability": 1.0,
+            "potential_split": 0.0,
+            "axis_alignment": 1.0
+          },
+          "initial_space_ids": [
+            "0xa260dkah39b09i"
+          ],
+          "dual_support": 0.25000000000007105,
+          "window_support": 0.0,
+          "envelope_support": 0.0,
+          "continuation_support": 0.0,
+          "repetition_support": 1.0,
+          "eligible": true
+        },
+        {
+          "id": 45,
+          "a": [
+            72.1,
+            14.4
+          ],
+          "b": [
+            73.0,
+            14.4
+          ],
+          "z0": 13.5,
+          "z1": 18.0,
+          "length": 0.9000000000000057,
+          "sources": [
+            "adjacent_storey",
+            "opening_host"
+          ],
+          "features": {
+            "log_length": 0.6418538861723978,
+            "relative_length": 0.02017600461406312,
+            "floor_seam": 0.0,
+            "ceiling_seam": 0.0,
+            "dual_seam": 0.0,
+            "endpoint_support": 0.0,
+            "continuation": 0.0,
+            "repetition": 1.0,
+            "layout_similarity": 0.7701654153119255,
+            "opening_support": 1.0,
+            "ccr_boundary": 0.0,
+            "ccr_reliability": 1.0,
+            "potential_split": 0.0,
+            "axis_alignment": 1.0
+          },
+          "initial_space_ids": [
+            "0xa260dkah39b09i"
+          ],
+          "dual_support": 0.0,
+          "window_support": 1.0,
+          "envelope_support": 0.0,
+          "continuation_support": 0.0,
+          "repetition_support": 1.0,
+          "eligible": true
+        },
+        {
+          "id": 46,
+          "a": [
+            73.0,
+            14.4
+          ],
+          "b": [
+            78.3,
+            14.4
+          ],
+          "z0": 13.5,
+          "z1": 18.0,
+          "length": 5.299999999999997,
+          "sources": [
+            "adjacent_storey"
+          ],
+          "features": {
+            "log_length": 1.8405496333974865,
+            "relative_length": 0.11881424939392644,
+            "floor_seam": 0.0,
+            "ceiling_seam": 0.0,
+            "dual_seam": 0.0,
+            "endpoint_support": 0.0,
+            "continuation": 0.0,
+            "repetition": 1.0,
+            "layout_similarity": 0.7701654153119255,
+            "opening_support": 0.0,
+            "ccr_boundary": 0.0,
+            "ccr_reliability": 1.0,
+            "potential_split": 0.0,
+            "axis_alignment": 1.0
+          },
+          "initial_space_ids": [
+            "0xa260dkah39b09i"
+          ],
+          "dual_support": 0.0,
+          "window_support": 0.0,
+          "envelope_support": 0.0,
+          "continuation_support": 0.0,
+          "repetition_support": 1.0,
+          "eligible": true
+        },
+        {
+          "id": 47,
+          "a": [
+            78.3,
+            14.4
+          ],
+          "b": [
+            79.1,
+            14.4
+          ],
+          "z0": 13.5,
+          "z1": 18.0,
+          "length": 0.7999999999999972,
+          "sources": [
+            "adjacent_storey",
+            "opening_host"
+          ],
+          "features": {
+            "log_length": 0.5877866649021174,
+            "relative_length": 0.017934226323611486,
+            "floor_seam": 0.0,
+            "ceiling_seam": 0.0,
+            "dual_seam": 0.0,
+            "endpoint_support": 0.0,
+            "continuation": 0.0,
+            "repetition": 1.0,
+            "layout_similarity": 0.7701654153119255,
+            "opening_support": 1.0,
+            "ccr_boundary": 0.0,
+            "ccr_reliability": 1.0,
+            "potential_split": 0.0,
+            "axis_alignment": 1.0
+          },
+          "initial_space_ids": [
+            "0xa260dkah39b09i"
+          ],
+          "dual_support": 0.0,
+          "window_support": 1.0,
+          "envelope_support": 0.0,
+          "continuation_support": 0.0,
+          "repetition_support": 1.0,
+          "eligible": true
+        },
+        {
+          "id": 48,
+          "a": [
+            79.1,
+            14.4
+          ],
+          "b": [
+            79.3,
+            14.4
+          ],
+          "z0": 13.5,
+          "z1": 18.0,
+          "length": 0.20000000000000284,
+          "sources": [
+            "adjacent_storey"
+          ],
+          "features": {
+            "log_length": 0.182321556793957,
+            "relative_length": 0.00448355658090295,
+            "floor_seam": 0.0,
+            "ceiling_seam": 0.0,
+            "dual_seam": 0.0,
+            "endpoint_support": 0.0,
+            "continuation": 0.0,
+            "repetition": 1.0,
+            "layout_similarity": 0.7701654153119255,
+            "opening_support": 0.0,
+            "ccr_boundary": 0.0,
+            "ccr_reliability": 1.0,
+            "potential_split": 0.0,
+            "axis_alignment": 1.0
+          },
+          "initial_space_ids": [
+            "0xa260dkah39b09i"
+          ],
+          "dual_support": 0.0,
+          "window_support": 0.0,
+          "envelope_support": 0.0,
+          "continuation_support": 0.0,
+          "repetition_support": 1.0,
+          "eligible": true
+        },
+        {
+          "id": 49,
+          "a": [
+            79.3,
+            14.4
+          ],
+          "b": [
+            80.2,
+            14.4
+          ],
+          "z0": 13.5,
+          "z1": 18.0,
+          "length": 0.9000000000000057,
+          "sources": [
+            "adjacent_storey",
+            "opening_host"
+          ],
+          "features": {
+            "log_length": 0.6418538861723978,
+            "relative_length": 0.02017600461406312,
+            "floor_seam": 0.0,
+            "ceiling_seam": 0.0,
+            "dual_seam": 0.0,
+            "endpoint_support": 0.0,
+            "continuation": 0.0,
+            "repetition": 1.0,
+            "layout_similarity": 0.7701654153119255,
+            "opening_support": 1.0,
+            "ccr_boundary": 0.0,
+            "ccr_reliability": 1.0,
+            "potential_split": 0.0,
+            "axis_alignment": 1.0
+          },
+          "initial_space_ids": [
+            "0xa260dkah39b09i"
+          ],
+          "dual_support": 0.0,
+          "window_support": 1.0,
+          "envelope_support": 0.0,
+          "continuation_support": 0.0,
+          "repetition_support": 1.0,
+          "eligible": true
+        },
+        {
+          "id": 50,
+          "a": [
+            80.2,
+            14.4
+          ],
+          "b": [
+            83.585947,
+            14.4
+          ],
+          "z0": 13.5,
+          "z1": 18.0,
+          "length": 3.3859470000000016,
+          "sources": [
+            "adjacent_storey"
+          ],
+          "features": {
+            "log_length": 1.4784055660193571,
+            "relative_length": 0.07590542477219198,
+            "floor_seam": 0.0,
+            "ceiling_seam": 0.007383500096133532,
+            "dual_seam": 0.0,
+            "endpoint_support": 0.5,
+            "continuation": 0.0,
+            "repetition": 1.0,
+            "layout_similarity": 0.7701654153119255,
+            "opening_support": 0.0,
+            "ccr_boundary": 0.007367805816219683,
+            "ccr_reliability": 1.0,
+            "potential_split": 0.0,
+            "axis_alignment": 1.0
+          },
+          "initial_space_ids": [
+            "0xa260dkah39b09i"
+          ],
+          "dual_support": 0.0,
+          "window_support": 0.0,
+          "envelope_support": 0.0,
+          "continuation_support": 0.0,
+          "repetition_support": 1.0,
+          "eligible": true
+        }
+      ],
+      "changed": [
+        50
+      ],
+      "crop": [
+        70,
+        87,
+        7,
+        23
+      ],
+      "short_title": "Shared cells / c50 between cells 2 and 7",
+      "shared_edges": [
+        {
+          "a": 2,
+          "b": 7,
+          "length": 3.385949999999994,
+          "observed": false,
+          "candidate_ids": [
+            50
+          ],
+          "kind": "candidate",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                80.2,
+                14.4
+              ],
+              [
+                83.58595,
+                14.4
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "kind": "values",
+      "title": "Saved common-score mechanism",
+      "short_title": "Saved common-score mechanism",
+      "key_wrap": 19,
+      "value_wrap": 22,
+      "rows": [
+        [
+          "c50 probability",
+          "0.0101205"
+        ],
+        [
+          "Direct / joint selection",
+          "No / Yes"
+        ],
+        [
+          "Space F1, whole building",
+          "0.97297 → 1.000"
+        ],
+        [
+          "Adjacency F1",
+          "0.87273 → 1.000"
+        ],
+        [
+          "False-added area",
+          "747.884 → 747.884 m²"
+        ],
+        [
+          "Input condition",
+          "H5 combination degradation"
+        ]
+      ]
+    },
+    {
+      "kind": "geom2d",
+      "title": "Direct partition / c50 unselected",
+      "path": "experiments/v4/matrix/1072_18_27_468_184__clean__H5/V4-Classifier-Cell/inference.json",
+      "z": 13.5,
+      "reference": "data/processed/1072_18_27_468_184/clean.geo",
+      "observed": "data/v4/observations/1072_18_27_468_184__clean__H5/observed.geo",
+      "labels": true,
+      "crop": [
+        70,
+        87,
+        7,
+        23
+      ],
+      "identity_mapping": {
+        "prediction_path": "experiments/v4/matrix/1072_18_27_468_184__clean__H5/V4-Classifier-Cell/inference.json",
+        "anchor_path": "data/ground_truth/1072_18_27_468_184/reference.json",
+        "prediction_sha256": "4f3550835cbcc2332bd7000843a9425addcb7becefd1a5ce6388b58ee221ca7d",
+        "anchor_sha256": "9bec379cfd7a5733cc063648f9550903e3c962be0921e359b22204c251280580",
+        "spatial_object": "architectural space",
+        "correspondence_scope": "Reference comparison for evaluation/display only",
+        "matching_rule": "Maximum summed volume IoU; retained IoU >= 0.5",
+        "overlap_rule": "intersection volume > max(0.01 m3, 0.01 * min volumes)",
+        "anchor_identities": {
+          "Room_1716_df9e786d": {
+            "display_id": "S1",
+            "color": "#c9e4dc"
+          },
+          "Room_1714_b0620e7b": {
+            "display_id": "S2",
+            "color": "#e8d7b7"
+          },
+          "Room_1725_93549168": {
+            "display_id": "S3",
+            "color": "#d7d9ee"
+          },
+          "Room_1726_c7990f2f": {
+            "display_id": "S4",
+            "color": "#e8cbd6"
+          },
+          "Room_1715_bf1cca89": {
+            "display_id": "S5",
+            "color": "#c9e0ed"
+          },
+          "Room_1719_21834ccd": {
+            "display_id": "S6",
+            "color": "#dfe4b8"
+          },
+          "Room_1717_09371d1a": {
+            "display_id": "S7",
+            "color": "#e4c7b8"
+          },
+          "Room_1727_d99d0a93": {
+            "display_id": "S8",
+            "color": "#cad6bd"
+          },
+          "Room_1728_fd6c9314": {
+            "display_id": "S9",
+            "color": "#cdd1e2"
+          },
+          "Room_1718_67e3a5d1": {
+            "display_id": "S10",
+            "color": "#eadcb9"
+          },
+          "Room_1720_8c60ab22": {
+            "display_id": "S11",
+            "color": "#d6e6dc"
+          },
+          "Room_1729_9166803f": {
+            "display_id": "S12",
+            "color": "#decbe4"
+          },
+          "Room_1730_21e07d78": {
+            "display_id": "S13",
+            "color": "#c9e4dc"
+          },
+          "Room_1721_97e31abf": {
+            "display_id": "S14",
+            "color": "#e8d7b7"
+          },
+          "Room_1722_fbd18203": {
+            "display_id": "S15",
+            "color": "#d7d9ee"
+          },
+          "Room_1731_048be1f4": {
+            "display_id": "S16",
+            "color": "#e8cbd6"
+          },
+          "Room_1723_ae0cfce8": {
+            "display_id": "S17",
+            "color": "#c9e0ed"
+          },
+          "Room_1732_37c80fe6": {
+            "display_id": "S18",
+            "color": "#dfe4b8"
+          },
+          "Room_1724_bfb461c1": {
+            "display_id": "S19",
+            "color": "#e4c7b8"
+          }
+        },
+        "rows": [
+          {
+            "actual_id": "v3_0_0_0",
+            "display_id": "S5",
+            "color": "#c9e0ed",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1715_bf1cca89",
+            "matching_iou": 1.0000000000000002,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1715_bf1cca89",
+                "display_id": "S5",
+                "volume_m3": 6585.4944000000005,
+                "iou": 1.0000000000000002
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_2_0",
+            "display_id": "S1",
+            "color": "#c9e4dc",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1716_df9e786d",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1716_df9e786d",
+                "display_id": "S1",
+                "volume_m3": 933.1200000000001,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_4_0",
+            "display_id": "S3",
+            "color": "#d7d9ee",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1725_93549168",
+            "matching_iou": 0.9999999999999993,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1725_93549168",
+                "display_id": "S3",
+                "volume_m3": 1399.6799999999998,
+                "iou": 0.9999999999999993
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_13_0",
+            "display_id": "S2",
+            "color": "#e8d7b7",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1714_b0620e7b",
+            "matching_iou": 0.8685533086252353,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1714_b0620e7b",
+                "display_id": "S2",
+                "volume_m3": 2988.587708582401,
+                "iou": 0.8685533086252353
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_15_0",
+            "display_id": "S4",
+            "color": "#e8cbd6",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1726_c7990f2f",
+            "matching_iou": 0.8399026819753087,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1726_c7990f2f",
+                "display_id": "S4",
+                "volume_m3": 1763.3924788607997,
+                "iou": 0.8399026819753087
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_0_0",
+            "display_id": "S10",
+            "color": "#eadcb9",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1718_67e3a5d1",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1718_67e3a5d1",
+                "display_id": "S10",
+                "volume_m3": 6585.4944,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_2_0",
+            "display_id": "S6",
+            "color": "#dfe4b8",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1719_21834ccd",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1719_21834ccd",
+                "display_id": "S6",
+                "volume_m3": 933.1200000000001,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_4_0",
+            "display_id": "S8",
+            "color": "#cad6bd",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1727_d99d0a93",
+            "matching_iou": 0.9999999999999997,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1727_d99d0a93",
+                "display_id": "S8",
+                "volume_m3": 1399.68,
+                "iou": 0.9999999999999997
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_13_0",
+            "display_id": "S7",
+            "color": "#e4c7b8",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1717_09371d1a",
+            "matching_iou": 0.8685533086252353,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1717_09371d1a",
+                "display_id": "S7",
+                "volume_m3": 2988.587708582401,
+                "iou": 0.8685533086252353
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_15_0",
+            "display_id": "S9",
+            "color": "#cdd1e2",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1728_fd6c9314",
+            "matching_iou": 0.8399026819753087,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1728_fd6c9314",
+                "display_id": "S9",
+                "volume_m3": 1763.3924788607997,
+                "iou": 0.8399026819753087
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_0_0",
+            "display_id": "S14",
+            "color": "#e8d7b7",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1721_97e31abf",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1721_97e31abf",
+                "display_id": "S14",
+                "volume_m3": 6585.4944,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_2_0",
+            "display_id": "S12",
+            "color": "#decbe4",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1729_9166803f",
+            "matching_iou": 0.9999999999999997,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1729_9166803f",
+                "display_id": "S12",
+                "volume_m3": 1399.68,
+                "iou": 0.9999999999999997
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_12_0",
+            "display_id": "S11",
+            "color": "#d6e6dc",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1720_8c60ab22",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1720_8c60ab22",
+                "display_id": "S11",
+                "volume_m3": 3440.880000000001,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_15_0",
+            "display_id": "S13",
+            "color": "#c9e4dc",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1730_21e07d78",
+            "matching_iou": 0.9999999999999996,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1730_21e07d78",
+                "display_id": "S13",
+                "volume_m3": 2099.519999999999,
+                "iou": 0.9999999999999996
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_0_0",
+            "display_id": "S17",
+            "color": "#c9e0ed",
+            "hatch": null,
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1723_ae0cfce8",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1723_ae0cfce8",
+                "display_id": "S17",
+                "volume_m3": 3961.0943999999995,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_2_0",
+            "display_id": "M16",
+            "color": "#dedee0",
+            "hatch": "//",
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1722_fbd18203",
+            "matching_iou": 0.5951080165447385,
+            "merge": true,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1722_fbd18203",
+                "display_id": "S15",
+                "volume_m3": 3146.5817450662507,
+                "iou": 0.5951080165447385
+              },
+              {
+                "anchor_id": "Room_1731_048be1f4",
+                "display_id": "S16",
+                "volume_m3": 1846.5328016887495,
+                "iou": 0.3519818889188225
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_4_0_0",
+            "display_id": "S19",
+            "color": "#e4c7b8",
+            "hatch": null,
+            "z0": 18.0,
+            "z1": 22.5,
+            "matched_anchor": "Room_1724_bfb461c1",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1724_bfb461c1",
+                "display_id": "S19",
+                "volume_m3": 3961.0943999999995,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_4_2_0",
+            "display_id": "S18",
+            "color": "#dfe4b8",
+            "hatch": null,
+            "z0": 18.0,
+            "z1": 22.5,
+            "matched_anchor": "Room_1732_37c80fe6",
+            "matching_iou": 0.8795023632490997,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1732_37c80fe6",
+                "display_id": "S18",
+                "volume_m3": 1846.5328016887495,
+                "iou": 0.8795023632490997
+              }
+            ]
+          }
+        ]
+      },
+      "display_ids": {
+        "v3_0_0_0": "S5",
+        "v3_0_2_0": "S1",
+        "v3_0_4_0": "S3",
+        "v3_0_13_0": "S2",
+        "v3_0_15_0": "S4",
+        "v3_1_0_0": "S10",
+        "v3_1_2_0": "S6",
+        "v3_1_4_0": "S8",
+        "v3_1_13_0": "S7",
+        "v3_1_15_0": "S9",
+        "v3_2_0_0": "S14",
+        "v3_2_2_0": "S12",
+        "v3_2_12_0": "S11",
+        "v3_2_15_0": "S13",
+        "v3_3_0_0": "S17",
+        "v3_3_2_0": "M16",
+        "v3_4_0_0": "S19",
+        "v3_4_2_0": "S18"
+      },
+      "space_colors": {
+        "v3_0_0_0": "#c9e0ed",
+        "v3_0_2_0": "#c9e4dc",
+        "v3_0_4_0": "#d7d9ee",
+        "v3_0_13_0": "#e8d7b7",
+        "v3_0_15_0": "#e8cbd6",
+        "v3_1_0_0": "#eadcb9",
+        "v3_1_2_0": "#dfe4b8",
+        "v3_1_4_0": "#cad6bd",
+        "v3_1_13_0": "#e4c7b8",
+        "v3_1_15_0": "#cdd1e2",
+        "v3_2_0_0": "#e8d7b7",
+        "v3_2_2_0": "#decbe4",
+        "v3_2_12_0": "#d6e6dc",
+        "v3_2_15_0": "#c9e4dc",
+        "v3_3_0_0": "#c9e0ed",
+        "v3_3_2_0": "#dedee0",
+        "v3_4_0_0": "#e4c7b8",
+        "v3_4_2_0": "#dfe4b8"
+      },
+      "space_hatches": {
+        "v3_0_0_0": null,
+        "v3_0_2_0": null,
+        "v3_0_4_0": null,
+        "v3_0_13_0": null,
+        "v3_0_15_0": null,
+        "v3_1_0_0": null,
+        "v3_1_2_0": null,
+        "v3_1_4_0": null,
+        "v3_1_13_0": null,
+        "v3_1_15_0": null,
+        "v3_2_0_0": null,
+        "v3_2_2_0": null,
+        "v3_2_12_0": null,
+        "v3_2_15_0": null,
+        "v3_3_0_0": null,
+        "v3_3_2_0": "//",
+        "v3_4_0_0": null,
+        "v3_4_2_0": null
+      },
+      "node_labels": {
+        "v3_0_0_0": "S5",
+        "v3_0_2_0": "S1",
+        "v3_0_4_0": "S3",
+        "v3_0_13_0": "S2",
+        "v3_0_15_0": "S4",
+        "v3_1_0_0": "S10",
+        "v3_1_2_0": "S6",
+        "v3_1_4_0": "S8",
+        "v3_1_13_0": "S7",
+        "v3_1_15_0": "S9",
+        "v3_2_0_0": "S14",
+        "v3_2_2_0": "S12",
+        "v3_2_12_0": "S11",
+        "v3_2_15_0": "S13",
+        "v3_3_0_0": "S17",
+        "v3_3_2_0": "M16",
+        "v3_4_0_0": "S19",
+        "v3_4_2_0": "S18"
+      },
+      "highlight_segment": [
+        [
+          80.2,
+          14.4
+        ],
+        [
+          83.585947,
+          14.4
+        ]
+      ],
+      "highlight_style": "--",
+      "short_title": "Direct partition / c50 unselected"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Joint partition / c50 selected",
+      "path": "experiments/v4/matrix/1072_18_27_468_184__clean__H5/GEKR-Adapted/inference.json",
+      "z": 13.5,
+      "reference": "data/processed/1072_18_27_468_184/clean.geo",
+      "observed": "data/v4/observations/1072_18_27_468_184__clean__H5/observed.geo",
+      "labels": true,
+      "crop": [
+        70,
+        87,
+        7,
+        23
+      ],
+      "identity_mapping": {
+        "prediction_path": "experiments/v4/matrix/1072_18_27_468_184__clean__H5/GEKR-Adapted/inference.json",
+        "anchor_path": "data/ground_truth/1072_18_27_468_184/reference.json",
+        "prediction_sha256": "e7af1c291480ebf34643c3e6e8de5f19c69c8a04e82889fae1718969d45c5a6b",
+        "anchor_sha256": "9bec379cfd7a5733cc063648f9550903e3c962be0921e359b22204c251280580",
+        "spatial_object": "architectural space",
+        "correspondence_scope": "Reference comparison for evaluation/display only",
+        "matching_rule": "Maximum summed volume IoU; retained IoU >= 0.5",
+        "overlap_rule": "intersection volume > max(0.01 m3, 0.01 * min volumes)",
+        "anchor_identities": {
+          "Room_1716_df9e786d": {
+            "display_id": "S1",
+            "color": "#c9e4dc"
+          },
+          "Room_1714_b0620e7b": {
+            "display_id": "S2",
+            "color": "#e8d7b7"
+          },
+          "Room_1725_93549168": {
+            "display_id": "S3",
+            "color": "#d7d9ee"
+          },
+          "Room_1726_c7990f2f": {
+            "display_id": "S4",
+            "color": "#e8cbd6"
+          },
+          "Room_1715_bf1cca89": {
+            "display_id": "S5",
+            "color": "#c9e0ed"
+          },
+          "Room_1719_21834ccd": {
+            "display_id": "S6",
+            "color": "#dfe4b8"
+          },
+          "Room_1717_09371d1a": {
+            "display_id": "S7",
+            "color": "#e4c7b8"
+          },
+          "Room_1727_d99d0a93": {
+            "display_id": "S8",
+            "color": "#cad6bd"
+          },
+          "Room_1728_fd6c9314": {
+            "display_id": "S9",
+            "color": "#cdd1e2"
+          },
+          "Room_1718_67e3a5d1": {
+            "display_id": "S10",
+            "color": "#eadcb9"
+          },
+          "Room_1720_8c60ab22": {
+            "display_id": "S11",
+            "color": "#d6e6dc"
+          },
+          "Room_1729_9166803f": {
+            "display_id": "S12",
+            "color": "#decbe4"
+          },
+          "Room_1730_21e07d78": {
+            "display_id": "S13",
+            "color": "#c9e4dc"
+          },
+          "Room_1721_97e31abf": {
+            "display_id": "S14",
+            "color": "#e8d7b7"
+          },
+          "Room_1722_fbd18203": {
+            "display_id": "S15",
+            "color": "#d7d9ee"
+          },
+          "Room_1731_048be1f4": {
+            "display_id": "S16",
+            "color": "#e8cbd6"
+          },
+          "Room_1723_ae0cfce8": {
+            "display_id": "S17",
+            "color": "#c9e0ed"
+          },
+          "Room_1732_37c80fe6": {
+            "display_id": "S18",
+            "color": "#dfe4b8"
+          },
+          "Room_1724_bfb461c1": {
+            "display_id": "S19",
+            "color": "#e4c7b8"
+          }
+        },
+        "rows": [
+          {
+            "actual_id": "v3_0_0_0",
+            "display_id": "S5",
+            "color": "#c9e0ed",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1715_bf1cca89",
+            "matching_iou": 1.0000000000000002,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1715_bf1cca89",
+                "display_id": "S5",
+                "volume_m3": 6585.4944000000005,
+                "iou": 1.0000000000000002
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_2_0",
+            "display_id": "S1",
+            "color": "#c9e4dc",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1716_df9e786d",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1716_df9e786d",
+                "display_id": "S1",
+                "volume_m3": 933.1200000000001,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_4_0",
+            "display_id": "S3",
+            "color": "#d7d9ee",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1725_93549168",
+            "matching_iou": 0.9999999999999993,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1725_93549168",
+                "display_id": "S3",
+                "volume_m3": 1399.6799999999998,
+                "iou": 0.9999999999999993
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_13_0",
+            "display_id": "S2",
+            "color": "#e8d7b7",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1714_b0620e7b",
+            "matching_iou": 0.8685533086252353,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1714_b0620e7b",
+                "display_id": "S2",
+                "volume_m3": 2988.587708582401,
+                "iou": 0.8685533086252353
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_0_15_0",
+            "display_id": "S4",
+            "color": "#e8cbd6",
+            "hatch": null,
+            "z0": 0.0,
+            "z1": 4.5,
+            "matched_anchor": "Room_1726_c7990f2f",
+            "matching_iou": 0.8399026819753087,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1726_c7990f2f",
+                "display_id": "S4",
+                "volume_m3": 1763.3924788607997,
+                "iou": 0.8399026819753087
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_0_0",
+            "display_id": "S10",
+            "color": "#eadcb9",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1718_67e3a5d1",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1718_67e3a5d1",
+                "display_id": "S10",
+                "volume_m3": 6585.4944,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_2_0",
+            "display_id": "S6",
+            "color": "#dfe4b8",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1719_21834ccd",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1719_21834ccd",
+                "display_id": "S6",
+                "volume_m3": 933.1200000000001,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_4_0",
+            "display_id": "S8",
+            "color": "#cad6bd",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1727_d99d0a93",
+            "matching_iou": 0.9999999999999997,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1727_d99d0a93",
+                "display_id": "S8",
+                "volume_m3": 1399.68,
+                "iou": 0.9999999999999997
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_13_0",
+            "display_id": "S7",
+            "color": "#e4c7b8",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1717_09371d1a",
+            "matching_iou": 0.8685533086252353,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1717_09371d1a",
+                "display_id": "S7",
+                "volume_m3": 2988.587708582401,
+                "iou": 0.8685533086252353
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_1_15_0",
+            "display_id": "S9",
+            "color": "#cdd1e2",
+            "hatch": null,
+            "z0": 4.5,
+            "z1": 9.0,
+            "matched_anchor": "Room_1728_fd6c9314",
+            "matching_iou": 0.8399026819753087,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1728_fd6c9314",
+                "display_id": "S9",
+                "volume_m3": 1763.3924788607997,
+                "iou": 0.8399026819753087
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_0_0",
+            "display_id": "S14",
+            "color": "#e8d7b7",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1721_97e31abf",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1721_97e31abf",
+                "display_id": "S14",
+                "volume_m3": 6585.4944,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_2_0",
+            "display_id": "S12",
+            "color": "#decbe4",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1729_9166803f",
+            "matching_iou": 0.9999999999999997,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1729_9166803f",
+                "display_id": "S12",
+                "volume_m3": 1399.68,
+                "iou": 0.9999999999999997
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_12_0",
+            "display_id": "S11",
+            "color": "#d6e6dc",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1720_8c60ab22",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1720_8c60ab22",
+                "display_id": "S11",
+                "volume_m3": 3440.880000000001,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_2_15_0",
+            "display_id": "S13",
+            "color": "#c9e4dc",
+            "hatch": null,
+            "z0": 9.0,
+            "z1": 13.5,
+            "matched_anchor": "Room_1730_21e07d78",
+            "matching_iou": 0.9999999999999996,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1730_21e07d78",
+                "display_id": "S13",
+                "volume_m3": 2099.519999999999,
+                "iou": 0.9999999999999996
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_0_0",
+            "display_id": "S17",
+            "color": "#c9e0ed",
+            "hatch": null,
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1723_ae0cfce8",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1723_ae0cfce8",
+                "display_id": "S17",
+                "volume_m3": 3961.0943999999995,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_2_0",
+            "display_id": "S15",
+            "color": "#d7d9ee",
+            "hatch": null,
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1722_fbd18203",
+            "matching_iou": 0.9144700614570253,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1722_fbd18203",
+                "display_id": "S15",
+                "volume_m3": 3146.5817450662503,
+                "iou": 0.9144700614570253
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_3_3_0",
+            "display_id": "S16",
+            "color": "#e8cbd6",
+            "hatch": null,
+            "z0": 13.5,
+            "z1": 18.0,
+            "matched_anchor": "Room_1731_048be1f4",
+            "matching_iou": 0.8795023632490997,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1731_048be1f4",
+                "display_id": "S16",
+                "volume_m3": 1846.5328016887495,
+                "iou": 0.8795023632490997
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_4_0_0",
+            "display_id": "S19",
+            "color": "#e4c7b8",
+            "hatch": null,
+            "z0": 18.0,
+            "z1": 22.5,
+            "matched_anchor": "Room_1724_bfb461c1",
+            "matching_iou": 1.0,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1724_bfb461c1",
+                "display_id": "S19",
+                "volume_m3": 3961.0943999999995,
+                "iou": 1.0
+              }
+            ]
+          },
+          {
+            "actual_id": "v3_4_2_0",
+            "display_id": "S18",
+            "color": "#dfe4b8",
+            "hatch": null,
+            "z0": 18.0,
+            "z1": 22.5,
+            "matched_anchor": "Room_1732_37c80fe6",
+            "matching_iou": 0.8795023632490997,
+            "merge": false,
+            "split": false,
+            "unmatched": false,
+            "overlaps": [
+              {
+                "anchor_id": "Room_1732_37c80fe6",
+                "display_id": "S18",
+                "volume_m3": 1846.5328016887495,
+                "iou": 0.8795023632490997
+              }
+            ]
+          }
+        ]
+      },
+      "display_ids": {
+        "v3_0_0_0": "S5",
+        "v3_0_2_0": "S1",
+        "v3_0_4_0": "S3",
+        "v3_0_13_0": "S2",
+        "v3_0_15_0": "S4",
+        "v3_1_0_0": "S10",
+        "v3_1_2_0": "S6",
+        "v3_1_4_0": "S8",
+        "v3_1_13_0": "S7",
+        "v3_1_15_0": "S9",
+        "v3_2_0_0": "S14",
+        "v3_2_2_0": "S12",
+        "v3_2_12_0": "S11",
+        "v3_2_15_0": "S13",
+        "v3_3_0_0": "S17",
+        "v3_3_2_0": "S15",
+        "v3_3_3_0": "S16",
+        "v3_4_0_0": "S19",
+        "v3_4_2_0": "S18"
+      },
+      "space_colors": {
+        "v3_0_0_0": "#c9e0ed",
+        "v3_0_2_0": "#c9e4dc",
+        "v3_0_4_0": "#d7d9ee",
+        "v3_0_13_0": "#e8d7b7",
+        "v3_0_15_0": "#e8cbd6",
+        "v3_1_0_0": "#eadcb9",
+        "v3_1_2_0": "#dfe4b8",
+        "v3_1_4_0": "#cad6bd",
+        "v3_1_13_0": "#e4c7b8",
+        "v3_1_15_0": "#cdd1e2",
+        "v3_2_0_0": "#e8d7b7",
+        "v3_2_2_0": "#decbe4",
+        "v3_2_12_0": "#d6e6dc",
+        "v3_2_15_0": "#c9e4dc",
+        "v3_3_0_0": "#c9e0ed",
+        "v3_3_2_0": "#d7d9ee",
+        "v3_3_3_0": "#e8cbd6",
+        "v3_4_0_0": "#e4c7b8",
+        "v3_4_2_0": "#dfe4b8"
+      },
+      "space_hatches": {
+        "v3_0_0_0": null,
+        "v3_0_2_0": null,
+        "v3_0_4_0": null,
+        "v3_0_13_0": null,
+        "v3_0_15_0": null,
+        "v3_1_0_0": null,
+        "v3_1_2_0": null,
+        "v3_1_4_0": null,
+        "v3_1_13_0": null,
+        "v3_1_15_0": null,
+        "v3_2_0_0": null,
+        "v3_2_2_0": null,
+        "v3_2_12_0": null,
+        "v3_2_15_0": null,
+        "v3_3_0_0": null,
+        "v3_3_2_0": null,
+        "v3_3_3_0": null,
+        "v3_4_0_0": null,
+        "v3_4_2_0": null
+      },
+      "node_labels": {
+        "v3_0_0_0": "S5",
+        "v3_0_2_0": "S1",
+        "v3_0_4_0": "S3",
+        "v3_0_13_0": "S2",
+        "v3_0_15_0": "S4",
+        "v3_1_0_0": "S10",
+        "v3_1_2_0": "S6",
+        "v3_1_4_0": "S8",
+        "v3_1_13_0": "S7",
+        "v3_1_15_0": "S9",
+        "v3_2_0_0": "S14",
+        "v3_2_2_0": "S12",
+        "v3_2_12_0": "S11",
+        "v3_2_15_0": "S13",
+        "v3_3_0_0": "S17",
+        "v3_3_2_0": "S15",
+        "v3_3_3_0": "S16",
+        "v3_4_0_0": "S19",
+        "v3_4_2_0": "S18"
+      },
+      "highlight_segment": [
+        [
+          80.2,
+          14.4
+        ],
+        [
+          83.585947,
+          14.4
+        ]
+      ],
+      "short_title": "Joint partition / c50 selected"
+    },
+    {
+      "kind": "forest",
+      "title": "Space F1 / existing 95% CI",
+      "rows": [
+        {
+          "label": "all (n=328)",
+          "value": 0.003635598631439,
+          "ci": [
+            0.0021088515239264,
+            0.0051328020856582
+          ],
+          "method": "GEKR-Adapted"
+        },
+        {
+          "label": "H0 (n=52)",
+          "value": 0.0004504504504504,
+          "ci": [
+            0.0,
+            0.0013513513513513
+          ],
+          "method": "GEKR-Adapted"
+        },
+        {
+          "label": "H3 (n=46)",
+          "value": 0.000563063063063,
+          "ci": [
+            0.0,
+            0.0016891891891891
+          ],
+          "method": "GEKR-Adapted"
+        },
+        {
+          "label": "I4 (n=23)",
+          "value": 0.0209291106418079,
+          "ci": [
+            0.0132582772932793,
+            0.0293263796845668
+          ],
+          "method": "GEKR-Adapted"
+        }
+      ],
+      "xlabel": "Joint − direct (building macro mean)"
+    },
+    {
+      "kind": "forest",
+      "title": "Adjacency F1 / existing 95% CI",
+      "rows": [
+        {
+          "label": "all (n=328)",
+          "value": 0.0089777842407862,
+          "ci": [
+            0.0046035991781583,
+            0.0140125992598205
+          ],
+          "method": "GEKR-Adapted"
+        },
+        {
+          "label": "H0 (n=52)",
+          "value": 0.0023809523809523,
+          "ci": [
+            0.0,
+            0.0071428571428571
+          ],
+          "method": "GEKR-Adapted"
+        },
+        {
+          "label": "H3 (n=46)",
+          "value": 0.0029761904761904,
+          "ci": [
+            0.0,
+            0.0089285714285714
+          ],
+          "method": "GEKR-Adapted"
+        },
+        {
+          "label": "I4 (n=23)",
+          "value": 0.0336580727829856,
+          "ci": [
+            0.0173304451060659,
+            0.0512366121407769
+          ],
+          "method": "GEKR-Adapted"
+        }
+      ],
+      "xlabel": "Joint − direct (building macro mean)"
+    }
+  ],
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "1072_18_27_468_184",
+    "1082_33_71_166_497",
+    "1196_26_63_131_358",
+    "2156_9_60_64_259",
+    "2193_19_54_128_409",
+    "2594_20_46_115_328",
+    "4260_25_94_147_519",
+    "5273_26_87_753_219",
+    "5914_33_53_142_380",
+    "6630_24_60_119_332",
+    "7067_8_9_32_96",
+    "9878_25_52_122_368"
+  ],
+  "conditions": [
+    "all historical paired inputs",
+    "H0",
+    "H3",
+    "I4",
+    "geometric example: clean / H5"
+  ],
+  "method_roles": [
+    "Classifier-Cell-Adapted",
+    "GEKR-Adapted"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 12,
+  "effective_N": {
+    "all_inputs": 328,
+    "H0_inputs": 52,
+    "H3_inputs": 46,
+    "I4_inputs": 23
+  },
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "data/ground_truth/1072_18_27_468_184/reference.json",
+    "data/processed/1072_18_27_468_184/clean.geo",
+    "data/v4/observations/1072_18_27_468_184__clean__H5/observed.geo",
+    "experiments/v4/matrix/1072_18_27_468_184__clean__H5/GEKR-Adapted/inference.json",
+    "experiments/v4/matrix/1072_18_27_468_184__clean__H5/V4-Classifier-Cell/inference.json",
+    "experiments/v4/prepared/1072_18_27_468_184__clean__H5/prepared.json",
+    "results/paper_figures_v3/extracted/Fig_16_actual_example.json",
+    "results/paper_figures_v3/extracted/paired_building_bootstrap.csv"
+  ],
+  "caption": "Structural–spatial coupling with identical saved candidate probabilities, candidate pools and atomic cells. The geometric example is the first historical test input, in fixed lexicographic ID order, with nonzero Space F1 change, followed by its first floor with changed candidate selection. The selected degraded input is 1072_18_27_468_184 / clean / H5 at z = 13.5 m. Direct and joint partitions are actual stored outputs. Existing building-bootstrap intervals summarize the complete 328 paired conditions and the H0, H3 and I4 strata; repeated conditions are not independent buildings. Across all conditions, Space F1 improves by 0.003636 (95% CI 0.002109–0.005133) and Adjacency F1 by 0.008978 (0.004604–0.014013). The modest gains are distinct from classifier adaptation. Candidate c50 (3.386 m) is an actual shared edge between atomic cells 2 and 7. Its unchanged probability is 0.0101205; direct selection rejects it and joint selection accepts it. The clean variant label does not mean complete observed geometry under H5. Whole-building recall changes from 0.96203 to 0.97161, while false-added area is unchanged.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 2,
+  "height_mm": 215,
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Effects of structural–spatial coupling and joint hypothesis evaluation",
+  "planned_sample_size": 12,
+  "effective_sample_size": {
+    "all_inputs": 328,
+    "H0_inputs": 52,
+    "H3_inputs": 46,
+    "I4_inputs": 23
+  },
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_16.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Effects of structural–spatial coupling and joint hypothesis evaluation",
+  "rows": 3
+}

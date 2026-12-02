@@ -1,0 +1,681 @@
+{
+  "figure_id": "Fig_26",
+  "title": "Engineering task sufficiency across building and zone scales",
+  "section": "Results",
+  "experiment_id": "C3",
+  "source_v2_figures": [
+    "S01"
+  ],
+  "source_experiment": "C3",
+  "panels": [
+    {
+      "kind": "sufficiency",
+      "title": "Uniform / heating\nColor: method; ○1196 □2193 △5914",
+      "series": [
+        {
+          "name": "Observed-Partial / 1196",
+          "color": "#92999f",
+          "marker": "o",
+          "x": [
+            0.16364389991618145,
+            0.16364389991618145
+          ],
+          "y": [
+            5.680540306146218,
+            5.680540306146218
+          ]
+        },
+        {
+          "name": "Observed-Partial / 2193",
+          "color": "#92999f",
+          "marker": "s",
+          "x": [
+            0.076456579964766,
+            0.076456579964766
+          ],
+          "y": [
+            5.0118616560007245,
+            5.0118616560007245
+          ]
+        },
+        {
+          "name": "Observed-Partial / 5914",
+          "color": "#92999f",
+          "marker": "^",
+          "x": [
+            0.7134087900423149,
+            0.7134087900423149
+          ],
+          "y": [
+            5.825970565591375,
+            5.825970565591375
+          ]
+        },
+        {
+          "name": "CCR-Full / 1196",
+          "color": "#cb872b",
+          "marker": "o",
+          "x": [
+            7.782854052867244,
+            7.782854052867244
+          ],
+          "y": [
+            14.84709482303685,
+            14.84709482303685
+          ]
+        },
+        {
+          "name": "CCR-Full / 2193",
+          "color": "#cb872b",
+          "marker": "s",
+          "x": [
+            1.6800828541002881,
+            1.6800828541002881
+          ],
+          "y": [
+            35.99515875534634,
+            35.99515875534634
+          ]
+        },
+        {
+          "name": "CCR-Full / 5914",
+          "color": "#cb872b",
+          "marker": "^",
+          "x": [
+            0.553279832508819,
+            0.553279832508819
+          ],
+          "y": [
+            6.015377104168913,
+            6.015377104168913
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 1196",
+          "color": "#187f80",
+          "marker": "o",
+          "x": [
+            0.14086878971333705,
+            0.030868331554247494
+          ],
+          "y": [
+            0.8930840635272003,
+            2.5786504957816074
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 2193",
+          "color": "#187f80",
+          "marker": "s",
+          "x": [
+            0.052194664053380115,
+            0.0516509313523388
+          ],
+          "y": [
+            0.3306325008541186,
+            0.3283463996324486
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 5914",
+          "color": "#187f80",
+          "marker": "^",
+          "x": [
+            0.3538089077221739,
+            0.4318072172618375
+          ],
+          "y": [
+            1.5642010518030016,
+            3.0751266739743053
+          ]
+        }
+      ],
+      "xlabel": "Building annual error (%)",
+      "ylabel": "Zone annual NMAE (%)",
+      "hline": [
+        10
+      ],
+      "vline": [
+        5
+      ],
+      "xlim": [
+        -0.3,
+        26.78979406464002
+      ],
+      "ylim": [
+        -0.6,
+        43.282417864903145
+      ],
+      "quadrants": true,
+      "legend": false,
+      "legend_methods": false,
+      "count_duplicates": true,
+      "short_title": "Uniform / heating"
+    },
+    {
+      "kind": "sufficiency",
+      "title": "Uniform / cooling\nColor: method; ○1196 □2193 △5914",
+      "series": [
+        {
+          "name": "Observed-Partial / 1196",
+          "color": "#92999f",
+          "marker": "o",
+          "x": [
+            0.37511341089617334,
+            0.37511341089617334
+          ],
+          "y": [
+            8.941044814933097,
+            8.941044814933097
+          ]
+        },
+        {
+          "name": "Observed-Partial / 2193",
+          "color": "#92999f",
+          "marker": "s",
+          "x": [
+            0.4460967160990443,
+            0.4460967160990443
+          ],
+          "y": [
+            4.217005838782979,
+            4.217005838782979
+          ]
+        },
+        {
+          "name": "Observed-Partial / 5914",
+          "color": "#92999f",
+          "marker": "^",
+          "x": [
+            0.24525608560880546,
+            0.24525608560880546
+          ],
+          "y": [
+            11.986979924646297,
+            11.986979924646297
+          ]
+        },
+        {
+          "name": "CCR-Full / 1196",
+          "color": "#cb872b",
+          "marker": "o",
+          "x": [
+            6.892991755866848,
+            6.892991755866848
+          ],
+          "y": [
+            14.995212433876965,
+            14.995212433876965
+          ]
+        },
+        {
+          "name": "CCR-Full / 2193",
+          "color": "#cb872b",
+          "marker": "s",
+          "x": [
+            21.63132156473216,
+            21.63132156473216
+          ],
+          "y": [
+            24.53034930916965,
+            24.53034930916965
+          ]
+        },
+        {
+          "name": "CCR-Full / 5914",
+          "color": "#cb872b",
+          "marker": "^",
+          "x": [
+            0.2370292405459144,
+            0.2370292405459144
+          ],
+          "y": [
+            11.928872433608314,
+            11.928872433608314
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 1196",
+          "color": "#187f80",
+          "marker": "o",
+          "x": [
+            0.2535064526759905,
+            0.010505406781821663
+          ],
+          "y": [
+            0.8565953031278603,
+            3.924970889272725
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 2193",
+          "color": "#187f80",
+          "marker": "s",
+          "x": [
+            0.05396178737033789,
+            0.062327430284826
+          ],
+          "y": [
+            0.2634124647526559,
+            0.25046611457538126
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 5914",
+          "color": "#187f80",
+          "marker": "^",
+          "x": [
+            0.42016242964423645,
+            0.23313844961546987
+          ],
+          "y": [
+            1.1200469124345813,
+            4.234053495308072
+          ]
+        }
+      ],
+      "xlabel": "Building annual error (%)",
+      "ylabel": "Zone annual NMAE (%)",
+      "hline": [
+        10
+      ],
+      "vline": [
+        5
+      ],
+      "xlim": [
+        -0.3,
+        26.78979406464002
+      ],
+      "ylim": [
+        -0.6,
+        43.282417864903145
+      ],
+      "quadrants": true,
+      "legend": false,
+      "legend_methods": false,
+      "count_duplicates": true,
+      "short_title": "Uniform / cooling"
+    },
+    {
+      "kind": "sufficiency",
+      "title": "Differential / heating\nColor: method; ○1196 □2193 △5914",
+      "series": [
+        {
+          "name": "Observed-Partial / 1196",
+          "color": "#92999f",
+          "marker": "o",
+          "x": [
+            0.38661091686944005,
+            0.38661091686944005
+          ],
+          "y": [
+            6.51153028637073,
+            6.51153028637073
+          ]
+        },
+        {
+          "name": "Observed-Partial / 2193",
+          "color": "#92999f",
+          "marker": "s",
+          "x": [
+            0.10041778781424114,
+            0.10041778781424114
+          ],
+          "y": [
+            4.749345106518244,
+            4.749345106518244
+          ]
+        },
+        {
+          "name": "Observed-Partial / 5914",
+          "color": "#92999f",
+          "marker": "^",
+          "x": [
+            1.5973675990600245,
+            1.5973675990600245
+          ],
+          "y": [
+            8.244904907582756,
+            8.244904907582756
+          ]
+        },
+        {
+          "name": "CCR-Full / 1196",
+          "color": "#cb872b",
+          "marker": "o",
+          "x": [
+            8.152701133529975,
+            8.152701133529975
+          ],
+          "y": [
+            15.669822757718189,
+            15.669822757718189
+          ]
+        },
+        {
+          "name": "CCR-Full / 2193",
+          "color": "#cb872b",
+          "marker": "s",
+          "x": [
+            0.48297261278982123,
+            0.48297261278982123
+          ],
+          "y": [
+            39.3476526044574,
+            39.3476526044574
+          ]
+        },
+        {
+          "name": "CCR-Full / 5914",
+          "color": "#cb872b",
+          "marker": "^",
+          "x": [
+            1.3748928749877427,
+            1.3748928749877427
+          ],
+          "y": [
+            8.470185185964588,
+            8.470185185964588
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 1196",
+          "color": "#187f80",
+          "marker": "o",
+          "x": [
+            0.24684539773369613,
+            0.14591956234681117
+          ],
+          "y": [
+            0.8351541063493872,
+            2.8856940325721565
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 2193",
+          "color": "#187f80",
+          "marker": "s",
+          "x": [
+            0.04118509530227421,
+            0.03469708117377513
+          ],
+          "y": [
+            0.4378604655604653,
+            0.4096612968689468
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 5914",
+          "color": "#187f80",
+          "marker": "^",
+          "x": [
+            0.37662875143372676,
+            0.6873164614858336
+          ],
+          "y": [
+            1.7517390532495352,
+            4.164776905453137
+          ]
+        }
+      ],
+      "xlabel": "Building annual error (%)",
+      "ylabel": "Zone annual NMAE (%)",
+      "hline": [
+        10
+      ],
+      "vline": [
+        5
+      ],
+      "xlim": [
+        -0.3,
+        26.78979406464002
+      ],
+      "ylim": [
+        -0.6,
+        43.282417864903145
+      ],
+      "quadrants": true,
+      "legend": false,
+      "legend_methods": false,
+      "count_duplicates": true,
+      "short_title": "Differential / heating"
+    },
+    {
+      "kind": "sufficiency",
+      "title": "Differential / cooling\nColor: method; ○1196 □2193 △5914",
+      "series": [
+        {
+          "name": "Observed-Partial / 1196",
+          "color": "#92999f",
+          "marker": "o",
+          "x": [
+            0.5891306249475035,
+            0.5891306249475035
+          ],
+          "y": [
+            7.917881160408936,
+            7.917881160408936
+          ]
+        },
+        {
+          "name": "Observed-Partial / 2193",
+          "color": "#92999f",
+          "marker": "s",
+          "x": [
+            0.6322872190473581,
+            0.6322872190473581
+          ],
+          "y": [
+            8.889850599329,
+            8.889850599329
+          ]
+        },
+        {
+          "name": "Observed-Partial / 5914",
+          "color": "#92999f",
+          "marker": "^",
+          "x": [
+            2.1555173372061347,
+            2.1555173372061347
+          ],
+          "y": [
+            15.753055246122688,
+            15.753055246122688
+          ]
+        },
+        {
+          "name": "CCR-Full / 1196",
+          "color": "#cb872b",
+          "marker": "o",
+          "x": [
+            7.2356715769152204,
+            7.2356715769152204
+          ],
+          "y": [
+            13.848213640854617,
+            13.848213640854617
+          ]
+        },
+        {
+          "name": "CCR-Full / 2193",
+          "color": "#cb872b",
+          "marker": "s",
+          "x": [
+            24.354358240581835,
+            24.354358240581835
+          ],
+          "y": [
+            29.236782358625035,
+            29.236782358625035
+          ]
+        },
+        {
+          "name": "CCR-Full / 5914",
+          "color": "#cb872b",
+          "marker": "^",
+          "x": [
+            2.164037138868833,
+            2.164037138868833
+          ],
+          "y": [
+            15.692863984030875,
+            15.692863984030875
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 1196",
+          "color": "#187f80",
+          "marker": "o",
+          "x": [
+            0.0662387810022942,
+            0.16459860818651315
+          ],
+          "y": [
+            0.3972110382892918,
+            1.648132197482191
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 2193",
+          "color": "#187f80",
+          "marker": "s",
+          "x": [
+            0.06419307135659509,
+            0.0758795054747953
+          ],
+          "y": [
+            0.3181152818863118,
+            0.3018150188221843
+          ]
+        },
+        {
+          "name": "Integrated-EGKR / 5914",
+          "color": "#187f80",
+          "marker": "^",
+          "x": [
+            0.48205094557144934,
+            1.1045945334162588
+          ],
+          "y": [
+            1.2332399261697897,
+            5.373891603102184
+          ]
+        }
+      ],
+      "xlabel": "Building annual error (%)",
+      "ylabel": "Zone annual NMAE (%)",
+      "hline": [
+        10
+      ],
+      "vline": [
+        5
+      ],
+      "xlim": [
+        -0.3,
+        26.78979406464002
+      ],
+      "ylim": [
+        -0.6,
+        43.282417864903145
+      ],
+      "quadrants": true,
+      "legend": false,
+      "legend_methods": false,
+      "count_duplicates": true,
+      "short_title": "Differential / cooling"
+    }
+  ],
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "1196_26_63_131_358",
+    "2193_19_54_128_409",
+    "5914_33_53_142_380"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [
+    "Reference",
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 3,
+  "effective_N": {
+    "buildings": 3,
+    "records_per_method_per_panel": 6
+  },
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "data/ground_truth/1196_26_63_131_358/reference.json",
+    "data/ground_truth/2193_19_54_128_409/reference.json",
+    "data/ground_truth/5914_33_53_142_380/reference.json",
+    "data/processed/1196_26_63_131_358/clean.geo",
+    "data/processed/2193_19_54_128_409/clean.geo",
+    "data/processed/5914_33_53_142_380/clean.geo",
+    "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+    "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+    "data/v4/observations/5914_33_53_142_380__missing_interior_L3_S31__H3/observed.geo",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/paper_figures_v1/manifest_parts/S01.json",
+    "results/paper_figures_v1/plot_data/S01.json",
+    "results/paper_figures_v2/plot_data/S01.json"
+  ],
+  "caption": "Engineering-task sufficiency across building and zone scales for the C3 cohort. All panels use common axis ranges, method colors and building shapes. The 5% building-error and 10% zone-NMAE thresholds define four task states; they are study assumptions. Each method/panel has six repeated H0/H3 records from three independent buildings, with coincident multiplicities retained. Uniform/differential and heating/cooling outcomes are compared without mixing the separate Paper E5 cohort or interpreting repeated conditions as additional buildings. Insets enlarge the low-error quadrant at exact saved coordinates, with no point displacement or new pairing. Full-range panels preserve all large-error cases.",
+  "limitations": "Three independent C3 buildings; repeated H/regime/channel/scale records do not increase independent sample size. Simulated ideal-load thermal demand, not field electricity.",
+  "cols": 2,
+  "height_mm": 175,
+  "method_legend": [
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "building_legend": true,
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Engineering task sufficiency across building and zone scales",
+  "planned_sample_size": 3,
+  "effective_sample_size": {
+    "buildings": 3,
+    "records_per_method_per_panel": 6
+  },
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_26.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Engineering task sufficiency across building and zone scales",
+  "rows": 2
+}

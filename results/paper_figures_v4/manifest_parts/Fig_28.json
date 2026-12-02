@@ -1,0 +1,372 @@
+{
+  "figure_id": "Fig_28",
+  "title": "Structural information requirements under different building operating regimes",
+  "section": "Results",
+  "experiment_id": "C4",
+  "source_v2_figures": [
+    "L01",
+    "L02"
+  ],
+  "source_experiment": "C4",
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "identifiability_00",
+    "identifiability_01"
+  ],
+  "conditions": [
+    "identical observed input",
+    "uniform",
+    "differential"
+  ],
+  "method_roles": [
+    "Reference-Open",
+    "Reference-Partitioned",
+    "Reconstructed"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 2,
+  "effective_N": 2,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "data/ground_truth/1196_26_63_131_358/reference.json",
+    "data/ground_truth/2193_19_54_128_409/reference.json",
+    "data/ground_truth/5914_33_53_142_380/reference.json",
+    "data/processed/1196_26_63_131_358/clean.geo",
+    "data/processed/2193_19_54_128_409/clean.geo",
+    "data/processed/5914_33_53_142_380/clean.geo",
+    "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+    "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+    "data/v4/observations/5914_33_53_142_380__missing_interior_L3_S31__H3/observed.geo",
+    "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+    "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/paper_validation/energy_cache/1631254b9b1cb7bc3d6aa567939dcbfe9b4b7a90ce2e96ee626a4c39f74455c1/hourly.csv",
+    "experiments/paper_validation/energy_cache/23bdcd67a259897c3edaa4177c9106fe8aff44912912664d4ab7191f2c112af8/hourly.csv",
+    "experiments/paper_validation/energy_cache/90e5ab32122e8f19d0538d26b357370c41c6fa67efe433a1306b597b2cee021f/hourly.csv",
+    "experiments/paper_validation/energy_cache/f003aeb2b3593b67d5f8d24db136027684206d329f2501811be813a0a10b183b/hourly.csv",
+    "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+    "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+    "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json",
+    "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C4_reused_evidence.json",
+    "results/paper_figures_v1/manifest_parts/L01.json",
+    "results/paper_figures_v1/manifest_parts/L02.json",
+    "results/paper_figures_v1/plot_data/L01.json",
+    "results/paper_figures_v1/plot_data/L02.json",
+    "results/paper_figures_v2/plot_data/L01.json",
+    "results/paper_figures_v2/plot_data/L02.json",
+    "results/paper_validation/compact/task_models.json",
+    "results/paper_validation/compact/task_sufficiency_cases.json",
+    "src/fur/simulation.py",
+    "src/fur_v3/simulation.py"
+  ],
+  "caption": "Structural-information requirements under alternative operating regimes. Two predefined ambiguity buildings share identical observed-input hashes across the stipulated Open, Partitioned and Reconstructed roles; the branches are controlled physical alternatives, not competing outputs generated by EGKR. Comparisons use the fixed Partitioned reference direction. For reconstructed cooling, the two-building means are approximately 0.102% building error and 1.023% zone NMAE under uniform operation, versus 16.114% and 62.203% under differential operation. Individual building values and common-scale spatial discrepancies remain visible. Monthly traces and both complete geometric cases are retained in auxiliary material. The regime panel gives the implemented schedules, densities and setpoints; differential programmes are defined from observed-coordinate quadrants. Merged spaces use area/density weighting and shared control, without reference-based splitting. These C4 tasks reuse the original Paper protocol.",
+  "limitations": "Three independent C3 buildings; repeated H/regime/channel/scale records do not increase independent sample size. Simulated ideal-load thermal demand, not field electricity.",
+  "cols": 2,
+  "height_mm": 230,
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v4/build_all.py",
+  "figure_title": "Structural information requirements under different building operating regimes",
+  "planned_sample_size": 2,
+  "effective_sample_size": 2,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_28.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Structural information requirements under different building operating regimes",
+  "rows": 4,
+  "source_files": [
+    {
+      "path": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572"
+    },
+    {
+      "path": "data/ground_truth/2193_19_54_128_409/reference.json",
+      "sha256": "6d42db11af9799b31d1f34d2fb83abbbef1d319fe0212a89678696510fb37289"
+    },
+    {
+      "path": "data/ground_truth/5914_33_53_142_380/reference.json",
+      "sha256": "7339494d4ee8ef8db8faf33b85ed77629f12d4401f80a0017b1a5ebc8e72a7d1"
+    },
+    {
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "sha256": "dc96d9c4184fc858bbd6fd9d04ba808a205c52efbde14a2a5fa1a372e323f74a"
+    },
+    {
+      "path": "data/processed/2193_19_54_128_409/clean.geo",
+      "sha256": "e979387edc269016d1840bad39d089ec1151b8f07936e43232bdeca85d30d7f9"
+    },
+    {
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "sha256": "5c76c01553c8f3edbfadb160570420f595b846d7e001a1d42a5bdd686bebb535"
+    },
+    {
+      "path": "data/v4/observations/1196_26_63_131_358__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "8606cf76927c399146860ff2d0b11ce672598ebef48a233136c73554e6831e78"
+    },
+    {
+      "path": "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "7f2fc29aa15533e30c4255461ca12dfc41c997bb2521ebcca4227e6f9eee9d86"
+    },
+    {
+      "path": "data/v4/observations/5914_33_53_142_380__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "3075aff853750baefc0cbe851dd059c5069e4229ce987bd7832a2f5ec7e4136f"
+    },
+    {
+      "path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+      "sha256": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2"
+    },
+    {
+      "path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+      "sha256": "26d5501afcc38ea17a0aa7814203468823aa14dfd7cfdd07de8f9b64fd49ad78"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "2f81911cfb8d3f2f1ba2aae651956753b0cacc1e4e35f3eb074cc23f3fb93715"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "99fe706011dacb394110d8a41dc0526230360b7d6114a254226693150a36fe61"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "967fe3e2c491dea1fb8b3719739f96e175ed29adf3918cfb91bd8a48772dad09"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "b86d0b73af8da5cdb328b9be7eab400d412eb63924b1fa4163cc3f700d82699b"
+    },
+    {
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "65cec5094aa71c302980cf5f43a26d4a9e0faeb7f25e82c8d88feabb37e20b41"
+    },
+    {
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "75d25bb7e492bf9342c4cf6c2c16baada48c72a7e7b7e19fec2a8f779a6e7d82"
+    },
+    {
+      "path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "2401afb55a12a287a3d75a9b52b57258859466021445c517c91a4e6b2cd0cc6a"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "05e6a413c3e0ea653474312e7f1e2deb29754f4e8e0ea1ee78af529e4d896e30"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "97949e655418fd08273fc6ebd8fa37ba48121beef48d9a630880b8803c7c1c13"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "3e3256867b72cef4935806caeaecfd5e4a1d16df4aaf7a6ce71ced65f400efe4"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "5b6d499e71e8f395f9ebf694c37e4840e4211dee311911fc5cc3302c23f89088"
+    },
+    {
+      "path": "experiments/paper_validation/energy_cache/1631254b9b1cb7bc3d6aa567939dcbfe9b4b7a90ce2e96ee626a4c39f74455c1/hourly.csv",
+      "sha256": "d9980b30117f670ecb325c72df83d63b527abf89f71b97e55b91a0874673f24f"
+    },
+    {
+      "path": "experiments/paper_validation/energy_cache/23bdcd67a259897c3edaa4177c9106fe8aff44912912664d4ab7191f2c112af8/hourly.csv",
+      "sha256": "568e2dc4e19abbac37b199a7f202a0a80346d88d3908823d0edad47d50c1cac2"
+    },
+    {
+      "path": "experiments/paper_validation/energy_cache/90e5ab32122e8f19d0538d26b357370c41c6fa67efe433a1306b597b2cee021f/hourly.csv",
+      "sha256": "47b9b2c9958c082b646dd429867fff7dfb2becfa51e606b828dd9975f51ab66e"
+    },
+    {
+      "path": "experiments/paper_validation/energy_cache/f003aeb2b3593b67d5f8d24db136027684206d329f2501811be813a0a10b183b/hourly.csv",
+      "sha256": "54b8b7b9ebdb373dd606134ed287ead8a37121a5f44a7ec03b0bde8da58295ac"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+      "sha256": "ffd0b37149882b42bf0b153f108531527c11c3f9228a98cdf93add7c3442c386"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "sha256": "008c49c63380a4b902e9f00bec50bbc924d4b3cc8cd06b9955e95a307a4ad4a3"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json",
+      "sha256": "c14c9ca02b84878728436fdf1ba596c093bc56e6288d964a8143c08a1ae79ece"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "sha256": "0d9c9ae846f0ee5345f35aa925d13b061da5cea180a29c7283d4ade6bf530dc8"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "b2285766623a950e2251ce6754b373344dd4c52a87c2f0b0cc15dec7aee22d34"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "b4aa31223a437ec1f299ddb5402355ee66defec426ddee954318883c358d7048"
+    },
+    {
+      "path": "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "7dc43d1b49e6293319937f4defc676b180e302d84ad383fcc795780ac00afccb"
+    },
+    {
+      "path": "experiments/v4/matrix/2193_19_54_128_409__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "0644821c9b52a60117f5f96f0b33e0df0513a15e721457fa02b0a3b9c98564b4"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "ff08d72fb5519daf40ab39cb554f7812de41e04000a9d5a993d943429120d5a5"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "d657881a9be571b871772a3bee3608fe7978e1206f8c1ed1a3ca72f13162c4a4"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C4_reused_evidence.json",
+      "sha256": "edb460e8f7d6be78393dcd7cf61204f532676fabd8dfbd37cb1435ccb2d1f8fa"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/L01.json",
+      "sha256": "ea19719fcfafe0bb2828a8434becbc6dd68b6a26c542119df99cef95d9fac576"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/L02.json",
+      "sha256": "4f539340e78be87ed4458c4ec68e5ac47204843fdbd46237d12b0b36333d4d1e"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/L01.json",
+      "sha256": "92cc4a387a6a15b173d65ebd2be233639113da33bc6815b4159e02bad580e5a8"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/L02.json",
+      "sha256": "e8a035b87d962c370b5ed70b35b1d0c7c7369f4bb0a9acc0146b42d1ced2888f"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/L01.json",
+      "sha256": "0683e9090eff3d508d5005ff3d2d0c347b0e4cf84e6cc4ea3f21f7b38e4c8cc2"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/L02.json",
+      "sha256": "1746746c8385de22b7ad3d3b92526fd478c1b57466d08339b513656b3e25a385"
+    },
+    {
+      "path": "results/paper_figures_v3/plot_data/Fig_28.json",
+      "sha256": "62c90ae9ac29bcf16424ee37c64fc5fc3edab410b03913e2c4a2c32c6a486c46"
+    },
+    {
+      "path": "results/paper_validation/compact/task_models.json",
+      "sha256": "58463fcfe427bf77fc22087ec7b976363e08aa6491d6ff74e032e13db190e787"
+    },
+    {
+      "path": "results/paper_validation/compact/task_sufficiency_cases.json",
+      "sha256": "6e9d96e5d5af8c592c5ad8f47e41d5f089aeea8545b94091a331d5db59f32886"
+    },
+    {
+      "path": "src/fur/simulation.py",
+      "sha256": "12cd3b868a60202d83c72a468ebc3a5d98bda8404f7c62e611af949be8faafa2"
+    },
+    {
+      "path": "src/fur_v3/simulation.py",
+      "sha256": "e7fcd749848e4b320d3441da924eb0fccac7ade0701a94081a44116720e5995a"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v4/main/Fig_28.png",
+    "figures/paper_v4/main/Fig_28.pdf",
+    "figures/paper_v4/main/Fig_28.svg",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_a.png",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_a.pdf",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_a.svg",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_b.png",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_b.pdf",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_b.svg",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_c.png",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_c.pdf",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_c.svg",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_d.png",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_d.pdf",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_d.svg",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_e.png",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_e.pdf",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_e.svg",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_f.png",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_f.pdf",
+    "figures/paper_v4/individual_panels/Fig_28/Fig_28_f.svg"
+  ],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Shared observation → stipulated physical alternatives",
+      "kind": "alternatives"
+    },
+    {
+      "letter": "b",
+      "title": "Actual controlled operating assumptions",
+      "kind": "operating"
+    },
+    {
+      "letter": "c",
+      "title": "Cooling / Building annual error (%)",
+      "kind": "dots"
+    },
+    {
+      "letter": "d",
+      "title": "Cooling / Zone annual NMAE (%)",
+      "kind": "dots"
+    },
+    {
+      "letter": "e",
+      "title": "identifiability_00 / mapped cooling discrepancy",
+      "kind": "spatial"
+    },
+    {
+      "letter": "f",
+      "title": "identifiability_01 / mapped cooling discrepancy",
+      "kind": "spatial"
+    }
+  ],
+  "source_protocol": "C4",
+  "case_selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "geometry_identity_mapping": {
+    "display_spaces": [],
+    "engineering_objects": "Exact IDs, geometry references and directed RDF edges are embedded in panel records; evaluation correspondences are separately identified."
+  }
+}

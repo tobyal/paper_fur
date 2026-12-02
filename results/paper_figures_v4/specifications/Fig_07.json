@@ -1,0 +1,348 @@
+{
+  "figure_id": "Fig_07",
+  "title": "Representative building models and experimental datasets",
+  "section": "Experimental design",
+  "experiment_id": "Dataset design",
+  "source_v2_figures": [
+    "D01",
+    "A01"
+  ],
+  "source_experiment": "Dataset design",
+  "panels": [
+    {
+      "kind": "facets",
+      "title": "Historical author models / 12 buildings",
+      "short_title": "Historical author models / 12 buildings",
+      "children": [
+        {
+          "kind": "geom3d",
+          "title": "Multi-storey context",
+          "path": "data/processed/1072_18_27_468_184/clean.geo",
+          "case_id": "1072_18_27_468_184",
+          "mode": "whole",
+          "caption": "Visibility cut at 47% of shown storey height; no geometry changes.",
+          "short_title": "Multi-storey context",
+          "explode": true
+        },
+        {
+          "kind": "geom2d",
+          "title": "Example storey",
+          "short_title": "Example storey",
+          "path": "data/processed/1072_18_27_468_184/clean.geo",
+          "z": 13.5
+        }
+      ],
+      "slot": [
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "facets",
+      "title": "Repeated grid: 4",
+      "short_title": "Repeated grid: 4",
+      "children": [
+        {
+          "kind": "geom2d",
+          "title": "z = 0 m",
+          "short_title": "z = 0 m",
+          "path": "data/paper_validation/independent/paper_test_00/clean.geo",
+          "z": 0.0
+        },
+        {
+          "kind": "geom2d",
+          "title": "z = 3.2 m",
+          "short_title": "z = 3.2 m",
+          "path": "data/paper_validation/independent/paper_test_00/clean.geo",
+          "z": 3.2
+        }
+      ],
+      "independent_width_mm": 180,
+      "display_pair_selection": "Adjacent saved storeys with maximum wall-line symmetric difference",
+      "pair_difference_length_m": 0.0,
+      "slot": [
+        1,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "facets",
+      "title": "Weak grid: 2",
+      "short_title": "Weak grid: 2",
+      "children": [
+        {
+          "kind": "geom2d",
+          "title": "z = 3.2 m",
+          "short_title": "z = 3.2 m",
+          "path": "data/paper_validation/independent/paper_test_10/clean.geo",
+          "z": 3.2
+        },
+        {
+          "kind": "geom2d",
+          "title": "z = 6.4 m",
+          "short_title": "z = 6.4 m",
+          "path": "data/paper_validation/independent/paper_test_10/clean.geo",
+          "z": 6.4
+        }
+      ],
+      "independent_width_mm": 180,
+      "display_pair_selection": "Adjacent saved storeys with maximum wall-line symmetric difference",
+      "pair_difference_length_m": 229.99999999999997,
+      "slot": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "facets",
+      "title": "Repeated corridor: 4",
+      "short_title": "Repeated corridor: 4",
+      "children": [
+        {
+          "kind": "geom2d",
+          "title": "z = 0 m",
+          "short_title": "z = 0 m",
+          "path": "data/paper_validation/independent/paper_test_04/clean.geo",
+          "z": 0.0
+        },
+        {
+          "kind": "geom2d",
+          "title": "z = 3.2 m",
+          "short_title": "z = 3.2 m",
+          "path": "data/paper_validation/independent/paper_test_04/clean.geo",
+          "z": 3.2
+        }
+      ],
+      "independent_width_mm": 180,
+      "display_pair_selection": "Adjacent saved storeys with maximum wall-line symmetric difference",
+      "pair_difference_length_m": 0.0,
+      "slot": [
+        2,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "facets",
+      "title": "Varying corridor: 2",
+      "short_title": "Varying corridor: 2",
+      "children": [
+        {
+          "kind": "geom2d",
+          "title": "z = 0 m",
+          "short_title": "z = 0 m",
+          "path": "data/paper_validation/independent/paper_test_08/clean.geo",
+          "z": 0.0
+        },
+        {
+          "kind": "geom2d",
+          "title": "z = 3.2 m",
+          "short_title": "z = 3.2 m",
+          "path": "data/paper_validation/independent/paper_test_08/clean.geo",
+          "z": 3.2
+        }
+      ],
+      "independent_width_mm": 180,
+      "display_pair_selection": "Adjacent saved storeys with maximum wall-line symmetric difference",
+      "pair_difference_length_m": 12.25,
+      "slot": [
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "facets",
+      "title": "Controlled ambiguity / 2 cases",
+      "short_title": "Controlled ambiguity / 2 cases",
+      "children": [
+        {
+          "kind": "geom2d",
+          "title": "Case 00",
+          "short_title": "Case 00",
+          "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+          "z": 0
+        },
+        {
+          "kind": "geom2d",
+          "title": "Case 01",
+          "short_title": "Case 01",
+          "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+          "z": 0
+        }
+      ],
+      "slot": [
+        0,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "geom3d",
+      "title": "public_02 / original visible geometry\n237 observed surfaces",
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "case_id": "public_02",
+      "mode": "whole",
+      "short_title": "Public 02",
+      "slot": [
+        3,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "geom3d",
+      "title": "public_04 / original visible geometry\n1569 observed surfaces",
+      "path": "experiments/paper_validation/public/public_04/original/observed.geo",
+      "case_id": "public_04",
+      "mode": "whole",
+      "short_title": "Public 04",
+      "slot": [
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "geom3d",
+      "title": "public_07 / original visible geometry\n1130 observed surfaces",
+      "path": "experiments/paper_validation/public/public_07/original/observed.geo",
+      "case_id": "public_07",
+      "mode": "whole",
+      "short_title": "Public 07",
+      "slot": [
+        3,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "geom3d",
+      "title": "public_10 / original visible geometry\n4018 observed surfaces",
+      "path": "experiments/paper_validation/public/public_10/original/observed.geo",
+      "case_id": "public_10",
+      "mode": "whole",
+      "short_title": "Public 10",
+      "slot": [
+        3,
+        3,
+        1,
+        1
+      ]
+    }
+  ],
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "1072_18_27_468_184",
+    "1082_33_71_166_497",
+    "1196_26_63_131_358",
+    "2156_9_60_64_259",
+    "2193_19_54_128_409",
+    "2594_20_46_115_328",
+    "4260_25_94_147_519",
+    "5273_26_87_753_219",
+    "5914_33_53_142_380",
+    "6630_24_60_119_332",
+    "7067_8_9_32_96",
+    "9878_25_52_122_368",
+    "paper_test_00",
+    "paper_test_01",
+    "paper_test_02",
+    "paper_test_03",
+    "paper_test_04",
+    "paper_test_05",
+    "paper_test_06",
+    "paper_test_07",
+    "paper_test_08",
+    "paper_test_09",
+    "paper_test_10",
+    "paper_test_11",
+    "identifiability_00",
+    "identifiability_01",
+    "public_02",
+    "public_04",
+    "public_07",
+    "public_10"
+  ],
+  "conditions": [],
+  "method_roles": [],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 30,
+  "effective_N": 30,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "configs/final_consolidation/core_inputs.json",
+    "configs/final_consolidation/protocol.json",
+    "data/ground_truth/1072_18_27_468_184/reference.json",
+    "data/paper_validation/independent/paper_test_00/clean.geo",
+    "data/paper_validation/independent/paper_test_00/reference.json",
+    "data/paper_validation/independent/paper_test_04/clean.geo",
+    "data/paper_validation/independent/paper_test_04/reference.json",
+    "data/paper_validation/independent/paper_test_08/clean.geo",
+    "data/paper_validation/independent/paper_test_08/reference.json",
+    "data/paper_validation/independent/paper_test_10/clean.geo",
+    "data/paper_validation/independent/paper_test_10/reference.json",
+    "data/processed/1072_18_27_468_184/clean.geo",
+    "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+    "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+    "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+    "experiments/paper_validation/public/public_02/original/observed.geo",
+    "experiments/paper_validation/public/public_04/original/observed.geo",
+    "experiments/paper_validation/public/public_07/original/observed.geo",
+    "experiments/paper_validation/public/public_10/original/observed.geo",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C5_application_audit.json",
+    "results/final_consolidation/C5_energy_execution.json",
+    "results/final_consolidation/C5_models.json",
+    "results/paper_figures_v1/manifest_parts/A01.json",
+    "results/paper_figures_v1/manifest_parts/D01.json",
+    "results/paper_figures_v1/plot_data/A01.json",
+    "results/paper_figures_v1/plot_data/D01.json",
+    "results/paper_figures_v1/plot_data/dataset_inventory.json",
+    "results/paper_figures_v2/plot_data/A01.json",
+    "results/paper_figures_v2/plot_data/D01.json",
+    "results/paper_validation/compact/e1_independent_cases.json"
+  ],
+  "caption": "Representative geometry from the experimental cohorts. The historical core comprises 12 buildings within the previously inspected author-model collection. The post-freeze generated cohort contains four repeated-grid, two weak-grid, four repeated-corridor and two locally varying corridor buildings. Two controlled ambiguity buildings and all four predeclared public models complete the 30-building cohort inventory shown here. Historical development and validation groups contain 44 and 13 buildings, respectively. Public physical storey counts remain unavailable; geometric elevation counts are not substituted for them. These are representative views, not 30 distinct rendered panels. Adjacent physical storeys are displayed for each generated family, exposing actual repetition or variation. The two ambiguity cases and all four public models remain visible. Development partitions are 44 training and 13 validation buildings; the historical core contains 12 buildings.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 4,
+  "height_mm": 220,
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Representative building models and experimental datasets",
+  "planned_sample_size": 30,
+  "effective_sample_size": 30,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_07.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Experimental design",
+  "scientific_question": "Representative building models and experimental datasets",
+  "rows": 4
+}

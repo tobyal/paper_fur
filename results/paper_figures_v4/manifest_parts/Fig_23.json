@@ -1,0 +1,178 @@
+{
+  "figure_id": "Fig_23",
+  "title": "Building-level and zone-level thermal-demand errors",
+  "section": "Results",
+  "experiment_id": "C3",
+  "source_v2_figures": [
+    "E03"
+  ],
+  "source_experiment": "C3",
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "1196_26_63_131_358",
+    "2193_19_54_128_409",
+    "5914_33_53_142_380"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [
+    "Reference",
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 3,
+  "effective_N": 3,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C3_energy_execution.json",
+    "results/paper_figures_v1/manifest_parts/E03.json",
+    "results/paper_figures_v1/plot_data/E03.json",
+    "results/paper_figures_v2/plot_data/E03.json"
+  ],
+  "caption": "Building-level annual relative error and common-reference-region annual NMAE for three buildings. H0/H3 measurements are averaged within each building before displaying building points and method macro means. Uniform/differential and heating/cooling panels retain common scale-specific limits. The 5% line applies only to building error, and the 10% line only to zone NMAE; both are study tolerances, not regulatory criteria. Differential-cooling means for Observed-Partial, CCR-Full and EGKR are respectively 1.12565%, 11.25136% and 0.32626% at building scale and 10.85360%, 19.59262% and 1.54540% at zone scale.",
+  "limitations": "Three independent C3 buildings; repeated H/regime/channel/scale records do not increase independent sample size. Simulated ideal-load thermal demand, not field electricity.",
+  "cols": 4,
+  "height_mm": 150,
+  "method_legend": [
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v4/build_all.py",
+  "figure_title": "Building-level and zone-level thermal-demand errors",
+  "planned_sample_size": 3,
+  "effective_sample_size": 3,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_23.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Building-level and zone-level thermal-demand errors",
+  "rows": 2,
+  "source_files": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C3_energy_execution.json",
+      "sha256": "16062a580ad3998c1997e3e10a8e6f0178856b3e373b00e2a23a55144618a0fd"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/E03.json",
+      "sha256": "98baacef45521c7f8af2af499d57c688c4c5510ef68e944bb503adf54300e2ad"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/E03.json",
+      "sha256": "96c404c11dbc274ab826095058c37835853f1d93dc38c5d691a048346f7533a5"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/E03.json",
+      "sha256": "a12f744d0d19ec1509413a9ac28f9b6db29f491159b8f81c23344e7fb95ba5d1"
+    },
+    {
+      "path": "results/paper_figures_v3/plot_data/Fig_23.json",
+      "sha256": "4558ca6979736e6cfe764ca700ec348b2ed0f7d3961fdbfa496805caa91f34a7"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v4/main/Fig_23.png",
+    "figures/paper_v4/main/Fig_23.pdf",
+    "figures/paper_v4/main/Fig_23.svg",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_a.png",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_a.pdf",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_a.svg",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_b.png",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_b.pdf",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_b.svg",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_c.png",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_c.pdf",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_c.svg",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_d.png",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_d.pdf",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_d.svg",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_e.png",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_e.pdf",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_e.svg",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_f.png",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_f.pdf",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_f.svg",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_g.png",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_g.pdf",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_g.svg",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_h.png",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_h.pdf",
+    "figures/paper_v4/individual_panels/Fig_23/Fig_23_h.svg"
+  ],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Uniform / heating / 3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "b",
+      "title": "Uniform / cooling / 3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "c",
+      "title": "Differential / heating / 3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "d",
+      "title": "Differential / cooling / 3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "e",
+      "title": "Uniform / heating / 3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "f",
+      "title": "Uniform / cooling / 3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "g",
+      "title": "Differential / heating / 3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "h",
+      "title": "Differential / cooling / 3 building means",
+      "kind": "dots"
+    }
+  ],
+  "source_protocol": "C3",
+  "case_selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "geometry_identity_mapping": {
+    "display_spaces": [],
+    "engineering_objects": "Exact IDs, geometry references and directed RDF edges are embedded in panel records; evaluation correspondences are separately identified."
+  }
+}

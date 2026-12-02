@@ -1,0 +1,1057 @@
+{
+  "figure_id": "Fig_19",
+  "title": "Executable engineering knowledge queries and relation-based consistency verification",
+  "section": "Results",
+  "experiment_id": "C1 / C2 / C3",
+  "source_v2_figures": [
+    "K04",
+    "K05"
+  ],
+  "source_experiment": "C1 / C2 / C3",
+  "panels": [
+    {
+      "kind": "graph",
+      "title": "Q1 / Accepted wall → actual decision evidence",
+      "graph": {
+        "nodes": [
+          {
+            "id": "actual:02343179b7ccaa33287c3a35",
+            "kind": "EvidenceAssertion",
+            "state": "Supported",
+            "candidateSourceFamilies": [
+              "opening_host"
+            ],
+            "evidenceRole": "A",
+            "evidenceType": "EvidenceAssertion",
+            "exactOriginalObservationAssociation": "unknown: original feature generation did not persist full source IDs",
+            "frozenFeatures": {
+              "axis_alignment": 1.0,
+              "ccr_boundary": 0.0,
+              "ccr_reliability": 1.0,
+              "ceiling_seam": 0.0,
+              "continuation": 0.0,
+              "dual_seam": 0.0,
+              "endpoint_support": 0.0,
+              "floor_seam": 0.0,
+              "layout_similarity": 0.9853451797385622,
+              "log_length": 0.641853886172394,
+              "opening_support": 1.0,
+              "potential_split": 0.0,
+              "relative_length": 0.016226925490875233,
+              "repetition": 0.0
+            },
+            "probability": 0.9999999999972802,
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cactual%3A02343179b7ccaa33287c3a35"
+          },
+          {
+            "id": "wall:02343179b7ccaa33287c3a35",
+            "kind": "KnowledgeAssertion",
+            "state": "Supported",
+            "evidenceType": "WallExistenceAssertion",
+            "existenceState": "AcceptedForReconstruction",
+            "geometryRef": "wall:02343179b7ccaa33287c3a35@3a6c128fd1c67833f288c46c50a0f39db2697ab9c4367895c9a138829bbbc009",
+            "geometryVersion": "3a6c128fd1c67833f288c46c50a0f39db2697ab9c4367895c9a138829bbbc009",
+            "notIndependentPhysicalProof": true,
+            "physicalComponent": false,
+            "selectedInCurrentModel": true,
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A02343179b7ccaa33287c3a35"
+          }
+        ],
+        "edges": [
+          {
+            "source": "wall:02343179b7ccaa33287c3a35",
+            "relation": "dependsOn",
+            "target": "actual:02343179b7ccaa33287c3a35"
+          },
+          {
+            "source": "wall:02343179b7ccaa33287c3a35",
+            "relation": "usedByDecision",
+            "target": "actual:02343179b7ccaa33287c3a35"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true,
+        "connected": true,
+        "omitted_unreachable_seeds": [],
+        "layout": "Graphviz dot; each identity appears once"
+      },
+      "short_title": "Q1 / accepted wall and decision",
+      "display_graph_layout": {
+        "kind": "semantic role columns; explicit real RDF predicates",
+        "positions": {
+          "actual:02343179b7ccaa33287c3a35": [
+            0.0,
+            0.5
+          ],
+          "wall:02343179b7ccaa33287c3a35": [
+            1.0,
+            0.5
+          ]
+        }
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "graph",
+      "title": "Q2 / Architectural space → physical boundary",
+      "graph": {
+        "nodes": [
+          {
+            "id": "architectural:v3_0_13_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "entityType": "ArchitecturalSpace",
+            "geometryRef": "architectural:v3_0_13_0@04c0aa020acf7f6fa637d7fe6791984c691d669fec9ec1768f143a2cff16d8e9",
+            "geometryVersion": "04c0aa020acf7f6fa637d7fe6791984c691d669fec9ec1768f143a2cff16d8e9",
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0"
+          },
+          {
+            "id": "face:v3_candidate_1",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Face",
+            "geometryRef": "face:v3_candidate_1@f683028cf516104730b0a12c3e601d69024ba20b0bd756824146ba2d9374d8ec",
+            "geometryVersion": "f683028cf516104730b0a12c3e601d69024ba20b0bd756824146ba2d9374d8ec",
+            "originalId": "v3_candidate_1",
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cface%3Av3_candidate_1"
+          }
+        ],
+        "edges": [
+          {
+            "source": "architectural:v3_0_13_0",
+            "relation": "boundedByPhysical",
+            "target": "face:v3_candidate_1"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true,
+        "connected": true,
+        "omitted_unreachable_seeds": [],
+        "layout": "Graphviz dot; each identity appears once"
+      },
+      "short_title": "Q2 / space and physical boundary",
+      "display_graph_layout": {
+        "kind": "semantic role columns; explicit real RDF predicates",
+        "positions": {
+          "face:v3_candidate_1": [
+            0.0,
+            0.5
+          ],
+          "architectural:v3_0_13_0": [
+            1.0,
+            0.5
+          ]
+        }
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "graph",
+      "title": "Q3 / Thermal boundary → shared interface",
+      "graph": {
+        "nodes": [
+          {
+            "id": "engineering:Boundary_0fb154cba7f6d2ff82f9",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_0fb154cba7f6d2ff82f9@9c7f71015e897904c7cb4befb40f0e6311cfa140f226629685637b1875dbb748",
+            "geometryVersion": "9c7f71015e897904c7cb4befb40f0e6311cfa140f226629685637b1875dbb748",
+            "originalId": "Boundary_0fb154cba7f6d2ff82f9",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_0fb154cba7f6d2ff82f9",
+                "target": "v3_3_25_0"
+              },
+              {
+                "area": 97.2,
+                "relation": "correspondsTo",
+                "source": "Boundary_0fb154cba7f6d2ff82f9",
+                "target": "element:surface_100"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_0fb154cba7f6d2ff82f9",
+                "target": "Interface_afad10432f1783b5acf9"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_0fb154cba7f6d2ff82f9"
+          },
+          {
+            "id": "engineering:Interface_afad10432f1783b5acf9",
+            "kind": "Entity",
+            "state": "Inferred",
+            "acquisitionState": "Computed",
+            "decisionState": "Committed",
+            "engineeringState": "GeometricallyValidated",
+            "engineeringType": "SharedInterface",
+            "geometryRef": "engineering:Interface_afad10432f1783b5acf9@2189c02cf2b578a8ac22f4ce0e07aff80fef05d2e964f6681ff80669738d6b2d",
+            "geometryVersion": "2189c02cf2b578a8ac22f4ce0e07aff80fef05d2e964f6681ff80669738d6b2d",
+            "originalId": "Interface_afad10432f1783b5acf9",
+            "relationAttributes": [
+              {
+                "relation": "connects",
+                "source": "Interface_afad10432f1783b5acf9",
+                "target": "v3_3_25_0"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AInterface_afad10432f1783b5acf9"
+          },
+          {
+            "id": "engineering:v3_3_25_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:v3_3_25_0@bfb1bf09e84ddc6df9f238868788c522890cd472c7aa163bdfb2d9d1adb33fa4",
+            "geometryVersion": "bfb1bf09e84ddc6df9f238868788c522890cd472c7aa163bdfb2d9d1adb33fa4",
+            "originalId": "v3_3_25_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "v3_3_25_0",
+                "target": "storey_3"
+              },
+              {
+                "area": 311.0400000000004,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_3_25_0",
+                "target": "v3_2_34_0"
+              },
+              {
+                "area": 32.39999999999998,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_3_25_0",
+                "target": "v3_3_0_0"
+              },
+              {
+                "area": 311.0400000000004,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_3_25_0",
+                "target": "v3_4_21_0"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_25_0"
+          }
+        ],
+        "edges": [
+          {
+            "source": "engineering:Boundary_0fb154cba7f6d2ff82f9",
+            "relation": "bounds",
+            "target": "engineering:v3_3_25_0"
+          },
+          {
+            "source": "engineering:Boundary_0fb154cba7f6d2ff82f9",
+            "relation": "dependsOn",
+            "target": "engineering:Interface_afad10432f1783b5acf9"
+          },
+          {
+            "source": "engineering:Boundary_0fb154cba7f6d2ff82f9",
+            "relation": "dependsOn",
+            "target": "engineering:v3_3_25_0"
+          },
+          {
+            "source": "engineering:Boundary_0fb154cba7f6d2ff82f9",
+            "relation": "derivedFrom",
+            "target": "engineering:Interface_afad10432f1783b5acf9"
+          },
+          {
+            "source": "engineering:Interface_afad10432f1783b5acf9",
+            "relation": "connects",
+            "target": "engineering:v3_3_25_0"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true,
+        "connected": true,
+        "omitted_unreachable_seeds": [],
+        "layout": "Graphviz dot; each identity appears once"
+      },
+      "short_title": "Q3 / boundary and interface",
+      "display_graph_layout": {
+        "kind": "semantic role columns; explicit real RDF predicates",
+        "positions": {
+          "engineering:Boundary_0fb154cba7f6d2ff82f9": [
+            0.0,
+            0.75
+          ],
+          "engineering:v3_3_25_0": [
+            0.0,
+            0.25
+          ],
+          "engineering:Interface_afad10432f1783b5acf9": [
+            1.0,
+            0.5
+          ]
+        }
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "graph",
+      "title": "Q4 / Engineering goal → dependency path",
+      "graph": {
+        "nodes": [
+          {
+            "id": "architectural:v3_0_13_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "entityType": "ArchitecturalSpace",
+            "geometryRef": "architectural:v3_0_13_0@04c0aa020acf7f6fa637d7fe6791984c691d669fec9ec1768f143a2cff16d8e9",
+            "geometryVersion": "04c0aa020acf7f6fa637d7fe6791984c691d669fec9ec1768f143a2cff16d8e9",
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0"
+          },
+          {
+            "id": "engineering:v3_0_13_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:v3_0_13_0@cf76e31744a455e61f5bec7ab54c0bb9f1d238dd5d0f2cf33db78325c1f76d48",
+            "geometryVersion": "cf76e31744a455e61f5bec7ab54c0bb9f1d238dd5d0f2cf33db78325c1f76d48",
+            "originalId": "v3_0_13_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "v3_0_13_0",
+                "target": "storey_0"
+              },
+              {
+                "area": 105.30000000000003,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_0_13_0",
+                "target": "v3_0_14_0"
+              },
+              {
+                "area": 64.80000000000003,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_0_13_0",
+                "target": "v3_0_3_0"
+              },
+              {
+                "area": 311.0400000000004,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_0_13_0",
+                "target": "v3_1_13_0"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_0_13_0"
+          },
+          {
+            "id": "task:annual_cooling",
+            "kind": "KnowledgeGoal",
+            "state": "Unresolved",
+            "evidenceRole": "C",
+            "scope": "whole-building dependency, not individual-wall thermal sensitivity",
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Ctask%3Aannual_cooling"
+          },
+          {
+            "id": "wall:2984a2d210acf3fbb2885432",
+            "kind": "KnowledgeAssertion",
+            "state": "Supported",
+            "evidenceType": "WallExistenceAssertion",
+            "existenceState": "AcceptedForReconstruction",
+            "geometryRef": "wall:2984a2d210acf3fbb2885432@2514dabe93fc30015da0a7a6c8620b2a7bb72804aee17f0d3149dcfa588d403b",
+            "geometryVersion": "2514dabe93fc30015da0a7a6c8620b2a7bb72804aee17f0d3149dcfa588d403b",
+            "notIndependentPhysicalProof": true,
+            "physicalComponent": false,
+            "selectedInCurrentModel": true,
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A2984a2d210acf3fbb2885432"
+          }
+        ],
+        "edges": [
+          {
+            "source": "architectural:v3_0_13_0",
+            "relation": "dependsOn",
+            "target": "wall:2984a2d210acf3fbb2885432"
+          },
+          {
+            "source": "engineering:v3_0_13_0",
+            "relation": "dependsOn",
+            "target": "architectural:v3_0_13_0"
+          },
+          {
+            "source": "task:annual_cooling",
+            "relation": "dependsOn",
+            "target": "engineering:v3_0_13_0"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true,
+        "connected": true,
+        "omitted_unreachable_seeds": [],
+        "layout": "Graphviz dot; each identity appears once"
+      },
+      "short_title": "Q4 / task dependencies",
+      "positions": {
+        "architectural:v3_0_13_0": [
+          0,
+          0.8
+        ],
+        "engineering:v3_0_13_0": [
+          1,
+          0.8
+        ],
+        "task:annual_cooling": [
+          1,
+          0.15
+        ],
+        "wall:2984a2d210acf3fbb2885432": [
+          0,
+          0.15
+        ]
+      },
+      "display_graph_layout": {
+        "kind": "semantic role columns; explicit real RDF predicates",
+        "positions": {
+          "wall:2984a2d210acf3fbb2885432": [
+            0.05,
+            0.05
+          ],
+          "architectural:v3_0_13_0": [
+            0.05,
+            0.85
+          ],
+          "engineering:v3_0_13_0": [
+            0.95,
+            0.85
+          ],
+          "task:annual_cooling": [
+            0.95,
+            0.05
+          ]
+        }
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "facets",
+      "title": "Geometry resolved from query results",
+      "short_title": "Geometry resolved from query results",
+      "children": [
+        {
+          "kind": "surface",
+          "title": "Q1 resolved objects",
+          "faces": [
+            {
+              "id": "wall:02343179b7ccaa33287c3a35",
+              "display_index": 2,
+              "category": 0,
+              "vertices": [
+                [
+                  36.0,
+                  36.1,
+                  18.0
+                ],
+                [
+                  36.0,
+                  37.0,
+                  18.0
+                ],
+                [
+                  36.0,
+                  37.0,
+                  22.5
+                ],
+                [
+                  36.0,
+                  36.1,
+                  22.5
+                ]
+              ],
+              "holes": {},
+              "normal": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "mode": "component",
+          "roof_off": false,
+          "short_title": "Q1 resolved objects"
+        },
+        {
+          "kind": "surface",
+          "title": "Q2 resolved objects",
+          "faces": [
+            {
+              "id": "face:v3_candidate_1",
+              "display_index": 2,
+              "category": 0,
+              "vertices": [
+                [
+                  70.2,
+                  28.8,
+                  0.0
+                ],
+                [
+                  70.3,
+                  28.8,
+                  0.0
+                ],
+                [
+                  70.3,
+                  28.8,
+                  4.5
+                ],
+                [
+                  70.2,
+                  28.8,
+                  4.5
+                ]
+              ],
+              "holes": {},
+              "normal": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "mode": "component",
+          "roof_off": false,
+          "short_title": "Q2 resolved objects"
+        },
+        {
+          "kind": "surface",
+          "title": "Q3 resolved objects",
+          "faces": [
+            {
+              "id": "engineering:Boundary_0fb154cba7f6d2ff82f9",
+              "display_index": 1,
+              "category": 0,
+              "vertices": [
+                [
+                  79.2,
+                  43.2,
+                  13.5
+                ],
+                [
+                  57.6,
+                  43.2,
+                  13.5
+                ],
+                [
+                  57.6,
+                  43.2,
+                  18.0
+                ],
+                [
+                  79.2,
+                  43.2,
+                  18.0
+                ]
+              ],
+              "holes": {},
+              "normal": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "mode": "component",
+          "roof_off": false,
+          "short_title": "Q3 resolved objects"
+        },
+        {
+          "kind": "surface",
+          "title": "Q4 resolved objects",
+          "faces": [
+            {
+              "id": "wall:2984a2d210acf3fbb2885432",
+              "display_index": 4,
+              "category": 0,
+              "vertices": [
+                [
+                  71.2,
+                  28.8,
+                  0.0
+                ],
+                [
+                  73.8,
+                  28.8,
+                  0.0
+                ],
+                [
+                  73.8,
+                  28.8,
+                  4.5
+                ],
+                [
+                  71.2,
+                  28.8,
+                  4.5
+                ]
+              ],
+              "holes": {},
+              "normal": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "mode": "component",
+          "roof_off": false,
+          "short_title": "Q4 resolved objects"
+        }
+      ],
+      "facet_cols": 4,
+      "slot": [
+        2,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "surface",
+      "title": "Exact hostedBy intervention objects",
+      "short_title": "Exact hostedBy intervention objects",
+      "faces": [
+        {
+          "id": "engineering:Window_00bd4d705d7b5c6907ae",
+          "display_index": 1,
+          "category": 1,
+          "vertices": [
+            [
+              14.66,
+              50.4,
+              18.1
+            ],
+            [
+              21.34,
+              50.4,
+              18.1
+            ],
+            [
+              21.34,
+              50.4,
+              21.6
+            ],
+            [
+              14.66,
+              50.4,
+              21.6
+            ]
+          ],
+          "holes": {},
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "engineering:Boundary_e01a6fe768ee5c6f7dbc",
+          "display_index": 2,
+          "category": 0,
+          "vertices": [
+            [
+              0.0,
+              50.4,
+              18.0
+            ],
+            [
+              26.352,
+              50.4,
+              18.0
+            ],
+            [
+              26.352,
+              50.4,
+              22.5
+            ],
+            [
+              0.0,
+              50.4,
+              22.5
+            ]
+          ],
+          "holes": {},
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "mode": "component",
+      "roof_off": false,
+      "slot": [
+        3,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "operation",
+      "title": "Actual hostedBy deletion and restoration",
+      "short_title": "Actual hostedBy deletion and restoration",
+      "record": {
+        "relation": "hostedBy",
+        "deleted": [
+          "engineering:Window_00bd4d705d7b5c6907ae",
+          "hostedBy",
+          "engineering:Boundary_e01a6fe768ee5c6f7dbc"
+        ],
+        "actual_failure": true,
+        "error": "ValueError('KG window requires one boundary host: Window_00bd4d705d7b5c6907ae')",
+        "restored_idf_equal": true,
+        "graph": {
+          "nodes": [
+            {
+              "id": "engineering:Boundary_e01a6fe768ee5c6f7dbc",
+              "kind": "Entity",
+              "state": "Inferred",
+              "engineeringType": "Boundary",
+              "geometryRef": "engineering:Boundary_e01a6fe768ee5c6f7dbc@0191635908555214e1468906f5933ec88c4b6c42476b75303fc927019feab351",
+              "geometryVersion": "0191635908555214e1468906f5933ec88c4b6c42476b75303fc927019feab351",
+              "originalId": "Boundary_e01a6fe768ee5c6f7dbc",
+              "relationAttributes": [
+                {
+                  "relation": "bounds",
+                  "source": "Boundary_e01a6fe768ee5c6f7dbc",
+                  "target": "v3_4_0_0"
+                },
+                {
+                  "area": 118.584,
+                  "relation": "correspondsTo",
+                  "source": "Boundary_e01a6fe768ee5c6f7dbc",
+                  "target": "element:surface_87"
+                },
+                {
+                  "relation": "derivedFrom",
+                  "source": "Boundary_e01a6fe768ee5c6f7dbc",
+                  "target": "Interface_38e61ebfb1eda317f328"
+                }
+              ],
+              "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_e01a6fe768ee5c6f7dbc"
+            },
+            {
+              "id": "engineering:Window_00bd4d705d7b5c6907ae",
+              "kind": "Entity",
+              "state": "Inferred",
+              "engineeringType": "Window",
+              "geometryRef": "engineering:Window_00bd4d705d7b5c6907ae@f3d17d40868653cfe700d08993765a8bdbc1ab836a66d35f477316e240d974ae",
+              "geometryVersion": "f3d17d40868653cfe700d08993765a8bdbc1ab836a66d35f477316e240d974ae",
+              "originalId": "Window_00bd4d705d7b5c6907ae",
+              "relationAttributes": [
+                {
+                  "relation": "hostedBy",
+                  "source": "Window_00bd4d705d7b5c6907ae",
+                  "target": "Boundary_e01a6fe768ee5c6f7dbc"
+                },
+                {
+                  "relation": "derivedFrom",
+                  "source": "Window_00bd4d705d7b5c6907ae",
+                  "target": "element:surface_393"
+                }
+              ],
+              "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AWindow_00bd4d705d7b5c6907ae"
+            }
+          ],
+          "edges": [
+            {
+              "source": "engineering:Window_00bd4d705d7b5c6907ae",
+              "relation": "hostedBy",
+              "target": "engineering:Boundary_e01a6fe768ee5c6f7dbc"
+            }
+          ],
+          "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+          "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+          "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+          "rdf_verified": true,
+          "connected": true,
+          "omitted_unreachable_seeds": [],
+          "layout": "Graphviz dot; each identity appears once"
+        },
+        "faces": [
+          {
+            "id": "engineering:Window_00bd4d705d7b5c6907ae",
+            "display_index": 1,
+            "category": 1,
+            "vertices": [
+              [
+                14.66,
+                50.4,
+                18.1
+              ],
+              [
+                21.34,
+                50.4,
+                18.1
+              ],
+              [
+                21.34,
+                50.4,
+                21.6
+              ],
+              [
+                14.66,
+                50.4,
+                21.6
+              ]
+            ],
+            "holes": {},
+            "normal": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "engineering:Boundary_e01a6fe768ee5c6f7dbc",
+            "display_index": 2,
+            "category": 0,
+            "vertices": [
+              [
+                0.0,
+                50.4,
+                18.0
+              ],
+              [
+                26.352,
+                50.4,
+                18.0
+              ],
+              [
+                26.352,
+                50.4,
+                22.5
+              ],
+              [
+                0.0,
+                50.4,
+                22.5
+              ]
+            ],
+            "holes": {},
+            "normal": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "geometries": {
+          "engineering:Window_00bd4d705d7b5c6907ae": {
+            "name": "Window_00bd4d705d7b5c6907ae",
+            "surface": "Boundary_e01a6fe768ee5c6f7dbc",
+            "vertices": [
+              [
+                14.66,
+                50.4,
+                18.1
+              ],
+              [
+                21.34,
+                50.4,
+                18.1
+              ],
+              [
+                21.34,
+                50.4,
+                21.6
+              ],
+              [
+                14.66,
+                50.4,
+                21.6
+              ]
+            ],
+            "outside_object": ""
+          },
+          "engineering:Boundary_e01a6fe768ee5c6f7dbc": {
+            "name": "Boundary_e01a6fe768ee5c6f7dbc",
+            "zone": "v3_4_0_0",
+            "vertices": [
+              [
+                0.0,
+                50.4,
+                18.0
+              ],
+              [
+                26.352,
+                50.4,
+                18.0
+              ],
+              [
+                26.352,
+                50.4,
+                22.5
+              ],
+              [
+                0.0,
+                50.4,
+                22.5
+              ]
+            ],
+            "outside": "Outdoors",
+            "outside_object": "",
+            "derived_from": "Interface_38e61ebfb1eda317f328",
+            "surface_type": "Wall"
+          }
+        }
+      },
+      "slot": [
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "values",
+      "title": "Saved checks across the fixed cohorts",
+      "short_title": "Saved checks across the fixed cohorts",
+      "rows": [
+        [
+          "Architecture/face/adjacency audits",
+          "46 / 46 inputs"
+        ],
+        [
+          "Boundary/host/interface audits",
+          "46 / 46 inputs"
+        ],
+        [
+          "Equivalent exported IDFs",
+          "12 / 12 pairs"
+        ],
+        [
+          "hostedBy / bounds / pairedWith",
+          "3 / 3 each"
+        ],
+        [
+          "Recorded rejection + restoration",
+          "9 / 9 operations"
+        ]
+      ],
+      "key_wrap": 60,
+      "slot": [
+        4,
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "1072_18_27_468_184",
+    "1082_33_71_166_497",
+    "1196_26_63_131_358",
+    "2156_9_60_64_259",
+    "2193_19_54_128_409",
+    "2594_20_46_115_328",
+    "4260_25_94_147_519",
+    "5273_26_87_753_219",
+    "5914_33_53_142_380",
+    "6630_24_60_119_332",
+    "7067_8_9_32_96",
+    "9878_25_52_122_368"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 46,
+  "effective_N": {
+    "equivalence_inputs": 46,
+    "interventions": 9,
+    "IDF_equal": 12
+  },
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C2_knowledge_checks.json",
+    "results/final_consolidation/C3_IDF_equivalence.json",
+    "results/final_consolidation/C3_local_knowledge_performance_traces.json",
+    "results/paper_figures_v1/manifest_parts/K04.json",
+    "results/paper_figures_v1/plot_data/K04.json",
+    "results/paper_figures_v2/plot_data/K04.json",
+    "results/paper_figures_v3/extracted/Fig_19_equivalence_46.csv"
+  ],
+  "caption": "Executable engineering knowledge queries and consistency verification. Q1–Q4 use actual stored query returns to connect accepted-wall decisions, architectural boundaries, shared interfaces and engineering goals; geometry is resolved through the corresponding registry rather than asserted to be contained in every SPARQL result. All 46 C1 inputs pass the saved architecture, physical-face, adjacency, geometry, semantic and RDF-readback equivalence checks. Across three buildings and three necessary relation types, all nine deletions are rejected and all nine restorations reproduce the original IDF. Twelve common historical IDFs also match Full-V4. Complete original/deleted/restored relation views and exact returned geometries accompany the figure. Query-resolved geometry occupies a separate panel and never covers task nodes. The main intervention follows the exact recorded Window_00bd4d705d7b5c6907ae and Boundary_e01a6fe768ee5c6f7dbc hostedBy relation: original, deletion, recorded conversion rejection, restoration and identical IDF. The companion boards expose all three necessary-relation operations.",
+  "limitations": "A is saved decision evidence, B is post-hoc verification, and C is engineering dependency. Graph size is not a quality metric.",
+  "cols": 2,
+  "height_mm": 235,
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Executable engineering knowledge queries and relation-based consistency verification",
+  "planned_sample_size": 46,
+  "effective_sample_size": {
+    "equivalence_inputs": 46,
+    "interventions": 9,
+    "IDF_equal": 12
+  },
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_19.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Executable engineering knowledge queries and relation-based consistency verification",
+  "rows": 5,
+  "height_ratios": [
+    1,
+    1,
+    0.8,
+    0.9,
+    0.65
+  ]
+}

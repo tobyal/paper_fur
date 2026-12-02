@@ -1,0 +1,246 @@
+{
+  "figure_id": "Fig_27",
+  "title": "Changes in engineering task sufficiency after structural knowledge reconstruction",
+  "section": "Results",
+  "experiment_id": "C3",
+  "source_v2_figures": [
+    "S02"
+  ],
+  "source_experiment": "C3",
+  "panels": [
+    {
+      "kind": "transition",
+      "title": "CCR-Full → Integrated\n48 = 3 buildings × 2 H × 2 regimes × 2 channels × 2 scales",
+      "counts": [
+        32,
+        16,
+        0,
+        0
+      ],
+      "short_title": "CCR-Full → EGKR"
+    },
+    {
+      "kind": "transition",
+      "title": "Observed-Partial → Integrated\n48 = 3 buildings × 2 H × 2 regimes × 2 channels × 2 scales",
+      "counts": [
+        4,
+        44,
+        0,
+        0
+      ],
+      "short_title": "Observed-Partial → EGKR"
+    },
+    {
+      "kind": "strata",
+      "title": "CCR-Full / metric",
+      "short_title": "CCR-Full / metric",
+      "rows": [
+        {
+          "label": "Building",
+          "counts": [
+            12,
+            12,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Zone",
+          "counts": [
+            20,
+            4,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strata",
+      "title": "Observed-Partial / metric",
+      "short_title": "Observed-Partial / metric",
+      "rows": [
+        {
+          "label": "Building",
+          "counts": [
+            0,
+            24,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Zone",
+          "counts": [
+            4,
+            20,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strata",
+      "title": "CCR-Full / channel",
+      "short_title": "CCR-Full / channel",
+      "rows": [
+        {
+          "label": "Heating",
+          "counts": [
+            12,
+            12,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Cooling",
+          "counts": [
+            20,
+            4,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strata",
+      "title": "Observed-Partial / channel",
+      "short_title": "Observed-Partial / channel",
+      "rows": [
+        {
+          "label": "Heating",
+          "counts": [
+            0,
+            24,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Cooling",
+          "counts": [
+            4,
+            20,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strata",
+      "title": "CCR-Full / regime",
+      "short_title": "CCR-Full / regime",
+      "rows": [
+        {
+          "label": "Uniform",
+          "counts": [
+            16,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Differential",
+          "counts": [
+            16,
+            8,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strata",
+      "title": "Observed-Partial / regime",
+      "short_title": "Observed-Partial / regime",
+      "rows": [
+        {
+          "label": "Uniform",
+          "counts": [
+            2,
+            22,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Differential",
+          "counts": [
+            2,
+            22,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "selection_rule": "Quantitative cohorts remain complete and unchanged. Qualitative choices and alternatives are audited in case_selection/review.json.",
+  "case_ids": [
+    "1196_26_63_131_358",
+    "2193_19_54_128_409",
+    "5914_33_53_142_380"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [
+    "Reference",
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 48,
+  "effective_N": {
+    "repeated_task_records_per_baseline": 48,
+    "independent_buildings": 3
+  },
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C3_transitions.csv",
+    "results/paper_figures_v1/manifest_parts/S02.json",
+    "results/paper_figures_v1/plot_data/S02.json",
+    "results/paper_figures_v2/plot_data/S02.json"
+  ],
+  "caption": "Recorded changes in task sufficiency from each baseline to EGKR. Each baseline has 48 repeated task records: three buildings × two information conditions × two regimes × two channels × two evaluation scales. CCR-Full has 32 insufficient-to-sufficient and 16 sufficient-to-sufficient transitions; Observed-Partial has four and 44, respectively. The other two transition types are zero for both baselines. Common count axes and complete H0/H3-stratified counts retain the denominator. Matrix labels use U/D for uniform/differential, H/C for heating/cooling and B/Z for building/zone; each row contains three building records. The four observed-baseline improvements concern zone-level cooling; 48 is not the number of independent buildings. Stratified views separate evaluation scale, load channel and operating regime; each stratum has 24 repeated records. All four observed-only improvements occur in zone cooling. Zero I→I and S→I outcomes remain recorded, and the full 16-stratum matrices are supplied in an auxiliary board.",
+  "limitations": "Three independent C3 buildings; repeated H/regime/channel/scale records do not increase independent sample size. Simulated ideal-load thermal demand, not field electricity.",
+  "cols": 2,
+  "height_mm": 235,
+  "source_commit": "76062d500d56a12fef618b9e85ad53db7ad9858a",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Changes in engineering task sufficiency after structural knowledge reconstruction",
+  "planned_sample_size": 48,
+  "effective_sample_size": {
+    "repeated_task_records_per_baseline": 48,
+    "independent_buildings": 3
+  },
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_27.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Changes in engineering task sufficiency after structural knowledge reconstruction",
+  "rows": 4
+}
