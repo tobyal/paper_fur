@@ -1,0 +1,802 @@
+{
+  "figure_id": "Fig_23",
+  "title": "Building-level and zone-level thermal-demand errors",
+  "section": "Results",
+  "experiment_id": "C3",
+  "source_v2_figures": [
+    "E03"
+  ],
+  "source_experiment": "C3",
+  "panels": [
+    {
+      "kind": "dots",
+      "title": "Uniform /\nheating /\n3 building means",
+      "labels": [
+        "Building"
+      ],
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "y": [
+            0.31783642330775413
+          ],
+          "points": [
+            [
+              0.16364389991618145,
+              0.076456579964766,
+              0.7134087900423149
+            ]
+          ]
+        },
+        {
+          "name": "CCR-Full",
+          "y": [
+            3.338738913158784
+          ],
+          "points": [
+            [
+              7.782854052867244,
+              1.6800828541002881,
+              0.553279832508819
+            ]
+          ]
+        },
+        {
+          "name": "Integrated-EGKR",
+          "y": [
+            0.17686647360955252
+          ],
+          "points": [
+            [
+              0.08586856063379228,
+              0.05192279770285946,
+              0.3928080624920057
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Building error (%)",
+      "hline": [
+        5
+      ],
+      "ylim": [
+        -0.4,
+        28.007511976669107
+      ],
+      "short_title": "Uniform /\nheating /\n3 building means",
+      "legend": false
+    },
+    {
+      "kind": "dots",
+      "title": "Uniform /\ncooling /\n3 building means",
+      "labels": [
+        "Building"
+      ],
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "y": [
+            0.3554887375346744
+          ],
+          "points": [
+            [
+              0.37511341089617334,
+              0.4460967160990443,
+              0.24525608560880546
+            ]
+          ]
+        },
+        {
+          "name": "CCR-Full",
+          "y": [
+            9.587114187048309
+          ],
+          "points": [
+            [
+              6.892991755866848,
+              21.63132156473216,
+              0.2370292405459144
+            ]
+          ]
+        },
+        {
+          "name": "Integrated-EGKR",
+          "y": [
+            0.1722669927287804
+          ],
+          "points": [
+            [
+              0.13200592972890607,
+              0.05814460882758195,
+              0.3266504396298532
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Building error (%)",
+      "hline": [
+        5
+      ],
+      "ylim": [
+        -0.4,
+        28.007511976669107
+      ],
+      "short_title": "Uniform /\ncooling /\n3 building means",
+      "legend": false
+    },
+    {
+      "kind": "dots",
+      "title": "Differential /\nheating /\n3 building means",
+      "labels": [
+        "Building"
+      ],
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "y": [
+            0.6947987679145685
+          ],
+          "points": [
+            [
+              0.38661091686944005,
+              0.10041778781424114,
+              1.5973675990600245
+            ]
+          ]
+        },
+        {
+          "name": "CCR-Full",
+          "y": [
+            3.3368555404358466
+          ],
+          "points": [
+            [
+              8.152701133529975,
+              0.48297261278982123,
+              1.3748928749877427
+            ]
+          ]
+        },
+        {
+          "name": "Integrated-EGKR",
+          "y": [
+            0.2554320582460195
+          ],
+          "points": [
+            [
+              0.19638248004025366,
+              0.03794108823802467,
+              0.5319726064597802
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Building error (%)",
+      "hline": [
+        5
+      ],
+      "ylim": [
+        -0.4,
+        28.007511976669107
+      ],
+      "short_title": "Differential /\nheating /\n3 building means",
+      "legend": false
+    },
+    {
+      "kind": "dots",
+      "title": "Differential /\ncooling /\n3 building means",
+      "labels": [
+        "Building"
+      ],
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "y": [
+            1.125645060400332
+          ],
+          "points": [
+            [
+              0.5891306249475035,
+              0.6322872190473581,
+              2.1555173372061347
+            ]
+          ]
+        },
+        {
+          "name": "CCR-Full",
+          "y": [
+            11.251355652121964
+          ],
+          "points": [
+            [
+              7.2356715769152204,
+              24.354358240581835,
+              2.164037138868833
+            ]
+          ]
+        },
+        {
+          "name": "Integrated-EGKR",
+          "y": [
+            0.32625924083465097
+          ],
+          "points": [
+            [
+              0.11541869459440368,
+              0.0700362884156952,
+              0.793322739493854
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Building error (%)",
+      "hline": [
+        5
+      ],
+      "ylim": [
+        -0.4,
+        28.007511976669107
+      ],
+      "short_title": "Differential /\ncooling /\n3 building means",
+      "legend": false,
+      "annotate": true,
+      "fmt": "{:.2f}%"
+    },
+    {
+      "kind": "dots",
+      "title": "Uniform /\nheating /\n3 building means",
+      "labels": [
+        "Zone"
+      ],
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "y": [
+            5.506124175912773
+          ],
+          "points": [
+            [
+              5.680540306146218,
+              5.0118616560007245,
+              5.825970565591375
+            ]
+          ]
+        },
+        {
+          "name": "CCR-Full",
+          "y": [
+            18.9525435608507
+          ],
+          "points": [
+            [
+              14.84709482303685,
+              35.99515875534634,
+              6.015377104168913
+            ]
+          ]
+        },
+        {
+          "name": "Integrated-EGKR",
+          "y": [
+            1.4616735309287803
+          ],
+          "points": [
+            [
+              1.735867279654404,
+              0.3294894502432836,
+              2.3196638628886532
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Zone NMAE (%)",
+      "hline": [
+        10
+      ],
+      "ylim": [
+        -0.4,
+        45.24980049512601
+      ],
+      "short_title": "Uniform /\nheating /\n3 building means",
+      "legend": false
+    },
+    {
+      "kind": "dots",
+      "title": "Uniform /\ncooling /\n3 building means",
+      "labels": [
+        "Zone"
+      ],
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "y": [
+            8.381676859454124
+          ],
+          "points": [
+            [
+              8.941044814933097,
+              4.217005838782979,
+              11.986979924646297
+            ]
+          ]
+        },
+        {
+          "name": "CCR-Full",
+          "y": [
+            17.151478058884976
+          ],
+          "points": [
+            [
+              14.995212433876965,
+              24.53034930916965,
+              11.928872433608314
+            ]
+          ]
+        },
+        {
+          "name": "Integrated-EGKR",
+          "y": [
+            1.7749241965785458
+          ],
+          "points": [
+            [
+              2.3907830962002925,
+              0.2569392896640186,
+              2.677050203871327
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Zone NMAE (%)",
+      "hline": [
+        10
+      ],
+      "ylim": [
+        -0.4,
+        45.24980049512601
+      ],
+      "short_title": "Uniform /\ncooling /\n3 building means",
+      "legend": false
+    },
+    {
+      "kind": "dots",
+      "title": "Differential /\nheating /\n3 building means",
+      "labels": [
+        "Zone"
+      ],
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "y": [
+            6.501926766823909
+          ],
+          "points": [
+            [
+              6.51153028637073,
+              4.749345106518244,
+              8.244904907582756
+            ]
+          ]
+        },
+        {
+          "name": "CCR-Full",
+          "y": [
+            21.162553516046724
+          ],
+          "points": [
+            [
+              15.669822757718189,
+              39.3476526044574,
+              8.470185185964588
+            ]
+          ]
+        },
+        {
+          "name": "Integrated-EGKR",
+          "y": [
+            1.7474809766756048
+          ],
+          "points": [
+            [
+              1.8604240694607719,
+              0.42376088121470606,
+              2.958257979351336
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Zone NMAE (%)",
+      "hline": [
+        10
+      ],
+      "ylim": [
+        -0.4,
+        45.24980049512601
+      ],
+      "short_title": "Differential /\nheating /\n3 building means",
+      "legend": false
+    },
+    {
+      "kind": "dots",
+      "title": "Differential /\ncooling /\n3 building means",
+      "labels": [
+        "Zone"
+      ],
+      "series": [
+        {
+          "name": "Observed-Partial",
+          "y": [
+            10.853595668620208
+          ],
+          "points": [
+            [
+              7.917881160408936,
+              8.889850599329,
+              15.753055246122688
+            ]
+          ]
+        },
+        {
+          "name": "CCR-Full",
+          "y": [
+            19.592619994503508
+          ],
+          "points": [
+            [
+              13.848213640854617,
+              29.236782358625035,
+              15.692863984030875
+            ]
+          ]
+        },
+        {
+          "name": "Integrated-EGKR",
+          "y": [
+            1.545400844291992
+          ],
+          "points": [
+            [
+              1.0226716178857413,
+              0.30996515035424804,
+              3.303565764635987
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Zone NMAE (%)",
+      "hline": [
+        10
+      ],
+      "ylim": [
+        -0.4,
+        45.24980049512601
+      ],
+      "short_title": "Differential /\ncooling /\n3 building means",
+      "legend": false,
+      "annotate": true,
+      "fmt": "{:.2f}%"
+    }
+  ],
+  "selection_rule": "V4 fixed cases and complete cohorts retained; display-only V5 refinements.",
+  "case_ids": [
+    "1196_26_63_131_358",
+    "2193_19_54_128_409",
+    "5914_33_53_142_380"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [
+    "Reference",
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 3,
+  "effective_N": 3,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C3_energy_execution.json",
+    "results/paper_figures_v1/manifest_parts/E03.json",
+    "results/paper_figures_v1/plot_data/E03.json",
+    "results/paper_figures_v2/plot_data/E03.json",
+    "results/paper_figures_v3/plot_data/Fig_23.json",
+    "results/paper_figures_v4/plot_data/Fig_23.json"
+  ],
+  "caption": "Building-level annual relative error and common-reference-region annual NMAE for three buildings. H0/H3 measurements are averaged within each building before displaying building points and method macro means. Uniform/differential and heating/cooling panels retain common scale-specific limits. The 5% line applies only to building error, and the 10% line only to zone NMAE; both are study tolerances, not regulatory criteria. Differential-cooling means for Observed-Partial, CCR-Full and EGKR are respectively 1.12565%, 11.25136% and 0.32626% at building scale and 10.85360%, 19.59262% and 1.54540% at zone scale. Means average H0/H3 within each of three independent buildings before averaging buildings. Tolerances remain 5% building and 10% zone.",
+  "limitations": "Three independent C3 buildings; repeated H/regime/channel/scale records do not increase independent sample size. Simulated ideal-load thermal demand, not field electricity.",
+  "cols": 4,
+  "height_mm": 150,
+  "method_legend": [
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "source_commit": "62429058661613dc6a003ce698f5eab7faf40ea1",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v5/build_all.py",
+  "figure_title": "Building-level and zone-level thermal-demand errors",
+  "planned_sample_size": 3,
+  "effective_sample_size": 3,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_23.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Building-level and zone-level thermal-demand errors",
+  "rows": 2,
+  "source_protocol": "C3",
+  "case_selection_rule": "V4 fixed cases and complete cohorts retained; display-only V5 refinements.",
+  "geometry_identity_mapping": {
+    "display_spaces": [],
+    "engineering_objects": "Exact IDs, geometry references and directed RDF edges are embedded in panel records; evaluation correspondences are separately identified."
+  },
+  "parent_specification": "results/paper_figures_v4/plot_data/Fig_23.json",
+  "source_files": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C3_energy_execution.json",
+      "sha256": "16062a580ad3998c1997e3e10a8e6f0178856b3e373b00e2a23a55144618a0fd"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/E03.json",
+      "sha256": "98baacef45521c7f8af2af499d57c688c4c5510ef68e944bb503adf54300e2ad"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/E03.json",
+      "sha256": "96c404c11dbc274ab826095058c37835853f1d93dc38c5d691a048346f7533a5"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/E03.json",
+      "sha256": "a12f744d0d19ec1509413a9ac28f9b6db29f491159b8f81c23344e7fb95ba5d1"
+    },
+    {
+      "path": "results/paper_figures_v3/plot_data/Fig_23.json",
+      "sha256": "4558ca6979736e6cfe764ca700ec348b2ed0f7d3961fdbfa496805caa91f34a7"
+    },
+    {
+      "path": "results/paper_figures_v4/plot_data/Fig_22.json",
+      "sha256": "88e8ca504a5e4b3d153d8445293f5630268a677846ff3bd99aaf731b84c535e5"
+    },
+    {
+      "path": "results/paper_figures_v4/plot_data/Fig_23.json",
+      "sha256": "6b89c2027588a80be6061c2d1017075a9e28a2ec70aa390e1ef3b927d17b09cf"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v5/main/Fig_23.png",
+    "figures/paper_v5/main/Fig_23.pdf",
+    "figures/paper_v5/main/Fig_23.svg",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_a.png",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_a.pdf",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_a.svg",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_b.png",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_b.pdf",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_b.svg",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_c.png",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_c.pdf",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_c.svg",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_d.png",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_d.pdf",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_d.svg",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_e.png",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_e.pdf",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_e.svg",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_f.png",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_f.pdf",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_f.svg",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_g.png",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_g.pdf",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_g.svg",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_h.png",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_h.pdf",
+    "figures/paper_v5/individual_panels/Fig_23/Fig_23_h.svg"
+  ],
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Uniform /\nheating /\n3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "b",
+      "title": "Uniform /\ncooling /\n3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "c",
+      "title": "Differential /\nheating /\n3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "d",
+      "title": "Differential /\ncooling /\n3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "e",
+      "title": "Uniform /\nheating /\n3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "f",
+      "title": "Uniform /\ncooling /\n3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "g",
+      "title": "Differential /\nheating /\n3 building means",
+      "kind": "dots"
+    },
+    {
+      "letter": "h",
+      "title": "Differential /\ncooling /\n3 building means",
+      "kind": "dots"
+    }
+  ],
+  "rendered_text_audit": [
+    {
+      "text": "(a) Uniform /\nheating /\n3 building means",
+      "font_pt": 8.5,
+      "bbox_px": [
+        43.40277777777778,
+        541.5511811023623,
+        113.625,
+        43.0
+      ]
+    },
+    {
+      "text": "(b) Uniform /\ncooling /\n3 building means",
+      "font_pt": 8.5,
+      "bbox_px": [
+        220.56813210848662,
+        541.5511811023623,
+        113.625,
+        43.0
+      ]
+    },
+    {
+      "text": "(c) Differential /\nheating /\n3 building means",
+      "font_pt": 8.5,
+      "bbox_px": [
+        397.73348643919513,
+        541.5511811023623,
+        113.625,
+        43.0
+      ]
+    },
+    {
+      "text": "(d) Differential /\ncooling /\n3 building means",
+      "font_pt": 8.5,
+      "bbox_px": [
+        574.8988407699039,
+        541.5511811023623,
+        113.625,
+        43.0
+      ]
+    },
+    {
+      "text": "1.13%",
+      "font_pt": 8.0,
+      "bbox_px": [
+        581.609392090698,
+        352.0411965609925,
+        35.25,
+        10.0
+      ]
+    },
+    {
+      "text": "11.25%",
+      "font_pt": 8.0,
+      "bbox_px": [
+        618.5926290463693,
+        422.7551094136355,
+        42.375,
+        10.0
+      ]
+    },
+    {
+      "text": "0.33%",
+      "font_pt": 8.0,
+      "bbox_px": [
+        662.7008660020407,
+        346.45860572271386,
+        35.25,
+        10.0
+      ]
+    },
+    {
+      "text": "(e) Uniform /\nheating /\n3 building means",
+      "font_pt": 8.5,
+      "bbox_px": [
+        43.40277777777778,
+        261.7200349956255,
+        113.625,
+        43.0
+      ]
+    },
+    {
+      "text": "(f) Uniform /\ncooling /\n3 building means",
+      "font_pt": 8.5,
+      "bbox_px": [
+        220.56813210848662,
+        261.7200349956255,
+        113.625,
+        43.0
+      ]
+    },
+    {
+      "text": "(g) Differential /\nheating /\n3 building means",
+      "font_pt": 8.5,
+      "bbox_px": [
+        397.73348643919513,
+        261.7200349956255,
+        113.625,
+        43.0
+      ]
+    },
+    {
+      "text": "(h) Differential /\ncooling /\n3 building means",
+      "font_pt": 8.5,
+      "bbox_px": [
+        574.8988407699039,
+        261.7200349956255,
+        113.625,
+        43.0
+      ]
+    },
+    {
+      "text": "10.85%",
+      "font_pt": 8.0,
+      "bbox_px": [
+        578.046892090698,
+        110.46187502078497,
+        42.375,
+        10.0
+      ]
+    },
+    {
+      "text": "19.59%",
+      "font_pt": 8.0,
+      "bbox_px": [
+        618.5301290463693,
+        148.4402712668678,
+        42.5,
+        10.0
+      ]
+    },
+    {
+      "text": "1.55%",
+      "font_pt": 8.0,
+      "bbox_px": [
+        662.7008660020407,
+        70.00995519638933,
+        35.25,
+        10.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "figure_id": "Fig_29",
+  "title": "Engineering knowledge reconstruction and BEM generation for a public building model",
+  "section": "Results",
+  "experiment_id": "C5",
+  "source_v2_figures": [
+    "A02",
+    "K07"
+  ],
+  "source_experiment": "C5",
+  "selection_rule": "V4 fixed cases and complete cohorts retained; display-only V5 refinements.",
+  "case_ids": [
+    "public_02"
+  ],
+  "conditions": [
+    "original",
+    "controlled missing",
+    "uniform",
+    "differential"
+  ],
+  "method_roles": [
+    "Paper-compatible",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 8,
+  "effective_N": {
+    "models": 4,
+    "annual_tasks": 8
+  },
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "configs/final_consolidation/core_inputs.json",
+    "configs/final_consolidation/protocol.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/energy/public_02__controlled_missing__Integrated-EGKR__differential/model.idf",
+    "experiments/final_consolidation/energy/public_02__controlled_missing__Paper-compatible__differential/model.idf",
+    "experiments/final_consolidation/energy/public_02__original__Integrated-EGKR__differential/model.idf",
+    "experiments/final_consolidation/energy/public_02__original__Paper-compatible__differential/model.idf",
+    "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/graph/geometry_registry.json",
+    "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/graph/knowledge.json",
+    "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/graph/knowledge.ttl",
+    "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/state.json",
+    "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/graph/geometry_registry.json",
+    "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/graph/knowledge.json",
+    "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/graph/knowledge.ttl",
+    "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/state.json",
+    "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/geometry_registry.json",
+    "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/knowledge.json",
+    "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/knowledge.ttl",
+    "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/state.json",
+    "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/graph/geometry_registry.json",
+    "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/graph/knowledge.json",
+    "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/graph/knowledge.ttl",
+    "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/state.json",
+    "experiments/paper_validation/public/public_02/controlled_missing/observed.geo",
+    "experiments/paper_validation/public/public_02/original/observed.geo",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C5_application_audit.json",
+    "results/final_consolidation/C5_energy_execution.json",
+    "results/final_consolidation/C5_models.json",
+    "results/paper_figures_v1/manifest_parts/A02.json",
+    "results/paper_figures_v1/plot_data/A02.json",
+    "results/paper_figures_v2/plot_data/A02.json",
+    "results/paper_figures_v3/plot_data/Fig_29.json",
+    "results/paper_figures_v4/plot_data/Fig_29.json"
+  ],
+  "caption": "Public 02 engineering conversion under both Paper-compatible and EGKR pipelines. The two actual inputs are original and controlled-missing observations. Original inputs produce 30 architectural spaces in both pipelines; missing inputs produce 22 and 15, respectively. Architecture, canonical thermal zones, actual RDF relations and exported geometry are distinguished. Both RDF views follow the same geometric window through hostedBy and bounds, confirmed by exact rounded vertex matching; geometric display correspondence does not create structural ground truth. All eight successful uniform/differential heating and cooling task results are shown as simulated annual demands. Successful conversion does not establish the hidden-room accuracy or calibrated operating energy of this public building. All four input–pipeline models are shown once. The matching window and host are resolved from each model’s actual RDF objects and displayed beside the identity views. Architecture and thermal counts coincide in these models; the full separate representations and actual exported BEM remain preserved in the original auxiliary evidence. Each of the eight completed annual tasks contributes once to the heating and cooling comparisons. Successful original-input EGKR IDF: complete floor with exact window/host locator. Four architecture counts and eight annual records are unchanged; duplicate elevations are compressed.",
+  "limitations": "No independent hidden-structure ground truth; successful model conversion is not validation of actual internal rooms or calibrated energy.",
+  "cols": 2,
+  "height_mm": 250,
+  "source_commit": "62429058661613dc6a003ce698f5eab7faf40ea1",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v5/build_all.py",
+  "figure_title": "Engineering knowledge reconstruction and BEM generation for a public building model",
+  "planned_sample_size": 8,
+  "effective_sample_size": {
+    "models": 4,
+    "annual_tasks": 8
+  },
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_29.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Engineering knowledge reconstruction and BEM generation for a public building model",
+  "rows": 5,
+  "source_protocol": "C5",
+  "case_selection_rule": "V4 fixed cases and complete cohorts retained; display-only V5 refinements.",
+  "geometry_identity_mapping": {
+    "display_spaces": [],
+    "engineering_objects": "Exact IDs, geometry references and directed RDF edges are embedded in panel records; evaluation correspondences are separately identified."
+  },
+  "parent_specification": "results/paper_figures_v4/plot_data/Fig_29.json",
+  "height_ratios": [
+    0.7,
+    0.65,
+    0.85,
+    1.35,
+    1
+  ],
+  "source_files": [
+    {
+      "path": "configs/final_consolidation/core_inputs.json",
+      "sha256": "1698f3b453c899b7862414e2c90b9348034452c001c69d6fd4a719ac5be19217"
+    },
+    {
+      "path": "configs/final_consolidation/protocol.json",
+      "sha256": "57516e7956b708378bba9b72bf753d0b1a0f6a4c1d925dd388e11ce966fd2f12"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_02__controlled_missing__Integrated-EGKR__differential/model.idf",
+      "sha256": "346dfc93ca0937828309dc7da877ae2e02d22388ec816e5fb9ba10fb4fd622cb"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_02__controlled_missing__Paper-compatible__differential/model.idf",
+      "sha256": "ca6ec3341ef1bc001757fae7252982807e44256019dbc84039f3f4b506452c41"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_02__original__Integrated-EGKR__differential/model.idf",
+      "sha256": "737a2396cf1e5619e7f9e09b467ca24819ae714ff970aeaa8e69eb57c1e6717e"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_02__original__Paper-compatible__differential/model.idf",
+      "sha256": "db98e0f7d835c6b4fc1e9c3b8eb6f7767cfe66e2fc09df433fe9114a43c041a3"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/graph/geometry_registry.json",
+      "sha256": "ec6cbad9d3e0f10ea44eef3f343fb877cb018d7a962b4e05d82bef91cfb12597"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/graph/knowledge.json",
+      "sha256": "72bdfd54d5926496d853d8511dc3082452bcccb3b0e0aa8ae0c1cfdbfb03e476"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/graph/knowledge.ttl",
+      "sha256": "a04bb551a5424f3b399f1f354a0c369872965a51de5ecb365178aba7caa58f53"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Integrated-EGKR/model/state.json",
+      "sha256": "301d097ad626b097c05f7c6690e8c436d726f88b5ebdf8c950ccbe1bc8bff944"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/graph/geometry_registry.json",
+      "sha256": "aa98bfdee796956d12c3cfd031d5beadb19f660f269bdc2cae1a934a930617ad"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/graph/knowledge.json",
+      "sha256": "fd86a3fee6d95be8a1d7e2f5791ed534f1daa7cfed7942b0bdbac535f5e785ec"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/graph/knowledge.ttl",
+      "sha256": "ba06a38d3da0855999aee27ca6a8a085232216aac2e23056251011e0746bd7e8"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__controlled_missing__Paper-compatible/model/state.json",
+      "sha256": "5487b47164d26e3518e0f55d384aac4842a31389e9146732af4b03d3cc62b874"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/geometry_registry.json",
+      "sha256": "f3a246b44afe7006b2ff85b504f48fc192ea94cf02c10126b57115304b8e04c9"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/knowledge.json",
+      "sha256": "c7aba6be5f40571712d323b684c350fb42e354802cde4ab0f8527ee10c9c1d69"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/graph/knowledge.ttl",
+      "sha256": "dc06000de44fc75be0da79277be729b0ba0fd83a4f3cead311b0ac25e3f10fc3"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Integrated-EGKR/model/state.json",
+      "sha256": "bca15a99a52cd5ea332f6c25b6c51eaf1b07e63c87290699e40a213e601bad94"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/graph/geometry_registry.json",
+      "sha256": "8ba5b7bfeeb8752bad1287cb813b10ddf84b8c59830b6ca63b983dc30acd42da"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/graph/knowledge.json",
+      "sha256": "20c915a2f5c640147e928f06f1c62ba5a23299662d6c0d03f4a5561374106012"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/graph/knowledge.ttl",
+      "sha256": "be6efa5579126f8e22ed41b1125bfadb7e5240b8fe0f00fc0bb0389684c1dc34"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_02__original__Paper-compatible/model/state.json",
+      "sha256": "cf9e82b6c4fb91205b0858d214faa6e50fa16694178d64ed5df9955040e8ccdf"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_02/controlled_missing/observed.geo",
+      "sha256": "6091942626bee7cefcadc5bad28a0df0493feabae9bab97c78d28794e7332579"
+    },
+    {
+      "path": "experiments/paper_validation/public/public_02/original/observed.geo",
+      "sha256": "407d6546fe2fb91f9a7f066635aa82717d65e54a53d5b39ad3aea40c4cc9e4bf"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C5_application_audit.json",
+      "sha256": "cfbf15f3666a29c0f6dd938118e377e3ef0aa77448825c7d4acc9f185e353880"
+    },
+    {
+      "path": "results/final_consolidation/C5_energy_execution.json",
+      "sha256": "5622a34c7360470787d318c70c7553f71c0b91ebdbd42fead47c9bcac1138080"
+    },
+    {
+      "path": "results/final_consolidation/C5_models.json",
+      "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/A02.json",
+      "sha256": "a8be75fe6b145a695d86a2d6a9716d09e9aa146cdb914416e275b3a0e7f38586"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/A02.json",
+      "sha256": "fb40684e510707583b42092de1d3efb15ed1f3566601168ce6a29f0b2fbecf30"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/A02.json",
+      "sha256": "b4b46e42cb8b61c916a0691a2a99501aa8958d02975cf77c7d29139a08dc339c"
+    },
+    {
+      "path": "results/paper_figures_v3/plot_data/Fig_29.json",
+      "sha256": "324e1d0b8b36ad54fff6fa7e4fb7dc90b5e3b89e5cc8c021d80795ef6d909802"
+    },
+    {
+      "path": "results/paper_figures_v4/plot_data/Fig_29.json",
+      "sha256": "b8efbf4ffbc3c021995d142a12c44ac9908dfe0bffe879f2ffef69458736ae45"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v5/main/Fig_29.png",
+    "figures/paper_v5/main/Fig_29.pdf",
+    "figures/paper_v5/main/Fig_29.svg",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_a.png",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_a.pdf",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_a.svg",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_b.png",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_b.pdf",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_b.svg",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_c.png",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_c.pdf",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_c.svg",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_d.png",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_d.pdf",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_d.svg",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_e.png",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_e.pdf",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_e.svg",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_f.png",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_f.pdf",
+    "figures/paper_v5/individual_panels/Fig_29/Fig_29_f.svg"
+  ],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Public 02 / actual observed wall removal",
+      "kind": "facets"
+    },
+    {
+      "letter": "b",
+      "title": "Actual architectural partitions / all four models",
+      "kind": "facets"
+    },
+    {
+      "letter": "c",
+      "title": "Matched window / actual RDF identity",
+      "kind": "facets"
+    },
+    {
+      "letter": "d",
+      "title": "EGKR / complete exported BEM and located window",
+      "kind": "bemdetail"
+    },
+    {
+      "letter": "e",
+      "title": "Heating / all annual tasks",
+      "kind": "dots"
+    },
+    {
+      "letter": "f",
+      "title": "Cooling / all annual tasks",
+      "kind": "dots"
+    }
+  ]
+}

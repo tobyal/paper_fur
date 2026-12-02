@@ -1,0 +1,862 @@
+{
+  "figure_id": "Fig_15",
+  "title": "Effects of representation-aware engineering evidence interpretation",
+  "section": "Results",
+  "experiment_id": "V4 common-pool classifier comparison",
+  "source_v2_figures": [
+    "Q03"
+  ],
+  "source_experiment": "V4 common-pool classifier comparison",
+  "panels": [
+    {
+      "kind": "dots",
+      "title": "Missing-wall recall",
+      "labels": [
+        "H0",
+        "H3"
+      ],
+      "series": [
+        {
+          "name": "Classifier-Cell",
+          "y": [
+            0.9957922613647612,
+            0.28322918751578013
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9795251752708732,
+              1.0,
+              1.0,
+              0.9741896997414992,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              0.2542668059909442,
+              0.2515151515151514,
+              0.3439880435830683,
+              0.2557390253725332,
+              0.2831421287444231,
+              0.4025805253875428,
+              0.2564102564102565,
+              0.3078544442235037,
+              0.2517693467919712,
+              0.2550613741431531,
+              0.2531939605110336
+            ]
+          ]
+        },
+        {
+          "name": "V4-Classifier-Cell",
+          "y": [
+            0.9957922613647612,
+            0.916081389459918
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9795251752708732,
+              1.0,
+              1.0,
+              0.9741896997414992,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.934060606060606,
+              0.8688651046186482,
+              0.8896496173983085,
+              0.9795251752708732,
+              1.0,
+              1.0,
+              0.7699343805925633,
+              0.8092586146884788,
+              0.8256017854296189,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name": "GEKR-Adapted",
+          "y": [
+            0.9976536090674091,
+            0.9179427371625658
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9741896997414992,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.934060606060606,
+              0.8688651046186482,
+              0.8896496173983085,
+              1.0,
+              1.0,
+              1.0,
+              0.7699343805925633,
+              0.8092586146884788,
+              0.8256017854296189,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Missing-wall recall",
+      "ylim": [
+        -0.03,
+        1.07
+      ],
+      "legend": false
+    },
+    {
+      "kind": "dots",
+      "title": "Space F1",
+      "labels": [
+        "H0",
+        "H3"
+      ],
+      "series": [
+        {
+          "name": "Classifier-Cell",
+          "y": [
+            0.9900058917916059,
+            0.7916037185946359
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.972972972972973,
+              1.0,
+              1.0,
+              0.9375,
+              1.0,
+              0.979591836734694,
+              1.0
+            ],
+            [
+              0.8125,
+              0.8421052631578947,
+              0.8444444444444444,
+              0.6153846153846154,
+              0.8125,
+              0.8,
+              0.8636363636363636,
+              0.7857142857142857,
+              0.8813559322033898,
+              0.75,
+              0.7
+            ]
+          ]
+        },
+        {
+          "name": "V4-Classifier-Cell",
+          "y": [
+            0.9900058917916059,
+            0.969719167944924
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.972972972972973,
+              1.0,
+              1.0,
+              0.9375,
+              1.0,
+              0.979591836734694,
+              1.0
+            ],
+            [
+              1.0,
+              0.9846153846153848,
+              0.96,
+              0.9411764705882352,
+              0.972972972972973,
+              1.0,
+              1.0,
+              0.9032258064516128,
+              0.96875,
+              0.9361702127659576,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name": "GEKR-Adapted",
+          "y": [
+            0.9924628942486085,
+            0.9721761704019265
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.9375,
+              1.0,
+              0.979591836734694,
+              1.0
+            ],
+            [
+              1.0,
+              0.9846153846153848,
+              0.96,
+              0.9411764705882352,
+              1.0,
+              1.0,
+              1.0,
+              0.9032258064516128,
+              0.96875,
+              0.9361702127659576,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Space F1",
+      "ylim": [
+        -0.03,
+        1.07
+      ],
+      "legend": false,
+      "annotations": [
+        {
+          "text": "H3 Space F1\nFrozen: 0.79160\nAdapted: 0.96972\nJoint: 0.97218",
+          "xy": [
+            0.02,
+            0.03
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "dots",
+      "title": "Adjacency F1",
+      "labels": [
+        "H0",
+        "H3"
+      ],
+      "series": [
+        {
+          "name": "Classifier-Cell",
+          "y": [
+            0.9695207660055023,
+            0.5491700428694269
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.8571428571428571,
+              1.0,
+              1.0,
+              0.851063829787234,
+              1.0,
+              0.9565217391304348,
+              1.0
+            ],
+            [
+              0.5306122448979592,
+              0.5777777777777777,
+              0.6153846153846154,
+              0.375,
+              0.6,
+              0.5555555555555556,
+              0.6153846153846154,
+              0.5365853658536586,
+              0.7619047619047619,
+              0.4210526315789473,
+              0.4516129032258064
+            ]
+          ]
+        },
+        {
+          "name": "V4-Classifier-Cell",
+          "y": [
+            0.9695207660055023,
+            0.9254358880814617
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.8571428571428571,
+              1.0,
+              1.0,
+              0.851063829787234,
+              1.0,
+              0.9565217391304348,
+              1.0
+            ],
+            [
+              1.0,
+              0.9702970297029704,
+              0.9295774647887324,
+              0.8695652173913043,
+              0.8571428571428571,
+              1.0,
+              1.0,
+              0.782608695652174,
+              0.9347826086956522,
+              0.835820895522388,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name": "GEKR-Adapted",
+          "y": [
+            0.9825077789925154,
+            0.9384229010684746
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.851063829787234,
+              1.0,
+              0.9565217391304348,
+              1.0
+            ],
+            [
+              1.0,
+              0.9702970297029704,
+              0.9295774647887324,
+              0.8695652173913043,
+              1.0,
+              1.0,
+              1.0,
+              0.782608695652174,
+              0.9347826086956522,
+              0.835820895522388,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Adjacency F1",
+      "ylim": [
+        -0.03,
+        1.07
+      ],
+      "legend": false
+    },
+    {
+      "kind": "paired",
+      "title": "Missing-wall recall / paired",
+      "series": [
+        {
+          "name": "H0",
+          "x": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.9795251752708732,
+            1.0,
+            1.0,
+            0.9741896997414992,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "y": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.9795251752708732,
+            1.0,
+            1.0,
+            0.9741896997414992,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "color": "#516a89"
+        },
+        {
+          "name": "H3",
+          "x": [
+            0.2542668059909442,
+            0.2515151515151514,
+            0.3439880435830683,
+            0.2557390253725332,
+            0.2831421287444231,
+            0.4025805253875428,
+            0.2564102564102565,
+            0.3078544442235037,
+            0.2517693467919712,
+            0.2550613741431531,
+            0.2531939605110336
+          ],
+          "y": [
+            1.0,
+            0.934060606060606,
+            0.8688651046186482,
+            0.8896496173983085,
+            0.9795251752708732,
+            1.0,
+            1.0,
+            0.7699343805925633,
+            0.8092586146884788,
+            0.8256017854296189,
+            1.0
+          ],
+          "color": "#bb7839"
+        }
+      ],
+      "xlabel": "Frozen Classifier-Cell",
+      "ylabel": "Adapted Classifier-Cell",
+      "xlim": [
+        0,
+        1.04
+      ],
+      "ylim": [
+        0,
+        1.04
+      ],
+      "diagonal": true,
+      "count_duplicates": true
+    },
+    {
+      "kind": "paired",
+      "title": "Space F1 / paired",
+      "series": [
+        {
+          "name": "H0",
+          "x": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.972972972972973,
+            1.0,
+            1.0,
+            0.9375,
+            1.0,
+            0.979591836734694,
+            1.0
+          ],
+          "y": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.972972972972973,
+            1.0,
+            1.0,
+            0.9375,
+            1.0,
+            0.979591836734694,
+            1.0
+          ],
+          "color": "#516a89"
+        },
+        {
+          "name": "H3",
+          "x": [
+            0.8125,
+            0.8421052631578947,
+            0.8444444444444444,
+            0.6153846153846154,
+            0.8125,
+            0.8,
+            0.8636363636363636,
+            0.7857142857142857,
+            0.8813559322033898,
+            0.75,
+            0.7
+          ],
+          "y": [
+            1.0,
+            0.9846153846153848,
+            0.96,
+            0.9411764705882352,
+            0.972972972972973,
+            1.0,
+            1.0,
+            0.9032258064516128,
+            0.96875,
+            0.9361702127659576,
+            1.0
+          ],
+          "color": "#bb7839"
+        }
+      ],
+      "xlabel": "Frozen Classifier-Cell",
+      "ylabel": "Adapted Classifier-Cell",
+      "xlim": [
+        0,
+        1.04
+      ],
+      "ylim": [
+        0,
+        1.04
+      ],
+      "diagonal": true,
+      "count_duplicates": true
+    },
+    {
+      "kind": "paired",
+      "title": "Adjacency F1 / paired",
+      "series": [
+        {
+          "name": "H0",
+          "x": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.8571428571428571,
+            1.0,
+            1.0,
+            0.851063829787234,
+            1.0,
+            0.9565217391304348,
+            1.0
+          ],
+          "y": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.8571428571428571,
+            1.0,
+            1.0,
+            0.851063829787234,
+            1.0,
+            0.9565217391304348,
+            1.0
+          ],
+          "color": "#516a89"
+        },
+        {
+          "name": "H3",
+          "x": [
+            0.5306122448979592,
+            0.5777777777777777,
+            0.6153846153846154,
+            0.375,
+            0.6,
+            0.5555555555555556,
+            0.6153846153846154,
+            0.5365853658536586,
+            0.7619047619047619,
+            0.4210526315789473,
+            0.4516129032258064
+          ],
+          "y": [
+            1.0,
+            0.9702970297029704,
+            0.9295774647887324,
+            0.8695652173913043,
+            0.8571428571428571,
+            1.0,
+            1.0,
+            0.782608695652174,
+            0.9347826086956522,
+            0.835820895522388,
+            1.0
+          ],
+          "color": "#bb7839"
+        }
+      ],
+      "xlabel": "Frozen Classifier-Cell",
+      "ylabel": "Adapted Classifier-Cell",
+      "xlim": [
+        0,
+        1.04
+      ],
+      "ylim": [
+        0,
+        1.04
+      ],
+      "diagonal": true,
+      "count_duplicates": true
+    }
+  ],
+  "selection_rule": "V4 fixed cases and complete cohorts retained; display-only V5 refinements.",
+  "case_ids": [
+    "1072_18_27_468_184",
+    "1082_33_71_166_497",
+    "1196_26_63_131_358",
+    "2156_9_60_64_259",
+    "2193_19_54_128_409",
+    "2594_20_46_115_328",
+    "4260_25_94_147_519",
+    "5273_26_87_753_219",
+    "5914_33_53_142_380",
+    "6630_24_60_119_332",
+    "9878_25_52_122_368"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [
+    "Classifier-Cell",
+    "Classifier-Cell-Adapted",
+    "GEKR-Adapted"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 11,
+  "effective_N": 11,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "results/paper_figures_v3/extracted/Fig_15_16_severe_common_pool.csv",
+    "results/paper_figures_v3/plot_data/Fig_15.json",
+    "results/paper_figures_v4/plot_data/Fig_15.json"
+  ],
+  "caption": "Controlled evidence comparison: Frozen Classifier-Cell (code: Classifier-Cell), Adapted Classifier-Cell (V4-Classifier-Cell) and Adapted-GEKR (GEKR-Adapted). Each H0/H3 group repeats the same 11 buildings; frozen/adapted classifiers share the candidate pool and atomic-cell kernel. H3 Space F1 means are 0.79160, 0.96972 and 0.97218. Paired scatter multiplicities count coincident observations. The joint model is contextual; full EGKR exterior handling is outside this contrast.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 3,
+  "height_mm": 150,
+  "method_legend": [
+    "Classifier-Cell",
+    "V4-Classifier-Cell",
+    "GEKR-Adapted"
+  ],
+  "source_commit": "62429058661613dc6a003ce698f5eab7faf40ea1",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v5/build_all.py",
+  "figure_title": "Effects of representation-aware engineering evidence interpretation",
+  "planned_sample_size": 11,
+  "effective_sample_size": 11,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_15.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Effects of representation-aware engineering evidence interpretation",
+  "rows": 2,
+  "source_protocol": "V4 common-pool classifier comparison",
+  "case_selection_rule": "V4 fixed cases and complete cohorts retained; display-only V5 refinements.",
+  "geometry_identity_mapping": {
+    "display_spaces": [],
+    "engineering_objects": "Exact IDs, geometry references and directed RDF edges are embedded in panel records; evaluation correspondences are separately identified."
+  },
+  "parent_specification": "results/paper_figures_v4/plot_data/Fig_15.json",
+  "source_files": [
+    {
+      "path": "results/paper_figures_v3/extracted/Fig_15_16_severe_common_pool.csv",
+      "sha256": "bd1c5636cd0f227e52438eb664c487ff1c09fc7a16edac54a3dd64df370af29e"
+    },
+    {
+      "path": "results/paper_figures_v3/plot_data/Fig_15.json",
+      "sha256": "1eb0b9eaf5ff14302215a728888100529856dd1b0a7e616f7464209117635d1c"
+    },
+    {
+      "path": "results/paper_figures_v4/plot_data/Fig_15.json",
+      "sha256": "084b2bceb5ca083d439fe68cf91e6bfc983fcf668ea3e4273c195c852c8e1bfe"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v5/main/Fig_15.png",
+    "figures/paper_v5/main/Fig_15.pdf",
+    "figures/paper_v5/main/Fig_15.svg",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_a.png",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_a.pdf",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_a.svg",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_b.png",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_b.pdf",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_b.svg",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_c.png",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_c.pdf",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_c.svg",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_d.png",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_d.pdf",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_d.svg",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_e.png",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_e.pdf",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_e.svg",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_f.png",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_f.pdf",
+    "figures/paper_v5/individual_panels/Fig_15/Fig_15_f.svg"
+  ],
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Missing-wall recall",
+      "kind": "dots"
+    },
+    {
+      "letter": "b",
+      "title": "Space F1",
+      "kind": "dots"
+    },
+    {
+      "letter": "c",
+      "title": "Adjacency F1",
+      "kind": "dots"
+    },
+    {
+      "letter": "d",
+      "title": "Missing-wall recall / paired",
+      "kind": "paired"
+    },
+    {
+      "letter": "e",
+      "title": "Space F1 / paired",
+      "kind": "paired"
+    },
+    {
+      "letter": "f",
+      "title": "Adjacency F1 / paired",
+      "kind": "paired"
+    }
+  ],
+  "rendered_text_audit": [
+    {
+      "text": "(a) Missing-wall recall",
+      "font_pt": 8.5,
+      "bbox_px": [
+        47.02777777777778,
+        571.5511811023623,
+        146.125,
+        13.0
+      ]
+    },
+    {
+      "text": "(b) Space F1",
+      "font_pt": 8.5,
+      "bbox_px": [
+        283.2482502187228,
+        571.5511811023623,
+        83.375,
+        13.0
+      ]
+    },
+    {
+      "text": "H3 Space F1\nFrozen: 0.79160\nAdapted: 0.96972\nJoint: 0.97218",
+      "font_pt": 8.0,
+      "bbox_px": [
+        286.8364754339184,
+        358.1133027121611,
+        100.0,
+        44.80000000000001
+      ]
+    },
+    {
+      "text": "(c) Adjacency F1",
+      "font_pt": 8.5,
+      "bbox_px": [
+        519.4687226596676,
+        571.5511811023623,
+        109.625,
+        13.0
+      ]
+    },
+    {
+      "text": "(d) Missing-wall recall /\npaired",
+      "font_pt": 8.5,
+      "bbox_px": [
+        47.02777777777778,
+        291.9978127734035,
+        154.875,
+        28.0
+      ]
+    },
+    {
+      "text": "9",
+      "font_pt": 8.0,
+      "bbox_px": [
+        225.09416098697002,
+        280.63464903425546,
+        7.125,
+        10.0
+      ]
+    },
+    {
+      "text": "(e) Space F1 / paired",
+      "font_pt": 8.5,
+      "bbox_px": [
+        283.2482502187228,
+        291.9978127734035,
+        138.125,
+        13.0
+      ]
+    },
+    {
+      "text": "8",
+      "font_pt": 8.0,
+      "bbox_px": [
+        461.31463342791506,
+        280.63464903425546,
+        7.125,
+        10.0
+      ]
+    },
+    {
+      "text": "(f) Adjacency F1 / paired",
+      "font_pt": 8.5,
+      "bbox_px": [
+        519.4687226596676,
+        291.9978127734035,
+        163.0,
+        13.0
+      ]
+    },
+    {
+      "text": "8",
+      "font_pt": 8.0,
+      "bbox_px": [
+        697.5351058688599,
+        280.63464903425546,
+        7.125,
+        10.0
+      ]
+    }
+  ]
+}

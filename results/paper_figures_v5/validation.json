@@ -1,0 +1,304 @@
+{
+  "status": "passed",
+  "parent_commit": "62429058661613dc6a003ce698f5eab7faf40ea1",
+  "main_figures": 24,
+  "main_panels": 160,
+  "new_auxiliary_boards": 15,
+  "source_hashes_checked": 300,
+  "image_exports": 828,
+  "rdf_views_checked": 18,
+  "actual_rdf_triples_checked": 100,
+  "unchanged_prior_deliveries": {
+    "V1": 811,
+    "V2": 1596,
+    "V3": 1212,
+    "V4": 1045
+  },
+  "frozen_assets": [
+    {
+      "manifest": "configs/v4/frozen_protocol.json",
+      "unchanged_files": 71
+    },
+    {
+      "manifest": "configs/paper_validation/method_freeze.json",
+      "unchanged_files": 30
+    },
+    {
+      "manifest": "configs/paper_validation/parent_assets.json",
+      "unchanged_files": 273
+    },
+    {
+      "manifest": "configs/paper_figures_v4/parent_asset_hashes.json",
+      "unchanged_files": 393
+    },
+    {
+      "manifest": "configs/paper_figures_v5/parent_asset_hashes.json",
+      "unchanged_files": 6101
+    }
+  ],
+  "unchanged_method_figures": [
+    {
+      "path": "figures/paper_v3/main/Fig_01.png",
+      "sha256": "aa7c941e2d460bfba8d1a24c396d6c01ad605e9919e1d49cf00833a1c12ee558"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_01.pdf",
+      "sha256": "b6a965071d935e8bbc94d89d37a043bf9ffba12a6db08a966f53e8cf5e068d7c"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_01.svg",
+      "sha256": "9e6cbfdbac5a18f180eec816ccfb005c18f0a77eca8c0524daa96d3badef105b"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_02.png",
+      "sha256": "574be50d5cbcbedc4f5984e8f15d24ae416d954b868ac6b590d908779722ade1"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_02.pdf",
+      "sha256": "7ff252b7276e32515bc00b14101d75bc8fd58380e6b541f7a18e9581430c3bfe"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_02.svg",
+      "sha256": "b488362a83f3166788bcd7fcad0aef170ad7a62f374176ffc4077fdbe16b9376"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_03.png",
+      "sha256": "699ceb9f13c8fad790e0da63c8107ef28a42315e198fac679dadb52955f2928b"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_03.pdf",
+      "sha256": "b898310f090c25a68ff56a50eaf8694038d275ff4fb4b23244e13ca5feb9aeb5"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_03.svg",
+      "sha256": "082457e010dfd88cce13e5f12502be38c73afcf668d89d68c530b5cb8d8fb171"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_04.png",
+      "sha256": "42dc4a7c13a6a87c62278ea94c6a1698fdb1dbc1a0e7d8a0ff0343adb500a082"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_04.pdf",
+      "sha256": "57464e55bc994b789f5803b02e466bec22f086c9edd713a6b23829620e52adb3"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_04.svg",
+      "sha256": "c9f56b6a0e5a20bc6338cec88de9e249bf046d6eb2da9acadcb4d1565c333467"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_05.png",
+      "sha256": "6ae99f29b94c347163cc4bedc51394b0d4817b74d2bd440ab6a516960e15c37e"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_05.pdf",
+      "sha256": "20bb738726023ff6a41e86c081dad3243b193e0d715bfacfba920e267adf8ce5"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_05.svg",
+      "sha256": "65aa84a0dfeacf5059ca6aee6e2499240f2854f5880bc721caac2bf0fa2b57d1"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_06.png",
+      "sha256": "50dd11aa52869839b93d00080bf614ac5e3451e0092517d23057f4e3bc0ae11b"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_06.pdf",
+      "sha256": "25d118756f2a0a93d34df75e40f040b5bb379b4214f8554c013d826cf72c5959"
+    },
+    {
+      "path": "figures/paper_v3/main/Fig_06.svg",
+      "sha256": "05b3ef627bc56c88cc1a6674f2ebf8d76fe37908c2f10be17ebac9ecd1ded174"
+    }
+  ],
+  "energy_conservation": [
+    {
+      "case_id": "1196_26_63_131_358",
+      "role": "Reference",
+      "residual_MWh": 0.0
+    },
+    {
+      "case_id": "1196_26_63_131_358",
+      "role": "Observed-Partial",
+      "residual_MWh": 1.1556153402120446e-13
+    },
+    {
+      "case_id": "1196_26_63_131_358",
+      "role": "CCR-Full",
+      "residual_MWh": 0.0
+    },
+    {
+      "case_id": "1196_26_63_131_358",
+      "role": "Integrated-EGKR",
+      "residual_MWh": 2.752726045107491e-14
+    },
+    {
+      "case_id": "2193_19_54_128_409",
+      "role": "Reference",
+      "residual_MWh": -5.831479163343817e-14
+    },
+    {
+      "case_id": "2193_19_54_128_409",
+      "role": "Observed-Partial",
+      "residual_MWh": -1.1470459786733907e-13
+    },
+    {
+      "case_id": "2193_19_54_128_409",
+      "role": "CCR-Full",
+      "residual_MWh": -7.917779960166085e-14
+    },
+    {
+      "case_id": "2193_19_54_128_409",
+      "role": "Integrated-EGKR",
+      "residual_MWh": 3.911627755450801e-14
+    },
+    {
+      "case_id": "5914_33_53_142_380",
+      "role": "Reference",
+      "residual_MWh": 0.0
+    },
+    {
+      "case_id": "5914_33_53_142_380",
+      "role": "Observed-Partial",
+      "residual_MWh": 1.5749588733688075e-14
+    },
+    {
+      "case_id": "5914_33_53_142_380",
+      "role": "CCR-Full",
+      "residual_MWh": 8.743488009776338e-14
+    },
+    {
+      "case_id": "5914_33_53_142_380",
+      "role": "Integrated-EGKR",
+      "residual_MWh": 1.2859596050904288e-13
+    }
+  ],
+  "html_links_checked": 1018,
+  "no_new_experiments": true,
+  "quantitative_cohorts_unchanged": true,
+  "v5_checks": {
+    "c44_legacy_field_removed": true,
+    "actual_AB_C_connections": true,
+    "relation_identities": [
+      {
+        "relation": "hostedBy",
+        "mapping": {
+          "engineering:Window_00bd4d705d7b5c6907ae": "W1",
+          "engineering:Boundary_e01a6fe768ee5c6f7dbc": "B1"
+        }
+      },
+      {
+        "relation": "bounds",
+        "mapping": {
+          "engineering:Boundary_02204353188ef7614118": "B1",
+          "engineering:v3_3_0_0": "T1"
+        }
+      },
+      {
+        "relation": "pairedWith",
+        "mapping": {
+          "engineering:Boundary_02204353188ef7614118": "B1",
+          "engineering:Boundary_56da4eb8364ba99a5d9f": "B2"
+        }
+      }
+    ],
+    "display_floor_limits": [
+      {
+        "case_id": "1196_26_63_131_358",
+        "z": 13.5,
+        "load_limits": [
+          0,
+          66.46079362888541
+        ],
+        "error_limits": [
+          -1.6917771398562191,
+          1.6917771398562191
+        ]
+      },
+      {
+        "case_id": "2193_19_54_128_409",
+        "z": 13.5,
+        "load_limits": [
+          0,
+          149.29439396931056
+        ],
+        "error_limits": [
+          -120.18099036261829,
+          120.18099036261829
+        ]
+      }
+    ],
+    "whole_building_arrays_unchanged": true,
+    "AT_R_correspondence": [
+      {
+        "architecture": "v3_3_11_0",
+        "thermal": "v3_3_11_0",
+        "reference": "Room_2122_ebaf6cae",
+        "display_region": "R13",
+        "overlap_m2": 311.03999999999996
+      },
+      {
+        "architecture": "v3_3_2_0",
+        "thermal": "v3_3_2_0",
+        "reference": "Room_2111_8d50c499",
+        "display_region": "R14",
+        "overlap_m2": 907.1999999999999
+      }
+    ],
+    "byte_exact_reuse": [
+      {
+        "figure": 22,
+        "exact_files": 21
+      },
+      {
+        "figure": 30,
+        "exact_files": 9
+      }
+    ],
+    "saved_idf_identity_checks": [
+      {
+        "figure": 20,
+        "key": "B1",
+        "idf_name": "Boundary_0cf73175836dd58dc79a",
+        "total_exported_surfaces": 656
+      },
+      {
+        "figure": 20,
+        "key": "W1",
+        "idf_name": "Window_5299d7bf62a2a62345c4",
+        "total_exported_surfaces": 656
+      },
+      {
+        "figure": 29,
+        "key": "B1",
+        "idf_name": "Boundary_be94b5cbe43cdb626bdb",
+        "total_exported_surfaces": 358
+      },
+      {
+        "figure": 29,
+        "key": "W2",
+        "idf_name": "Window_0dc67a241932bcd4d292",
+        "total_exported_surfaces": 358
+      }
+    ],
+    "table12": {
+      "rows": 16,
+      "models_completed": 6,
+      "tasks_completed": 12,
+      "tasks_not_reached": 20,
+      "sources": [
+        {
+          "path": "results/final_consolidation/C5_models.json",
+          "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+        },
+        {
+          "path": "results/final_consolidation/C5_energy_execution.json",
+          "sha256": "5622a34c7360470787d318c70c7553f71c0b91ebdbd42fead47c9bcac1138080"
+        },
+        {
+          "path": "results/final_consolidation/C5_application_audit.json",
+          "sha256": "cfbf15f3666a29c0f6dd938118e377e3ef0aa77448825c7d4acc9f185e353880"
+        }
+      ]
+    }
+  }
+}

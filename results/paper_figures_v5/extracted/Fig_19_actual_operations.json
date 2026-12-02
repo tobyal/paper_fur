@@ -1,0 +1,1018 @@
+{
+  "id": "1196_26_63_131_358__missing_interior_L3_S31__H3",
+  "queries": {
+    "Q1": {
+      "query": "SELECT ?wall ?evidence ?role WHERE { ?wall k:usedByDecision ?evidence ; k:selectedInCurrentModel ?selected . FILTER(str(?selected)=\"true\") ?evidence k:evidenceRole ?role . }",
+      "rows": 50,
+      "examples": [
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A02343179b7ccaa33287c3a35",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cactual%3A02343179b7ccaa33287c3a35",
+          "\"A\""
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A269dd5384ca01c06c328ce47",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cactual%3A269dd5384ca01c06c328ce47",
+          "\"A\""
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A311b02c68579701875e6c535",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cactual%3A311b02c68579701875e6c535",
+          "\"A\""
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A55aa39c36847243a7db7d9f4",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cactual%3A55aa39c36847243a7db7d9f4",
+          "\"A\""
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A2984a2d210acf3fbb2885432",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cactual%3A2984a2d210acf3fbb2885432",
+          "\"A\""
+        ]
+      ]
+    },
+    "Q2": {
+      "query": "SELECT ?space ?wall WHERE { ?space k:boundedByPhysical ?wall . }",
+      "rows": 92,
+      "examples": [
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cface%3Av3_candidate_1"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_14_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cface%3Av3_candidate_1"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cface%3Av3_candidate_2"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_14_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cface%3Av3_candidate_2"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cface%3Av3_candidate_3"
+        ]
+      ]
+    },
+    "Q3": {
+      "query": "SELECT ?boundary ?space ?interface WHERE { ?boundary k:bounds ?space ; k:derivedFrom ?interface . }",
+      "rows": 234,
+      "examples": [
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_0fb154cba7f6d2ff82f9",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_25_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AInterface_afad10432f1783b5acf9"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_f48c2474e4d2c1d5bd96",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_25_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AInterface_c64120cbb4e85fc7ec2d"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_f6b1a56186d997296a23",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_25_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AInterface_03800186f2317d73220c"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_089295816ae87bdcbc7e",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_25_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AInterface_1b8644344caabcf8bfdd"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_ff329f503a681f1a83e4",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_25_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AInterface_6d5595878a0bf0f3e99d"
+        ]
+      ]
+    },
+    "Q4": {
+      "query": "SELECT ?task ?thermal ?architectural ?assertion WHERE { ?task k:goalType ?kind . ?task k:dependsOn ?thermal . ?thermal k:dependsOn ?architectural . ?architectural k:dependsOn ?assertion . }",
+      "rows": 184,
+      "examples": [
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Ctask%3Aannual_cooling",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A2984a2d210acf3fbb2885432"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Ctask%3Aannual_cooling",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A2fe6342aa15012d102b6e854"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Ctask%3Aannual_cooling",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A412da69c8ed1883f4bea3229"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Ctask%3Aannual_cooling",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A4f32ce6890b45e41130ea6e1"
+        ],
+        [
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Ctask%3Aannual_cooling",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+          "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A8db2eee70b25bc6f3b0b3369"
+        ]
+      ]
+    }
+  },
+  "interventions": [
+    {
+      "relation": "hostedBy",
+      "deleted": [
+        "engineering:Window_00bd4d705d7b5c6907ae",
+        "hostedBy",
+        "engineering:Boundary_e01a6fe768ee5c6f7dbc"
+      ],
+      "actual_failure": true,
+      "error": "ValueError('KG window requires one boundary host: Window_00bd4d705d7b5c6907ae')",
+      "restored_idf_equal": true,
+      "graph": {
+        "nodes": [
+          {
+            "id": "engineering:Boundary_e01a6fe768ee5c6f7dbc",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_e01a6fe768ee5c6f7dbc@0191635908555214e1468906f5933ec88c4b6c42476b75303fc927019feab351",
+            "geometryVersion": "0191635908555214e1468906f5933ec88c4b6c42476b75303fc927019feab351",
+            "originalId": "Boundary_e01a6fe768ee5c6f7dbc",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_e01a6fe768ee5c6f7dbc",
+                "target": "v3_4_0_0"
+              },
+              {
+                "area": 118.584,
+                "relation": "correspondsTo",
+                "source": "Boundary_e01a6fe768ee5c6f7dbc",
+                "target": "element:surface_87"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_e01a6fe768ee5c6f7dbc",
+                "target": "Interface_38e61ebfb1eda317f328"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_e01a6fe768ee5c6f7dbc",
+            "display_id": "B1"
+          },
+          {
+            "id": "engineering:Window_00bd4d705d7b5c6907ae",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Window",
+            "geometryRef": "engineering:Window_00bd4d705d7b5c6907ae@f3d17d40868653cfe700d08993765a8bdbc1ab836a66d35f477316e240d974ae",
+            "geometryVersion": "f3d17d40868653cfe700d08993765a8bdbc1ab836a66d35f477316e240d974ae",
+            "originalId": "Window_00bd4d705d7b5c6907ae",
+            "relationAttributes": [
+              {
+                "relation": "hostedBy",
+                "source": "Window_00bd4d705d7b5c6907ae",
+                "target": "Boundary_e01a6fe768ee5c6f7dbc"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Window_00bd4d705d7b5c6907ae",
+                "target": "element:surface_393"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AWindow_00bd4d705d7b5c6907ae",
+            "display_id": "W1"
+          }
+        ],
+        "edges": [
+          {
+            "source": "engineering:Window_00bd4d705d7b5c6907ae",
+            "relation": "hostedBy",
+            "target": "engineering:Boundary_e01a6fe768ee5c6f7dbc"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true,
+        "connected": true,
+        "omitted_unreachable_seeds": [],
+        "layout": "Graphviz dot; each identity appears once"
+      },
+      "faces": [
+        {
+          "id": "engineering:Window_00bd4d705d7b5c6907ae",
+          "display_index": 1,
+          "category": 1,
+          "vertices": [
+            [
+              14.66,
+              50.4,
+              18.1
+            ],
+            [
+              21.34,
+              50.4,
+              18.1
+            ],
+            [
+              21.34,
+              50.4,
+              21.6
+            ],
+            [
+              14.66,
+              50.4,
+              21.6
+            ]
+          ],
+          "holes": {},
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "display_label": "W1"
+        },
+        {
+          "id": "engineering:Boundary_e01a6fe768ee5c6f7dbc",
+          "display_index": 2,
+          "category": 0,
+          "vertices": [
+            [
+              0.0,
+              50.4,
+              18.0
+            ],
+            [
+              26.352,
+              50.4,
+              18.0
+            ],
+            [
+              26.352,
+              50.4,
+              22.5
+            ],
+            [
+              0.0,
+              50.4,
+              22.5
+            ]
+          ],
+          "holes": {},
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "display_label": "B1"
+        }
+      ],
+      "geometries": {
+        "engineering:Window_00bd4d705d7b5c6907ae": {
+          "name": "Window_00bd4d705d7b5c6907ae",
+          "surface": "Boundary_e01a6fe768ee5c6f7dbc",
+          "vertices": [
+            [
+              14.66,
+              50.4,
+              18.1
+            ],
+            [
+              21.34,
+              50.4,
+              18.1
+            ],
+            [
+              21.34,
+              50.4,
+              21.6
+            ],
+            [
+              14.66,
+              50.4,
+              21.6
+            ]
+          ],
+          "outside_object": ""
+        },
+        "engineering:Boundary_e01a6fe768ee5c6f7dbc": {
+          "name": "Boundary_e01a6fe768ee5c6f7dbc",
+          "zone": "v3_4_0_0",
+          "vertices": [
+            [
+              0.0,
+              50.4,
+              18.0
+            ],
+            [
+              26.352,
+              50.4,
+              18.0
+            ],
+            [
+              26.352,
+              50.4,
+              22.5
+            ],
+            [
+              0.0,
+              50.4,
+              22.5
+            ]
+          ],
+          "outside": "Outdoors",
+          "outside_object": "",
+          "derived_from": "Interface_38e61ebfb1eda317f328",
+          "surface_type": "Wall"
+        }
+      },
+      "display_identities": {
+        "engineering:Window_00bd4d705d7b5c6907ae": "W1",
+        "engineering:Boundary_e01a6fe768ee5c6f7dbc": "B1"
+      },
+      "removed_edge_style": "Dashed removed-relation hint; not an active RDF triple"
+    },
+    {
+      "relation": "bounds",
+      "deleted": [
+        "engineering:Boundary_02204353188ef7614118",
+        "bounds",
+        "engineering:v3_3_0_0"
+      ],
+      "actual_failure": true,
+      "error": "ValueError('KG boundary requires one valid space owner: Boundary_02204353188ef7614118')",
+      "restored_idf_equal": true,
+      "graph": {
+        "nodes": [
+          {
+            "id": "engineering:Boundary_02204353188ef7614118",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_02204353188ef7614118@c5ebfffd24fcc8d6acbb700d53c35e08cbbc38a1c34f31c3af00ff5c6e3a5be1",
+            "geometryVersion": "c5ebfffd24fcc8d6acbb700d53c35e08cbbc38a1c34f31c3af00ff5c6e3a5be1",
+            "originalId": "Boundary_02204353188ef7614118",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "v3_3_0_0"
+              },
+              {
+                "relation": "pairedWith",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "Boundary_56da4eb8364ba99a5d9f"
+              },
+              {
+                "area": 208.39679999999993,
+                "relation": "correspondsTo",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "element:v4_merge_all_13.5_0"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "Interface_0498acee68613de8903f"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_02204353188ef7614118",
+            "display_id": "B1"
+          },
+          {
+            "id": "engineering:v3_3_0_0",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Space",
+            "geometryRef": "engineering:v3_3_0_0@b7ab4277366096116b339589d491f531498cf024c1220fc1b705c6294c78df40",
+            "geometryVersion": "b7ab4277366096116b339589d491f531498cf024c1220fc1b705c6294c78df40",
+            "originalId": "v3_3_0_0",
+            "relationAttributes": [
+              {
+                "relation": "inStorey",
+                "source": "v3_3_0_0",
+                "target": "storey_3"
+              },
+              {
+                "area": 1399.6800000000003,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_3_0_0",
+                "target": "v3_2_0_0"
+              },
+              {
+                "area": 32.39999999999998,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_3_0_0",
+                "target": "v3_3_25_0"
+              },
+              {
+                "area": 75.81599999999997,
+                "kind": "wall",
+                "relation": "adjacentZone",
+                "source": "v3_3_0_0",
+                "target": "v3_3_2_0"
+              },
+              {
+                "area": 1399.6800000000003,
+                "kind": "slab",
+                "relation": "adjacentZone",
+                "source": "v3_3_0_0",
+                "target": "v3_4_0_0"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_0_0",
+            "display_id": "T1"
+          }
+        ],
+        "edges": [
+          {
+            "source": "engineering:Boundary_02204353188ef7614118",
+            "relation": "bounds",
+            "target": "engineering:v3_3_0_0"
+          },
+          {
+            "source": "engineering:Boundary_02204353188ef7614118",
+            "relation": "dependsOn",
+            "target": "engineering:v3_3_0_0"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true,
+        "connected": true,
+        "omitted_unreachable_seeds": [],
+        "layout": "Graphviz dot; each identity appears once"
+      },
+      "faces": [
+        {
+          "id": "engineering:Boundary_02204353188ef7614118",
+          "display_index": 1,
+          "category": 0,
+          "vertices": [
+            [
+              36.0,
+              43.2,
+              13.5
+            ],
+            [
+              26.352,
+              43.2,
+              13.5
+            ],
+            [
+              26.352,
+              64.8,
+              13.5
+            ],
+            [
+              36.0,
+              64.8,
+              13.5
+            ]
+          ],
+          "holes": {},
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "display_label": "B1"
+        }
+      ],
+      "geometries": {
+        "engineering:Boundary_02204353188ef7614118": {
+          "name": "Boundary_02204353188ef7614118",
+          "zone": "v3_3_0_0",
+          "vertices": [
+            [
+              36.0,
+              43.2,
+              13.5
+            ],
+            [
+              26.352,
+              43.2,
+              13.5
+            ],
+            [
+              26.352,
+              64.8,
+              13.5
+            ],
+            [
+              36.0,
+              64.8,
+              13.5
+            ]
+          ],
+          "outside": "Surface",
+          "outside_object": "Boundary_56da4eb8364ba99a5d9f",
+          "derived_from": "Interface_0498acee68613de8903f",
+          "surface_type": "Floor"
+        },
+        "engineering:v3_3_0_0": {
+          "polygon": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.0,
+                  50.4
+                ],
+                [
+                  0.0,
+                  72.0
+                ],
+                [
+                  26.352,
+                  72.0
+                ],
+                [
+                  26.352,
+                  64.8
+                ],
+                [
+                  57.6,
+                  64.8
+                ],
+                [
+                  57.6,
+                  36.0
+                ],
+                [
+                  36.0,
+                  36.0
+                ],
+                [
+                  36.0,
+                  43.2
+                ],
+                [
+                  26.352,
+                  43.2
+                ],
+                [
+                  26.352,
+                  50.4
+                ],
+                [
+                  0.0,
+                  50.4
+                ]
+              ]
+            ]
+          },
+          "z0": 13.5,
+          "z1": 18.0,
+          "area": 1399.6799999999998,
+          "volume": 6298.5599999999995
+        }
+      },
+      "display_identities": {
+        "engineering:Boundary_02204353188ef7614118": "B1",
+        "engineering:v3_3_0_0": "T1"
+      },
+      "removed_edge_style": "Dashed removed-relation hint; not an active RDF triple"
+    },
+    {
+      "relation": "pairedWith",
+      "deleted": [
+        "engineering:Boundary_02204353188ef7614118",
+        "pairedWith",
+        "engineering:Boundary_56da4eb8364ba99a5d9f"
+      ],
+      "actual_failure": true,
+      "error": "ValueError('KG pair is missing or nonreciprocal: Boundary_02204353188ef7614118')",
+      "restored_idf_equal": true,
+      "graph": {
+        "nodes": [
+          {
+            "id": "engineering:Boundary_02204353188ef7614118",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_02204353188ef7614118@c5ebfffd24fcc8d6acbb700d53c35e08cbbc38a1c34f31c3af00ff5c6e3a5be1",
+            "geometryVersion": "c5ebfffd24fcc8d6acbb700d53c35e08cbbc38a1c34f31c3af00ff5c6e3a5be1",
+            "originalId": "Boundary_02204353188ef7614118",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "v3_3_0_0"
+              },
+              {
+                "relation": "pairedWith",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "Boundary_56da4eb8364ba99a5d9f"
+              },
+              {
+                "area": 208.39679999999993,
+                "relation": "correspondsTo",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "element:v4_merge_all_13.5_0"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "Interface_0498acee68613de8903f"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_02204353188ef7614118",
+            "display_id": "B1"
+          },
+          {
+            "id": "engineering:Boundary_56da4eb8364ba99a5d9f",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_56da4eb8364ba99a5d9f@98ae07513994d4a36ff53df7e058f9e17024bcafb6bcf6a1dc717bec3de7eab5",
+            "geometryVersion": "98ae07513994d4a36ff53df7e058f9e17024bcafb6bcf6a1dc717bec3de7eab5",
+            "originalId": "Boundary_56da4eb8364ba99a5d9f",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "v3_2_0_0"
+              },
+              {
+                "relation": "pairedWith",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "Boundary_02204353188ef7614118"
+              },
+              {
+                "area": 208.39679999999993,
+                "relation": "correspondsTo",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "element:v4_merge_all_13.5_0"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "Interface_0498acee68613de8903f"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_56da4eb8364ba99a5d9f",
+            "display_id": "B2"
+          }
+        ],
+        "edges": [
+          {
+            "source": "engineering:Boundary_02204353188ef7614118",
+            "relation": "pairedWith",
+            "target": "engineering:Boundary_56da4eb8364ba99a5d9f"
+          },
+          {
+            "source": "engineering:Boundary_56da4eb8364ba99a5d9f",
+            "relation": "pairedWith",
+            "target": "engineering:Boundary_02204353188ef7614118"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true,
+        "connected": true,
+        "omitted_unreachable_seeds": [],
+        "layout": "Graphviz dot; each identity appears once"
+      },
+      "faces": [
+        {
+          "id": "engineering:Boundary_02204353188ef7614118",
+          "display_index": 1,
+          "category": 0,
+          "vertices": [
+            [
+              36.0,
+              43.2,
+              13.5
+            ],
+            [
+              26.352,
+              43.2,
+              13.5
+            ],
+            [
+              26.352,
+              64.8,
+              13.5
+            ],
+            [
+              36.0,
+              64.8,
+              13.5
+            ]
+          ],
+          "holes": {},
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "display_label": "B1"
+        },
+        {
+          "id": "engineering:Boundary_56da4eb8364ba99a5d9f",
+          "display_index": 2,
+          "category": 0,
+          "vertices": [
+            [
+              36.0,
+              64.8,
+              13.5
+            ],
+            [
+              26.352,
+              64.8,
+              13.5
+            ],
+            [
+              26.352,
+              43.2,
+              13.5
+            ],
+            [
+              36.0,
+              43.2,
+              13.5
+            ]
+          ],
+          "holes": {},
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "display_label": "B2"
+        }
+      ],
+      "geometries": {
+        "engineering:Boundary_02204353188ef7614118": {
+          "name": "Boundary_02204353188ef7614118",
+          "zone": "v3_3_0_0",
+          "vertices": [
+            [
+              36.0,
+              43.2,
+              13.5
+            ],
+            [
+              26.352,
+              43.2,
+              13.5
+            ],
+            [
+              26.352,
+              64.8,
+              13.5
+            ],
+            [
+              36.0,
+              64.8,
+              13.5
+            ]
+          ],
+          "outside": "Surface",
+          "outside_object": "Boundary_56da4eb8364ba99a5d9f",
+          "derived_from": "Interface_0498acee68613de8903f",
+          "surface_type": "Floor"
+        },
+        "engineering:Boundary_56da4eb8364ba99a5d9f": {
+          "name": "Boundary_56da4eb8364ba99a5d9f",
+          "zone": "v3_2_0_0",
+          "vertices": [
+            [
+              36.0,
+              64.8,
+              13.5
+            ],
+            [
+              26.352,
+              64.8,
+              13.5
+            ],
+            [
+              26.352,
+              43.2,
+              13.5
+            ],
+            [
+              36.0,
+              43.2,
+              13.5
+            ]
+          ],
+          "outside": "Surface",
+          "outside_object": "Boundary_02204353188ef7614118",
+          "derived_from": "Interface_0498acee68613de8903f",
+          "surface_type": "Ceiling"
+        }
+      },
+      "display_identities": {
+        "engineering:Boundary_02204353188ef7614118": "B1",
+        "engineering:Boundary_56da4eb8364ba99a5d9f": "B2"
+      },
+      "removed_edge_style": "Dashed removed-relation hint; not an active RDF triple"
+    }
+  ],
+  "common_v4_integrated_equality": {
+    "architectural_spaces": true,
+    "spaces": true,
+    "boundaries": true,
+    "windows": true,
+    "adjacency": true
+  },
+  "architecture_thermal_mapping_count": 24,
+  "semantic": {
+    "conforms": true,
+    "violations": [],
+    "shacl_conforms": true
+  },
+  "geometry": {
+    "valid": true,
+    "paired_geometry_errors": [],
+    "min_edge_m": 2.3759999999999977,
+    "spaces": [
+      {
+        "space": "v3_0_0_0",
+        "closure_vector_residual_m2": 1.4210854715202004e-14,
+        "volume_m3": 2561.4144000000006,
+        "volume_residual_m3": 4.547473508864641e-13,
+        "surface_area_residual_m2": 4.547473508864641e-13
+      },
+      {
+        "space": "v3_0_1_0",
+        "closure_vector_residual_m2": 2.0097183471152322e-14,
+        "volume_m3": 1399.6800000000003,
+        "volume_residual_m3": 0.0,
+        "surface_area_residual_m2": 2.2737367544323206e-13
+      },
+      {
+        "space": "v3_0_3_0",
+        "closure_vector_residual_m2": 1.4210854715202004e-14,
+        "volume_m3": 4513.968000000002,
+        "volume_residual_m3": 1.8189894035458565e-12,
+        "surface_area_residual_m2": -4.547473508864641e-13
+      },
+      {
+        "space": "v3_0_13_0",
+        "closure_vector_residual_m2": 0.0,
+        "volume_m3": 1399.68,
+        "volume_residual_m3": -2.2737367544323206e-13,
+        "surface_area_residual_m2": 9.094947017729282e-13
+      },
+      {
+        "space": "v3_0_14_0",
+        "closure_vector_residual_m2": 2.842170943040401e-14,
+        "volume_m3": 1691.279999999999,
+        "volume_residual_m3": -6.821210263296962e-13,
+        "surface_area_residual_m2": -1.3642420526593924e-12
+      },
+      {
+        "space": "v3_1_0_0",
+        "closure_vector_residual_m2": 1.1457157353758233e-13,
+        "volume_m3": 2561.4144000000006,
+        "volume_residual_m3": 4.547473508864641e-13,
+        "surface_area_residual_m2": 4.547473508864641e-13
+      },
+      {
+        "space": "v3_1_1_0",
+        "closure_vector_residual_m2": 6.029155041345696e-14,
+        "volume_m3": 1399.6800000000003,
+        "volume_residual_m3": 0.0,
+        "surface_area_residual_m2": 2.2737367544323206e-13
+      },
+      {
+        "space": "v3_1_3_0",
+        "closure_vector_residual_m2": 2.31335954426011e-13,
+        "volume_m3": 4513.968000000001,
+        "volume_residual_m3": 9.094947017729282e-13,
+        "surface_area_residual_m2": -4.547473508864641e-13
+      },
+      {
+        "space": "v3_1_13_0",
+        "closure_vector_residual_m2": 2.842170943040401e-14,
+        "volume_m3": 1399.6799999999996,
+        "volume_residual_m3": -6.821210263296962e-13,
+        "surface_area_residual_m2": 7.958078640513122e-13
+      },
+      {
+        "space": "v3_1_14_0",
+        "closure_vector_residual_m2": 0.0,
+        "volume_m3": 1691.2800000000002,
+        "volume_residual_m3": 4.547473508864641e-13,
+        "surface_area_residual_m2": -1.3642420526593924e-12
+      },
+      {
+        "space": "v3_2_0_0",
+        "closure_vector_residual_m2": 6.355287432313019e-14,
+        "volume_m3": 10112.688000000006,
+        "volume_residual_m3": 5.4569682106375694e-12,
+        "surface_area_residual_m2": -1.8189894035458565e-12
+      },
+      {
+        "space": "v3_2_2_0",
+        "closure_vector_residual_m2": 5.684341886080802e-14,
+        "volume_m3": 1399.6800000000003,
+        "volume_residual_m3": 0.0,
+        "surface_area_residual_m2": -3.410605131648481e-13
+      },
+      {
+        "space": "v3_2_34_0",
+        "closure_vector_residual_m2": 0.0,
+        "volume_m3": 1399.6800000000003,
+        "volume_residual_m3": 0.0,
+        "surface_area_residual_m2": 4.547473508864641e-13
+      },
+      {
+        "space": "v3_2_36_0",
+        "closure_vector_residual_m2": 1.1457157353758233e-13,
+        "volume_m3": 1691.2799999999993,
+        "volume_residual_m3": -4.547473508864641e-13,
+        "surface_area_residual_m2": -9.094947017729282e-13
+      },
+      {
+        "space": "v3_3_0_0",
+        "closure_vector_residual_m2": 0.0,
+        "volume_m3": 6298.5599999999995,
+        "volume_residual_m3": 0.0,
+        "surface_area_residual_m2": 4.547473508864641e-13
+      },
+      {
+        "space": "v3_3_2_0",
+        "closure_vector_residual_m2": 1.4210854715202004e-14,
+        "volume_m3": 1399.68,
+        "volume_residual_m3": -2.2737367544323206e-13,
+        "surface_area_residual_m2": 0.0
+      },
+      {
+        "space": "v3_3_6_0",
+        "closure_vector_residual_m2": 0.0,
+        "volume_m3": 4744.915199999998,
+        "volume_residual_m3": -2.7284841053187847e-12,
+        "surface_area_residual_m2": 0.0
+      },
+      {
+        "space": "v3_3_25_0",
+        "closure_vector_residual_m2": 0.0,
+        "volume_m3": 1399.679999999996,
+        "volume_residual_m3": -4.320099833421409e-12,
+        "surface_area_residual_m2": 1.0231815394945443e-12
+      },
+      {
+        "space": "v3_4_0_0",
+        "closure_vector_residual_m2": 0.0,
+        "volume_m3": 7698.240000000003,
+        "volume_residual_m3": 4.547473508864641e-12,
+        "surface_area_residual_m2": 0.0
+      },
+      {
+        "space": "v3_4_6_0",
+        "closure_vector_residual_m2": 0.0,
+        "volume_m3": 4744.9151999999995,
+        "volume_residual_m3": -9.094947017729282e-13,
+        "surface_area_residual_m2": 0.0
+      },
+      {
+        "space": "v3_4_21_0",
+        "closure_vector_residual_m2": 0.0,
+        "volume_m3": 1399.6800000000019,
+        "volume_residual_m3": 1.5916157281026244e-12,
+        "surface_area_residual_m2": 4.547473508864641e-13
+      },
+      {
+        "space": "v3_5_0_0",
+        "closure_vector_residual_m2": 1.1718571004216928e-13,
+        "volume_m3": 5136.825599999993,
+        "volume_residual_m3": -6.366462912410498e-12,
+        "surface_area_residual_m2": 9.094947017729282e-13
+      },
+      {
+        "space": "v3_5_2_0",
+        "closure_vector_residual_m2": 5.684341886080802e-14,
+        "volume_m3": 4744.915200000002,
+        "volume_residual_m3": 1.8189894035458565e-12,
+        "surface_area_residual_m2": 9.094947017729282e-13
+      },
+      {
+        "space": "v3_5_13_0",
+        "closure_vector_residual_m2": 0.0,
+        "volume_m3": 1399.679999999999,
+        "volume_residual_m3": -1.3642420526593924e-12,
+        "surface_area_residual_m2": 6.821210263296962e-13
+      }
+    ],
+    "criteria": "reciprocal reversed canonical geometry; edge >= 0.01m; closure 1e-6m2; volume/area residual 1e-5"
+  }
+}

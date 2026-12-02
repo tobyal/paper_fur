@@ -1,0 +1,978 @@
+{
+  "figure_id": "Fig_11",
+  "title": "Quantitative assessment of cross-source information substitution",
+  "section": "Results",
+  "experiment_id": "Historical X2",
+  "source_v2_figures": [
+    "Q04"
+  ],
+  "source_experiment": "Historical X2",
+  "panels": [
+    {
+      "kind": "dots",
+      "title": "Candidate coverage",
+      "labels": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "series": [
+        {
+          "name": "Historical X2",
+          "y": [
+            1.0,
+            1.0,
+            1.0,
+            0.46296892773730797
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              0.5418060200668899,
+              0.2367688022284124,
+              0.3037884203002145,
+              0.23670286828181564,
+              0.5637958532695372,
+              0.23676880222841207,
+              0.23676880222841207,
+              1.0,
+              0.810320781032078
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Candidate coverage",
+      "ylim": [
+        0,
+        1.08
+      ],
+      "legend": false
+    },
+    {
+      "kind": "dots",
+      "title": "Missing-wall recall",
+      "labels": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "series": [
+        {
+          "name": "Historical X2",
+          "y": [
+            1.0,
+            1.0,
+            1.0,
+            0.46896381351813665
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              0.5418060200668899,
+              0.2367688022284124,
+              0.3037884203002145,
+              0.23670286828181564,
+              0.6177498252969951,
+              0.23676880222841207,
+              0.23676880222841207,
+              1.0,
+              0.810320781032078
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Missing-wall recall",
+      "ylim": [
+        0,
+        1.08
+      ],
+      "legend": false
+    },
+    {
+      "kind": "forest",
+      "title": "Candidate coverage / R3−R4: +0.5370",
+      "rows": [
+        {
+          "label": "R1−R2 (n=9)",
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "points": [
+            0.0,
+            0.0,
+            0.0,
+            null,
+            null,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "R3−R4 (n=9)",
+          "value": 0.5370310722626921,
+          "ci": [
+            0.3536611421784407,
+            0.6954673104950877
+          ],
+          "points": [
+            0.763231197771588,
+            0.4362041467304628,
+            0.45819397993311006,
+            null,
+            null,
+            0.6962115796997854,
+            0.7632971317181844,
+            0.763231197771588,
+            0.18967921896792195,
+            0.7632311977715875,
+            0.0
+          ]
+        },
+        {
+          "label": "R1−R3 (n=9)",
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "points": [
+            0.0,
+            0.0,
+            0.0,
+            null,
+            null,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "R2−R4 (n=9)",
+          "value": 0.5370310722626921,
+          "ci": [
+            0.3536611421784407,
+            0.6954673104950877
+          ],
+          "points": [
+            0.763231197771588,
+            0.4362041467304628,
+            0.45819397993311006,
+            null,
+            null,
+            0.6962115796997854,
+            0.7632971317181844,
+            0.763231197771588,
+            0.18967921896792195,
+            0.7632311977715875,
+            0.0
+          ]
+        }
+      ],
+      "legend": false,
+      "xlabel": "Paired difference (95% CI)",
+      "highlight_row": 1,
+      "short_title": "Candidate coverage / R3−R4: +0.5370"
+    },
+    {
+      "kind": "forest",
+      "title": "Missing-wall recall / R3−R4: +0.5310",
+      "rows": [
+        {
+          "label": "R1−R2 (n=9)",
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "points": [
+            0.0,
+            0.0,
+            0.0,
+            null,
+            null,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "R3−R4 (n=9)",
+          "value": 0.5310361864818633,
+          "ci": [
+            0.3474864310085456,
+            0.6954598013511698
+          ],
+          "points": [
+            0.763231197771588,
+            0.38225017470300493,
+            0.45819397993311006,
+            null,
+            null,
+            0.6962115796997854,
+            0.7632971317181844,
+            0.763231197771588,
+            0.18967921896792195,
+            0.7632311977715875,
+            0.0
+          ]
+        },
+        {
+          "label": "R1−R3 (n=9)",
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "points": [
+            0.0,
+            0.0,
+            0.0,
+            null,
+            null,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "R2−R4 (n=9)",
+          "value": 0.5310361864818633,
+          "ci": [
+            0.3474864310085456,
+            0.6954598013511698
+          ],
+          "points": [
+            0.763231197771588,
+            0.38225017470300493,
+            0.45819397993311006,
+            null,
+            null,
+            0.6962115796997854,
+            0.7632971317181844,
+            0.763231197771588,
+            0.18967921896792195,
+            0.7632311977715875,
+            0.0
+          ]
+        }
+      ],
+      "legend": false,
+      "xlabel": "Paired difference (95% CI)",
+      "highlight_row": 1,
+      "short_title": "Missing-wall recall / R3−R4: +0.5310"
+    },
+    {
+      "kind": "dots",
+      "title": "Space F1",
+      "labels": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "series": [
+        {
+          "name": "Historical X2",
+          "y": [
+            1.0,
+            1.0,
+            1.0,
+            0.8584415584415584
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              0.8571428571428571,
+              0.8571428571428571,
+              0.8571428571428571,
+              0.5,
+              0.8,
+              1.0,
+              0.8571428571428571,
+              1.0,
+              0.8571428571428571,
+              1.0,
+              0.8571428571428571
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Space F1",
+      "ylim": [
+        0,
+        1.08
+      ],
+      "legend": false
+    },
+    {
+      "kind": "dots",
+      "title": "Adjacency F1",
+      "labels": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "series": [
+        {
+          "name": "Historical X2",
+          "y": [
+            1.0,
+            1.0,
+            1.0,
+            0.6121212121212122
+          ],
+          "points": [
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              0.4,
+              0.8,
+              0.6666666666666666,
+              0.0,
+              0.0,
+              1.0,
+              0.4,
+              1.0,
+              0.6666666666666666,
+              1.0,
+              0.8
+            ]
+          ]
+        }
+      ],
+      "ylabel": "Adjacency F1",
+      "ylim": [
+        0,
+        1.08
+      ],
+      "legend": false
+    },
+    {
+      "kind": "forest",
+      "title": "Space F1 / R3−R4: +0.1416",
+      "rows": [
+        {
+          "label": "R1−R2 (n=11)",
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "points": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "R3−R4 (n=11)",
+          "value": 0.14155844155844158,
+          "ci": [
+            0.07012987012987014,
+            0.22727272727272727
+          ],
+          "points": [
+            0.1428571428571429,
+            0.19999999999999996,
+            0.1428571428571429,
+            0.0,
+            0.0,
+            0.1428571428571429,
+            0.5,
+            0.1428571428571429,
+            0.1428571428571429,
+            0.1428571428571429,
+            0.0
+          ]
+        },
+        {
+          "label": "R1−R3 (n=11)",
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "points": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "R2−R4 (n=11)",
+          "value": 0.14155844155844158,
+          "ci": [
+            0.07012987012987014,
+            0.22727272727272727
+          ],
+          "points": [
+            0.1428571428571429,
+            0.19999999999999996,
+            0.1428571428571429,
+            0.0,
+            0.0,
+            0.1428571428571429,
+            0.5,
+            0.1428571428571429,
+            0.1428571428571429,
+            0.1428571428571429,
+            0.0
+          ]
+        }
+      ],
+      "legend": false,
+      "xlabel": "Paired difference (95% CI)",
+      "highlight_row": 1,
+      "short_title": "Space F1 / R3−R4: +0.1416"
+    },
+    {
+      "kind": "forest",
+      "title": "Adjacency F1 / R3−R4: +0.3879",
+      "rows": [
+        {
+          "label": "R1−R2 (n=11)",
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "points": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "R3−R4 (n=11)",
+          "value": 0.38787878787878793,
+          "ci": [
+            0.18787878787878787,
+            0.6
+          ],
+          "points": [
+            0.6,
+            1.0,
+            0.6,
+            0.0,
+            0.0,
+            0.33333333333333337,
+            1.0,
+            0.33333333333333337,
+            0.19999999999999996,
+            0.19999999999999996,
+            0.0
+          ]
+        },
+        {
+          "label": "R1−R3 (n=11)",
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "points": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "R2−R4 (n=11)",
+          "value": 0.38787878787878793,
+          "ci": [
+            0.18787878787878787,
+            0.6
+          ],
+          "points": [
+            0.6,
+            1.0,
+            0.6,
+            0.0,
+            0.0,
+            0.33333333333333337,
+            1.0,
+            0.33333333333333337,
+            0.19999999999999996,
+            0.19999999999999996,
+            0.0
+          ]
+        }
+      ],
+      "legend": false,
+      "xlabel": "Paired difference (95% CI)",
+      "highlight_row": 1,
+      "short_title": "Adjacency F1 / R3−R4: +0.3879"
+    }
+  ],
+  "selection_rule": "V4 fixed cases and complete cohorts retained; display-only V5 refinements.",
+  "case_ids": [
+    "1072_18_27_468_184",
+    "1082_33_71_166_497",
+    "1196_26_63_131_358",
+    "2156_9_60_64_259",
+    "2193_19_54_128_409",
+    "2594_20_46_115_328",
+    "4260_25_94_147_519",
+    "5273_26_87_753_219",
+    "5914_33_53_142_380",
+    "6630_24_60_119_332",
+    "9878_25_52_122_368"
+  ],
+  "conditions": [
+    "R1: H0 retained",
+    "R2: H0 removed",
+    "R3: H3 retained",
+    "R4: H3 removed"
+  ],
+  "method_roles": [
+    "Historical X2"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 11,
+  "effective_N": {
+    "coverage_and_recall": 9,
+    "space_and_adjacency": 11
+  },
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json",
+    "No new experiment or cohort selection",
+    "Qualitative case selection explicitly audited",
+    "A/B/C timing and evaluation correspondence distinguished",
+    "Original Fig. 1–6 and earlier releases unchanged"
+  ],
+  "source_paths": [
+    "results/final_consolidation/C1_cases.json",
+    "results/final_consolidation/X2_historical.json",
+    "results/final_consolidation/building_paired_statistics.json",
+    "results/paper_figures_v1/manifest_parts/Q04.json",
+    "results/paper_figures_v1/plot_data/Q04.json",
+    "results/paper_figures_v2/plot_data/Q04.json",
+    "results/paper_figures_v3/plot_data/Fig_11.json",
+    "results/paper_validation/compact/e1_independent_cases.json",
+    "results/v4/tables/candidate_pool_cases.csv",
+    "results/paper_figures_v4/plot_data/Fig_11.json"
+  ],
+  "caption": "Historical X2 assessment of cross-source information substitution. The upper panels report R1–R4 building values and means; lower panels show prespecified within-building contrasts with previously computed 95% bootstrap intervals. Eleven buildings were planned; coverage and missing-wall recall have nine eligible buildings, while space and adjacency metrics have eleven. For R3−R4, mean increases are 0.53703 in candidate coverage, 0.53104 in missing-wall recall, 0.14156 in Space F1 and 0.38788 in Adjacency F1. These target-layer measurements are separate from the whole-building source audit and the later Paper protocol. Small points show paired building differences; large markers show means with saved 95% bootstrap intervals.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 2,
+  "height_mm": 205,
+  "source_commit": "62429058661613dc6a003ce698f5eab7faf40ea1",
+  "width_mm": 180,
+  "generation_script": "scripts/paper_figures_v5/build_all.py",
+  "figure_title": "Quantitative assessment of cross-source information substitution",
+  "planned_sample_size": 11,
+  "effective_sample_size": {
+    "coverage_and_recall": 9,
+    "space_and_adjacency": 11
+  },
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_11.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance.",
+  "geometry_object_mapping": "Actual IDs, geometry versions and display/evaluation correspondences are retained in panel records.",
+  "paper_section": "Results",
+  "scientific_question": "Quantitative assessment of cross-source information substitution",
+  "rows": 4,
+  "source_protocol": "Historical X2",
+  "case_selection_rule": "V4 fixed cases and complete cohorts retained; display-only V5 refinements.",
+  "geometry_identity_mapping": {
+    "display_spaces": [],
+    "engineering_objects": "Exact IDs, geometry references and directed RDF edges are embedded in panel records; evaluation correspondences are separately identified."
+  },
+  "parent_specification": "results/paper_figures_v4/plot_data/Fig_11.json",
+  "height_ratios": [
+    0.72,
+    1,
+    0.72,
+    1
+  ],
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C1_cases.json",
+      "sha256": "24287fa5a8b5d8bac377e84a6ccf42386269b720fb22d2b6b49b4460b4658986"
+    },
+    {
+      "path": "results/final_consolidation/X2_historical.json",
+      "sha256": "9f8b273b1e57f2de520f2ddea40a94cb8f145620b922e27f6ad30db65f9c52d3"
+    },
+    {
+      "path": "results/final_consolidation/building_paired_statistics.json",
+      "sha256": "2388e882c63cad386404b9c72b241068750906e86ca2e536e0a3d966b90332e8"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/Q04.json",
+      "sha256": "697eeab4f6eb2ed039d4880639dae862eaeb96355f281b0491bd94b970ff278c"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/Q04.json",
+      "sha256": "7814397aa4a5b24d315cdd6f84ff1b2061b1243595d080a01b753baf5d6c7e1c"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/Q04.json",
+      "sha256": "d2be3e003c9394e3a9881e0f803adee0b22438950b32edb2bbf77aeb785dea24"
+    },
+    {
+      "path": "results/paper_figures_v3/plot_data/Fig_11.json",
+      "sha256": "3c74832da6263e414370042b2f9336e30739c447576d2c4670d169fcf8205197"
+    },
+    {
+      "path": "results/paper_figures_v4/plot_data/Fig_11.json",
+      "sha256": "2ac479e20db301531cf31afc46c73949e04c50772ef2ee90a37dfd4577ba384d"
+    },
+    {
+      "path": "results/paper_validation/compact/e1_independent_cases.json",
+      "sha256": "450fce26542bc65242db415f701d59baf1bb99b23ca755ca180f1f8bd44ba470"
+    },
+    {
+      "path": "results/v4/tables/candidate_pool_cases.csv",
+      "sha256": "92ac32935979f492b8bd08d4de00ebd30f677e49e1851ec3d1e9269e544f3316"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v5/main/Fig_11.png",
+    "figures/paper_v5/main/Fig_11.pdf",
+    "figures/paper_v5/main/Fig_11.svg",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_a.png",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_a.pdf",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_a.svg",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_b.png",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_b.pdf",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_b.svg",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_c.png",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_c.pdf",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_c.svg",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_d.png",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_d.pdf",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_d.svg",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_e.png",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_e.pdf",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_e.svg",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_f.png",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_f.pdf",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_f.svg",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_g.png",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_g.pdf",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_g.svg",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_h.png",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_h.pdf",
+    "figures/paper_v5/individual_panels/Fig_11/Fig_11_h.svg"
+  ],
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Candidate coverage",
+      "kind": "dots"
+    },
+    {
+      "letter": "b",
+      "title": "Missing-wall recall",
+      "kind": "dots"
+    },
+    {
+      "letter": "c",
+      "title": "Candidate coverage / R3−R4: +0.5370",
+      "kind": "forest"
+    },
+    {
+      "letter": "d",
+      "title": "Missing-wall recall / R3−R4: +0.5310",
+      "kind": "forest"
+    },
+    {
+      "letter": "e",
+      "title": "Space F1",
+      "kind": "dots"
+    },
+    {
+      "letter": "f",
+      "title": "Adjacency F1",
+      "kind": "dots"
+    },
+    {
+      "letter": "g",
+      "title": "Space F1 / R3−R4: +0.1416",
+      "kind": "forest"
+    },
+    {
+      "letter": "h",
+      "title": "Adjacency F1 / R3−R4: +0.3879",
+      "kind": "forest"
+    }
+  ],
+  "rendered_text_audit": [
+    {
+      "text": "(a) Candidate coverage",
+      "font_pt": 8.5,
+      "bbox_px": [
+        95.59722222222224,
+        788.0866141732282,
+        155.375,
+        13.0
+      ]
+    },
+    {
+      "text": "(b) Missing-wall recall",
+      "font_pt": 8.5,
+      "bbox_px": [
+        449.9279308836394,
+        788.0866141732282,
+        146.5,
+        13.0
+      ]
+    },
+    {
+      "text": "(c) Candidate coverage / R3−R4:\n+0.5370",
+      "font_pt": 8.5,
+      "bbox_px": [
+        95.59722222222224,
+        605.4379946692711,
+        216.25,
+        28.0
+      ]
+    },
+    {
+      "text": "(d) Missing-wall recall / R3−R4:\n+0.5310",
+      "font_pt": 8.5,
+      "bbox_px": [
+        449.9279308836394,
+        605.4379946692711,
+        208.375,
+        28.0
+      ]
+    },
+    {
+      "text": "(e) Space F1",
+      "font_pt": 8.5,
+      "bbox_px": [
+        95.59722222222224,
+        377.0433070866145,
+        82.99999999999999,
+        13.0
+      ]
+    },
+    {
+      "text": "(f) Adjacency F1",
+      "font_pt": 8.5,
+      "bbox_px": [
+        449.9279308836394,
+        377.0433070866145,
+        107.875,
+        13.0
+      ]
+    },
+    {
+      "text": "(g) Space F1 / R3−R4: +0.1416",
+      "font_pt": 8.5,
+      "bbox_px": [
+        95.59722222222224,
+        209.39468758265681,
+        204.75,
+        13.0
+      ]
+    },
+    {
+      "text": "(h) Adjacency F1 / R3−R4: +0.3879",
+      "font_pt": 8.5,
+      "bbox_px": [
+        449.9279308836394,
+        209.39468758265681,
+        232.375,
+        13.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1265 @@
+{
+  "case_id": "2193_19_54_128_409",
+  "node_id": "wall:4b52b3a4aebc53867401f75f",
+  "geometry": {
+    "id": 79,
+    "a": [
+      73.0,
+      43.2
+    ],
+    "b": [
+      78.3,
+      43.2
+    ],
+    "z0": 13.5,
+    "z1": 18.0,
+    "length": 5.299999999999997,
+    "sources": [
+      "adjacent_storey",
+      "collinear_gap"
+    ],
+    "features": {
+      "log_length": 1.8405496333974865,
+      "relative_length": 0.0818533062576045,
+      "floor_seam": 0.0,
+      "ceiling_seam": 0.0,
+      "dual_seam": 0.0,
+      "endpoint_support": 0.0,
+      "continuation": 0.0,
+      "repetition": 1.0,
+      "layout_similarity": 0.8703526900757342,
+      "opening_support": 0.0,
+      "ccr_boundary": 0.0,
+      "ccr_reliability": 1.0,
+      "potential_split": 0.0,
+      "axis_alignment": 1.0
+    },
+    "initial_space_ids": [
+      "0xa2608bkd39ifji"
+    ],
+    "dual_support": 0.0,
+    "window_support": 0.0,
+    "envelope_support": 0.0,
+    "continuation_support": 0.0,
+    "repetition_support": 1.0,
+    "eligible": true
+  },
+  "length": 5.299999999999997,
+  "decision": [
+    {
+      "id": "actual:4b52b3a4aebc53867401f75f",
+      "kind": "EvidenceAssertion",
+      "state": "Supported",
+      "candidateSourceFamilies": [
+        "adjacent_storey",
+        "collinear_gap"
+      ],
+      "evidenceRole": "A",
+      "evidenceType": "EvidenceAssertion",
+      "exactOriginalObservationAssociation": "unknown: original feature generation did not persist full source IDs",
+      "frozenFeatures": {
+        "axis_alignment": 1.0,
+        "ccr_boundary": 0.0,
+        "ccr_reliability": 1.0,
+        "ceiling_seam": 0.0,
+        "continuation": 0.0,
+        "dual_seam": 0.0,
+        "endpoint_support": 0.0,
+        "floor_seam": 0.0,
+        "layout_similarity": 0.8703526900757342,
+        "log_length": 1.8405496333974865,
+        "opening_support": 0.0,
+        "potential_split": 0.0,
+        "relative_length": 0.0818533062576045,
+        "repetition": 1.0
+      },
+      "probability": 0.9720816521403697
+    }
+  ],
+  "validators": [
+    {
+      "id": "group:2d4895e600e091daf4dc004f",
+      "kind": "EvidenceGroup",
+      "state": "Supported",
+      "evidenceType": "EvidenceGroup",
+      "family": "cross"
+    },
+    {
+      "id": "group:d933468fbb3ec2bc3f43ea50",
+      "kind": "EvidenceGroup",
+      "state": "Supported",
+      "evidenceType": "EvidenceGroup",
+      "family": "cross"
+    }
+  ],
+  "spatial": [
+    {
+      "id": "architectural:v3_3_11_0",
+      "kind": "Entity",
+      "state": "Inferred",
+      "entityType": "ArchitecturalSpace",
+      "geometryRef": "architectural:v3_3_11_0@522a9ecafb1da5e19686eb155d8b74ac3f6aca2f10c07d1a48844f5630698a3c",
+      "geometryVersion": "522a9ecafb1da5e19686eb155d8b74ac3f6aca2f10c07d1a48844f5630698a3c"
+    },
+    {
+      "id": "architectural:v3_3_2_0",
+      "kind": "Entity",
+      "state": "Inferred",
+      "entityType": "ArchitecturalSpace",
+      "geometryRef": "architectural:v3_3_2_0@e9b3f85fb6993462d277c3c7f033b396c1ed01a84bb19d592e76b4706b08d295",
+      "geometryVersion": "e9b3f85fb6993462d277c3c7f033b396c1ed01a84bb19d592e76b4706b08d295"
+    }
+  ],
+  "bnodes": [
+    {
+      "id": "group:2d4895e600e091daf4dc004f:evidence",
+      "kind": "EvidenceAssertion",
+      "state": "Supported",
+      "evidenceRole": "B",
+      "evidenceState": "ValidSupport",
+      "evidenceType": "EvidenceAssertion",
+      "family": "cross",
+      "geometryRef": "group:2d4895e600e091daf4dc004f:evidence@32e2d6b8de2a8b007cf5f058f96fa797821648b48114265da4e66ce0637d0c40",
+      "geometryVersion": "32e2d6b8de2a8b007cf5f058f96fa797821648b48114265da4e66ce0637d0c40",
+      "polarity": 1,
+      "record": {
+        "applicable": true,
+        "conditions": {
+          "adjacent_storey": true,
+          "local_similarity_outside_target": 0.6555742006263227,
+          "minimum_context_length_m": 0.5,
+          "required_similarity": 0.5,
+          "target_exclusion_m": 0.1
+        },
+        "family": "cross",
+        "geometry": {
+          "coordinates": [
+            [
+              73.0,
+              43.2
+            ],
+            [
+              78.3,
+              43.2
+            ]
+          ],
+          "type": "LineString"
+        },
+        "observations": [
+          "observation:cfc4df079d6beac84890809b",
+          "observation:c638af52ad6b4e28c3ccbe98",
+          "observation:9e433387f8be10d3fd81948a",
+          "observation:a3d55a46fcbf870f895dcc64",
+          "observation:e23dff9cbf1bf9cabc334986",
+          "observation:23ff7f930f29dd16d1de481d",
+          "observation:fa4be1416a07cf843ecf4599",
+          "observation:317460d3ed8874b68f9b6a02",
+          "observation:cf12198406217988c6ee0808",
+          "observation:6e3b75cb882bcea2f38df4c8"
+        ],
+        "origin": "cross:65f3db1f3b4464a28c064082",
+        "polarity": 1,
+        "reliability": 0.6555742006263227
+      },
+      "reliability": 0.6555742006263227,
+      "usedInOriginalInference": false
+    },
+    {
+      "id": "group:d933468fbb3ec2bc3f43ea50:evidence",
+      "kind": "EvidenceAssertion",
+      "state": "Supported",
+      "evidenceRole": "B",
+      "evidenceState": "ValidSupport",
+      "evidenceType": "EvidenceAssertion",
+      "family": "cross",
+      "geometryRef": "group:d933468fbb3ec2bc3f43ea50:evidence@32e2d6b8de2a8b007cf5f058f96fa797821648b48114265da4e66ce0637d0c40",
+      "geometryVersion": "32e2d6b8de2a8b007cf5f058f96fa797821648b48114265da4e66ce0637d0c40",
+      "polarity": 1,
+      "record": {
+        "applicable": true,
+        "conditions": {
+          "adjacent_storey": true,
+          "local_similarity_outside_target": 0.6253024621377832,
+          "minimum_context_length_m": 0.5,
+          "required_similarity": 0.5,
+          "target_exclusion_m": 0.1
+        },
+        "family": "cross",
+        "geometry": {
+          "coordinates": [
+            [
+              73.0,
+              43.2
+            ],
+            [
+              78.3,
+              43.2
+            ]
+          ],
+          "type": "LineString"
+        },
+        "observations": [
+          "observation:4c12dda3781c74137848f263",
+          "observation:c638af52ad6b4e28c3ccbe98",
+          "observation:9e433387f8be10d3fd81948a",
+          "observation:a3d55a46fcbf870f895dcc64",
+          "observation:e23dff9cbf1bf9cabc334986",
+          "observation:23ff7f930f29dd16d1de481d",
+          "observation:fa4be1416a07cf843ecf4599",
+          "observation:317460d3ed8874b68f9b6a02",
+          "observation:cf12198406217988c6ee0808",
+          "observation:6e3b75cb882bcea2f38df4c8"
+        ],
+        "origin": "cross:d36fcfad8e760e63324cbede",
+        "polarity": 1,
+        "reliability": 0.6253024621377832
+      },
+      "reliability": 0.6253024621377832,
+      "usedInOriginalInference": false
+    }
+  ],
+  "job": {
+    "case_id": "2193_19_54_128_409",
+    "split": "test",
+    "variant": "missing_interior_L3_S31",
+    "defect": "missing",
+    "severity": 3,
+    "location": "interior",
+    "seed": 31,
+    "path": "data/v4/observations/2193_19_54_128_409__missing_interior_L3_S31__H3/observed.geo",
+    "core": true,
+    "training": false,
+    "id": "2193_19_54_128_409__missing_interior_L3_S31__H3",
+    "clean": "data/processed/2193_19_54_128_409/clean.geo",
+    "reference": "data/ground_truth/2193_19_54_128_409/reference.json",
+    "source_id": "2193_19_54_128_409__missing_interior_L3_S31",
+    "source_path": "data/corrupted/2193_19_54_128_409/missing_interior_L3_S31/observed.geo",
+    "condition": "H3",
+    "formal": true
+  },
+  "graph_directory": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph",
+  "state_path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+  "face_id": "face:v3_candidate_79",
+  "C_graph": {
+    "nodes": [
+      {
+        "id": "architectural:v3_3_11_0",
+        "kind": "Entity",
+        "state": "Inferred",
+        "entityType": "ArchitecturalSpace",
+        "geometryRef": "architectural:v3_3_11_0@522a9ecafb1da5e19686eb155d8b74ac3f6aca2f10c07d1a48844f5630698a3c",
+        "geometryVersion": "522a9ecafb1da5e19686eb155d8b74ac3f6aca2f10c07d1a48844f5630698a3c",
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_3_11_0",
+        "display_id": "v3_3_11_0"
+      },
+      {
+        "id": "architectural:v3_3_2_0",
+        "kind": "Entity",
+        "state": "Inferred",
+        "entityType": "ArchitecturalSpace",
+        "geometryRef": "architectural:v3_3_2_0@e9b3f85fb6993462d277c3c7f033b396c1ed01a84bb19d592e76b4706b08d295",
+        "geometryVersion": "e9b3f85fb6993462d277c3c7f033b396c1ed01a84bb19d592e76b4706b08d295",
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_3_2_0",
+        "display_id": "v3_3_2_0"
+      },
+      {
+        "id": "engineering:v3_3_11_0",
+        "kind": "Entity",
+        "state": "Inferred",
+        "engineeringType": "Space",
+        "geometryRef": "engineering:v3_3_11_0@f7410a563c9c34dd0b596b51e6e4f01ea92b9a4663512171b09b3907344e3ef2",
+        "geometryVersion": "f7410a563c9c34dd0b596b51e6e4f01ea92b9a4663512171b09b3907344e3ef2",
+        "originalId": "v3_3_11_0",
+        "relationAttributes": [
+          {
+            "relation": "inStorey",
+            "source": "v3_3_11_0",
+            "target": "storey_3"
+          },
+          {
+            "area": 311.03999999999996,
+            "kind": "slab",
+            "relation": "adjacentZone",
+            "source": "v3_3_11_0",
+            "target": "v3_2_22_0"
+          },
+          {
+            "area": 129.6000000000002,
+            "kind": "wall",
+            "relation": "adjacentZone",
+            "source": "v3_3_11_0",
+            "target": "v3_3_0_0"
+          },
+          {
+            "area": 48.59999999999991,
+            "kind": "wall",
+            "relation": "adjacentZone",
+            "source": "v3_3_11_0",
+            "target": "v3_3_2_0"
+          },
+          {
+            "area": 311.03999999999996,
+            "kind": "slab",
+            "relation": "adjacentZone",
+            "source": "v3_3_11_0",
+            "target": "v3_4_5_0"
+          }
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_3_11_0",
+        "display_id": "v3_3_11_0"
+      },
+      {
+        "id": "engineering:v3_3_2_0",
+        "kind": "Entity",
+        "state": "Inferred",
+        "engineeringType": "Space",
+        "geometryRef": "engineering:v3_3_2_0@e2eb8f6e888a2b82fd60cb748e3c3e408be4ebf58d9c5eac530ca3d2eb36ed85",
+        "geometryVersion": "e2eb8f6e888a2b82fd60cb748e3c3e408be4ebf58d9c5eac530ca3d2eb36ed85",
+        "originalId": "v3_3_2_0",
+        "relationAttributes": [
+          {
+            "relation": "inStorey",
+            "source": "v3_3_2_0",
+            "target": "storey_3"
+          },
+          {
+            "area": 907.2000000000005,
+            "kind": "slab",
+            "relation": "adjacentZone",
+            "source": "v3_3_2_0",
+            "target": "v3_2_0_0"
+          },
+          {
+            "area": 48.59999999999991,
+            "kind": "wall",
+            "relation": "adjacentZone",
+            "source": "v3_3_2_0",
+            "target": "v3_3_11_0"
+          },
+          {
+            "area": 311.0400000000009,
+            "kind": "slab",
+            "relation": "adjacentZone",
+            "source": "v3_3_2_0",
+            "target": "v3_4_2_0"
+          }
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_3_2_0",
+        "display_id": "v3_3_2_0"
+      },
+      {
+        "id": "face:v3_candidate_79",
+        "kind": "Entity",
+        "state": "Inferred",
+        "engineeringType": "Face",
+        "geometryRef": "face:v3_candidate_79@d375b3bb14cc7aff9cb4deb6a5b9453994d7054cf28c0aa6a74cf71653bc6e2c",
+        "geometryVersion": "d375b3bb14cc7aff9cb4deb6a5b9453994d7054cf28c0aa6a74cf71653bc6e2c",
+        "originalId": "v3_candidate_79",
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cface%3Av3_candidate_79",
+        "display_id": "F79"
+      },
+      {
+        "id": "task:annual_cooling",
+        "kind": "KnowledgeGoal",
+        "state": "Unresolved",
+        "evidenceRole": "C",
+        "scope": "whole-building dependency, not individual-wall thermal sensitivity",
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Ctask%3Aannual_cooling",
+        "display_id": "annual_cooling"
+      },
+      {
+        "id": "wall:4b52b3a4aebc53867401f75f",
+        "kind": "KnowledgeAssertion",
+        "state": "Supported",
+        "evidenceType": "WallExistenceAssertion",
+        "existenceState": "AcceptedForReconstruction",
+        "geometryRef": "wall:4b52b3a4aebc53867401f75f@13575091c684fd6575ea42277a5425358179529fbed35387fb5f70c89c295879",
+        "geometryVersion": "13575091c684fd6575ea42277a5425358179529fbed35387fb5f70c89c295879",
+        "notIndependentPhysicalProof": true,
+        "physicalComponent": false,
+        "selectedInCurrentModel": true,
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A4b52b3a4aebc53867401f75f",
+        "display_id": "c79"
+      }
+    ],
+    "edges": [
+      {
+        "source": "architectural:v3_3_11_0",
+        "relation": "boundedByPhysical",
+        "target": "face:v3_candidate_79"
+      },
+      {
+        "source": "architectural:v3_3_11_0",
+        "relation": "dependsOn",
+        "target": "wall:4b52b3a4aebc53867401f75f"
+      },
+      {
+        "source": "architectural:v3_3_2_0",
+        "relation": "boundedByPhysical",
+        "target": "face:v3_candidate_79"
+      },
+      {
+        "source": "architectural:v3_3_2_0",
+        "relation": "dependsOn",
+        "target": "wall:4b52b3a4aebc53867401f75f"
+      },
+      {
+        "source": "engineering:v3_3_11_0",
+        "relation": "dependsOn",
+        "target": "architectural:v3_3_11_0"
+      },
+      {
+        "source": "engineering:v3_3_2_0",
+        "relation": "dependsOn",
+        "target": "architectural:v3_3_2_0"
+      },
+      {
+        "source": "face:v3_candidate_79",
+        "relation": "dependsOn",
+        "target": "wall:4b52b3a4aebc53867401f75f"
+      },
+      {
+        "source": "task:annual_cooling",
+        "relation": "dependsOn",
+        "target": "engineering:v3_3_11_0"
+      },
+      {
+        "source": "task:annual_cooling",
+        "relation": "dependsOn",
+        "target": "engineering:v3_3_2_0"
+      }
+    ],
+    "graph_path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "rdf_path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "geometry_registry": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "rdf_verified": true,
+    "connected": true,
+    "omitted_unreachable_seeds": [],
+    "layout": "Graphviz dot; each identity appears once"
+  },
+  "B_graph": {
+    "nodes": [
+      {
+        "id": "group:2d4895e600e091daf4dc004f",
+        "kind": "EvidenceGroup",
+        "state": "Supported",
+        "evidenceType": "EvidenceGroup",
+        "family": "cross",
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cgroup%3A2d4895e600e091daf4dc004f",
+        "display_id": "2d4895e600e091daf4dc004f"
+      },
+      {
+        "id": "group:2d4895e600e091daf4dc004f:condition",
+        "kind": "ApplicabilityCondition",
+        "state": "Verified",
+        "criteria": {
+          "adjacent_storey": true,
+          "local_similarity_outside_target": 0.6555742006263227,
+          "minimum_context_length_m": 0.5,
+          "required_similarity": 0.5,
+          "target_exclusion_m": 0.1
+        },
+        "evidenceType": "ApplicabilityCondition",
+        "holds": true,
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cgroup%3A2d4895e600e091daf4dc004f%3Acondition",
+        "display_id": "condition"
+      },
+      {
+        "id": "group:2d4895e600e091daf4dc004f:evidence",
+        "kind": "EvidenceAssertion",
+        "state": "Supported",
+        "evidenceRole": "B",
+        "evidenceState": "ValidSupport",
+        "evidenceType": "EvidenceAssertion",
+        "family": "cross",
+        "geometryRef": "group:2d4895e600e091daf4dc004f:evidence@32e2d6b8de2a8b007cf5f058f96fa797821648b48114265da4e66ce0637d0c40",
+        "geometryVersion": "32e2d6b8de2a8b007cf5f058f96fa797821648b48114265da4e66ce0637d0c40",
+        "polarity": 1,
+        "record": {
+          "applicable": true,
+          "conditions": {
+            "adjacent_storey": true,
+            "local_similarity_outside_target": 0.6555742006263227,
+            "minimum_context_length_m": 0.5,
+            "required_similarity": 0.5,
+            "target_exclusion_m": 0.1
+          },
+          "family": "cross",
+          "geometry": {
+            "coordinates": [
+              [
+                73.0,
+                43.2
+              ],
+              [
+                78.3,
+                43.2
+              ]
+            ],
+            "type": "LineString"
+          },
+          "observations": [
+            "observation:cfc4df079d6beac84890809b",
+            "observation:c638af52ad6b4e28c3ccbe98",
+            "observation:9e433387f8be10d3fd81948a",
+            "observation:a3d55a46fcbf870f895dcc64",
+            "observation:e23dff9cbf1bf9cabc334986",
+            "observation:23ff7f930f29dd16d1de481d",
+            "observation:fa4be1416a07cf843ecf4599",
+            "observation:317460d3ed8874b68f9b6a02",
+            "observation:cf12198406217988c6ee0808",
+            "observation:6e3b75cb882bcea2f38df4c8"
+          ],
+          "origin": "cross:65f3db1f3b4464a28c064082",
+          "polarity": 1,
+          "reliability": 0.6555742006263227
+        },
+        "reliability": 0.6555742006263227,
+        "usedInOriginalInference": false,
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cgroup%3A2d4895e600e091daf4dc004f%3Aevidence",
+        "display_id": "evidence"
+      },
+      {
+        "id": "group:2d4895e600e091daf4dc004f:validation",
+        "kind": "EvidenceValidation",
+        "state": "Verified",
+        "computedFromObservedGeometry": true,
+        "conditions": {
+          "adjacent_storey": true,
+          "local_similarity_outside_target": 0.6555742006263227,
+          "minimum_context_length_m": 0.5,
+          "required_similarity": 0.5,
+          "target_exclusion_m": 0.1
+        },
+        "evidenceType": "EvidenceValidation",
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cgroup%3A2d4895e600e091daf4dc004f%3Avalidation",
+        "display_id": "validation"
+      },
+      {
+        "id": "observation:23ff7f930f29dd16d1de481d",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:23ff7f930f29dd16d1de481d@62714e2cca326e043a3206ce26b779656472218b23775f19c429faf8e7549e4c",
+        "geometryVersion": "62714e2cca326e043a3206ce26b779656472218b23775f19c429faf8e7549e4c",
+        "sourceIds": [
+          "surface_112"
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cobservation%3A23ff7f930f29dd16d1de481d",
+        "display_id": "23ff7f930f29dd16d1de481d"
+      },
+      {
+        "id": "observation:317460d3ed8874b68f9b6a02",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:317460d3ed8874b68f9b6a02@563bfd1834fd7dba1208c9b029555b30e85668b28b9a3cdf47aa781799e7906f",
+        "geometryVersion": "563bfd1834fd7dba1208c9b029555b30e85668b28b9a3cdf47aa781799e7906f",
+        "sourceIds": [
+          "surface_157"
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cobservation%3A317460d3ed8874b68f9b6a02",
+        "display_id": "317460d3ed8874b68f9b6a02"
+      },
+      {
+        "id": "observation:6e3b75cb882bcea2f38df4c8",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:6e3b75cb882bcea2f38df4c8@f8b6cef25402b2d32f4639b9b59f8c5b4d768f3975f97a8d02c2cc6d4ba11de1",
+        "geometryVersion": "f8b6cef25402b2d32f4639b9b59f8c5b4d768f3975f97a8d02c2cc6d4ba11de1",
+        "sourceIds": [
+          "surface_163"
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cobservation%3A6e3b75cb882bcea2f38df4c8",
+        "display_id": "6e3b75cb882bcea2f38df4c8"
+      },
+      {
+        "id": "observation:9e433387f8be10d3fd81948a",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:9e433387f8be10d3fd81948a@153b908f6f55ab5b5045480c7695d4274a349e7758a6d07653bce9e960a0d582",
+        "geometryVersion": "153b908f6f55ab5b5045480c7695d4274a349e7758a6d07653bce9e960a0d582",
+        "sourceIds": [
+          "surface_72"
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cobservation%3A9e433387f8be10d3fd81948a",
+        "display_id": "9e433387f8be10d3fd81948a"
+      },
+      {
+        "id": "observation:a3d55a46fcbf870f895dcc64",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:a3d55a46fcbf870f895dcc64@3b747b8b4a9a0bf3b122ba2665207cb52500d99100f5e3e9a0fb5d5417f5ce80",
+        "geometryVersion": "3b747b8b4a9a0bf3b122ba2665207cb52500d99100f5e3e9a0fb5d5417f5ce80",
+        "sourceIds": [
+          "surface_76"
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cobservation%3Aa3d55a46fcbf870f895dcc64",
+        "display_id": "a3d55a46fcbf870f895dcc64"
+      },
+      {
+        "id": "observation:c638af52ad6b4e28c3ccbe98",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:c638af52ad6b4e28c3ccbe98@402dbf74c8002fe70c72c435ecf1ee5377ea2b0d27b293a201348d9c5521e5c1",
+        "geometryVersion": "402dbf74c8002fe70c72c435ecf1ee5377ea2b0d27b293a201348d9c5521e5c1",
+        "sourceIds": [
+          "surface_66"
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cobservation%3Ac638af52ad6b4e28c3ccbe98",
+        "display_id": "c638af52ad6b4e28c3ccbe98"
+      },
+      {
+        "id": "observation:cf12198406217988c6ee0808",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:cf12198406217988c6ee0808@efc14969cf1f547308b28ae4308f279c788c328ecffdb2268dbb1ca6dca00fca",
+        "geometryVersion": "efc14969cf1f547308b28ae4308f279c788c328ecffdb2268dbb1ca6dca00fca",
+        "sourceIds": [
+          "surface_161"
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cobservation%3Acf12198406217988c6ee0808",
+        "display_id": "cf12198406217988c6ee0808"
+      },
+      {
+        "id": "observation:cfc4df079d6beac84890809b",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:cfc4df079d6beac84890809b@9bdec3bf30e6ffb9314d930e671fa9ec8baa41c1ca67d4190e2a316c15d0db35",
+        "geometryVersion": "9bdec3bf30e6ffb9314d930e671fa9ec8baa41c1ca67d4190e2a316c15d0db35",
+        "sourceIds": [
+          "surface_140"
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cobservation%3Acfc4df079d6beac84890809b",
+        "display_id": "cfc4df079d6beac84890809b"
+      },
+      {
+        "id": "observation:e23dff9cbf1bf9cabc334986",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:e23dff9cbf1bf9cabc334986@9177a3806a417129edbf71c74aae9526b55885f3e14fe4bf2337cdb73c2d40a9",
+        "geometryVersion": "9177a3806a417129edbf71c74aae9526b55885f3e14fe4bf2337cdb73c2d40a9",
+        "sourceIds": [
+          "surface_108"
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cobservation%3Ae23dff9cbf1bf9cabc334986",
+        "display_id": "e23dff9cbf1bf9cabc334986"
+      },
+      {
+        "id": "observation:fa4be1416a07cf843ecf4599",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:fa4be1416a07cf843ecf4599@4703d585a2c499e0ae9a9f41d6c6053b20b7953a588a5a8f2865d1c28228514d",
+        "geometryVersion": "4703d585a2c499e0ae9a9f41d6c6053b20b7953a588a5a8f2865d1c28228514d",
+        "sourceIds": [
+          "surface_126"
+        ],
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cobservation%3Afa4be1416a07cf843ecf4599",
+        "display_id": "fa4be1416a07cf843ecf4599"
+      },
+      {
+        "id": "origin:cross:65f3db1f3b4464a28c064082",
+        "kind": "EvidenceOrigin",
+        "state": "Observed",
+        "evidenceType": "EvidenceOrigin",
+        "physicalSourceKey": "cross:65f3db1f3b4464a28c064082",
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Corigin%3Across%3A65f3db1f3b4464a28c064082",
+        "display_id": "65f3db1f3b4464a28c064082"
+      },
+      {
+        "id": "wall:4b52b3a4aebc53867401f75f",
+        "kind": "KnowledgeAssertion",
+        "state": "Supported",
+        "evidenceType": "WallExistenceAssertion",
+        "existenceState": "AcceptedForReconstruction",
+        "geometryRef": "wall:4b52b3a4aebc53867401f75f@13575091c684fd6575ea42277a5425358179529fbed35387fb5f70c89c295879",
+        "geometryVersion": "13575091c684fd6575ea42277a5425358179529fbed35387fb5f70c89c295879",
+        "notIndependentPhysicalProof": true,
+        "physicalComponent": false,
+        "selectedInCurrentModel": true,
+        "full_uri": "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A4b52b3a4aebc53867401f75f",
+        "display_id": "c79"
+      }
+    ],
+    "edges": [
+      {
+        "source": "group:2d4895e600e091daf4dc004f",
+        "relation": "consistsOf",
+        "target": "group:2d4895e600e091daf4dc004f:evidence"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f",
+        "relation": "supports",
+        "target": "wall:4b52b3a4aebc53867401f75f"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "applicableWhen",
+        "target": "group:2d4895e600e091daf4dc004f:condition"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "derivedFrom",
+        "target": "observation:23ff7f930f29dd16d1de481d"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "derivedFrom",
+        "target": "observation:317460d3ed8874b68f9b6a02"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "derivedFrom",
+        "target": "observation:6e3b75cb882bcea2f38df4c8"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "derivedFrom",
+        "target": "observation:9e433387f8be10d3fd81948a"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "derivedFrom",
+        "target": "observation:a3d55a46fcbf870f895dcc64"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "derivedFrom",
+        "target": "observation:c638af52ad6b4e28c3ccbe98"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "derivedFrom",
+        "target": "observation:cf12198406217988c6ee0808"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "derivedFrom",
+        "target": "observation:cfc4df079d6beac84890809b"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "derivedFrom",
+        "target": "observation:e23dff9cbf1bf9cabc334986"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "derivedFrom",
+        "target": "observation:fa4be1416a07cf843ecf4599"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "derivedFrom",
+        "target": "origin:cross:65f3db1f3b4464a28c064082"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "sharesOriginWith",
+        "target": "origin:cross:65f3db1f3b4464a28c064082"
+      },
+      {
+        "source": "group:2d4895e600e091daf4dc004f:evidence",
+        "relation": "verifiedBy",
+        "target": "group:2d4895e600e091daf4dc004f:validation"
+      },
+      {
+        "source": "wall:4b52b3a4aebc53867401f75f",
+        "relation": "validatedBy",
+        "target": "group:2d4895e600e091daf4dc004f"
+      }
+    ],
+    "graph_path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+    "rdf_path": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+    "geometry_registry": "experiments/final_consolidation/core/2193_19_54_128_409__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+    "rdf_verified": true,
+    "connected": true,
+    "omitted_unreachable_seeds": [],
+    "layout": "Graphviz dot; each identity appears once"
+  },
+  "B_record": {
+    "id": "group:2d4895e600e091daf4dc004f:evidence",
+    "kind": "EvidenceAssertion",
+    "state": "Supported",
+    "evidenceRole": "B",
+    "evidenceState": "ValidSupport",
+    "evidenceType": "EvidenceAssertion",
+    "family": "cross",
+    "geometryRef": "group:2d4895e600e091daf4dc004f:evidence@32e2d6b8de2a8b007cf5f058f96fa797821648b48114265da4e66ce0637d0c40",
+    "geometryVersion": "32e2d6b8de2a8b007cf5f058f96fa797821648b48114265da4e66ce0637d0c40",
+    "polarity": 1,
+    "record": {
+      "applicable": true,
+      "conditions": {
+        "adjacent_storey": true,
+        "local_similarity_outside_target": 0.6555742006263227,
+        "minimum_context_length_m": 0.5,
+        "required_similarity": 0.5,
+        "target_exclusion_m": 0.1
+      },
+      "family": "cross",
+      "geometry": {
+        "coordinates": [
+          [
+            73.0,
+            43.2
+          ],
+          [
+            78.3,
+            43.2
+          ]
+        ],
+        "type": "LineString"
+      },
+      "observations": [
+        "observation:cfc4df079d6beac84890809b",
+        "observation:c638af52ad6b4e28c3ccbe98",
+        "observation:9e433387f8be10d3fd81948a",
+        "observation:a3d55a46fcbf870f895dcc64",
+        "observation:e23dff9cbf1bf9cabc334986",
+        "observation:23ff7f930f29dd16d1de481d",
+        "observation:fa4be1416a07cf843ecf4599",
+        "observation:317460d3ed8874b68f9b6a02",
+        "observation:cf12198406217988c6ee0808",
+        "observation:6e3b75cb882bcea2f38df4c8"
+      ],
+      "origin": "cross:65f3db1f3b4464a28c064082",
+      "polarity": 1,
+      "reliability": 0.6555742006263227
+    },
+    "reliability": 0.6555742006263227,
+    "usedInOriginalInference": false
+  },
+  "B_observations": [
+    {
+      "node": {
+        "id": "observation:cfc4df079d6beac84890809b",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:cfc4df079d6beac84890809b@9bdec3bf30e6ffb9314d930e671fa9ec8baa41c1ca67d4190e2a316c15d0db35",
+        "geometryVersion": "9bdec3bf30e6ffb9314d930e671fa9ec8baa41c1ca67d4190e2a316c15d0db35",
+        "sourceIds": [
+          "surface_140"
+        ]
+      },
+      "geometry": {
+        "vertices": [
+          [
+            82.8,
+            43.2,
+            13.5
+          ],
+          [
+            72.0,
+            43.2,
+            13.5
+          ],
+          [
+            72.0,
+            43.2,
+            9.0
+          ],
+          [
+            82.8,
+            43.2,
+            9.0
+          ]
+        ],
+        "holes": {}
+      }
+    },
+    {
+      "node": {
+        "id": "observation:c638af52ad6b4e28c3ccbe98",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:c638af52ad6b4e28c3ccbe98@402dbf74c8002fe70c72c435ecf1ee5377ea2b0d27b293a201348d9c5521e5c1",
+        "geometryVersion": "402dbf74c8002fe70c72c435ecf1ee5377ea2b0d27b293a201348d9c5521e5c1",
+        "sourceIds": [
+          "surface_66"
+        ]
+      },
+      "geometry": {
+        "vertices": [
+          [
+            72.0,
+            43.2,
+            18.0
+          ],
+          [
+            46.8,
+            43.2,
+            18.0
+          ],
+          [
+            46.8,
+            43.2,
+            13.5
+          ],
+          [
+            72.0,
+            43.2,
+            13.5
+          ]
+        ],
+        "holes": {}
+      }
+    },
+    {
+      "node": {
+        "id": "observation:9e433387f8be10d3fd81948a",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:9e433387f8be10d3fd81948a@153b908f6f55ab5b5045480c7695d4274a349e7758a6d07653bce9e960a0d582",
+        "geometryVersion": "153b908f6f55ab5b5045480c7695d4274a349e7758a6d07653bce9e960a0d582",
+        "sourceIds": [
+          "surface_72"
+        ]
+      },
+      "geometry": {
+        "vertices": [
+          [
+            72.0,
+            28.8,
+            13.5
+          ],
+          [
+            86.4,
+            28.8,
+            13.5
+          ],
+          [
+            86.4,
+            28.8,
+            18.0
+          ],
+          [
+            72.0,
+            28.8,
+            18.0
+          ]
+        ],
+        "holes": {}
+      }
+    },
+    {
+      "node": {
+        "id": "observation:a3d55a46fcbf870f895dcc64",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:a3d55a46fcbf870f895dcc64@3b747b8b4a9a0bf3b122ba2665207cb52500d99100f5e3e9a0fb5d5417f5ce80",
+        "geometryVersion": "3b747b8b4a9a0bf3b122ba2665207cb52500d99100f5e3e9a0fb5d5417f5ce80",
+        "sourceIds": [
+          "surface_76"
+        ]
+      },
+      "geometry": {
+        "vertices": [
+          [
+            86.4,
+            59.976,
+            18.0
+          ],
+          [
+            108.0,
+            59.976,
+            18.0
+          ],
+          [
+            108.0,
+            59.976,
+            13.5
+          ],
+          [
+            86.4,
+            59.976,
+            13.5
+          ]
+        ],
+        "holes": {}
+      }
+    },
+    {
+      "node": {
+        "id": "observation:e23dff9cbf1bf9cabc334986",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:e23dff9cbf1bf9cabc334986@9177a3806a417129edbf71c74aae9526b55885f3e14fe4bf2337cdb73c2d40a9",
+        "geometryVersion": "9177a3806a417129edbf71c74aae9526b55885f3e14fe4bf2337cdb73c2d40a9",
+        "sourceIds": [
+          "surface_108"
+        ]
+      },
+      "geometry": {
+        "vertices": [
+          [
+            82.8,
+            63.0,
+            18.0
+          ],
+          [
+            82.8,
+            43.2,
+            18.0
+          ],
+          [
+            82.8,
+            43.2,
+            13.5
+          ],
+          [
+            82.8,
+            63.0,
+            13.5
+          ]
+        ],
+        "holes": {}
+      }
+    },
+    {
+      "node": {
+        "id": "observation:23ff7f930f29dd16d1de481d",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:23ff7f930f29dd16d1de481d@62714e2cca326e043a3206ce26b779656472218b23775f19c429faf8e7549e4c",
+        "geometryVersion": "62714e2cca326e043a3206ce26b779656472218b23775f19c429faf8e7549e4c",
+        "sourceIds": [
+          "surface_112"
+        ]
+      },
+      "geometry": {
+        "vertices": [
+          [
+            86.4,
+            59.976,
+            18.0
+          ],
+          [
+            86.4,
+            43.2,
+            18.0
+          ],
+          [
+            86.4,
+            43.2,
+            13.5
+          ],
+          [
+            86.4,
+            59.976,
+            13.5
+          ]
+        ],
+        "holes": {}
+      }
+    },
+    {
+      "node": {
+        "id": "observation:fa4be1416a07cf843ecf4599",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:fa4be1416a07cf843ecf4599@4703d585a2c499e0ae9a9f41d6c6053b20b7953a588a5a8f2865d1c28228514d",
+        "geometryVersion": "4703d585a2c499e0ae9a9f41d6c6053b20b7953a588a5a8f2865d1c28228514d",
+        "sourceIds": [
+          "surface_126"
+        ]
+      },
+      "geometry": {
+        "vertices": [
+          [
+            72.0,
+            43.2,
+            18.0
+          ],
+          [
+            72.0,
+            28.8,
+            18.0
+          ],
+          [
+            72.0,
+            28.8,
+            13.5
+          ],
+          [
+            72.0,
+            43.2,
+            13.5
+          ]
+        ],
+        "holes": {}
+      }
+    },
+    {
+      "node": {
+        "id": "observation:317460d3ed8874b68f9b6a02",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:317460d3ed8874b68f9b6a02@563bfd1834fd7dba1208c9b029555b30e85668b28b9a3cdf47aa781799e7906f",
+        "geometryVersion": "563bfd1834fd7dba1208c9b029555b30e85668b28b9a3cdf47aa781799e7906f",
+        "sourceIds": [
+          "surface_157"
+        ]
+      },
+      "geometry": {
+        "vertices": [
+          [
+            86.4,
+            21.528,
+            18.0
+          ],
+          [
+            86.4,
+            28.8,
+            18.0
+          ],
+          [
+            86.4,
+            28.8,
+            13.5
+          ],
+          [
+            86.4,
+            21.528,
+            13.5
+          ]
+        ],
+        "holes": {}
+      }
+    },
+    {
+      "node": {
+        "id": "observation:cf12198406217988c6ee0808",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:cf12198406217988c6ee0808@efc14969cf1f547308b28ae4308f279c788c328ecffdb2268dbb1ca6dca00fca",
+        "geometryVersion": "efc14969cf1f547308b28ae4308f279c788c328ecffdb2268dbb1ca6dca00fca",
+        "sourceIds": [
+          "surface_161"
+        ]
+      },
+      "geometry": {
+        "vertices": [
+          [
+            93.6,
+            43.2,
+            13.5
+          ],
+          [
+            93.6,
+            43.2,
+            18.0
+          ],
+          [
+            86.4,
+            43.2,
+            18.0
+          ],
+          [
+            86.4,
+            43.2,
+            13.5
+          ]
+        ],
+        "holes": {}
+      }
+    },
+    {
+      "node": {
+        "id": "observation:6e3b75cb882bcea2f38df4c8",
+        "kind": "KnowledgeAssertion",
+        "state": "Observed",
+        "category": 0,
+        "evidenceType": "Observation",
+        "geometryRef": "observation:6e3b75cb882bcea2f38df4c8@f8b6cef25402b2d32f4639b9b59f8c5b4d768f3975f97a8d02c2cc6d4ba11de1",
+        "geometryVersion": "f8b6cef25402b2d32f4639b9b59f8c5b4d768f3975f97a8d02c2cc6d4ba11de1",
+        "sourceIds": [
+          "surface_163"
+        ]
+      },
+      "geometry": {
+        "vertices": [
+          [
+            86.4,
+            28.8,
+            18.0
+          ],
+          [
+            93.6,
+            28.8,
+            18.0
+          ],
+          [
+            93.6,
+            28.8,
+            13.5
+          ],
+          [
+            86.4,
+            28.8,
+            13.5
+          ]
+        ],
+        "holes": {}
+      }
+    }
+  ],
+  "B_origin": [
+    {
+      "node": {
+        "id": "origin:cross:65f3db1f3b4464a28c064082",
+        "kind": "EvidenceOrigin",
+        "state": "Observed",
+        "evidenceType": "EvidenceOrigin",
+        "physicalSourceKey": "cross:65f3db1f3b4464a28c064082"
+      },
+      "geometry": null
+    },
+    {
+      "node": {
+        "id": "origin:cross:65f3db1f3b4464a28c064082",
+        "kind": "EvidenceOrigin",
+        "state": "Observed",
+        "evidenceType": "EvidenceOrigin",
+        "physicalSourceKey": "cross:65f3db1f3b4464a28c064082"
+      },
+      "geometry": null
+    }
+  ],
+  "original_case_kept": "results/paper_figures_v3/plot_data/Fig_25.json"
+}

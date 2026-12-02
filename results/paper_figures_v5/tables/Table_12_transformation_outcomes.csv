@@ -1,0 +1,17 @@
+Building,Input condition,Pipeline,Model status,Geometry,Semantic,IDF,Uniform simulation,Differential simulation,Actual failure reason,Source model ID
+public_02,original,Paper-compatible,Completed,Valid,Valid,Exported,Completed,Completed,None,public_02__original__Paper-compatible
+public_02,original,EGKR,Completed,Valid,Valid,Exported,Completed,Completed,None,public_02__original__Integrated-EGKR
+public_02,controlled_missing,Paper-compatible,Completed,Valid,Valid,Exported,Completed,Completed,None,public_02__controlled_missing__Paper-compatible
+public_02,controlled_missing,EGKR,Completed,Valid,Valid,Exported,Completed,Completed,None,public_02__controlled_missing__Integrated-EGKR
+public_04,original,Paper-compatible,Runtime limit,Not reached,Not reached,Not reached,Not reached,Not reached,RuntimeBudgetExceeded: final compatibility attempt exceeded 1800 seconds,public_04__original__Paper-compatible
+public_04,original,EGKR,Conversion failed,Not reached,Not reached,Not reached,Not reached,Not reached,GEOSException('TopologyException: unable to assign free hole to a shell at 0.00049999999998817657 -1.9254000000000033 0'),public_04__original__Integrated-EGKR
+public_04,controlled_missing,Paper-compatible,Runtime limit,Not reached,Not reached,Not reached,Not reached,Not reached,RuntimeBudgetExceeded: final compatibility attempt exceeded 1800 seconds,public_04__controlled_missing__Paper-compatible
+public_04,controlled_missing,EGKR,Conversion failed,Not reached,Not reached,Not reached,Not reached,Not reached,GEOSException('TopologyException: unable to assign free hole to a shell at 0.00049999999998817657 -1.9254000000000033 0'),public_04__controlled_missing__Integrated-EGKR
+public_07,original,Paper-compatible,Conversion failed,Not reached,Not reached,Not reached,Not reached,Not reached,ValueError('Thermal reconciliation would collapse topology: paper_2_463_0'),public_07__original__Paper-compatible
+public_07,original,EGKR,Conversion failed,Not reached,Not reached,Not reached,Not reached,Not reached,ValueError('Invalid MoosasModel: space IDs must be unique'),public_07__original__Integrated-EGKR
+public_07,controlled_missing,Paper-compatible,Conversion failed,Not reached,Not reached,Not reached,Not reached,Not reached,ValueError('Thermal reconciliation would collapse topology: paper_2_463_0'),public_07__controlled_missing__Paper-compatible
+public_07,controlled_missing,EGKR,Conversion failed,Not reached,Not reached,Not reached,Not reached,Not reached,ValueError('Invalid MoosasModel: space IDs must be unique'),public_07__controlled_missing__Integrated-EGKR
+public_10,original,Paper-compatible,Completed,Valid,Valid,Exported,Completed,Completed,None,public_10__original__Paper-compatible
+public_10,original,EGKR,Conversion failed,Not reached,Not reached,Not reached,Not reached,Not reached,"AttributeError(""'MultiPolygon' object has no attribute 'exterior'"")",public_10__original__Integrated-EGKR
+public_10,controlled_missing,Paper-compatible,Completed,Valid,Valid,Exported,Completed,Completed,None,public_10__controlled_missing__Paper-compatible
+public_10,controlled_missing,EGKR,Conversion failed,Not reached,Not reached,Not reached,Not reached,Not reached,"AttributeError(""'MultiPolygon' object has no attribute 'exterior'"")",public_10__controlled_missing__Integrated-EGKR
