@@ -1,0 +1,296 @@
+{
+  "window_id": "Window_06151d3d54f480c27401",
+  "window_uri": null,
+  "host_id": "Boundary_627b47bfb69bdde47e4e",
+  "hosted_by_edge": {
+    "source": "engineering:Window_06151d3d54f480c27401",
+    "relation": "hostedBy",
+    "target": "engineering:Boundary_627b47bfb69bdde47e4e"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "engineering:Boundary_627b47bfb69bdde47e4e",
+        "kind": "Entity",
+        "state": "Inferred",
+        "engineeringType": "Boundary",
+        "geometryRef": "engineering:Boundary_627b47bfb69bdde47e4e@6c566446f8690bdfe8108d5fdf1339c7ad7ac9a94a48bb66e989fc6f2570b9a8",
+        "geometryVersion": "6c566446f8690bdfe8108d5fdf1339c7ad7ac9a94a48bb66e989fc6f2570b9a8",
+        "originalId": "Boundary_627b47bfb69bdde47e4e",
+        "relationAttributes": [
+          {
+            "relation": "bounds",
+            "source": "Boundary_627b47bfb69bdde47e4e",
+            "target": "paper_6_776_0"
+          },
+          {
+            "area": 4.020899999999994,
+            "relation": "correspondsTo",
+            "source": "Boundary_627b47bfb69bdde47e4e",
+            "target": "element:0_2071"
+          },
+          {
+            "area": 22.743499999999987,
+            "relation": "correspondsTo",
+            "source": "Boundary_627b47bfb69bdde47e4e",
+            "target": "element:0_2105"
+          },
+          {
+            "area": 11.440000000000005,
+            "relation": "correspondsTo",
+            "source": "Boundary_627b47bfb69bdde47e4e",
+            "target": "element:0_2120"
+          },
+          {
+            "area": 6.128199999999988,
+            "relation": "correspondsTo",
+            "source": "Boundary_627b47bfb69bdde47e4e",
+            "target": "element:0_2162"
+          },
+          {
+            "area": 10.27000000000001,
+            "relation": "correspondsTo",
+            "source": "Boundary_627b47bfb69bdde47e4e",
+            "target": "element:0_2167"
+          },
+          {
+            "area": 65.53559999999999,
+            "relation": "correspondsTo",
+            "source": "Boundary_627b47bfb69bdde47e4e",
+            "target": "element:0_3419"
+          },
+          {
+            "relation": "derivedFrom",
+            "source": "Boundary_627b47bfb69bdde47e4e",
+            "target": "Interface_24a893e1ace1fec418cc"
+          }
+        ],
+        "full_uri": "urn:paper-fur:v5:5d55e118752f6f63%7Cengineering%3ABoundary_627b47bfb69bdde47e4e"
+      },
+      {
+        "id": "engineering:Window_06151d3d54f480c27401",
+        "kind": "Entity",
+        "state": "Inferred",
+        "engineeringType": "Window",
+        "geometryRef": "engineering:Window_06151d3d54f480c27401@988399060175c1dfa802808929e812cca9822068eaadc4453f4091ee1ffacf0c",
+        "geometryVersion": "988399060175c1dfa802808929e812cca9822068eaadc4453f4091ee1ffacf0c",
+        "originalId": "Window_06151d3d54f480c27401",
+        "relationAttributes": [
+          {
+            "relation": "hostedBy",
+            "source": "Window_06151d3d54f480c27401",
+            "target": "Boundary_627b47bfb69bdde47e4e"
+          },
+          {
+            "relation": "derivedFrom",
+            "source": "Window_06151d3d54f480c27401",
+            "target": "element:0_495"
+          }
+        ],
+        "full_uri": "urn:paper-fur:v5:5d55e118752f6f63%7Cengineering%3AWindow_06151d3d54f480c27401"
+      }
+    ],
+    "edges": [
+      {
+        "source": "engineering:Window_06151d3d54f480c27401",
+        "relation": "hostedBy",
+        "target": "engineering:Boundary_627b47bfb69bdde47e4e"
+      }
+    ],
+    "graph_path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.json",
+    "rdf_path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.ttl",
+    "geometry_registry": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/geometry_registry.json",
+    "rdf_verified": true,
+    "connected": true,
+    "omitted_unreachable_seeds": [],
+    "layout": "Graphviz dot; each identity appears once"
+  },
+  "faces": [
+    {
+      "id": "engineering:Boundary_627b47bfb69bdde47e4e",
+      "display_index": 1,
+      "category": 0,
+      "vertices": [
+        [
+          110.6,
+          25.8,
+          24.1
+        ],
+        [
+          110.6,
+          65.8,
+          24.1
+        ],
+        [
+          110.6,
+          65.8,
+          28.0
+        ],
+        [
+          110.6,
+          25.8,
+          28.0
+        ]
+      ],
+      "holes": {},
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "engineering:Window_06151d3d54f480c27401",
+      "display_index": 2,
+      "category": 1,
+      "vertices": [
+        [
+          110.6,
+          33.288,
+          24.466
+        ],
+        [
+          110.6,
+          33.288,
+          27.066
+        ],
+        [
+          110.6,
+          33.231,
+          27.066
+        ],
+        [
+          110.6,
+          30.488,
+          27.066
+        ],
+        [
+          110.6,
+          30.488,
+          24.466
+        ],
+        [
+          110.6,
+          33.231,
+          24.466
+        ]
+      ],
+      "holes": {},
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "before_3d": [
+    [
+      110.6,
+      33.288,
+      24.466
+    ],
+    [
+      110.6,
+      33.288,
+      27.066
+    ],
+    [
+      110.6,
+      33.231,
+      27.066
+    ],
+    [
+      110.6,
+      30.488,
+      27.066
+    ],
+    [
+      110.6,
+      30.488,
+      24.466
+    ],
+    [
+      110.6,
+      33.231,
+      24.466
+    ]
+  ],
+  "after_3d": [
+    [
+      110.6,
+      33.288,
+      24.466
+    ],
+    [
+      110.6,
+      33.288,
+      27.066
+    ],
+    [
+      110.6,
+      30.488,
+      27.066
+    ],
+    [
+      110.6,
+      30.488,
+      24.466
+    ]
+  ],
+  "before_2d": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      2.599999999999998,
+      0.0
+    ],
+    [
+      2.599999999999998,
+      0.056999999999995055
+    ],
+    [
+      2.599999999999998,
+      2.799999999999997
+    ],
+    [
+      0.0,
+      2.799999999999997
+    ],
+    [
+      0.0,
+      0.056999999999995055
+    ]
+  ],
+  "after_2d": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      2.599999999999998,
+      0.0
+    ],
+    [
+      2.599999999999998,
+      2.799999999999997
+    ],
+    [
+      0.0,
+      2.799999999999997
+    ]
+  ],
+  "symmetric_difference_area_m2": 0.0,
+  "canonical_windows": 1691,
+  "final_canonical_repairs": 26,
+  "setter_calls": 52,
+  "repair_record": {
+    "name": "Window_06151d3d54f480c27401",
+    "before": 6,
+    "after": 4,
+    "geometry_preserved": true
+  },
+  "raw_idf": "experiments/final_consolidation/energy/public_10__original__Paper-compatible__differential/model.idf",
+  "state_path": "experiments/final_consolidation/energy/public_10__original__Paper-compatible__differential/state.json"
+}

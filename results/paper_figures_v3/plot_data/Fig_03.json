@@ -1,0 +1,389 @@
+{
+  "figure_id": "Fig_03",
+  "title": "Multi-source engineering information discovery and representation-aware evidence interpretation",
+  "section": "Methodology",
+  "experiment_id": "Method",
+  "source_v2_figures": [
+    "D04",
+    "Q07"
+  ],
+  "source_experiment": "Method",
+  "panels": [
+    {
+      "kind": "flow",
+      "title": "Six observed information carriers",
+      "nodes": [
+        {
+          "id": "0",
+          "text": "Horizontal\nsurfaces",
+          "box": [
+            0.025,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "1",
+          "text": "Wall\ncontinuation",
+          "box": [
+            0.35833333333333334,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Collinear\ngaps",
+          "box": [
+            0.6916666666666667,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Cross-storey\nconfigurations",
+          "box": [
+            0.025,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Opening\nassociations",
+          "box": [
+            0.35833333333333334,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "5",
+          "text": "Initial CCR\nboundaries",
+          "box": [
+            0.6916666666666667,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        }
+      ],
+      "edges": [],
+      "schematic": true
+    },
+    {
+      "kind": "flow",
+      "title": "From geometric support to candidate evidence",
+      "nodes": [
+        {
+          "id": "0",
+          "text": "Clip to floor domain\n+ remove observed walls",
+          "box": [
+            0.025,
+            0.07,
+            0.2633333333333333,
+            0.84
+          ]
+        },
+        {
+          "id": "1",
+          "text": "Node common segments\n+ retain source sets",
+          "box": [
+            0.35833333333333334,
+            0.07,
+            0.2633333333333333,
+            0.84
+          ]
+        },
+        {
+          "id": "2",
+          "text": "14 geometric features\n+ standardized logit",
+          "box": [
+            0.6916666666666667,
+            0.07,
+            0.2633333333333333,
+            0.84
+          ]
+        }
+      ],
+      "edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "schematic": true
+    },
+    {
+      "kind": "flow",
+      "title": "Offline adaptation and frozen use",
+      "nodes": [
+        {
+          "id": "0",
+          "text": "Train: H0–H3\nobserved features",
+          "box": [
+            0.025,
+            0.07,
+            0.2633333333333333,
+            0.84
+          ]
+        },
+        {
+          "id": "1",
+          "text": "Validate and freeze\nC = 3; threshold 0.5",
+          "box": [
+            0.35833333333333334,
+            0.07,
+            0.2633333333333333,
+            0.84
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Score actual candidates\nReference excluded",
+          "box": [
+            0.6916666666666667,
+            0.07,
+            0.2633333333333333,
+            0.84
+          ]
+        }
+      ],
+      "edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "schematic": true
+    }
+  ],
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": null,
+  "effective_N": null,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [],
+  "caption": "Multi-source information discovery and representation-aware evidence interpretation. Six actual candidate families are clipped and noded into shared geometric fragments, retaining overlapping source membership. Fourteen saved geometric features enter the frozen standardized logistic model. The selected Horizontal-Robust model was fitted with H0–H3 development records and selected using validation data (C = 3, threshold = 0.5). Reference labels are confined to training and evaluation; they are excluded from reconstruction inputs. The diagram depicts computational roles rather than measured feature importance.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 1,
+  "height_mm": 180,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_03.png",
+    "figures/paper_v3/main/Fig_03.pdf",
+    "figures/paper_v3/main/Fig_03.svg",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_a.png",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_a.svg",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_b.png",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_b.svg",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_c.png",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_c.pdf",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_c.svg"
+  ],
+  "width_mm": 180,
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Six observed information carriers",
+      "kind": "flow"
+    },
+    {
+      "letter": "b",
+      "title": "From geometric support to candidate evidence",
+      "kind": "flow"
+    },
+    {
+      "letter": "c",
+      "title": "Offline adaptation and frozen use",
+      "kind": "flow"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "rendered_text_audit": [
+    {
+      "text": "(a) Six observed information carriers",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        689.6614173228347,
+        245.875,
+        13.0
+      ]
+    },
+    {
+      "text": "Horizontal\nsurfaces",
+      "font_pt": 8.5,
+      "bbox_px": [
+        97.13691625810922,
+        612.9915606068109,
+        60.500000000000014,
+        28.0
+      ]
+    },
+    {
+      "text": "Wall\ncontinuation",
+      "font_pt": 8.5,
+      "bbox_px": [
+        310.65819529044717,
+        612.9915606068109,
+        74.125,
+        28.0
+      ]
+    },
+    {
+      "text": "Collinear\ngaps",
+      "font_pt": 8.5,
+      "bbox_px": [
+        541.804474322785,
+        612.9915606068109,
+        52.5,
+        28.0
+      ]
+    },
+    {
+      "text": "Cross-storey\nconfigurations",
+      "font_pt": 8.5,
+      "bbox_px": [
+        85.07441625810922,
+        516.5301218243944,
+        84.62500000000001,
+        28.0
+      ]
+    },
+    {
+      "text": "Opening\nassociations",
+      "font_pt": 8.5,
+      "bbox_px": [
+        311.47069529044717,
+        516.5301218243944,
+        72.5,
+        28.0
+      ]
+    },
+    {
+      "text": "Initial CCR\nboundaries",
+      "font_pt": 8.5,
+      "bbox_px": [
+        534.991974322785,
+        516.5301218243944,
+        66.125,
+        28.0
+      ]
+    },
+    {
+      "text": "(b) From geometric support to candidate evidence",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        453.44094488188966,
+        334.375,
+        13.0
+      ]
+    },
+    {
+      "text": "Clip to floor domain\n+ remove observed walls",
+      "font_pt": 8.5,
+      "bbox_px": [
+        52.136916258109224,
+        328.54036877465785,
+        150.5,
+        28.0
+      ]
+    },
+    {
+      "text": "Node common segments\n+ retain source sets",
+      "font_pt": 8.5,
+      "bbox_px": [
+        274.09569529044717,
+        328.54036877465785,
+        147.25,
+        28.0
+      ]
+    },
+    {
+      "text": "14 geometric features\n+ standardized logit",
+      "font_pt": 8.5,
+      "bbox_px": [
+        502.24197432278504,
+        328.54036877465785,
+        131.625,
+        28.0
+      ]
+    },
+    {
+      "text": "(c) Offline adaptation and frozen use",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        217.22047244094492,
+        246.0,
+        13.0
+      ]
+    },
+    {
+      "text": "Train: H0–H3\nobserved features",
+      "font_pt": 8.5,
+      "bbox_px": [
+        73.63691625810922,
+        92.319896333713,
+        107.50000000000001,
+        28.0
+      ]
+    },
+    {
+      "text": "Validate and freeze\nC = 3; threshold 0.5",
+      "font_pt": 8.5,
+      "bbox_px": [
+        288.28319529044717,
+        92.319896333713,
+        118.875,
+        28.0
+      ]
+    },
+    {
+      "text": "Score actual candidates\nReference excluded",
+      "font_pt": 8.5,
+      "bbox_px": [
+        497.17947432278504,
+        92.319896333713,
+        141.75,
+        28.0
+      ]
+    }
+  ],
+  "figure_title": "Multi-source engineering information discovery and representation-aware evidence interpretation",
+  "planned_sample_size": null,
+  "effective_sample_size": null,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_03.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

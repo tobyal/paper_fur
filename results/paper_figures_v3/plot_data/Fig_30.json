@@ -1,0 +1,1657 @@
+{
+  "figure_id": "Fig_30",
+  "title": "Engineering transformation outcomes and interoperability assessment",
+  "section": "Results",
+  "experiment_id": "C5",
+  "source_v2_figures": [
+    "A04"
+  ],
+  "source_experiment": "C5",
+  "panels": [
+    {
+      "kind": "heat",
+      "title": "Paper / models 4 of 8; EnergyPlus 8 of 16",
+      "values": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "xlabels": [
+        "Input",
+        "Model",
+        "Geom.",
+        "Semantic",
+        "IDF",
+        "EP\nuniform",
+        "EP\ndiffer."
+      ],
+      "ylabels": [
+        "02 / original",
+        "02 / missing",
+        "04 / original",
+        "04 / missing",
+        "07 / original",
+        "07 / missing",
+        "10 / original",
+        "10 / missing"
+      ],
+      "cell_labels": [
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "Limit",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Limit",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ]
+      ],
+      "colors": [
+        "#be665d",
+        "#e6e9eb",
+        "#dbac65",
+        "#67a5a3"
+      ],
+      "vmin": 0,
+      "vmax": 3,
+      "short_title": "Paper / models 4 of 8; EnergyPlus 8 of 16"
+    },
+    {
+      "kind": "heat",
+      "title": "Integrated / models 2 of 8; EnergyPlus 4 of 16",
+      "values": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "xlabels": [
+        "Input",
+        "Model",
+        "Geom.",
+        "Semantic",
+        "IDF",
+        "EP\nuniform",
+        "EP\ndiffer."
+      ],
+      "ylabels": [
+        "02 / original",
+        "02 / missing",
+        "04 / original",
+        "04 / missing",
+        "07 / original",
+        "07 / missing",
+        "10 / original",
+        "10 / missing"
+      ],
+      "cell_labels": [
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "OK",
+          "Fail",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ]
+      ],
+      "colors": [
+        "#be665d",
+        "#e6e9eb",
+        "#dbac65",
+        "#67a5a3"
+      ],
+      "vmin": 0,
+      "vmax": 3,
+      "short_title": "EGKR / models 2 of 8; EnergyPlus 4 of 16"
+    }
+  ],
+  "selection_rule": "All four predeclared public buildings, both inputs and both pipelines, including every recorded failure and upstream non-execution.",
+  "case_ids": [
+    "public_02",
+    "public_04",
+    "public_07",
+    "public_10"
+  ],
+  "conditions": [
+    "original",
+    "controlled missing",
+    "uniform",
+    "differential"
+  ],
+  "method_roles": [
+    "Paper-compatible",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 16,
+  "effective_N": {
+    "models_completed": 6,
+    "tasks_completed": 12,
+    "tasks_planned": 32
+  },
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/geometry_registry.json",
+    "results/final_consolidation/C5_models.json",
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.json",
+    "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/model.idf",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/state.json",
+    "results/final_consolidation/C5_energy_execution.json",
+    "results/paper_figures_v1/plot_data/A04.json",
+    "results/paper_figures_v1/manifest_parts/A04.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/final_consolidation/C5_application_audit.json",
+    "results/paper_figures_v2/plot_data/A04.json",
+    "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.ttl"
+  ],
+  "caption": "Full public-application accounting across four buildings, two input conditions and two pipelines. The stage matrices distinguish completed stages, conversion failures, runtime limits and downstream stages not reached. Paper-compatible completes four of eight model conditions and eight of sixteen energy tasks; EGKR completes two of eight and four of sixteen. Overall, six of sixteen models and twelve of thirty-two tasks complete. The remaining twenty planned energy tasks are upstream non-executions, not twenty EnergyPlus solver failures. Public 10's successful window repair belongs to the Paper-compatible branch only. The documented runtime limit was introduced after diagnosis and is not represented as an untouched blind-test criterion.",
+  "limitations": "No independent hidden-structure ground truth; successful model conversion is not validation of actual internal rooms or calibrated energy.",
+  "cols": 1,
+  "height_mm": 195,
+  "status_legend": true,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/energy/public_10__original__Paper-compatible__uniform/model.idf",
+      "sha256": "44880cabf913cd28061f088c7cd2c0081684db3c41e691fb29f2ae01eea969b7"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/geometry_registry.json",
+      "sha256": "a5d01ecd81353aa2b052503103b67caf01ebefbc8af35cf793cddb7ac379de34"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.json",
+      "sha256": "de5eb88bd87c2bebc76b99dd0995bb0437232b462d015b8814b9e4f87d296664"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/graph/knowledge.ttl",
+      "sha256": "f392739fa030cb16a694ed17ad12bc33a21be7c5bc8a15f036fdc5df6c2d2193"
+    },
+    {
+      "path": "experiments/final_consolidation/public/public_10__original__Paper-compatible/model/state.json",
+      "sha256": "62dab7e7032a7dfe0827185ba120d236ef535e2130e80d4c24ed4187296af3e4"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C5_application_audit.json",
+      "sha256": "cfbf15f3666a29c0f6dd938118e377e3ef0aa77448825c7d4acc9f185e353880"
+    },
+    {
+      "path": "results/final_consolidation/C5_energy_execution.json",
+      "sha256": "5622a34c7360470787d318c70c7553f71c0b91ebdbd42fead47c9bcac1138080"
+    },
+    {
+      "path": "results/final_consolidation/C5_models.json",
+      "sha256": "58884e82baa69ebc967de65e9ec42748c1b1cc34ef8bc55ae317630ae49f43d2"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/A04.json",
+      "sha256": "a9406cd0052c671bbc1162dfd9f1344f8903da8d61e111b8ca4ae70b3da337ed"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/A04.json",
+      "sha256": "89578359a4cccc9f80dfe763328f2cddccb5bd7a7eb4fe0396c0e96f1f9b43d1"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/A04.json",
+      "sha256": "a0ef033429d1a8cb0cc7d37b8922560861bef8b77865e90bf14afe27619a123d"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_30.png",
+    "figures/paper_v3/main/Fig_30.pdf",
+    "figures/paper_v3/main/Fig_30.svg",
+    "figures/paper_v3/individual_panels/Fig_30/Fig_30_a.png",
+    "figures/paper_v3/individual_panels/Fig_30/Fig_30_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_30/Fig_30_a.svg",
+    "figures/paper_v3/individual_panels/Fig_30/Fig_30_b.png",
+    "figures/paper_v3/individual_panels/Fig_30/Fig_30_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_30/Fig_30_b.svg"
+  ],
+  "width_mm": 180,
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Paper / models 4 of 8; EnergyPlus 8 of 16",
+      "kind": "heat"
+    },
+    {
+      "letter": "b",
+      "title": "Integrated / models 2 of 8; EnergyPlus 4 of 16",
+      "kind": "heat"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "rendered_text_audit": [
+    {
+      "text": "(a) Paper / models 4 of 8; EnergyPlus 8 of 16",
+      "font_pt": 8.5,
+      "bbox_px": [
+        81.47222222222223,
+        748.7165354330709,
+        296.875,
+        13.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        717.9087270341207,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        207.01276402949634,
+        717.9087270341207,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        296.0397919010124,
+        717.9087270341207,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        385.06681977252845,
+        717.9087270341207,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        474.09384764404456,
+        717.9087270341207,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        563.1208755155606,
+        717.9087270341207,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        652.1479033870767,
+        717.9087270341207,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        679.7375546806649,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        207.01276402949634,
+        679.7375546806649,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        296.0397919010124,
+        679.7375546806649,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        385.06681977252845,
+        679.7375546806649,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        474.09384764404456,
+        679.7375546806649,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        563.1208755155606,
+        679.7375546806649,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        652.1479033870767,
+        679.7375546806649,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        641.5663823272091,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "Limit",
+      "font_pt": 8.0,
+      "bbox_px": [
+        201.13776402949634,
+        641.5663823272091,
+        27.75,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        298.4772919010124,
+        641.5663823272091,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        387.50431977252845,
+        641.5663823272091,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        476.53134764404456,
+        641.5663823272091,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        565.5583755155606,
+        641.5663823272091,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        654.5854033870767,
+        641.5663823272091,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        603.3952099737533,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "Limit",
+      "font_pt": 8.0,
+      "bbox_px": [
+        201.13776402949634,
+        603.3952099737533,
+        27.75,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        298.4772919010124,
+        603.3952099737533,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        387.50431977252845,
+        603.3952099737533,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        476.53134764404456,
+        603.3952099737533,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        565.5583755155606,
+        603.3952099737533,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        654.5854033870767,
+        603.3952099737533,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        565.2240376202975,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "Fail",
+      "font_pt": 8.0,
+      "bbox_px": [
+        205.76276402949634,
+        565.2240376202975,
+        18.5,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        298.4772919010124,
+        565.2240376202975,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        387.50431977252845,
+        565.2240376202975,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        476.53134764404456,
+        565.2240376202975,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        565.5583755155606,
+        565.2240376202975,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        654.5854033870767,
+        565.2240376202975,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        527.0528652668416,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "Fail",
+      "font_pt": 8.0,
+      "bbox_px": [
+        205.76276402949634,
+        527.0528652668416,
+        18.5,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        298.4772919010124,
+        527.0528652668416,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        387.50431977252845,
+        527.0528652668416,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        476.53134764404456,
+        527.0528652668416,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        565.5583755155606,
+        527.0528652668416,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        654.5854033870767,
+        527.0528652668416,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        488.88169291338585,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        207.01276402949634,
+        488.88169291338585,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        296.0397919010124,
+        488.88169291338585,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        385.06681977252845,
+        488.88169291338585,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        474.09384764404456,
+        488.88169291338585,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        563.1208755155606,
+        488.88169291338585,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        652.1479033870767,
+        488.88169291338585,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        450.71052055993005,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        207.01276402949634,
+        450.71052055993005,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        296.0397919010124,
+        450.71052055993005,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        385.06681977252845,
+        450.71052055993005,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        474.09384764404456,
+        450.71052055993005,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        563.1208755155606,
+        450.71052055993005,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        652.1479033870767,
+        450.71052055993005,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "(b) EGKR / models 2 of 8; EnergyPlus 4 of 16",
+      "font_pt": 8.5,
+      "bbox_px": [
+        81.47222222222223,
+        380.30271216097987,
+        294.625,
+        13.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        349.4949037620297,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        207.01276402949634,
+        349.4949037620297,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        296.0397919010124,
+        349.4949037620297,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        385.06681977252845,
+        349.4949037620297,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        474.09384764404456,
+        349.4949037620297,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        563.1208755155606,
+        349.4949037620297,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        652.1479033870767,
+        349.4949037620297,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        311.3237314085739,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        207.01276402949634,
+        311.3237314085739,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        296.0397919010124,
+        311.3237314085739,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        385.06681977252845,
+        311.3237314085739,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        474.09384764404456,
+        311.3237314085739,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        563.1208755155606,
+        311.3237314085739,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        652.1479033870767,
+        311.3237314085739,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        273.1525590551181,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "Fail",
+      "font_pt": 8.0,
+      "bbox_px": [
+        205.76276402949634,
+        273.1525590551181,
+        18.5,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        298.4772919010124,
+        273.1525590551181,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        387.50431977252845,
+        273.1525590551181,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        476.53134764404456,
+        273.1525590551181,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        565.5583755155606,
+        273.1525590551181,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        654.5854033870767,
+        273.1525590551181,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        234.98138670166225,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "Fail",
+      "font_pt": 8.0,
+      "bbox_px": [
+        205.76276402949634,
+        234.98138670166225,
+        18.5,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        298.4772919010124,
+        234.98138670166225,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        387.50431977252845,
+        234.98138670166225,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        476.53134764404456,
+        234.98138670166225,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        565.5583755155606,
+        234.98138670166225,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        654.5854033870767,
+        234.98138670166225,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        196.81021434820644,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "Fail",
+      "font_pt": 8.0,
+      "bbox_px": [
+        205.76276402949634,
+        196.81021434820644,
+        18.5,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        298.4772919010124,
+        196.81021434820644,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        387.50431977252845,
+        196.81021434820644,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        476.53134764404456,
+        196.81021434820644,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        565.5583755155606,
+        196.81021434820644,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        654.5854033870767,
+        196.81021434820644,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        158.63904199475064,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "Fail",
+      "font_pt": 8.0,
+      "bbox_px": [
+        205.76276402949634,
+        158.63904199475064,
+        18.5,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        298.4772919010124,
+        158.63904199475064,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        387.50431977252845,
+        158.63904199475064,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        476.53134764404456,
+        158.63904199475064,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        565.5583755155606,
+        158.63904199475064,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        654.5854033870767,
+        158.63904199475064,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        120.46786964129481,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "Fail",
+      "font_pt": 8.0,
+      "bbox_px": [
+        205.76276402949634,
+        120.46786964129481,
+        18.5,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        298.4772919010124,
+        120.46786964129481,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        387.50431977252845,
+        120.46786964129481,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        476.53134764404456,
+        120.46786964129481,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        565.5583755155606,
+        120.46786964129481,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        654.5854033870767,
+        120.46786964129481,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "OK",
+      "font_pt": 8.0,
+      "bbox_px": [
+        117.98573615798026,
+        82.29669728783898,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "text": "Fail",
+      "font_pt": 8.0,
+      "bbox_px": [
+        205.76276402949634,
+        82.29669728783898,
+        18.5,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        298.4772919010124,
+        82.29669728783898,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        387.50431977252845,
+        82.29669728783898,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        476.53134764404456,
+        82.29669728783898,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        565.5583755155606,
+        82.29669728783898,
+        11.125,
+        10.0
+      ]
+    },
+    {
+      "text": "—",
+      "font_pt": 8.0,
+      "bbox_px": [
+        654.5854033870767,
+        82.29669728783898,
+        11.125,
+        10.0
+      ]
+    }
+  ],
+  "figure_title": "Engineering transformation outcomes and interoperability assessment",
+  "planned_sample_size": 16,
+  "effective_sample_size": {
+    "models_completed": 6,
+    "tasks_completed": 12,
+    "tasks_planned": 32
+  },
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_30.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

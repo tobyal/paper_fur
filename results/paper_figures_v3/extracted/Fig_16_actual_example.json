@@ -1,0 +1,1815 @@
+{
+  "id": "1072_18_27_468_184__clean__H5",
+  "z": 13.5,
+  "job": {
+    "case_id": "1072_18_27_468_184",
+    "split": "test",
+    "variant": "clean",
+    "defect": "clean",
+    "severity": 0,
+    "location": "none",
+    "seed": 0,
+    "path": "data/v4/observations/1072_18_27_468_184__clean__H5/observed.geo",
+    "core": true,
+    "training": false,
+    "id": "1072_18_27_468_184__clean__H5",
+    "clean": "data/processed/1072_18_27_468_184/clean.geo",
+    "reference": "data/ground_truth/1072_18_27_468_184/reference.json",
+    "source_id": "1072_18_27_468_184__clean",
+    "source_path": "data/processed/1072_18_27_468_184/clean.geo",
+    "condition": "H5",
+    "formal": true
+  },
+  "rule": "First historical test input with nonzero Space F1 change in lexicographic ID order; first floor with changed selected candidates.",
+  "direct_path": "experiments/v4/matrix/1072_18_27_468_184__clean__H5/V4-Classifier-Cell/inference.json",
+  "joint_path": "experiments/v4/matrix/1072_18_27_468_184__clean__H5/GEKR-Adapted/inference.json",
+  "prepared_path": "experiments/v4/prepared/1072_18_27_468_184__clean__H5/prepared.json",
+  "arrangements_path": "experiments/v4/matrix/1072_18_27_468_184__clean__H5/arrangements.json",
+  "direct_selected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    38,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "joint_selected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    38,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "changed_candidates": [
+    50
+  ],
+  "same_probabilities": true,
+  "metrics": {
+    "id": "1072_18_27_468_184__clean__H5",
+    "case_id_joint": "1072_18_27_468_184",
+    "split_joint": "test",
+    "variant_joint": "clean",
+    "condition_joint": "H5",
+    "defect_joint": "clean",
+    "location_joint": "none",
+    "severity_joint": 0,
+    "method_joint": "GEKR-Adapted",
+    "status_joint": "ok",
+    "space_precision_joint": 1.0,
+    "space_recall_joint": 1.0,
+    "space_f1_joint": 1.0,
+    "mean_matched_iou_joint": 0.9521256194292796,
+    "adjacency_f1_joint": 1.0,
+    "boundary_1lsb_area_f1_joint": 0.967101151553682,
+    "shared_2lsb_area_f1_joint": 0.9433284998842872,
+    "aligned_graph_edit_count_joint": 0,
+    "aligned_graph_similarity_joint": 1.0,
+    "area_recovery_ratio_joint": 0.959018889302131,
+    "area_relative_error_joint": 0.040981110697869,
+    "volume_relative_error_joint": 0.0409811106978687,
+    "envelope_relative_error_joint": 0.1233337033024448,
+    "predicted_spaces_joint": 19,
+    "reference_spaces_joint": 19,
+    "predicted_adjacencies_joint": 28,
+    "reference_adjacencies_joint": 28,
+    "predicted_area_m2_joint": 12361.7688274067,
+    "reference_area_m2_joint": 12890.016,
+    "predicted_volume_m3_joint": 55627.95972333015,
+    "reference_volume_m3_joint": 58005.07199999999,
+    "predicted_envelope_m2_joint": 14647.065480000012,
+    "reference_envelope_m2_joint": 13038.926399999997,
+    "wall_precision_joint": 0.917518435476706,
+    "wall_recall_joint": 0.9946435204378148,
+    "wall_surface_f1_joint": 0.9545215362547502,
+    "wall_distance_mean_m_joint": 0.4284753064081636,
+    "wall_direction_error_deg_joint": 8.129032258064516,
+    "connected_endpoint_fraction_joint": 0.9935483870967742,
+    "added_wall_area_m2_joint": 2280.8086695,
+    "missing_wall_area_m2_joint": 1577.583,
+    "recovered_missing_wall_area_m2_joint": 1532.78976105,
+    "missing_wall_recall_joint": 0.9716064137671362,
+    "false_added_wall_area_m2_joint": 747.8839080000001,
+    "new_wall_precision_joint": 0.6720970425967594,
+    "evaluation_tolerance_m_joint": 0.03,
+    "split_reference_spaces_joint": 0,
+    "merged_prediction_spaces_joint": 0,
+    "omitted_reference_spaces_joint": 0,
+    "unmatched_prediction_spaces_joint": 0,
+    "boundary_coverage_joint": 0.9999999938775456,
+    "uncovered_boundaries_joint": 0.0,
+    "unhosted_openings_joint": 3,
+    "geometry_constraint_violation_rate_joint": 0.0024410089503661,
+    "node_count_joint": 2552,
+    "edge_count_joint": 4690,
+    "boundary_element_accuracy_joint": 0.9787341110020876,
+    "opening_host_accuracy_joint": 0.9895104895104896,
+    "opening_host_reference_eligible_joint": 286,
+    "candidate_count_joint": 51,
+    "cell_count_joint": 166,
+    "hypothesis_count_joint": 451,
+    "inference_seconds_joint": 15.976263107731938,
+    "wall_seconds_joint": 19.528347255662084,
+    "peak_rss_mb_joint": 188.91796875,
+    "v4_changed_levels_joint": 0,
+    "error_joint": null,
+    "geometry_available_joint": true,
+    "engineering_complete_joint": true,
+    "failure_stage_joint": null,
+    "case_id_direct": "1072_18_27_468_184",
+    "split_direct": "test",
+    "variant_direct": "clean",
+    "condition_direct": "H5",
+    "defect_direct": "clean",
+    "location_direct": "none",
+    "severity_direct": 0,
+    "method_direct": "V4-Classifier-Cell",
+    "status_direct": "ok",
+    "space_precision_direct": 1.0,
+    "space_recall_direct": 0.9473684210526316,
+    "space_f1_direct": 0.972972972972973,
+    "mean_matched_iou_direct": 0.9384179089441624,
+    "adjacency_f1_direct": 0.8727272727272727,
+    "boundary_1lsb_area_f1_direct": 0.9347573633173526,
+    "shared_2lsb_area_f1_direct": 0.8488473239012561,
+    "aligned_graph_edit_count_direct": 8,
+    "aligned_graph_similarity_direct": 0.9130434782608696,
+    "area_recovery_ratio_direct": 0.959018889302131,
+    "area_relative_error_direct": 0.040981110697869,
+    "volume_relative_error_direct": 0.0409811106978687,
+    "envelope_relative_error_direct": 0.1233337033024443,
+    "predicted_spaces_direct": 18,
+    "reference_spaces_direct": 19,
+    "predicted_adjacencies_direct": 27,
+    "reference_adjacencies_direct": 28,
+    "predicted_area_m2_direct": 12361.7688274067,
+    "reference_area_m2_direct": 12890.016,
+    "predicted_volume_m3_direct": 55627.95972333015,
+    "reference_volume_m3_direct": 58005.07199999999,
+    "predicted_envelope_m2_direct": 14647.065480000005,
+    "reference_envelope_m2_direct": 13038.926399999997,
+    "wall_precision_direct": 0.9173795992928142,
+    "wall_recall_direct": 0.9928376167721382,
+    "wall_surface_f1_direct": 0.9536145498000276,
+    "wall_distance_mean_m_direct": 0.4312576135926322,
+    "wall_direction_error_deg_direct": 8.181818181818182,
+    "connected_endpoint_fraction_direct": 0.9902597402597404,
+    "added_wall_area_m2_direct": 2265.5719079999994,
+    "missing_wall_area_m2_direct": 1577.583,
+    "recovered_missing_wall_area_m2_direct": 1517.688,
+    "missing_wall_recall_direct": 0.9620336933143928,
+    "false_added_wall_area_m2_direct": 747.8839080000001,
+    "new_wall_precision_direct": 0.6698917808085745,
+    "evaluation_tolerance_m_direct": 0.03,
+    "split_reference_spaces_direct": 0,
+    "merged_prediction_spaces_direct": 1,
+    "omitted_reference_spaces_direct": 0,
+    "unmatched_prediction_spaces_direct": 0,
+    "boundary_coverage_direct": 0.9999999946097348,
+    "uncovered_boundaries_direct": 0.0,
+    "unhosted_openings_direct": 3,
+    "geometry_constraint_violation_rate_direct": 0.0025662959794696,
+    "node_count_direct": 1857,
+    "edge_count_direct": 3549,
+    "boundary_element_accuracy_direct": 0.949414095536136,
+    "opening_host_accuracy_direct": 0.9895104895104896,
+    "opening_host_reference_eligible_direct": 286,
+    "candidate_count_direct": 51,
+    "cell_count_direct": 166,
+    "hypothesis_count_direct": 0,
+    "inference_seconds_direct": 6.538711525499821,
+    "wall_seconds_direct": 8.721415599808097,
+    "peak_rss_mb_direct": 184.79296875,
+    "v4_changed_levels_direct": 0,
+    "error_direct": null,
+    "geometry_available_direct": true,
+    "engineering_complete_direct": true,
+    "failure_stage_direct": null
+  },
+  "atomic_arrangement": {
+    "z0": 13.5,
+    "z1": 18.0,
+    "footprint": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            50.4,
+            50.4
+          ],
+          [
+            72.0,
+            50.4
+          ],
+          [
+            72.0,
+            55.152
+          ],
+          [
+            93.6,
+            55.152
+          ],
+          [
+            93.6,
+            36.0
+          ],
+          [
+            106.2,
+            36.0
+          ],
+          [
+            106.2,
+            0.0
+          ],
+          [
+            72.0,
+            0.0
+          ],
+          [
+            72.0,
+            28.8
+          ],
+          [
+            50.4,
+            28.8
+          ],
+          [
+            50.4,
+            36.0
+          ],
+          [
+            50.4,
+            50.4
+          ]
+        ],
+        [
+          [
+            83.58595,
+            8.98595
+          ],
+          [
+            94.61405,
+            8.98595
+          ],
+          [
+            94.61405,
+            20.01405
+          ],
+          [
+            83.58595,
+            20.01405
+          ],
+          [
+            83.58595,
+            8.98595
+          ]
+        ]
+      ]
+    },
+    "candidate_ids": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "cells": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.4,
+              28.8
+            ],
+            [
+              50.4,
+              36.0
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              72.0,
+              28.8
+            ],
+            [
+              50.4,
+              28.8
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              50.4
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              50.4,
+              36.0
+            ],
+            [
+              50.4,
+              50.4
+            ],
+            [
+              72.0,
+              50.4
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              14.4
+            ],
+            [
+              72.1,
+              14.4
+            ],
+            [
+              73.0,
+              14.4
+            ],
+            [
+              78.3,
+              14.4
+            ],
+            [
+              79.1,
+              14.4
+            ],
+            [
+              79.3,
+              14.4
+            ],
+            [
+              80.2,
+              14.4
+            ],
+            [
+              83.58595,
+              14.4
+            ],
+            [
+              83.58595,
+              8.98595
+            ],
+            [
+              72.0,
+              8.98595
+            ],
+            [
+              72.0,
+              14.4
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              28.8
+            ],
+            [
+              83.58595,
+              28.8
+            ],
+            [
+              83.58595,
+              20.01405
+            ],
+            [
+              72.0,
+              20.01405
+            ],
+            [
+              72.0,
+              28.8
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.58595,
+              36.0
+            ],
+            [
+              83.58595,
+              28.8
+            ],
+            [
+              72.0,
+              28.8
+            ],
+            [
+              72.0,
+              36.0
+            ],
+            [
+              83.58595,
+              36.0
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              36.0
+            ],
+            [
+              72.0,
+              50.4
+            ],
+            [
+              83.58595,
+              50.4
+            ],
+            [
+              83.58595,
+              36.0
+            ],
+            [
+              72.0,
+              36.0
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              0.0
+            ],
+            [
+              72.0,
+              8.98595
+            ],
+            [
+              83.58595,
+              8.98595
+            ],
+            [
+              83.58595,
+              0.0
+            ],
+            [
+              72.0,
+              0.0
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              20.01405
+            ],
+            [
+              83.58595,
+              20.01405
+            ],
+            [
+              83.58595,
+              14.4
+            ],
+            [
+              80.2,
+              14.4
+            ],
+            [
+              79.3,
+              14.4
+            ],
+            [
+              79.1,
+              14.4
+            ],
+            [
+              78.3,
+              14.4
+            ],
+            [
+              73.0,
+              14.4
+            ],
+            [
+              72.1,
+              14.4
+            ],
+            [
+              72.0,
+              14.4
+            ],
+            [
+              72.0,
+              20.01405
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.0,
+              55.152
+            ],
+            [
+              83.58595,
+              55.152
+            ],
+            [
+              83.58595,
+              50.4
+            ],
+            [
+              72.0,
+              50.4
+            ],
+            [
+              72.0,
+              55.152
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.58595,
+              0.0
+            ],
+            [
+              83.58595,
+              8.98595
+            ],
+            [
+              93.6,
+              8.98595
+            ],
+            [
+              93.6,
+              0.0
+            ],
+            [
+              83.58595,
+              0.0
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.58595,
+              20.01405
+            ],
+            [
+              83.58595,
+              28.8
+            ],
+            [
+              93.6,
+              28.8
+            ],
+            [
+              93.6,
+              20.01405
+            ],
+            [
+              83.58595,
+              20.01405
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              93.6,
+              28.8
+            ],
+            [
+              83.58595,
+              28.8
+            ],
+            [
+              83.58595,
+              36.0
+            ],
+            [
+              93.6,
+              36.0
+            ],
+            [
+              93.6,
+              28.8
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              93.6,
+              36.0
+            ],
+            [
+              83.58595,
+              36.0
+            ],
+            [
+              83.58595,
+              50.4
+            ],
+            [
+              93.6,
+              50.4
+            ],
+            [
+              93.6,
+              36.0
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              93.6,
+              55.152
+            ],
+            [
+              93.6,
+              50.4
+            ],
+            [
+              83.58595,
+              50.4
+            ],
+            [
+              83.58595,
+              55.152
+            ],
+            [
+              93.6,
+              55.152
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              93.6,
+              0.0
+            ],
+            [
+              93.6,
+              8.98595
+            ],
+            [
+              94.61405,
+              8.98595
+            ],
+            [
+              94.61405,
+              0.0
+            ],
+            [
+              93.6,
+              0.0
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              93.6,
+              20.01405
+            ],
+            [
+              93.6,
+              28.8
+            ],
+            [
+              94.61405,
+              28.8
+            ],
+            [
+              94.61405,
+              20.01405
+            ],
+            [
+              93.6,
+              20.01405
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              94.61405,
+              36.0
+            ],
+            [
+              94.61405,
+              28.8
+            ],
+            [
+              93.6,
+              28.8
+            ],
+            [
+              93.6,
+              36.0
+            ],
+            [
+              94.61405,
+              36.0
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.2,
+              0.0
+            ],
+            [
+              94.61405,
+              0.0
+            ],
+            [
+              94.61405,
+              8.98595
+            ],
+            [
+              106.2,
+              8.98595
+            ],
+            [
+              106.2,
+              0.0
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.2,
+              8.98595
+            ],
+            [
+              94.61405,
+              8.98595
+            ],
+            [
+              94.61405,
+              14.4
+            ],
+            [
+              106.2,
+              14.4
+            ],
+            [
+              106.2,
+              8.98595
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.2,
+              14.4
+            ],
+            [
+              94.61405,
+              14.4
+            ],
+            [
+              94.61405,
+              20.01405
+            ],
+            [
+              106.2,
+              20.01405
+            ],
+            [
+              106.2,
+              14.4
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.2,
+              20.01405
+            ],
+            [
+              94.61405,
+              20.01405
+            ],
+            [
+              94.61405,
+              28.8
+            ],
+            [
+              106.2,
+              28.8
+            ],
+            [
+              106.2,
+              20.01405
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.2,
+              36.0
+            ],
+            [
+              106.2,
+              28.8
+            ],
+            [
+              94.61405,
+              28.8
+            ],
+            [
+              94.61405,
+              36.0
+            ],
+            [
+              106.2,
+              36.0
+            ]
+          ]
+        ]
+      }
+    ],
+    "areas": [
+      155.51999999999998,
+      311.03999999999996,
+      62.726912597499975,
+      101.79357740249996,
+      83.41883999999997,
+      166.83767999999995,
+      104.11076740249997,
+      65.04410259749999,
+      55.056434400000015,
+      89.98575259749998,
+      87.98294259749997,
+      72.10115999999998,
+      144.20231999999996,
+      47.586765600000014,
+      9.112202597500106,
+      8.909392597500101,
+      7.301160000000083,
+      104.11076740249997,
+      62.726912597499975,
+      65.04410259749999,
+      101.79357740249996,
+      83.41883999999997
+    ],
+    "perimeters": [
+      57.6,
+      72.0,
+      33.99999999999999,
+      40.74379999999999,
+      37.57189999999999,
+      51.97189999999999,
+      41.1438,
+      34.39999999999999,
+      32.6759,
+      38.0,
+      37.599999999999994,
+      34.42809999999999,
+      48.82809999999999,
+      29.5321,
+      20.000000000000025,
+      19.600000000000023,
+      16.428100000000022,
+      41.1438,
+      33.99999999999999,
+      34.39999999999999,
+      40.74379999999999,
+      37.57189999999999
+    ],
+    "parents": [
+      "0xk2600dkj398a65",
+      "0xk2600dkj398a65",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i",
+      "0xk2600dkj398a65",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i",
+      "0xk2600dkj398a65",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i",
+      "0xk2600dkj398a65",
+      "0xk2600dkj398a65",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i",
+      "0xa260dkah39b09i"
+    ],
+    "initial_reliability": {
+      "0xa260dkah39b09i": 1.0,
+      "0xk2600dkj398a65": 1.0
+    },
+    "edges": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 21.6,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              50.4,
+              36.0
+            ],
+            [
+              72.0,
+              36.0
+            ]
+          ]
+        }
+      },
+      {
+        "a": 0,
+        "b": 4,
+        "length": 7.199999999999999,
+        "observed": true,
+        "candidate_ids": [],
+        "kind": "observed",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              72.0,
+              36.0
+            ],
+            [
+              72.0,
+              28.8
+            ]
+          ]
+        }
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "length": 14.399999999999999,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              72.0,
+              50.4
+            ],
+            [
+              72.0,
+              36.0
+            ]
+          ]
+        }
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "length": 11.585949999999997,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              83.58595,
+              8.98595
+            ],
+            [
+              72.0,
+              8.98595
+            ]
+          ]
+        }
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "length": 0.09999999999999432,
+        "observed": false,
+        "candidate_ids": [
+          44
+        ],
+        "kind": "candidate",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              72.0,
+              14.4
+            ],
+            [
+              72.1,
+              14.4
+            ]
+          ]
+        }
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "length": 0.9000000000000057,
+        "observed": false,
+        "candidate_ids": [
+          45
+        ],
+        "kind": "candidate",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              72.1,
+              14.4
+            ],
+            [
+              73.0,
+              14.4
+            ]
+          ]
+        }
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "length": 5.299999999999997,
+        "observed": false,
+        "candidate_ids": [
+          46
+        ],
+        "kind": "candidate",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              73.0,
+              14.4
+            ],
+            [
+              78.3,
+              14.4
+            ]
+          ]
+        }
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "length": 0.7999999999999972,
+        "observed": false,
+        "candidate_ids": [
+          47
+        ],
+        "kind": "candidate",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              78.3,
+              14.4
+            ],
+            [
+              79.1,
+              14.4
+            ]
+          ]
+        }
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "length": 0.20000000000000284,
+        "observed": false,
+        "candidate_ids": [
+          48
+        ],
+        "kind": "candidate",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              79.1,
+              14.4
+            ],
+            [
+              79.3,
+              14.4
+            ]
+          ]
+        }
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "length": 0.9000000000000057,
+        "observed": false,
+        "candidate_ids": [
+          49
+        ],
+        "kind": "candidate",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              79.3,
+              14.4
+            ],
+            [
+              80.2,
+              14.4
+            ]
+          ]
+        }
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "length": 3.385949999999994,
+        "observed": false,
+        "candidate_ids": [
+          50
+        ],
+        "kind": "candidate",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2,
+              14.4
+            ],
+            [
+              83.58595,
+              14.4
+            ]
+          ]
+        }
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "length": 11.585949999999997,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              72.0,
+              28.8
+            ],
+            [
+              83.58595,
+              28.8
+            ]
+          ]
+        }
+      },
+      {
+        "a": 3,
+        "b": 7,
+        "length": 11.585949999999997,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              83.58595,
+              20.01405
+            ],
+            [
+              72.0,
+              20.01405
+            ]
+          ]
+        }
+      },
+      {
+        "a": 3,
+        "b": 10,
+        "length": 8.78595,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              83.58595,
+              28.8
+            ],
+            [
+              83.58595,
+              20.01405
+            ]
+          ]
+        }
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "length": 11.585949999999997,
+        "observed": true,
+        "candidate_ids": [],
+        "kind": "observed",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              72.0,
+              36.0
+            ],
+            [
+              83.58595,
+              36.0
+            ]
+          ]
+        }
+      },
+      {
+        "a": 4,
+        "b": 11,
+        "length": 7.199999999999999,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              83.58595,
+              36.0
+            ],
+            [
+              83.58595,
+              28.8
+            ]
+          ]
+        }
+      },
+      {
+        "a": 5,
+        "b": 8,
+        "length": 11.585949999999997,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              72.0,
+              50.4
+            ],
+            [
+              83.58595,
+              50.4
+            ]
+          ]
+        }
+      },
+      {
+        "a": 5,
+        "b": 12,
+        "length": 14.399999999999999,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              83.58595,
+              50.4
+            ],
+            [
+              83.58595,
+              36.0
+            ]
+          ]
+        }
+      },
+      {
+        "a": 6,
+        "b": 9,
+        "length": 8.98595,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              83.58595,
+              8.98595
+            ],
+            [
+              83.58595,
+              0.0
+            ]
+          ]
+        }
+      },
+      {
+        "a": 8,
+        "b": 13,
+        "length": 4.7520000000000024,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              83.58595,
+              55.152
+            ],
+            [
+              83.58595,
+              50.4
+            ]
+          ]
+        }
+      },
+      {
+        "a": 9,
+        "b": 14,
+        "length": 8.98595,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              93.6,
+              8.98595
+            ],
+            [
+              93.6,
+              0.0
+            ]
+          ]
+        }
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "length": 10.014049999999997,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              83.58595,
+              28.8
+            ],
+            [
+              93.6,
+              28.8
+            ]
+          ]
+        }
+      },
+      {
+        "a": 10,
+        "b": 15,
+        "length": 8.78595,
+        "observed": true,
+        "candidate_ids": [],
+        "kind": "observed",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              93.6,
+              28.8
+            ],
+            [
+              93.6,
+              20.01405
+            ]
+          ]
+        }
+      },
+      {
+        "a": 11,
+        "b": 12,
+        "length": 10.014049999999997,
+        "observed": true,
+        "candidate_ids": [],
+        "kind": "observed",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              83.58595,
+              36.0
+            ],
+            [
+              93.6,
+              36.0
+            ]
+          ]
+        }
+      },
+      {
+        "a": 11,
+        "b": 16,
+        "length": 7.199999999999999,
+        "observed": true,
+        "candidate_ids": [],
+        "kind": "observed",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              93.6,
+              36.0
+            ],
+            [
+              93.6,
+              28.8
+            ]
+          ]
+        }
+      },
+      {
+        "a": 12,
+        "b": 13,
+        "length": 10.014049999999997,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              83.58595,
+              50.4
+            ],
+            [
+              93.6,
+              50.4
+            ]
+          ]
+        }
+      },
+      {
+        "a": 14,
+        "b": 17,
+        "length": 8.98595,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              94.61405,
+              8.98595
+            ],
+            [
+              94.61405,
+              0.0
+            ]
+          ]
+        }
+      },
+      {
+        "a": 15,
+        "b": 16,
+        "length": 1.0140500000000117,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              93.6,
+              28.8
+            ],
+            [
+              94.61405,
+              28.8
+            ]
+          ]
+        }
+      },
+      {
+        "a": 15,
+        "b": 20,
+        "length": 8.78595,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              94.61405,
+              28.8
+            ],
+            [
+              94.61405,
+              20.01405
+            ]
+          ]
+        }
+      },
+      {
+        "a": 16,
+        "b": 21,
+        "length": 7.199999999999999,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              94.61405,
+              36.0
+            ],
+            [
+              94.61405,
+              28.8
+            ]
+          ]
+        }
+      },
+      {
+        "a": 17,
+        "b": 18,
+        "length": 11.585949999999997,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              94.61405,
+              8.98595
+            ],
+            [
+              106.2,
+              8.98595
+            ]
+          ]
+        }
+      },
+      {
+        "a": 18,
+        "b": 19,
+        "length": 11.585949999999997,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              94.61405,
+              14.4
+            ],
+            [
+              106.2,
+              14.4
+            ]
+          ]
+        }
+      },
+      {
+        "a": 19,
+        "b": 20,
+        "length": 11.585949999999997,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              94.61405,
+              20.01405
+            ],
+            [
+              106.2,
+              20.01405
+            ]
+          ]
+        }
+      },
+      {
+        "a": 20,
+        "b": 21,
+        "length": 11.585949999999997,
+        "observed": false,
+        "candidate_ids": [],
+        "kind": "auxiliary",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              94.61405,
+              28.8
+            ],
+            [
+              106.2,
+              28.8
+            ]
+          ]
+        }
+      }
+    ],
+    "closure_groups": [
+      {
+        "candidate_ids": [
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "area": 699.2403877925,
+        "dual_support": 0.035714285714295864
+      },
+      {
+        "candidate_ids": [
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "area": 410.3406225974999,
+        "dual_support": 0.035714285714295864
+      }
+    ],
+    "coverage_error_m2": 4.547473508864641e-13
+  }
+}

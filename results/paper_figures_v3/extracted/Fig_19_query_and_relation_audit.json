@@ -1,0 +1,1075 @@
+[
+  {
+    "id": "2193_19_54_128_409__missing_interior_L3_S31__H3",
+    "queries": {
+      "Q1": {
+        "query": "SELECT ?wall ?evidence ?role WHERE { ?wall k:usedByDecision ?evidence ; k:selectedInCurrentModel ?selected . FILTER(str(?selected)=\"true\") ?evidence k:evidenceRole ?role . }",
+        "rows": 79,
+        "examples": [
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A037730a6f1db42733e5952ff",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cactual%3A037730a6f1db42733e5952ff",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A15061ed49178548f646ff582",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cactual%3A15061ed49178548f646ff582",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A17420fdedae416a09de7c552",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cactual%3A17420fdedae416a09de7c552",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A211ad79a89d40c8565127991",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cactual%3A211ad79a89d40c8565127991",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A43517f03e29a70394ea59c37",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cactual%3A43517f03e29a70394ea59c37",
+            "\"A\""
+          ]
+        ]
+      },
+      "Q2": {
+        "query": "SELECT ?space ?wall WHERE { ?space k:boundedByPhysical ?wall . }",
+        "rows": 158,
+        "examples": [
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_0_0_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cface%3Av3_candidate_10"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_0_14_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cface%3Av3_candidate_10"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_0_0_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cface%3Av3_candidate_2"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_0_14_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cface%3Av3_candidate_2"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_0_0_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cface%3Av3_candidate_3"
+          ]
+        ]
+      },
+      "Q3": {
+        "query": "SELECT ?boundary ?space ?interface WHERE { ?boundary k:bounds ?space ; k:derivedFrom ?interface . }",
+        "rows": 261,
+        "examples": [
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3ABoundary_05069ea7cd1535951e5a",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3AInterface_92e7f3e10ef1f1155387"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3ABoundary_92bdb60c02116cc25db1",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3AInterface_a08827cb221a32304f99"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3ABoundary_2317227dee03bac756d7",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3AInterface_7686b20c8689690c34c4"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3ABoundary_616bb87143930e724adb",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3AInterface_5759b582adf70de89496"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3ABoundary_00e2da14aa2b8747ebb5",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3AInterface_002efc1656c233ad58da"
+          ]
+        ]
+      },
+      "Q4": {
+        "query": "SELECT ?task ?thermal ?architectural ?assertion WHERE { ?task k:goalType ?kind . ?task k:dependsOn ?thermal . ?thermal k:dependsOn ?architectural . ?architectural k:dependsOn ?assertion . }",
+        "rows": 316,
+        "examples": [
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A3b7340936d52d62249afcad1"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A431dd7439ca1ccb67e824d6f"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A49b7c3f5daa2cd9f212b4e34"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A5ff5fd661f27056c86a116f6"
+          ],
+          [
+            "urn:paper-fur:v5:34f8c085d5424e04%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cengineering%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Carchitectural%3Av3_2_22_0",
+            "urn:paper-fur:v5:34f8c085d5424e04%7Cwall%3A66bcf9f2a3d9d8b3a7b27b1d"
+          ]
+        ]
+      }
+    },
+    "interventions": [
+      {
+        "relation": "hostedBy",
+        "deleted": [
+          "engineering:Window_004db7288e9ed4cbacd2",
+          "hostedBy",
+          "engineering:Boundary_84c1b0004e7398b1c949"
+        ],
+        "actual_failure": true,
+        "error": "ValueError('KG window requires one boundary host: Window_004db7288e9ed4cbacd2')",
+        "restored_idf_equal": true
+      },
+      {
+        "relation": "bounds",
+        "deleted": [
+          "engineering:Boundary_00e2da14aa2b8747ebb5",
+          "bounds",
+          "engineering:v3_2_22_0"
+        ],
+        "actual_failure": true,
+        "error": "ValueError('KG boundary requires one valid space owner: Boundary_00e2da14aa2b8747ebb5')",
+        "restored_idf_equal": true
+      },
+      {
+        "relation": "pairedWith",
+        "deleted": [
+          "engineering:Boundary_00e2da14aa2b8747ebb5",
+          "pairedWith",
+          "engineering:Boundary_238303b2b6be5e1550fe"
+        ],
+        "actual_failure": true,
+        "error": "ValueError('KG pair is missing or nonreciprocal: Boundary_00e2da14aa2b8747ebb5')",
+        "restored_idf_equal": true
+      }
+    ],
+    "common_v4_integrated_equality": {
+      "architectural_spaces": true,
+      "spaces": true,
+      "boundaries": true,
+      "windows": true,
+      "adjacency": true
+    },
+    "architecture_thermal_mapping_count": 19,
+    "semantic": {
+      "conforms": true,
+      "violations": [],
+      "shacl_conforms": true
+    },
+    "geometry": {
+      "valid": true,
+      "paired_geometry_errors": [],
+      "min_edge_m": 1.8000000000000114,
+      "spaces": [
+        {
+          "space": "v3_0_0_0",
+          "closure_vector_residual_m2": 2.842170943040401e-14,
+          "volume_m3": 18014.464799999998,
+          "volume_residual_m3": 0.0,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_0_3_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.6800000000005,
+          "volume_residual_m3": 2.2737367544323206e-13,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_0_10_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.6800000000003,
+          "volume_residual_m3": 4.547473508864641e-13,
+          "surface_area_residual_m2": 1.8189894035458565e-12
+        },
+        {
+          "space": "v3_0_14_0",
+          "closure_vector_residual_m2": 1.4210854715202004e-14,
+          "volume_m3": 1399.6799999999996,
+          "volume_residual_m3": -2.2737367544323206e-13,
+          "surface_area_residual_m2": 1.1368683772161603e-13
+        },
+        {
+          "space": "v3_1_0_0",
+          "closure_vector_residual_m2": 2.842170943040401e-14,
+          "volume_m3": 18014.464800000005,
+          "volume_residual_m3": 7.275957614183426e-12,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_1_3_0",
+          "closure_vector_residual_m2": 1.4210854715202004e-14,
+          "volume_m3": 1399.6800000000007,
+          "volume_residual_m3": 4.547473508864641e-13,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_1_10_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.6799999999985,
+          "volume_residual_m3": -1.3642420526593924e-12,
+          "surface_area_residual_m2": 1.8189894035458565e-12
+        },
+        {
+          "space": "v3_1_14_0",
+          "closure_vector_residual_m2": 1.4210854715202004e-14,
+          "volume_m3": 1399.6799999999994,
+          "volume_residual_m3": -4.547473508864641e-13,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_2_0_0",
+          "closure_vector_residual_m2": 1.3642420526593924e-12,
+          "volume_m3": 22096.864799999992,
+          "volume_residual_m3": -3.637978807091713e-12,
+          "surface_area_residual_m2": 5.4569682106375694e-12
+        },
+        {
+          "space": "v3_2_3_0",
+          "closure_vector_residual_m2": 1.4210854715202004e-14,
+          "volume_m3": 1399.6800000000017,
+          "volume_residual_m3": 1.3642420526593924e-12,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_2_22_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.6799999999976,
+          "volume_residual_m3": -2.2737367544323206e-12,
+          "surface_area_residual_m2": -1.1368683772161603e-13
+        },
+        {
+          "space": "v3_3_0_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 13384.440000000002,
+          "volume_residual_m3": 0.0,
+          "surface_area_residual_m2": -2.7284841053187847e-12
+        },
+        {
+          "space": "v3_3_2_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 4082.399999999998,
+          "volume_residual_m3": -1.8189894035458565e-12,
+          "surface_area_residual_m2": 9.094947017729282e-13
+        },
+        {
+          "space": "v3_3_11_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.680000000002,
+          "volume_residual_m3": 2.2737367544323206e-12,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_4_0_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 13384.439999999991,
+          "volume_residual_m3": -1.0913936421275139e-11,
+          "surface_area_residual_m2": -3.637978807091713e-12
+        },
+        {
+          "space": "v3_4_2_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.679999999998,
+          "volume_residual_m3": -1.8189894035458565e-12,
+          "surface_area_residual_m2": 1.3642420526593924e-12
+        },
+        {
+          "space": "v3_4_5_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.680000000001,
+          "volume_residual_m3": 1.1368683772161603e-12,
+          "surface_area_residual_m2": 2.2737367544323206e-13
+        },
+        {
+          "space": "v3_5_0_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.6799999999917,
+          "volume_residual_m3": -8.185452315956354e-12,
+          "surface_area_residual_m2": 1.8189894035458565e-12
+        },
+        {
+          "space": "v3_6_0_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.679999999989,
+          "volume_residual_m3": -1.0913936421275139e-11,
+          "surface_area_residual_m2": 1.8189894035458565e-12
+        }
+      ],
+      "criteria": "reciprocal reversed canonical geometry; edge >= 0.01m; closure 1e-6m2; volume/area residual 1e-5"
+    }
+  },
+  {
+    "id": "1196_26_63_131_358__missing_interior_L3_S31__H3",
+    "queries": {
+      "Q1": {
+        "query": "SELECT ?wall ?evidence ?role WHERE { ?wall k:usedByDecision ?evidence ; k:selectedInCurrentModel ?selected . FILTER(str(?selected)=\"true\") ?evidence k:evidenceRole ?role . }",
+        "rows": 50,
+        "examples": [
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A02343179b7ccaa33287c3a35",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cactual%3A02343179b7ccaa33287c3a35",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A269dd5384ca01c06c328ce47",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cactual%3A269dd5384ca01c06c328ce47",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A311b02c68579701875e6c535",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cactual%3A311b02c68579701875e6c535",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A55aa39c36847243a7db7d9f4",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cactual%3A55aa39c36847243a7db7d9f4",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A2984a2d210acf3fbb2885432",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cactual%3A2984a2d210acf3fbb2885432",
+            "\"A\""
+          ]
+        ]
+      },
+      "Q2": {
+        "query": "SELECT ?space ?wall WHERE { ?space k:boundedByPhysical ?wall . }",
+        "rows": 92,
+        "examples": [
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cface%3Av3_candidate_1"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_14_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cface%3Av3_candidate_1"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cface%3Av3_candidate_2"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_14_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cface%3Av3_candidate_2"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cface%3Av3_candidate_3"
+          ]
+        ]
+      },
+      "Q3": {
+        "query": "SELECT ?boundary ?space ?interface WHERE { ?boundary k:bounds ?space ; k:derivedFrom ?interface . }",
+        "rows": 234,
+        "examples": [
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_0fb154cba7f6d2ff82f9",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_25_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AInterface_afad10432f1783b5acf9"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_f48c2474e4d2c1d5bd96",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_25_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AInterface_c64120cbb4e85fc7ec2d"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_f6b1a56186d997296a23",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_25_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AInterface_03800186f2317d73220c"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_089295816ae87bdcbc7e",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_25_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AInterface_1b8644344caabcf8bfdd"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_ff329f503a681f1a83e4",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_3_25_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3AInterface_6d5595878a0bf0f3e99d"
+          ]
+        ]
+      },
+      "Q4": {
+        "query": "SELECT ?task ?thermal ?architectural ?assertion WHERE { ?task k:goalType ?kind . ?task k:dependsOn ?thermal . ?thermal k:dependsOn ?architectural . ?architectural k:dependsOn ?assertion . }",
+        "rows": 184,
+        "examples": [
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A2984a2d210acf3fbb2885432"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A2fe6342aa15012d102b6e854"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A412da69c8ed1883f4bea3229"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A4f32ce6890b45e41130ea6e1"
+          ],
+          [
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Carchitectural%3Av3_0_13_0",
+            "urn:paper-fur:v5:7769bf354c2ab01a%7Cwall%3A8db2eee70b25bc6f3b0b3369"
+          ]
+        ]
+      }
+    },
+    "interventions": [
+      {
+        "relation": "hostedBy",
+        "deleted": [
+          "engineering:Window_00bd4d705d7b5c6907ae",
+          "hostedBy",
+          "engineering:Boundary_e01a6fe768ee5c6f7dbc"
+        ],
+        "actual_failure": true,
+        "error": "ValueError('KG window requires one boundary host: Window_00bd4d705d7b5c6907ae')",
+        "restored_idf_equal": true
+      },
+      {
+        "relation": "bounds",
+        "deleted": [
+          "engineering:Boundary_02204353188ef7614118",
+          "bounds",
+          "engineering:v3_3_0_0"
+        ],
+        "actual_failure": true,
+        "error": "ValueError('KG boundary requires one valid space owner: Boundary_02204353188ef7614118')",
+        "restored_idf_equal": true
+      },
+      {
+        "relation": "pairedWith",
+        "deleted": [
+          "engineering:Boundary_02204353188ef7614118",
+          "pairedWith",
+          "engineering:Boundary_56da4eb8364ba99a5d9f"
+        ],
+        "actual_failure": true,
+        "error": "ValueError('KG pair is missing or nonreciprocal: Boundary_02204353188ef7614118')",
+        "restored_idf_equal": true
+      }
+    ],
+    "common_v4_integrated_equality": {
+      "architectural_spaces": true,
+      "spaces": true,
+      "boundaries": true,
+      "windows": true,
+      "adjacency": true
+    },
+    "architecture_thermal_mapping_count": 24,
+    "semantic": {
+      "conforms": true,
+      "violations": [],
+      "shacl_conforms": true
+    },
+    "geometry": {
+      "valid": true,
+      "paired_geometry_errors": [],
+      "min_edge_m": 2.3759999999999977,
+      "spaces": [
+        {
+          "space": "v3_0_0_0",
+          "closure_vector_residual_m2": 1.4210854715202004e-14,
+          "volume_m3": 2561.4144000000006,
+          "volume_residual_m3": 4.547473508864641e-13,
+          "surface_area_residual_m2": 4.547473508864641e-13
+        },
+        {
+          "space": "v3_0_1_0",
+          "closure_vector_residual_m2": 2.0097183471152322e-14,
+          "volume_m3": 1399.6800000000003,
+          "volume_residual_m3": 0.0,
+          "surface_area_residual_m2": 2.2737367544323206e-13
+        },
+        {
+          "space": "v3_0_3_0",
+          "closure_vector_residual_m2": 1.4210854715202004e-14,
+          "volume_m3": 4513.968000000002,
+          "volume_residual_m3": 1.8189894035458565e-12,
+          "surface_area_residual_m2": -4.547473508864641e-13
+        },
+        {
+          "space": "v3_0_13_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.68,
+          "volume_residual_m3": -2.2737367544323206e-13,
+          "surface_area_residual_m2": 9.094947017729282e-13
+        },
+        {
+          "space": "v3_0_14_0",
+          "closure_vector_residual_m2": 2.842170943040401e-14,
+          "volume_m3": 1691.279999999999,
+          "volume_residual_m3": -6.821210263296962e-13,
+          "surface_area_residual_m2": -1.3642420526593924e-12
+        },
+        {
+          "space": "v3_1_0_0",
+          "closure_vector_residual_m2": 1.1457157353758233e-13,
+          "volume_m3": 2561.4144000000006,
+          "volume_residual_m3": 4.547473508864641e-13,
+          "surface_area_residual_m2": 4.547473508864641e-13
+        },
+        {
+          "space": "v3_1_1_0",
+          "closure_vector_residual_m2": 6.029155041345696e-14,
+          "volume_m3": 1399.6800000000003,
+          "volume_residual_m3": 0.0,
+          "surface_area_residual_m2": 2.2737367544323206e-13
+        },
+        {
+          "space": "v3_1_3_0",
+          "closure_vector_residual_m2": 2.31335954426011e-13,
+          "volume_m3": 4513.968000000001,
+          "volume_residual_m3": 9.094947017729282e-13,
+          "surface_area_residual_m2": -4.547473508864641e-13
+        },
+        {
+          "space": "v3_1_13_0",
+          "closure_vector_residual_m2": 2.842170943040401e-14,
+          "volume_m3": 1399.6799999999996,
+          "volume_residual_m3": -6.821210263296962e-13,
+          "surface_area_residual_m2": 7.958078640513122e-13
+        },
+        {
+          "space": "v3_1_14_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1691.2800000000002,
+          "volume_residual_m3": 4.547473508864641e-13,
+          "surface_area_residual_m2": -1.3642420526593924e-12
+        },
+        {
+          "space": "v3_2_0_0",
+          "closure_vector_residual_m2": 6.355287432313019e-14,
+          "volume_m3": 10112.688000000006,
+          "volume_residual_m3": 5.4569682106375694e-12,
+          "surface_area_residual_m2": -1.8189894035458565e-12
+        },
+        {
+          "space": "v3_2_2_0",
+          "closure_vector_residual_m2": 5.684341886080802e-14,
+          "volume_m3": 1399.6800000000003,
+          "volume_residual_m3": 0.0,
+          "surface_area_residual_m2": -3.410605131648481e-13
+        },
+        {
+          "space": "v3_2_34_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.6800000000003,
+          "volume_residual_m3": 0.0,
+          "surface_area_residual_m2": 4.547473508864641e-13
+        },
+        {
+          "space": "v3_2_36_0",
+          "closure_vector_residual_m2": 1.1457157353758233e-13,
+          "volume_m3": 1691.2799999999993,
+          "volume_residual_m3": -4.547473508864641e-13,
+          "surface_area_residual_m2": -9.094947017729282e-13
+        },
+        {
+          "space": "v3_3_0_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 6298.5599999999995,
+          "volume_residual_m3": 0.0,
+          "surface_area_residual_m2": 4.547473508864641e-13
+        },
+        {
+          "space": "v3_3_2_0",
+          "closure_vector_residual_m2": 1.4210854715202004e-14,
+          "volume_m3": 1399.68,
+          "volume_residual_m3": -2.2737367544323206e-13,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_3_6_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 4744.915199999998,
+          "volume_residual_m3": -2.7284841053187847e-12,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_3_25_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.679999999996,
+          "volume_residual_m3": -4.320099833421409e-12,
+          "surface_area_residual_m2": 1.0231815394945443e-12
+        },
+        {
+          "space": "v3_4_0_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 7698.240000000003,
+          "volume_residual_m3": 4.547473508864641e-12,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_4_6_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 4744.9151999999995,
+          "volume_residual_m3": -9.094947017729282e-13,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_4_21_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.6800000000019,
+          "volume_residual_m3": 1.5916157281026244e-12,
+          "surface_area_residual_m2": 4.547473508864641e-13
+        },
+        {
+          "space": "v3_5_0_0",
+          "closure_vector_residual_m2": 1.1718571004216928e-13,
+          "volume_m3": 5136.825599999993,
+          "volume_residual_m3": -6.366462912410498e-12,
+          "surface_area_residual_m2": 9.094947017729282e-13
+        },
+        {
+          "space": "v3_5_2_0",
+          "closure_vector_residual_m2": 5.684341886080802e-14,
+          "volume_m3": 4744.915200000002,
+          "volume_residual_m3": 1.8189894035458565e-12,
+          "surface_area_residual_m2": 9.094947017729282e-13
+        },
+        {
+          "space": "v3_5_13_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.679999999999,
+          "volume_residual_m3": -1.3642420526593924e-12,
+          "surface_area_residual_m2": 6.821210263296962e-13
+        }
+      ],
+      "criteria": "reciprocal reversed canonical geometry; edge >= 0.01m; closure 1e-6m2; volume/area residual 1e-5"
+    }
+  },
+  {
+    "id": "5914_33_53_142_380__missing_interior_L3_S31__H3",
+    "queries": {
+      "Q1": {
+        "query": "SELECT ?wall ?evidence ?role WHERE { ?wall k:usedByDecision ?evidence ; k:selectedInCurrentModel ?selected . FILTER(str(?selected)=\"true\") ?evidence k:evidenceRole ?role . }",
+        "rows": 90,
+        "examples": [
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cwall%3A1cbc62a13a09466fe266f983",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cactual%3A1cbc62a13a09466fe266f983",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cwall%3A2f43ee15974feede5c17a6af",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cactual%3A2f43ee15974feede5c17a6af",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cwall%3A5390e062249134532ba962a6",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cactual%3A5390e062249134532ba962a6",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cwall%3A5c1be2b3bfde64782c213bd0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cactual%3A5c1be2b3bfde64782c213bd0",
+            "\"A\""
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cwall%3A60c25735628f920a1dfe891b",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cactual%3A60c25735628f920a1dfe891b",
+            "\"A\""
+          ]
+        ]
+      },
+      "Q2": {
+        "query": "SELECT ?space ?wall WHERE { ?space k:boundedByPhysical ?wall . }",
+        "rows": 156,
+        "examples": [
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Carchitectural%3Av3_0_0_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cface%3Av3_candidate_1"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Carchitectural%3Av3_0_1_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cface%3Av3_candidate_1"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Carchitectural%3Av3_0_0_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cface%3Av3_candidate_10"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Carchitectural%3Av3_0_1_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cface%3Av3_candidate_10"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Carchitectural%3Av3_0_0_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cface%3Av3_candidate_11"
+          ]
+        ]
+      },
+      "Q3": {
+        "query": "SELECT ?boundary ?space ?interface WHERE { ?boundary k:bounds ?space ; k:derivedFrom ?interface . }",
+        "rows": 242,
+        "examples": [
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3ABoundary_06ca08fffa3b71886261",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3Av3_0_5_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3AInterface_c2b17fdc1e350950decd"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3ABoundary_cfe10b89fe27e52e34c0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3Av3_0_5_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3AInterface_bd978ac9f2d5f8538b23"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3ABoundary_4c5ae1abf890acf4ee56",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3Av3_0_5_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3AInterface_27aa37593b1f45402722"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3ABoundary_d8d2f8406aeb6ff11c26",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3Av3_0_5_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3AInterface_16881dfd2e176b631460"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3ABoundary_5675ec1e859c2fff47a5",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3Av3_0_5_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3AInterface_9c6f962f791f8a66729b"
+          ]
+        ]
+      },
+      "Q4": {
+        "query": "SELECT ?task ?thermal ?architectural ?assertion WHERE { ?task k:goalType ?kind . ?task k:dependsOn ?thermal . ?thermal k:dependsOn ?architectural . ?architectural k:dependsOn ?assertion . }",
+        "rows": 312,
+        "examples": [
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3Av3_3_16_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Carchitectural%3Av3_3_16_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cwall%3A082140c757b5daaf90703224"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3Av3_3_16_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Carchitectural%3Av3_3_16_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cwall%3A1c5c18e516d4ab7473413ddc"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3Av3_3_16_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Carchitectural%3Av3_3_16_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cwall%3A4d7de92acb24fa2d10d4d3a7"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3Av3_3_16_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Carchitectural%3Av3_3_16_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cwall%3A52d33a0d9bd302c144f59e81"
+          ],
+          [
+            "urn:paper-fur:v5:d62a1cfac042b920%7Ctask%3Aannual_cooling",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cengineering%3Av3_3_16_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Carchitectural%3Av3_3_16_0",
+            "urn:paper-fur:v5:d62a1cfac042b920%7Cwall%3A611aa535c9b10f3775f22ad1"
+          ]
+        ]
+      }
+    },
+    "interventions": [
+      {
+        "relation": "hostedBy",
+        "deleted": [
+          "engineering:Window_00452904429ae3fdd865",
+          "hostedBy",
+          "engineering:Boundary_5bac62dd133a3b353f43"
+        ],
+        "actual_failure": true,
+        "error": "ValueError('KG window requires one boundary host: Window_00452904429ae3fdd865')",
+        "restored_idf_equal": true
+      },
+      {
+        "relation": "bounds",
+        "deleted": [
+          "engineering:Boundary_010410a18b9d636debc3",
+          "bounds",
+          "engineering:v3_4_6_0"
+        ],
+        "actual_failure": true,
+        "error": "ValueError('KG boundary requires one valid space owner: Boundary_010410a18b9d636debc3')",
+        "restored_idf_equal": true
+      },
+      {
+        "relation": "pairedWith",
+        "deleted": [
+          "engineering:Boundary_0173759d35d47230ba14",
+          "pairedWith",
+          "engineering:Boundary_8a502278dd3beea1338d"
+        ],
+        "actual_failure": true,
+        "error": "ValueError('KG pair is missing or nonreciprocal: Boundary_0173759d35d47230ba14')",
+        "restored_idf_equal": true
+      }
+    ],
+    "common_v4_integrated_equality": {
+      "architectural_spaces": true,
+      "spaces": true,
+      "boundaries": true,
+      "windows": true,
+      "adjacency": true
+    },
+    "architecture_thermal_mapping_count": 31,
+    "semantic": {
+      "conforms": true,
+      "violations": [],
+      "shacl_conforms": true
+    },
+    "geometry": {
+      "valid": true,
+      "paired_geometry_errors": [],
+      "min_edge_m": 4.5,
+      "spaces": [
+        {
+          "space": "v3_0_0_0",
+          "closure_vector_residual_m2": 6.029155041345696e-14,
+          "volume_m3": 2568.4128,
+          "volume_residual_m3": 0.0,
+          "surface_area_residual_m2": -2.2737367544323206e-13
+        },
+        {
+          "space": "v3_0_1_0",
+          "closure_vector_residual_m2": 2.2958338407482174e-13,
+          "volume_m3": 10147.679999999997,
+          "volume_residual_m3": -1.8189894035458565e-12,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_0_5_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.68,
+          "volume_residual_m3": 2.2737367544323206e-13,
+          "surface_area_residual_m2": -9.094947017729282e-13
+        },
+        {
+          "space": "v3_1_0_0",
+          "closure_vector_residual_m2": 1.5888218580782548e-14,
+          "volume_m3": 1168.7327999999993,
+          "volume_residual_m3": -4.547473508864641e-13,
+          "surface_area_residual_m2": -2.2737367544323206e-13
+        },
+        {
+          "space": "v3_1_1_0",
+          "closure_vector_residual_m2": 4.558562219570331e-13,
+          "volume_m3": 8048.159999999996,
+          "volume_residual_m3": -3.637978807091713e-12,
+          "surface_area_residual_m2": -9.094947017729282e-13
+        },
+        {
+          "space": "v3_1_2_0",
+          "closure_vector_residual_m2": 1.4210854715202004e-14,
+          "volume_m3": 1399.6800000000007,
+          "volume_residual_m3": 6.821210263296962e-13,
+          "surface_area_residual_m2": 3.410605131648481e-13
+        },
+        {
+          "space": "v3_1_5_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.68,
+          "volume_residual_m3": 2.2737367544323206e-13,
+          "surface_area_residual_m2": -9.094947017729282e-13
+        },
+        {
+          "space": "v3_1_12_0",
+          "closure_vector_residual_m2": 2.842170943040401e-14,
+          "volume_m3": 2099.5199999999986,
+          "volume_residual_m3": -4.547473508864641e-13,
+          "surface_area_residual_m2": 4.547473508864641e-13
+        },
+        {
+          "space": "v3_2_0_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1168.7328000000005,
+          "volume_residual_m3": 6.821210263296962e-13,
+          "surface_area_residual_m2": -1.1368683772161603e-13
+        },
+        {
+          "space": "v3_2_1_0",
+          "closure_vector_residual_m2": 4.549693413077341e-13,
+          "volume_m3": 8048.159999999998,
+          "volume_residual_m3": -1.8189894035458565e-12,
+          "surface_area_residual_m2": -9.094947017729282e-13
+        },
+        {
+          "space": "v3_2_2_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.6800000000007,
+          "volume_residual_m3": 6.821210263296962e-13,
+          "surface_area_residual_m2": 3.410605131648481e-13
+        },
+        {
+          "space": "v3_2_5_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.679999999999,
+          "volume_residual_m3": -9.094947017729282e-13,
+          "surface_area_residual_m2": -9.094947017729282e-13
+        },
+        {
+          "space": "v3_2_12_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 2099.5199999999995,
+          "volume_residual_m3": 4.547473508864641e-13,
+          "surface_area_residual_m2": 2.2737367544323206e-13
+        },
+        {
+          "space": "v3_3_0_0",
+          "closure_vector_residual_m2": 1.1368683772161603e-13,
+          "volume_m3": 3032.640000000005,
+          "volume_residual_m3": 5.002220859751105e-12,
+          "surface_area_residual_m2": -6.821210263296962e-13
+        },
+        {
+          "space": "v3_3_2_0",
+          "closure_vector_residual_m2": 8.163514517232825e-14,
+          "volume_m3": 5248.799999999996,
+          "volume_residual_m3": -4.547473508864641e-12,
+          "surface_area_residual_m2": -4.547473508864641e-13
+        },
+        {
+          "space": "v3_3_3_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.68,
+          "volume_residual_m3": 0.0,
+          "surface_area_residual_m2": 3.410605131648481e-13
+        },
+        {
+          "space": "v3_3_16_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 2099.5199999999973,
+          "volume_residual_m3": -1.8189894035458565e-12,
+          "surface_area_residual_m2": 4.547473508864641e-13
+        },
+        {
+          "space": "v3_4_0_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 3032.6400000000026,
+          "volume_residual_m3": 2.7284841053187847e-12,
+          "surface_area_residual_m2": -4.547473508864641e-13
+        },
+        {
+          "space": "v3_4_2_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.6799999999992,
+          "volume_residual_m3": -9.094947017729282e-13,
+          "surface_area_residual_m2": 5.684341886080801e-13
+        },
+        {
+          "space": "v3_4_6_0",
+          "closure_vector_residual_m2": 1.1457157353758233e-13,
+          "volume_m3": 3500.9496000000017,
+          "volume_residual_m3": 1.3642420526593924e-12,
+          "surface_area_residual_m2": 9.094947017729282e-13
+        },
+        {
+          "space": "v3_4_10_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 2099.520000000003,
+          "volume_residual_m3": 4.092726157978177e-12,
+          "surface_area_residual_m2": 4.547473508864641e-13
+        },
+        {
+          "space": "v3_5_0_0",
+          "closure_vector_residual_m2": 5.684341886080802e-14,
+          "volume_m3": 3032.6400000000026,
+          "volume_residual_m3": 2.7284841053187847e-12,
+          "surface_area_residual_m2": -2.2737367544323206e-13
+        },
+        {
+          "space": "v3_5_2_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.6799999999992,
+          "volume_residual_m3": -9.094947017729282e-13,
+          "surface_area_residual_m2": 1.1368683772161603e-13
+        },
+        {
+          "space": "v3_5_6_0",
+          "closure_vector_residual_m2": 1.1368683772161603e-13,
+          "volume_m3": 3500.9496000000036,
+          "volume_residual_m3": 3.183231456205249e-12,
+          "surface_area_residual_m2": 4.547473508864641e-13
+        },
+        {
+          "space": "v3_5_10_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 2099.5199999999986,
+          "volume_residual_m3": -4.547473508864641e-13,
+          "surface_area_residual_m2": -4.547473508864641e-13
+        },
+        {
+          "space": "v3_6_0_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 2099.5199999999963,
+          "volume_residual_m3": -4.092726157978177e-12,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_6_1_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.679999999998,
+          "volume_residual_m3": -2.0463630789890885e-12,
+          "surface_area_residual_m2": 3.410605131648481e-13
+        },
+        {
+          "space": "v3_6_3_0",
+          "closure_vector_residual_m2": 1.1368683772161603e-13,
+          "volume_m3": 3500.9496,
+          "volume_residual_m3": -4.547473508864641e-13,
+          "surface_area_residual_m2": 0.0
+        },
+        {
+          "space": "v3_6_5_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 2099.5199999999923,
+          "volume_residual_m3": -6.821210263296962e-12,
+          "surface_area_residual_m2": -4.547473508864641e-13
+        },
+        {
+          "space": "v3_7_0_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 2099.5200000000073,
+          "volume_residual_m3": 6.821210263296962e-12,
+          "surface_area_residual_m2": -4.547473508864641e-13
+        },
+        {
+          "space": "v3_7_1_0",
+          "closure_vector_residual_m2": 0.0,
+          "volume_m3": 1399.6799999999987,
+          "volume_residual_m3": -1.3642420526593924e-12,
+          "surface_area_residual_m2": 3.410605131648481e-13
+        }
+      ],
+      "criteria": "reciprocal reversed canonical geometry; edge >= 0.01m; closure 1e-6m2; volume/area residual 1e-5"
+    }
+  }
+]

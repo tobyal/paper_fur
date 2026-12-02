@@ -1,0 +1,72 @@
+{
+  "figure_id": "Fig_03",
+  "title": "Multi-source engineering information discovery and representation-aware evidence interpretation",
+  "section": "Methodology",
+  "experiment_id": "Method",
+  "source_v2_figures": [
+    "D04",
+    "Q07"
+  ],
+  "source_experiment": "Method",
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": null,
+  "effective_N": null,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [],
+  "caption": "Multi-source information discovery and representation-aware evidence interpretation. Six actual candidate families are clipped and noded into shared geometric fragments, retaining overlapping source membership. Fourteen saved geometric features enter the frozen standardized logistic model. The selected Horizontal-Robust model was fitted with H0–H3 development records and selected using validation data (C = 3, threshold = 0.5). Reference labels are confined to training and evaluation; they are excluded from reconstruction inputs. The diagram depicts computational roles rather than measured feature importance.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 1,
+  "height_mm": 180,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_03.png",
+    "figures/paper_v3/main/Fig_03.pdf",
+    "figures/paper_v3/main/Fig_03.svg",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_a.png",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_a.svg",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_b.png",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_b.svg",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_c.png",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_c.pdf",
+    "figures/paper_v3/individual_panels/Fig_03/Fig_03_c.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Six observed information carriers",
+      "kind": "flow"
+    },
+    {
+      "letter": "b",
+      "title": "From geometric support to candidate evidence",
+      "kind": "flow"
+    },
+    {
+      "letter": "c",
+      "title": "Offline adaptation and frozen use",
+      "kind": "flow"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Multi-source engineering information discovery and representation-aware evidence interpretation",
+  "planned_sample_size": null,
+  "effective_sample_size": null,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_03.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

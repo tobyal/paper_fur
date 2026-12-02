@@ -1,0 +1,391 @@
+{
+  "figure_id": "Fig_04",
+  "title": "Structural hypothesis evaluation and atomic-cell-based spatial reconstruction",
+  "section": "Methodology",
+  "experiment_id": "Method",
+  "source_v2_figures": [
+    "R01"
+  ],
+  "source_experiment": "Method",
+  "panels": [
+    {
+      "kind": "flow",
+      "title": "Actual structural–spatial mechanism",
+      "nodes": [
+        {
+          "id": "0",
+          "text": "Observed + candidate\nboundary network",
+          "box": [
+            0.025,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "1",
+          "text": "Common atomic\nspatial arrangement",
+          "box": [
+            0.35833333333333334,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Candidate subset S\nblocks cell edges",
+          "box": [
+            0.6916666666666667,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Connected cells\nform architectural spaces",
+          "box": [
+            0.025,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Evidence + partition\n+ engineering objective",
+          "box": [
+            0.35833333333333334,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "5",
+          "text": "Fixed bounded hypotheses\n+ geometric feedback",
+          "box": [
+            0.6916666666666667,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        }
+      ],
+      "edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "4"
+        ],
+        [
+          "4",
+          "5"
+        ]
+      ],
+      "schematic": true
+    },
+    {
+      "kind": "values",
+      "title": "Frozen terms and limits",
+      "rows": [
+        [
+          "Evidence",
+          "log odds × capped length"
+        ],
+        [
+          "Partition / engineering",
+          "2 / 2"
+        ],
+        [
+          "Preservation / modification",
+          "0.5 / 0.04"
+        ],
+        [
+          "Feedback",
+          "3 × geometric violations"
+        ],
+        [
+          "Visited hypotheses",
+          "192 / storey; beam 6"
+        ],
+        [
+          "V4 added penalties",
+          "Both selected weights = 0"
+        ]
+      ]
+    }
+  ],
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": null,
+  "effective_N": null,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [],
+  "caption": "Structural hypothesis evaluation over a common atomic spatial arrangement. Candidate selection blocks shared cell edges; connected unblocked cells form architectural spaces. The frozen search evaluates evidence, partition, engineering, preservation and modification terms, followed by geometric feedback over a bounded visited hypothesis pool. Auxiliary cell-construction edges do not represent recovered physical walls. The two additional V4 penalties received zero selected weights and cannot explain observed gains. This mechanism diagram is distinct from the actual saved common-score comparison in Fig. 16.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 1,
+  "height_mm": 155,
+  "height_ratios": [
+    2,
+    1.3
+  ],
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_04.png",
+    "figures/paper_v3/main/Fig_04.pdf",
+    "figures/paper_v3/main/Fig_04.svg",
+    "figures/paper_v3/individual_panels/Fig_04/Fig_04_a.png",
+    "figures/paper_v3/individual_panels/Fig_04/Fig_04_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_04/Fig_04_a.svg",
+    "figures/paper_v3/individual_panels/Fig_04/Fig_04_b.png",
+    "figures/paper_v3/individual_panels/Fig_04/Fig_04_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_04/Fig_04_b.svg"
+  ],
+  "width_mm": 180,
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Actual structural–spatial mechanism",
+      "kind": "flow"
+    },
+    {
+      "letter": "b",
+      "title": "Frozen terms and limits",
+      "kind": "values"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "rendered_text_audit": [
+    {
+      "text": "(a) Actual structural–spatial mechanism",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        591.2362204724411,
+        264.5,
+        13.0
+      ]
+    },
+    {
+      "text": "Observed + candidate\nboundary network",
+      "font_pt": 8.5,
+      "bbox_px": [
+        60.886916258109224,
+        479.8509822135585,
+        133.0,
+        28.0
+      ]
+    },
+    {
+      "text": "Common atomic\nspatial arrangement",
+      "font_pt": 8.5,
+      "bbox_px": [
+        287.28319529044717,
+        479.8509822135585,
+        120.875,
+        28.0
+      ]
+    },
+    {
+      "text": "Candidate subset S\nblocks cell edges",
+      "font_pt": 8.5,
+      "bbox_px": [
+        510.67947432278504,
+        479.8509822135585,
+        114.75,
+        28.0
+      ]
+    },
+    {
+      "text": "Connected cells\nform architectural spaces",
+      "font_pt": 8.5,
+      "bbox_px": [
+        51.824416258109224,
+        323.5354373227647,
+        151.125,
+        28.0
+      ]
+    },
+    {
+      "text": "Evidence + partition\n+ engineering objective",
+      "font_pt": 8.5,
+      "bbox_px": [
+        276.53319529044717,
+        323.5354373227647,
+        142.375,
+        28.0
+      ]
+    },
+    {
+      "text": "Fixed bounded hypotheses\n+ geometric feedback",
+      "font_pt": 8.5,
+      "bbox_px": [
+        489.05447432278504,
+        323.5354373227647,
+        158.0,
+        28.0
+      ]
+    },
+    {
+      "text": "(b) Frozen terms and limits",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        228.12504308173607,
+        180.125,
+        13.0
+      ]
+    },
+    {
+      "text": "Evidence",
+      "font_pt": 8.0,
+      "bbox_px": [
+        18.013228346456692,
+        196.2088064039344,
+        50.87499999999999,
+        10.0
+      ]
+    },
+    {
+      "text": "log odds × capped length",
+      "font_pt": 8.0,
+      "bbox_px": [
+        531.148188976378,
+        196.2088064039344,
+        159.5,
+        10.0
+      ]
+    },
+    {
+      "text": "Partition / engineering",
+      "font_pt": 8.0,
+      "bbox_px": [
+        18.013228346456692,
+        162.55211564463536,
+        124.5,
+        10.0
+      ]
+    },
+    {
+      "text": "2 / 2",
+      "font_pt": 8.0,
+      "bbox_px": [
+        663.273188976378,
+        162.55211564463536,
+        27.375,
+        10.0
+      ]
+    },
+    {
+      "text": "Preservation / modification",
+      "font_pt": 8.0,
+      "bbox_px": [
+        18.013228346456692,
+        128.89542488533633,
+        150.0,
+        10.0
+      ]
+    },
+    {
+      "text": "0.5 / 0.04",
+      "font_pt": 8.0,
+      "bbox_px": [
+        631.898188976378,
+        128.89542488533633,
+        58.75,
+        10.0
+      ]
+    },
+    {
+      "text": "Feedback",
+      "font_pt": 8.0,
+      "bbox_px": [
+        18.013228346456692,
+        95.2387341260373,
+        53.12499999999999,
+        10.0
+      ]
+    },
+    {
+      "text": "3 × geometric violations",
+      "font_pt": 8.0,
+      "bbox_px": [
+        537.898188976378,
+        95.2387341260373,
+        152.75,
+        10.0
+      ]
+    },
+    {
+      "text": "Visited hypotheses",
+      "font_pt": 8.0,
+      "bbox_px": [
+        18.013228346456692,
+        61.58204336673829,
+        105.5,
+        10.0
+      ]
+    },
+    {
+      "text": "192 / storey; beam 6",
+      "font_pt": 8.0,
+      "bbox_px": [
+        561.148188976378,
+        61.58204336673829,
+        129.5,
+        10.0
+      ]
+    },
+    {
+      "text": "V4 added penalties",
+      "font_pt": 8.0,
+      "bbox_px": [
+        18.013228346456692,
+        27.92535260743925,
+        108.0,
+        10.0
+      ]
+    },
+    {
+      "text": "Both selected weights = 0",
+      "font_pt": 8.0,
+      "bbox_px": [
+        527.398188976378,
+        27.92535260743925,
+        163.25,
+        10.0
+      ]
+    }
+  ],
+  "figure_title": "Structural hypothesis evaluation and atomic-cell-based spatial reconstruction",
+  "planned_sample_size": null,
+  "effective_sample_size": null,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_04.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

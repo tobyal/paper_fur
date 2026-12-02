@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "parent_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "main_figures": 30,
+  "independent_main_panels": 183,
+  "main_and_panel_files": 639,
+  "auxiliary_boards": 18,
+  "auxiliary_panels": 109,
+  "auxiliary_image_files": 381,
+  "raw_source_hashes_checked": 239,
+  "rdf_views_checked": 12,
+  "unchanged_v2_delivery_files": 1596,
+  "frozen_assets": [
+    {
+      "manifest": "configs/v4/frozen_protocol.json",
+      "unchanged": 71
+    },
+    {
+      "manifest": "configs/paper_validation/method_freeze.json",
+      "unchanged": 30
+    },
+    {
+      "manifest": "configs/paper_validation/parent_assets.json",
+      "unchanged": 273
+    }
+  ],
+  "html_links_checked": 584,
+  "qa_required": true,
+  "no_new_experiments": true,
+  "known_scientific_limits": {
+    "core": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+    "knowledge": "A is saved decision evidence, B is post-hoc verification, and C is engineering dependency. Graph size is not a quality metric.",
+    "energy": "Three independent C3 buildings; repeated H/regime/channel/scale records do not increase independent sample size. Simulated ideal-load thermal demand, not field electricity.",
+    "public": "No independent hidden-structure ground truth; successful model conversion is not validation of actual internal rooms or calibrated energy."
+  }
+}

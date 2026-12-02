@@ -1,0 +1,682 @@
+{
+  "figure_id": "Relation_pairedWith",
+  "title": "Actual pairedWith intervention",
+  "panels": [
+    {
+      "kind": "graph",
+      "title": "pairedWith / intact",
+      "graph": {
+        "nodes": [
+          {
+            "id": "engineering:Boundary_02204353188ef7614118",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_02204353188ef7614118@c5ebfffd24fcc8d6acbb700d53c35e08cbbc38a1c34f31c3af00ff5c6e3a5be1",
+            "geometryVersion": "c5ebfffd24fcc8d6acbb700d53c35e08cbbc38a1c34f31c3af00ff5c6e3a5be1",
+            "originalId": "Boundary_02204353188ef7614118",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "v3_3_0_0"
+              },
+              {
+                "relation": "pairedWith",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "Boundary_56da4eb8364ba99a5d9f"
+              },
+              {
+                "area": 208.39679999999993,
+                "relation": "correspondsTo",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "element:v4_merge_all_13.5_0"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "Interface_0498acee68613de8903f"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_02204353188ef7614118"
+          },
+          {
+            "id": "engineering:Boundary_56da4eb8364ba99a5d9f",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_56da4eb8364ba99a5d9f@98ae07513994d4a36ff53df7e058f9e17024bcafb6bcf6a1dc717bec3de7eab5",
+            "geometryVersion": "98ae07513994d4a36ff53df7e058f9e17024bcafb6bcf6a1dc717bec3de7eab5",
+            "originalId": "Boundary_56da4eb8364ba99a5d9f",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "v3_2_0_0"
+              },
+              {
+                "relation": "pairedWith",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "Boundary_02204353188ef7614118"
+              },
+              {
+                "area": 208.39679999999993,
+                "relation": "correspondsTo",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "element:v4_merge_all_13.5_0"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "Interface_0498acee68613de8903f"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_56da4eb8364ba99a5d9f"
+          }
+        ],
+        "edges": [
+          {
+            "source": "engineering:Boundary_02204353188ef7614118",
+            "relation": "pairedWith",
+            "target": "engineering:Boundary_56da4eb8364ba99a5d9f"
+          },
+          {
+            "source": "engineering:Boundary_56da4eb8364ba99a5d9f",
+            "relation": "pairedWith",
+            "target": "engineering:Boundary_02204353188ef7614118"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true,
+        "connected": true,
+        "omitted_unreachable_seeds": [],
+        "layout": "Graphviz dot; each identity appears once"
+      },
+      "short_title": "Original",
+      "positions": {
+        "engineering:Boundary_02204353188ef7614118": [
+          0.05,
+          0.5
+        ],
+        "engineering:Boundary_56da4eb8364ba99a5d9f": [
+          0.95,
+          0.5
+        ]
+      },
+      "display_graph_layout": {
+        "kind": "semantic role columns; explicit real RDF predicates",
+        "positions": {
+          "engineering:Boundary_02204353188ef7614118": [
+            0.05,
+            0.5
+          ],
+          "engineering:Boundary_56da4eb8364ba99a5d9f": [
+            0.95,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "kind": "graph",
+      "title": "pairedWith / removed → actual rejection",
+      "graph": {
+        "nodes": [
+          {
+            "id": "engineering:Boundary_02204353188ef7614118",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_02204353188ef7614118@c5ebfffd24fcc8d6acbb700d53c35e08cbbc38a1c34f31c3af00ff5c6e3a5be1",
+            "geometryVersion": "c5ebfffd24fcc8d6acbb700d53c35e08cbbc38a1c34f31c3af00ff5c6e3a5be1",
+            "originalId": "Boundary_02204353188ef7614118",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "v3_3_0_0"
+              },
+              {
+                "relation": "pairedWith",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "Boundary_56da4eb8364ba99a5d9f"
+              },
+              {
+                "area": 208.39679999999993,
+                "relation": "correspondsTo",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "element:v4_merge_all_13.5_0"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "Interface_0498acee68613de8903f"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_02204353188ef7614118"
+          },
+          {
+            "id": "engineering:Boundary_56da4eb8364ba99a5d9f",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_56da4eb8364ba99a5d9f@98ae07513994d4a36ff53df7e058f9e17024bcafb6bcf6a1dc717bec3de7eab5",
+            "geometryVersion": "98ae07513994d4a36ff53df7e058f9e17024bcafb6bcf6a1dc717bec3de7eab5",
+            "originalId": "Boundary_56da4eb8364ba99a5d9f",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "v3_2_0_0"
+              },
+              {
+                "relation": "pairedWith",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "Boundary_02204353188ef7614118"
+              },
+              {
+                "area": 208.39679999999993,
+                "relation": "correspondsTo",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "element:v4_merge_all_13.5_0"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "Interface_0498acee68613de8903f"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_56da4eb8364ba99a5d9f"
+          }
+        ],
+        "edges": [
+          {
+            "source": "engineering:Boundary_02204353188ef7614118",
+            "relation": "pairedWith",
+            "target": "engineering:Boundary_56da4eb8364ba99a5d9f"
+          },
+          {
+            "source": "engineering:Boundary_56da4eb8364ba99a5d9f",
+            "relation": "pairedWith",
+            "target": "engineering:Boundary_02204353188ef7614118"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true,
+        "connected": true,
+        "omitted_unreachable_seeds": [],
+        "layout": "Graphviz dot; each identity appears once"
+      },
+      "deleted_edge": [
+        "engineering:Boundary_02204353188ef7614118",
+        "pairedWith",
+        "engineering:Boundary_56da4eb8364ba99a5d9f"
+      ],
+      "short_title": "Removed / conversion rejected",
+      "positions": {
+        "engineering:Boundary_02204353188ef7614118": [
+          0.05,
+          0.5
+        ],
+        "engineering:Boundary_56da4eb8364ba99a5d9f": [
+          0.95,
+          0.5
+        ]
+      },
+      "display_graph_layout": {
+        "kind": "semantic role columns; explicit real RDF predicates",
+        "positions": {
+          "engineering:Boundary_02204353188ef7614118": [
+            0.05,
+            0.5
+          ],
+          "engineering:Boundary_56da4eb8364ba99a5d9f": [
+            0.95,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "kind": "graph",
+      "title": "pairedWith / intact",
+      "graph": {
+        "nodes": [
+          {
+            "id": "engineering:Boundary_02204353188ef7614118",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_02204353188ef7614118@c5ebfffd24fcc8d6acbb700d53c35e08cbbc38a1c34f31c3af00ff5c6e3a5be1",
+            "geometryVersion": "c5ebfffd24fcc8d6acbb700d53c35e08cbbc38a1c34f31c3af00ff5c6e3a5be1",
+            "originalId": "Boundary_02204353188ef7614118",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "v3_3_0_0"
+              },
+              {
+                "relation": "pairedWith",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "Boundary_56da4eb8364ba99a5d9f"
+              },
+              {
+                "area": 208.39679999999993,
+                "relation": "correspondsTo",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "element:v4_merge_all_13.5_0"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_02204353188ef7614118",
+                "target": "Interface_0498acee68613de8903f"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_02204353188ef7614118"
+          },
+          {
+            "id": "engineering:Boundary_56da4eb8364ba99a5d9f",
+            "kind": "Entity",
+            "state": "Inferred",
+            "engineeringType": "Boundary",
+            "geometryRef": "engineering:Boundary_56da4eb8364ba99a5d9f@98ae07513994d4a36ff53df7e058f9e17024bcafb6bcf6a1dc717bec3de7eab5",
+            "geometryVersion": "98ae07513994d4a36ff53df7e058f9e17024bcafb6bcf6a1dc717bec3de7eab5",
+            "originalId": "Boundary_56da4eb8364ba99a5d9f",
+            "relationAttributes": [
+              {
+                "relation": "bounds",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "v3_2_0_0"
+              },
+              {
+                "relation": "pairedWith",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "Boundary_02204353188ef7614118"
+              },
+              {
+                "area": 208.39679999999993,
+                "relation": "correspondsTo",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "element:v4_merge_all_13.5_0"
+              },
+              {
+                "relation": "derivedFrom",
+                "source": "Boundary_56da4eb8364ba99a5d9f",
+                "target": "Interface_0498acee68613de8903f"
+              }
+            ],
+            "full_uri": "urn:paper-fur:v5:7769bf354c2ab01a%7Cengineering%3ABoundary_56da4eb8364ba99a5d9f"
+          }
+        ],
+        "edges": [
+          {
+            "source": "engineering:Boundary_02204353188ef7614118",
+            "relation": "pairedWith",
+            "target": "engineering:Boundary_56da4eb8364ba99a5d9f"
+          },
+          {
+            "source": "engineering:Boundary_56da4eb8364ba99a5d9f",
+            "relation": "pairedWith",
+            "target": "engineering:Boundary_02204353188ef7614118"
+          }
+        ],
+        "graph_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+        "rdf_path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+        "geometry_registry": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+        "rdf_verified": true,
+        "connected": true,
+        "omitted_unreachable_seeds": [],
+        "layout": "Graphviz dot; each identity appears once"
+      },
+      "short_title": "Restored / identical IDF",
+      "positions": {
+        "engineering:Boundary_02204353188ef7614118": [
+          0.05,
+          0.5
+        ],
+        "engineering:Boundary_56da4eb8364ba99a5d9f": [
+          0.95,
+          0.5
+        ]
+      },
+      "display_graph_layout": {
+        "kind": "semantic role columns; explicit real RDF predicates",
+        "positions": {
+          "engineering:Boundary_02204353188ef7614118": [
+            0.05,
+            0.5
+          ],
+          "engineering:Boundary_56da4eb8364ba99a5d9f": [
+            0.95,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "kind": "values",
+      "title": "Saved conversion outcome",
+      "rows": [
+        [
+          "Necessary relation",
+          "pairedWith"
+        ],
+        [
+          "Actual rejection",
+          "Recorded ValueError"
+        ],
+        [
+          "Restoration",
+          "IDF exactly identical"
+        ]
+      ]
+    }
+  ],
+  "section": "Supplementary material",
+  "experiment_id": "Preserved measured evidence",
+  "source_experiment": "Preserved measured evidence",
+  "source_v2_figures": [
+    "K05"
+  ],
+  "source_paths": [],
+  "destination": "auxiliary_boards",
+  "statistical_unit": "Fixed illustrative case; no independent inferential sample",
+  "planned_N": null,
+  "effective_N": null,
+  "selection_rule": "Fixed V3 case list; no new sample selection or experiment",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "scientific_checks": [
+    "Same saved inputs and measured output",
+    "Display correspondences separate from inference"
+  ],
+  "caption": "",
+  "limitations": "",
+  "cols": 2,
+  "height_mm": 145,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "2f81911cfb8d3f2f1ba2aae651956753b0cacc1e4e35f3eb074cc23f3fb93715"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "99fe706011dacb394110d8a41dc0526230360b7d6114a254226693150a36fe61"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "967fe3e2c491dea1fb8b3719739f96e175ed29adf3918cfb91bd8a48772dad09"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/auxiliary_boards/Relation_pairedWith.png",
+    "figures/paper_v3/auxiliary_boards/Relation_pairedWith.pdf",
+    "figures/paper_v3/auxiliary_boards/Relation_pairedWith.svg",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_a.png",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_a.pdf",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_a.svg",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_b.png",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_b.pdf",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_b.svg",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_c.png",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_c.pdf",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_c.svg",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_d.png",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_d.pdf",
+    "figures/paper_v3/individual_panels/Relation_pairedWith/Relation_pairedWith_d.svg"
+  ],
+  "width_mm": 180,
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "pairedWith / intact",
+      "kind": "graph"
+    },
+    {
+      "letter": "b",
+      "title": "pairedWith / removed → actual rejection",
+      "kind": "graph"
+    },
+    {
+      "letter": "c",
+      "title": "pairedWith / intact",
+      "kind": "graph"
+    },
+    {
+      "letter": "d",
+      "title": "Saved conversion outcome",
+      "kind": "values"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "rendered_text_audit": [
+    {
+      "text": "(a) Original",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        551.8661417322835,
+        75.5,
+        13.0
+      ]
+    },
+    {
+      "text": "Boundary\n1",
+      "font_pt": 8.0,
+      "bbox_px": [
+        35.63313455303379,
+        407.4884951881015,
+        53.87499999999999,
+        21.600000000000023
+      ]
+    },
+    {
+      "text": "Boundary\n2",
+      "font_pt": 8.0,
+      "bbox_px": [
+        264.82257410838344,
+        407.4884951881015,
+        53.875,
+        21.600000000000023
+      ]
+    },
+    {
+      "text": "pairedWith",
+      "font_pt": 8.0,
+      "bbox_px": [
+        146.5996982746711,
+        387.2335719076773,
+        60.75,
+        10.0
+      ]
+    },
+    {
+      "text": "pairedWith",
+      "font_pt": 8.0,
+      "bbox_px": [
+        146.9810103867462,
+        439.3434184685258,
+        60.75,
+        10.0
+      ]
+    },
+    {
+      "text": "(b) Removed / conversion rejected",
+      "font_pt": 8.5,
+      "bbox_px": [
+        358.3307086614172,
+        551.8661417322835,
+        228.25000000000006,
+        13.0
+      ]
+    },
+    {
+      "text": "Boundary\n1",
+      "font_pt": 8.0,
+      "bbox_px": [
+        389.96384321445106,
+        407.4884951881015,
+        53.875,
+        21.600000000000023
+      ]
+    },
+    {
+      "text": "Boundary\n2",
+      "font_pt": 8.0,
+      "bbox_px": [
+        619.1532827698009,
+        407.4884951881015,
+        53.875,
+        21.600000000000023
+      ]
+    },
+    {
+      "text": "pairedWith",
+      "font_pt": 8.0,
+      "bbox_px": [
+        500.9299305206649,
+        386.8417109125837,
+        60.75,
+        10.0
+      ]
+    },
+    {
+      "text": "pairedWith",
+      "font_pt": 8.0,
+      "bbox_px": [
+        501.31219546358705,
+        439.73527946361924,
+        60.75,
+        10.0
+      ]
+    },
+    {
+      "text": "(c) Restored / identical IDF",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        266.43307086614175,
+        178.0,
+        13.0
+      ]
+    },
+    {
+      "text": "Boundary\n1",
+      "font_pt": 8.0,
+      "bbox_px": [
+        35.63313455303379,
+        122.05542432195973,
+        53.87499999999999,
+        21.60000000000001
+      ]
+    },
+    {
+      "text": "Boundary\n2",
+      "font_pt": 8.0,
+      "bbox_px": [
+        264.82257410838344,
+        122.05542432195973,
+        53.875,
+        21.60000000000001
+      ]
+    },
+    {
+      "text": "pairedWith",
+      "font_pt": 8.0,
+      "bbox_px": [
+        146.59922185924754,
+        101.0394845079941,
+        60.75,
+        10.0
+      ]
+    },
+    {
+      "text": "pairedWith",
+      "font_pt": 8.0,
+      "bbox_px": [
+        146.98148680216968,
+        154.67136413592536,
+        60.75,
+        10.0
+      ]
+    },
+    {
+      "text": "(d) Saved conversion outcome",
+      "font_pt": 8.5,
+      "bbox_px": [
+        358.3307086614172,
+        266.43307086614175,
+        201.25000000000006,
+        13.0
+      ]
+    },
+    {
+      "text": "Necessary relation",
+      "font_pt": 8.0,
+      "bbox_px": [
+        365.25732283464555,
+        209.93834594205137,
+        104.0,
+        10.0
+      ]
+    },
+    {
+      "text": "pairedWith",
+      "font_pt": 8.0,
+      "bbox_px": [
+        628.6098031496064,
+        209.93834594205137,
+        69.125,
+        10.0
+      ]
+    },
+    {
+      "text": "Actual rejection",
+      "font_pt": 8.0,
+      "bbox_px": [
+        365.25732283464555,
+        135.31750810560442,
+        87.25,
+        10.0
+      ]
+    },
+    {
+      "text": "Recorded ValueError",
+      "font_pt": 8.0,
+      "bbox_px": [
+        568.4848031496064,
+        135.31750810560442,
+        129.25,
+        10.0
+      ]
+    },
+    {
+      "text": "Restoration",
+      "font_pt": 8.0,
+      "bbox_px": [
+        365.25732283464555,
+        60.69667026915752,
+        63.875,
+        10.0
+      ]
+    },
+    {
+      "text": "IDF exactly identical",
+      "font_pt": 8.0,
+      "bbox_px": [
+        570.3598031496064,
+        60.69667026915752,
+        127.375,
+        10.0
+      ]
+    }
+  ]
+}

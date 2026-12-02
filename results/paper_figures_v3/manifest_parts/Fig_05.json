@@ -1,0 +1,55 @@
+{
+  "figure_id": "Fig_05",
+  "title": "Role-aware engineering knowledge representation",
+  "section": "Methodology",
+  "experiment_id": "Method",
+  "source_v2_figures": [
+    "K03"
+  ],
+  "source_experiment": "Method",
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": null,
+  "effective_N": null,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [],
+  "caption": "Role-aware engineering knowledge representation. A wall-existence assertion links actual decision evidence (A), post-hoc geometric verification and applicability (B), and downstream engineering dependencies (C). These roles have different computational meanings: B records do not retroactively become decision inputs, and engineering dependence does not prove physical correctness. The conceptual schema is constrained by the implemented relation directions; actual RDF instances and their geometry identities are shown in Figs. 17–19.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 1,
+  "height_mm": 130,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_05.png",
+    "figures/paper_v3/main/Fig_05.pdf",
+    "figures/paper_v3/main/Fig_05.svg",
+    "figures/paper_v3/individual_panels/Fig_05/Fig_05_a.png",
+    "figures/paper_v3/individual_panels/Fig_05/Fig_05_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_05/Fig_05_a.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Roles and direction of evidence",
+      "kind": "flow"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Role-aware engineering knowledge representation",
+  "planned_sample_size": null,
+  "effective_sample_size": null,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_05.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

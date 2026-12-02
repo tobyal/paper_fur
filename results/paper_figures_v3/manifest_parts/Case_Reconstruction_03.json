@@ -1,0 +1,152 @@
+{
+  "figure_id": "Case_Reconstruction_03",
+  "title": "Complete reconstruction case 5914_33_53_142_380",
+  "section": "Supplementary material",
+  "experiment_id": "Preserved measured evidence",
+  "source_experiment": "Preserved measured evidence",
+  "source_v2_figures": [
+    "R01"
+  ],
+  "source_paths": [
+    "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H0/GeometryEvidence/inference.json",
+    "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H0/Integrated-EGKR/state.json",
+    "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+    "data/ground_truth/5914_33_53_142_380/reference.json",
+    "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H0/CCR-Full/inference.json"
+  ],
+  "destination": "auxiliary_boards",
+  "statistical_unit": "Fixed illustrative case; no independent inferential sample",
+  "planned_N": null,
+  "effective_N": null,
+  "selection_rule": "Fixed V3 case list; no new sample selection or experiment",
+  "case_ids": [
+    "5914_33_53_142_380"
+  ],
+  "conditions": [],
+  "method_roles": [],
+  "scientific_checks": [
+    "Same saved inputs and measured output",
+    "Display correspondences separate from inference"
+  ],
+  "caption": "",
+  "limitations": "",
+  "cols": 3,
+  "height_mm": 235,
+  "geometry_legend": true,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "data/corrupted/5914_33_53_142_380/missing_interior_L3_S31/observed.geo",
+      "sha256": "dc92549299525d4b30a017601d89c56ac646a02b5ece1a9fae353031b4a89539"
+    },
+    {
+      "path": "data/ground_truth/5914_33_53_142_380/reference.json",
+      "sha256": "7339494d4ee8ef8db8faf33b85ed77629f12d4401f80a0017b1a5ebc8e72a7d1"
+    },
+    {
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "sha256": "5c76c01553c8f3edbfadb160570420f595b846d7e001a1d42a5bdd686bebb535"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H0/Integrated-EGKR/state.json",
+      "sha256": "6a396531799cede3e4dd4012dec18f94194b8ef744a21cd36ddc028623c6870f"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H0/CCR-Full/inference.json",
+      "sha256": "f9fb4428bb3288436b1dd228f86f3ddcdd864cc2f1c181b8593db13d9f9f9f7b"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H0/GeometryEvidence/inference.json",
+      "sha256": "40bef2e4d8166be01de6d4786c189f4162b340dbbdc8d3941d63bcac9a3b6fa9"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/auxiliary_boards/Case_Reconstruction_03.png",
+    "figures/paper_v3/auxiliary_boards/Case_Reconstruction_03.pdf",
+    "figures/paper_v3/auxiliary_boards/Case_Reconstruction_03.svg",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_a.png",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_a.pdf",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_a.svg",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_b.png",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_b.pdf",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_b.svg",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_c.png",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_c.pdf",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_c.svg",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_d.png",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_d.pdf",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_d.svg",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_e.png",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_e.pdf",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_e.svg",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_f.png",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_f.pdf",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_f.svg",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_g.png",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_g.pdf",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_g.svg",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_h.png",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_h.pdf",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_h.svg",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_i.png",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_i.pdf",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_i.svg",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_j.png",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_j.pdf",
+    "figures/paper_v3/individual_panels/Case_Reconstruction_03/Case_Reconstruction_03_j.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "5914 / complete context",
+      "kind": "geom3d"
+    },
+    {
+      "letter": "b",
+      "title": "5914 / H0 / Reference",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "c",
+      "title": "5914 / H0 / Observed",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "d",
+      "title": "5914 / H0 / CCR-Full\nSpace F1 0.881; Adj. 0.762",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "e",
+      "title": "5914 / H0 / GeometryEvidence\nSpace F1 1.000; Adj. 1.000",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "f",
+      "title": "5914 / H0 / Integrated-EGKR\nSpace F1 1.000; Adj. 1.000",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "g",
+      "title": "5914 / H0 / Observed / detail",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "h",
+      "title": "5914 / H0 / CCR-Full / detail",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "i",
+      "title": "5914 / H0 / GeometryEvidence / detail",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "j",
+      "title": "5914 / H0 / Integrated-EGKR / detail",
+      "kind": "geom2d"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py"
+}

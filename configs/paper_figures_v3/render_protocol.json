@@ -1,0 +1,60 @@
+{
+  "release": "Paper Figures V3",
+  "parent_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "branch": "research/paper-figures-v3",
+  "primary_workspace": "ubuntuA6000:/mnt/sda/ubuntu/lkx/papers/paper_fur",
+  "delivery_mirror": "E:/0-paper_projects/paper_fur",
+  "requirements": [
+    {
+      "path": "references/paper_figures_v3/USER_BRIEF.md",
+      "sha256": "f386738be589c7a6e115c344fe8d9d8828a31e1464f1abb40b8decdbe083cdd8"
+    },
+    {
+      "path": "references/paper_figures_v3/SCI_NARRATIVE_FRAMEWORK_V4.md",
+      "sha256": "28204683a597c91bd2da3832fea13f4f3ebf81cb42760b419be0862d5b70f045"
+    }
+  ],
+  "original_sources": [
+    "C:/Users/tobyal/.codex/attachments/5de9f05d-e33e-431e-8221-037ebfde6da2/已粘贴的文本.txt",
+    "E:/temp/paper_fur_SCI_narrative_framework_v4.md"
+  ],
+  "authority": "The V3 user task authorizes figure production. Old planning-only wording in the narrative is context, not an instruction to stop drawing.",
+  "scope": "Read-only extraction, auditing, display-only correspondence and rendering of existing measurements; no training, tuning, inference or simulation.",
+  "dimensions_mm": {
+    "main_width": 180,
+    "panel_width": 90,
+    "graph_panel_width": 180
+  },
+  "raster_dpi": {
+    "main": 300,
+    "individual": 400
+  },
+  "formats": [
+    "PNG",
+    "PDF",
+    "SVG"
+  ],
+  "runtime": {
+    "python": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+    "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "matplotlib": "3.10.9",
+      "scipy": "1.15.3",
+      "shapely": "2.1.2",
+      "rdflib": "7.6.0",
+      "networkx": "3.4.2",
+      "Pillow": "12.3.0"
+    }
+  },
+  "reproduction": [
+    ".venv_v2/bin/python scripts/paper_figures_v3/extract_evidence.py",
+    ".venv_v2/bin/python scripts/paper_figures_v3/additional_audits.py",
+    ".venv_v2/bin/python scripts/paper_figures_v3/build_all.py",
+    ".venv_v2/bin/python scripts/paper_figures_v3/auxiliary.py",
+    "Review actual exported figures and write results/paper_figures_v3/visual_qa.json with current SHA256 hashes",
+    ".venv_v2/bin/python scripts/paper_figures_v3/delivery.py --require-qa"
+  ],
+  "delivery": "Only key source, configuration, exact brief snapshots, compact extracted data, figure assets and reports. Full raw geometry/RDF/IDF/SQL/hourly output stays on server."
+}

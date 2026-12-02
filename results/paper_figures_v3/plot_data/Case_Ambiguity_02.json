@@ -1,0 +1,324 @@
+{
+  "figure_id": "Case_Ambiguity_02",
+  "title": "Same-observation stipulated structures",
+  "panels": [
+    {
+      "kind": "geom3d",
+      "title": "identifiability_01 / one shared observation",
+      "path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+      "mode": "cutaway"
+    },
+    {
+      "kind": "geom3d",
+      "title": "Reference-Open / stipulated physical alternative",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json",
+      "mode": "cutaway"
+    },
+    {
+      "kind": "adjacency",
+      "title": "Reference-Open / all spaces and topology",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Reference-Open / actual thermal partition",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json",
+      "thermal": true,
+      "labels": true
+    },
+    {
+      "kind": "geom3d",
+      "title": "Reference-Partitioned / stipulated physical alternative",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "mode": "cutaway"
+    },
+    {
+      "kind": "adjacency",
+      "title": "Reference-Partitioned / all spaces and topology",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json"
+    },
+    {
+      "kind": "geom2d",
+      "title": "Reference-Partitioned / actual thermal partition",
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "thermal": true,
+      "labels": true
+    }
+  ],
+  "section": "Supplementary material",
+  "experiment_id": "Preserved measured evidence",
+  "source_experiment": "Preserved measured evidence",
+  "source_v2_figures": [
+    "L01"
+  ],
+  "source_paths": [],
+  "destination": "auxiliary_boards",
+  "statistical_unit": "Fixed illustrative case; no independent inferential sample",
+  "planned_N": null,
+  "effective_N": null,
+  "selection_rule": "Fixed V3 case list; no new sample selection or experiment",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "scientific_checks": [
+    "Same saved inputs and measured output",
+    "Display correspondences separate from inference"
+  ],
+  "caption": "",
+  "limitations": "",
+  "cols": 3,
+  "height_mm": 205,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "data/v5_1/identifiability/identifiability_01/observed_0.geo",
+      "sha256": "26d5501afcc38ea17a0aa7814203468823aa14dfd7cfdd07de8f9b64fd49ad78"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Open/state.json",
+      "sha256": "c14c9ca02b84878728436fdf1ba596c093bc56e6288d964a8143c08a1ae79ece"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_01/Reference-Partitioned/state.json",
+      "sha256": "0d9c9ae846f0ee5345f35aa925d13b061da5cea180a29c7283d4ade6bf530dc8"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/auxiliary_boards/Case_Ambiguity_02.png",
+    "figures/paper_v3/auxiliary_boards/Case_Ambiguity_02.pdf",
+    "figures/paper_v3/auxiliary_boards/Case_Ambiguity_02.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_a.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_a.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_a.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_b.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_b.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_b.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_c.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_c.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_c.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_d.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_d.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_d.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_e.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_e.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_e.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_f.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_f.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_f.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_g.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_g.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_02/Case_Ambiguity_02_g.svg"
+  ],
+  "width_mm": 180,
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "identifiability_01 / one shared observation",
+      "kind": "geom3d"
+    },
+    {
+      "letter": "b",
+      "title": "Reference-Open / stipulated physical alternative",
+      "kind": "geom3d"
+    },
+    {
+      "letter": "c",
+      "title": "Reference-Open / all spaces and topology",
+      "kind": "adjacency"
+    },
+    {
+      "letter": "d",
+      "title": "Reference-Open / actual thermal partition",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "e",
+      "title": "Reference-Partitioned / stipulated physical alternative",
+      "kind": "geom3d"
+    },
+    {
+      "letter": "f",
+      "title": "Reference-Partitioned / all spaces and topology",
+      "kind": "adjacency"
+    },
+    {
+      "letter": "g",
+      "title": "Reference-Partitioned / actual thermal partition",
+      "kind": "geom2d"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "rendered_text_audit": [
+    {
+      "text": "(a) identifiability_01 / one\nshared observation",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        773.3659453820978,
+        171.125,
+        28.0
+      ]
+    },
+    {
+      "text": "(b) Reference-Open / stipulated\nphysical alternative",
+      "font_pt": 8.5,
+      "bbox_px": [
+        240.22047244094495,
+        773.3659453820978,
+        210.25,
+        28.0
+      ]
+    },
+    {
+      "text": "(c) Reference-Open / all\nspaces and topology",
+      "font_pt": 8.5,
+      "bbox_px": [
+        476.4409448818899,
+        743.1780522020786,
+        157.625,
+        28.0
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 8.0,
+      "bbox_px": [
+        594.7178477690289,
+        654.7001536060698,
+        7.0,
+        10.0
+      ]
+    },
+    {
+      "text": "5 m",
+      "font_pt": 8.0,
+      "bbox_px": [
+        496.0319017414491,
+        572.8072610509726,
+        21.374999999999943,
+        10.0
+      ]
+    },
+    {
+      "text": "(d) Reference-Open / actual\nthermal partition",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        464.1298350418591,
+        183.875,
+        28.0
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 8.0,
+      "bbox_px": [
+        114.61023622047246,
+        368.48526977918357,
+        7.0,
+        10.0
+      ]
+    },
+    {
+      "text": "5 m",
+      "font_pt": 8.0,
+      "bbox_px": [
+        23.590956859559228,
+        293.759043890753,
+        21.375,
+        10.0
+      ]
+    },
+    {
+      "text": "(e) Reference-Partitioned /\nstipulated physical alternative",
+      "font_pt": 8.5,
+      "bbox_px": [
+        240.22047244094495,
+        494.31772822187827,
+        203.0,
+        28.0
+      ]
+    },
+    {
+      "text": "(f) Reference-Partitioned / all\nspaces and topology",
+      "font_pt": 8.5,
+      "bbox_px": [
+        476.4409448818899,
+        464.1298350418591,
+        195.25,
+        28.0
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 8.0,
+      "bbox_px": [
+        545.0587634878974,
+        375.65193644585025,
+        7.0,
+        10.0
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 8.0,
+      "bbox_px": [
+        650.7163896179644,
+        375.65193644585025,
+        7.125,
+        10.0
+      ]
+    },
+    {
+      "text": "5 m",
+      "font_pt": 8.0,
+      "bbox_px": [
+        496.0319017414491,
+        293.759043890753,
+        21.374999999999943,
+        10.0
+      ]
+    },
+    {
+      "text": "(g) Reference-Partitioned /\nactual thermal partition",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        215.13965518907003,
+        178.25,
+        28.0
+      ]
+    },
+    {
+      "text": "1",
+      "font_pt": 8.0,
+      "bbox_px": [
+        64.95115193934092,
+        119.49508992639453,
+        7.0,
+        10.000000000000014
+      ]
+    },
+    {
+      "text": "2",
+      "font_pt": 8.0,
+      "bbox_px": [
+        170.546278069408,
+        119.49508992639453,
+        7.125,
+        10.000000000000014
+      ]
+    },
+    {
+      "text": "5 m",
+      "font_pt": 8.0,
+      "bbox_px": [
+        23.590956859559228,
+        44.76886403796393,
+        21.375,
+        10.0
+      ]
+    }
+  ]
+}

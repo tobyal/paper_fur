@@ -1,0 +1,289 @@
+{
+  "figure_id": "Fig_05",
+  "title": "Role-aware engineering knowledge representation",
+  "section": "Methodology",
+  "experiment_id": "Method",
+  "source_v2_figures": [
+    "K03"
+  ],
+  "source_experiment": "Method",
+  "panels": [
+    {
+      "kind": "flow",
+      "title": "Roles and direction of evidence",
+      "nodes": [
+        {
+          "id": "0",
+          "text": "A: actual decision record\n14 features, p, selection",
+          "box": [
+            0.025,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "1",
+          "text": "Wall-existence\nassertion",
+          "box": [
+            0.35833333333333334,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "2",
+          "text": "B: post-hoc checks\napplicability + geometry",
+          "box": [
+            0.6916666666666667,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Recovered physical\nwall geometry",
+          "box": [
+            0.025,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Architectural / thermal\nengineering objects",
+          "box": [
+            0.35833333333333334,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "5",
+          "text": "C: task dependency\n+ model readback",
+          "box": [
+            0.6916666666666667,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        }
+      ],
+      "edges": [
+        [
+          "1",
+          "0",
+          "usedByDecision"
+        ],
+        [
+          "1",
+          "2",
+          "validatedBy"
+        ],
+        [
+          "3",
+          "1",
+          "dependsOn"
+        ],
+        [
+          "4",
+          "1",
+          "dependsOn"
+        ],
+        [
+          "4",
+          "3",
+          "boundedByPhysical"
+        ],
+        [
+          "5",
+          "4",
+          "dependsOn"
+        ]
+      ],
+      "schematic": true
+    }
+  ],
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": null,
+  "effective_N": null,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [],
+  "caption": "Role-aware engineering knowledge representation. A wall-existence assertion links actual decision evidence (A), post-hoc geometric verification and applicability (B), and downstream engineering dependencies (C). These roles have different computational meanings: B records do not retroactively become decision inputs, and engineering dependence does not prove physical correctness. The conceptual schema is constrained by the implemented relation directions; actual RDF instances and their geometry identities are shown in Figs. 17–19.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 1,
+  "height_mm": 130,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_05.png",
+    "figures/paper_v3/main/Fig_05.pdf",
+    "figures/paper_v3/main/Fig_05.svg",
+    "figures/paper_v3/individual_panels/Fig_05/Fig_05_a.png",
+    "figures/paper_v3/individual_panels/Fig_05/Fig_05_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_05/Fig_05_a.svg"
+  ],
+  "width_mm": 180,
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Roles and direction of evidence",
+      "kind": "flow"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "rendered_text_audit": [
+    {
+      "text": "(a) Roles and direction of evidence",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        492.8110236220473,
+        232.125,
+        13.0
+      ]
+    },
+    {
+      "text": "A: actual decision record\n14 features, p, selection",
+      "font_pt": 8.5,
+      "bbox_px": [
+        54.449416258109224,
+        340.7437519602502,
+        145.875,
+        28.0
+      ]
+    },
+    {
+      "text": "Wall-existence\nassertion",
+      "font_pt": 8.5,
+      "bbox_px": [
+        304.78319529044717,
+        340.7437519602502,
+        85.875,
+        28.0
+      ]
+    },
+    {
+      "text": "B: post-hoc checks\napplicability + geometry",
+      "font_pt": 8.5,
+      "bbox_px": [
+        494.67947432278504,
+        340.7437519602502,
+        146.75,
+        28.0
+      ]
+    },
+    {
+      "text": "Recovered physical\nwall geometry",
+      "font_pt": 8.5,
+      "bbox_px": [
+        70.19941625810922,
+        114.28677016787995,
+        114.37500000000001,
+        28.0
+      ]
+    },
+    {
+      "text": "Architectural / thermal\nengineering objects",
+      "font_pt": 8.5,
+      "bbox_px": [
+        280.65819529044717,
+        114.28677016787995,
+        134.125,
+        28.0
+      ]
+    },
+    {
+      "text": "C: task dependency\n+ model readback",
+      "font_pt": 8.5,
+      "bbox_px": [
+        509.36697432278504,
+        114.28677016787995,
+        117.375,
+        28.0
+      ]
+    },
+    {
+      "text": "usedByDecision",
+      "font_pt": 8.0,
+      "bbox_px": [
+        193.30380577427823,
+        366.3311708677925,
+        88.49999999999997,
+        10.0
+      ]
+    },
+    {
+      "text": "validatedBy",
+      "font_pt": 8.0,
+      "bbox_px": [
+        424.7000848066161,
+        366.3311708677925,
+        66.375,
+        10.0
+      ]
+    },
+    {
+      "text": "dependsOn",
+      "font_pt": 8.0,
+      "bbox_px": [
+        205.67880577427817,
+        253.10267997160736,
+        63.75000000000003,
+        10.0
+      ]
+    },
+    {
+      "text": "dependsOn",
+      "font_pt": 8.0,
+      "bbox_px": [
+        315.84569529044717,
+        253.10267997160736,
+        63.75,
+        10.0
+      ]
+    },
+    {
+      "text": "boundedByPhysical",
+      "font_pt": 8.0,
+      "bbox_px": [
+        183.11630577427823,
+        139.87418907542218,
+        108.87499999999997,
+        10.0
+      ]
+    },
+    {
+      "text": "dependsOn",
+      "font_pt": 8.0,
+      "bbox_px": [
+        426.0125848066161,
+        139.87418907542218,
+        63.75,
+        10.0
+      ]
+    }
+  ],
+  "figure_title": "Role-aware engineering knowledge representation",
+  "planned_sample_size": null,
+  "effective_sample_size": null,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_05.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

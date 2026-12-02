@@ -1,0 +1,131 @@
+{
+  "figure_id": "Fig_14",
+  "title": "Quantitative evaluation of structural and spatial reconstruction",
+  "section": "Results",
+  "experiment_id": "C1",
+  "source_v2_figures": [
+    "Q01",
+    "Q02"
+  ],
+  "source_experiment": "C1",
+  "selection_rule": "All 46 frozen C1 inputs; clean recall remains NA. Twelve clean and eleven missing buildings under both conditions.",
+  "case_ids": [
+    "1072_18_27_468_184",
+    "1082_33_71_166_497",
+    "1196_26_63_131_358",
+    "2156_9_60_64_259",
+    "2193_19_54_128_409",
+    "2594_20_46_115_328",
+    "4260_25_94_147_519",
+    "5273_26_87_753_219",
+    "5914_33_53_142_380",
+    "6630_24_60_119_332",
+    "7067_8_9_32_96",
+    "9878_25_52_122_368"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [
+    "Reference",
+    "Observed-Partial",
+    "CCR-Full",
+    "GeometryEvidence",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 12,
+  "effective_N": {
+    "clean_buildings": 12,
+    "missing_buildings": 11,
+    "inputs": 46
+  },
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [
+    "results/final_consolidation/C1_cases.json"
+  ],
+  "caption": "Structural and spatial reconstruction across all 46 C1 inputs: 12 clean and 11 severe-missing buildings, each under H0 and H3. Individual building values and macro means distinguish missing-wall recall, wall surface F1, false-added wall area, Space F1 and Adjacency F1. Recall is undefined for clean inputs and is not plotted as zero. Under severe H3, EGKR reaches Space F1 0.97218, Adjacency F1 0.93842 and missing-wall recall 0.91794. False additions and clean-input preservation remain visible. Full-V4 and EGKR share verified measured structural results and are not counted as independent improvements.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 2,
+  "rows": 3,
+  "height_mm": 210,
+  "method_legend": [
+    "CCR-Full",
+    "GeometryEvidence",
+    "Integrated-EGKR"
+  ],
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C1_cases.json",
+      "sha256": "24287fa5a8b5d8bac377e84a6ccf42386269b720fb22d2b6b49b4460b4658986"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_14.png",
+    "figures/paper_v3/main/Fig_14.pdf",
+    "figures/paper_v3/main/Fig_14.svg",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_a.png",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_a.svg",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_b.png",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_b.svg",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_c.png",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_c.pdf",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_c.svg",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_d.png",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_d.pdf",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_d.svg",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_e.png",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_e.pdf",
+    "figures/paper_v3/individual_panels/Fig_14/Fig_14_e.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Missing-wall recall",
+      "kind": "dots"
+    },
+    {
+      "letter": "b",
+      "title": "Wall surface F1",
+      "kind": "dots"
+    },
+    {
+      "letter": "c",
+      "title": "False-added walls",
+      "kind": "dots"
+    },
+    {
+      "letter": "d",
+      "title": "Space F1",
+      "kind": "dots"
+    },
+    {
+      "letter": "e",
+      "title": "Adjacency F1",
+      "kind": "dots"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Quantitative evaluation of structural and spatial reconstruction",
+  "planned_sample_size": 12,
+  "effective_sample_size": {
+    "clean_buildings": 12,
+    "missing_buildings": 11,
+    "inputs": 46
+  },
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_14.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

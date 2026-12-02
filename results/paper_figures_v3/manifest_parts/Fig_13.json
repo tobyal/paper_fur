@@ -1,0 +1,157 @@
+{
+  "figure_id": "Fig_13",
+  "title": "Spatial partition and topological correspondence",
+  "section": "Results",
+  "experiment_id": "C1",
+  "source_v2_figures": [
+    "R05"
+  ],
+  "source_experiment": "C1",
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [
+    "1196_26_63_131_358"
+  ],
+  "conditions": [
+    "H3 / severe missing"
+  ],
+  "method_roles": [
+    "Reference",
+    "Observed-Partial",
+    "CCR-Full",
+    "GeometryEvidence",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 1,
+  "effective_N": 1,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+    "results/final_consolidation/C1_cases.json",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Room/observed.geo",
+    "results/paper_figures_v2/plot_data/R05.json",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+    "results/paper_figures_v1/plot_data/R05.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "data/processed/1196_26_63_131_358/clean.geo",
+    "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+    "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Merged/observed.geo",
+    "results/paper_figures_v1/manifest_parts/R05.json",
+    "data/ground_truth/1196_26_63_131_358/reference.json"
+  ],
+  "caption": "Spatial partition and topological correspondence for the fixed middle floor of building 1196. Nodes are located at actual space centroids, including isolated spaces, and use the same reference-based identity convention as the geometry panels. Correct, missing and false adjacency edges are distinguished using the saved matching. The recorded whole-building adjacency F1 values are 0.603 for CCR-Full, 0.615 for GeometryEvidence and 0.930 for EGKR; these are not the target-layer historical X2 values. A merged space is not silently assigned a false one-to-one identity.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 2,
+  "height_mm": 150,
+  "adjacency_legend": true,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "data/ground_truth/1196_26_63_131_358/reference.json",
+      "sha256": "2b0941687042375de1a7598cc74ecc9061a0869ef6d73b933a285b44f1b17572"
+    },
+    {
+      "path": "data/processed/1196_26_63_131_358/clean.geo",
+      "sha256": "dc96d9c4184fc858bbd6fd9d04ba808a205c52efbde14a2a5fa1a372e323f74a"
+    },
+    {
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Arbitrary/observed.geo",
+      "sha256": "7a80592575ea1e73fccef433d1dcec8981904ddad3a5ff5b3cf4786020c13b7f"
+    },
+    {
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Merged/observed.geo",
+      "sha256": "8a0f0538ffcb343ece168b5c1edcdb47f6fb0106c80341bac95a2b9da9c1fb34"
+    },
+    {
+      "path": "experiments/final_consolidation/X1/historical/1196_26_63_131_358__missing_interior_L3_S31__H0/Room/observed.geo",
+      "sha256": "ec699bfe7666c263ebb7461360e285073c1376b8db93c01e64fd3c58e318d187"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/inference.json",
+      "sha256": "06af6b525d35a6d4a8b867f83c210121a764fb5ac208c14c80ea8c33359dfa61"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "b2285766623a950e2251ce6754b373344dd4c52a87c2f0b0cc15dec7aee22d34"
+    },
+    {
+      "path": "experiments/v4/matrix/1196_26_63_131_358__missing_interior_L3_S31__H3/GeometryEvidence/inference.json",
+      "sha256": "b78b4c5f4dbd657d49c2d7cd92b53e215874f2d03f628a1d1511f6b88b59d424"
+    },
+    {
+      "path": "results/final_consolidation/C1_cases.json",
+      "sha256": "24287fa5a8b5d8bac377e84a6ccf42386269b720fb22d2b6b49b4460b4658986"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/R05.json",
+      "sha256": "15f6bb6bcc05637eeac36834e5e9cee9fdc747ebeaac10b3bb9b0b334a688e23"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/R05.json",
+      "sha256": "993bbbe6fbd0583f9b61e122a1b7bb2112ba4d423d122a4079cf5cd0e26d3796"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/R05.json",
+      "sha256": "c6769e44c8c376ba7e5e88929438bab933f2059f120d15a8e4df314245bfa6de"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_13.png",
+    "figures/paper_v3/main/Fig_13.pdf",
+    "figures/paper_v3/main/Fig_13.svg",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_a.png",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_a.svg",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_b.png",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_b.svg",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_c.png",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_c.pdf",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_c.svg",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_d.png",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_d.pdf",
+    "figures/paper_v3/individual_panels/Fig_13/Fig_13_d.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Reference adjacency at actual centroids",
+      "kind": "adjacency"
+    },
+    {
+      "letter": "b",
+      "title": "CCR-Full / F1 0.603",
+      "kind": "adjacency"
+    },
+    {
+      "letter": "c",
+      "title": "GeometryEvidence / F1 0.615",
+      "kind": "adjacency"
+    },
+    {
+      "letter": "d",
+      "title": "Integrated-EGKR / F1 0.930",
+      "kind": "adjacency"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Spatial partition and topological correspondence",
+  "planned_sample_size": 1,
+  "effective_sample_size": 1,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_13.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

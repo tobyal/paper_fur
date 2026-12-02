@@ -1,0 +1,390 @@
+{
+  "figure_id": "Fig_02",
+  "title": "Overall framework of evidence-grounded engineering knowledge reconstruction",
+  "section": "Methodology",
+  "experiment_id": "Method",
+  "source_v2_figures": [
+    "K07"
+  ],
+  "source_experiment": "Method",
+  "panels": [
+    {
+      "kind": "flow",
+      "title": "Actual computational dependencies",
+      "nodes": [
+        {
+          "id": "0",
+          "text": "Observed geometry\n+ engineering settings",
+          "box": [
+            0.025,
+            0.7366666666666668,
+            0.2633333333333333,
+            0.1733333333333333
+          ]
+        },
+        {
+          "id": "1",
+          "text": "Normalization\n+ initial CCR",
+          "box": [
+            0.35833333333333334,
+            0.7366666666666668,
+            0.2633333333333333,
+            0.1733333333333333
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Multi-source candidates\n+ frozen scoring",
+          "box": [
+            0.6916666666666667,
+            0.7366666666666668,
+            0.2633333333333333,
+            0.1733333333333333
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Atomic cells\n+ joint hypotheses",
+          "box": [
+            0.6916666666666667,
+            0.4033333333333334,
+            0.2633333333333333,
+            0.1733333333333333
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Physical walls\n+ architectural spaces",
+          "box": [
+            0.35833333333333334,
+            0.4033333333333334,
+            0.2633333333333333,
+            0.1733333333333333
+          ]
+        },
+        {
+          "id": "5",
+          "text": "A: saved decisions\nB: post-hoc verification",
+          "box": [
+            0.025,
+            0.4033333333333334,
+            0.2633333333333333,
+            0.1733333333333333
+          ]
+        },
+        {
+          "id": "6",
+          "text": "Canonical thermal zones\n+ shared interfaces",
+          "box": [
+            0.025,
+            0.07,
+            0.2633333333333333,
+            0.1733333333333333
+          ]
+        },
+        {
+          "id": "7",
+          "text": "C: engineering entities\n+ RDF model readback",
+          "box": [
+            0.35833333333333334,
+            0.07,
+            0.2633333333333333,
+            0.1733333333333333
+          ]
+        },
+        {
+          "id": "8",
+          "text": "EnergyPlus BEM\n+ task assessment",
+          "box": [
+            0.6916666666666667,
+            0.07,
+            0.2633333333333333,
+            0.1733333333333333
+          ]
+        }
+      ],
+      "edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "4"
+        ],
+        [
+          "4",
+          "5"
+        ],
+        [
+          "5",
+          "6"
+        ],
+        [
+          "6",
+          "7"
+        ],
+        [
+          "7",
+          "8"
+        ]
+      ],
+      "schematic": true
+    },
+    {
+      "kind": "flow",
+      "title": "Offline representation adaptation",
+      "nodes": [
+        {
+          "id": "0",
+          "text": "H0–H3 development\n44 buildings",
+          "box": [
+            0.025,
+            0.07,
+            0.2633333333333333,
+            0.84
+          ]
+        },
+        {
+          "id": "1",
+          "text": "Validation selection\n13 buildings",
+          "box": [
+            0.35833333333333334,
+            0.07,
+            0.2633333333333333,
+            0.84
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Frozen evidence model\n14 features; C = 3",
+          "box": [
+            0.6916666666666667,
+            0.07,
+            0.2633333333333333,
+            0.84
+          ]
+        }
+      ],
+      "edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "schematic": true
+    }
+  ],
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": null,
+  "effective_N": null,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [],
+  "caption": "Computational dependencies of evidence-grounded engineering knowledge reconstruction (EGKR). Observed geometry is normalized and converted into a common candidate representation before frozen evidence scoring and structural–spatial hypothesis evaluation. Actual decision records (A) and post-reconstruction geometric verification (B) remain distinct. Canonical thermal spaces and shared interfaces instantiate engineering entities and dependencies (C), which support RDF readback and BEM assembly. Offline adaptation is separate from inference. The final EnergyPlus assessment does not feed back into the frozen structural decision.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 1,
+  "height_mm": 155,
+  "height_ratios": [
+    2.8,
+    1
+  ],
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_02.png",
+    "figures/paper_v3/main/Fig_02.pdf",
+    "figures/paper_v3/main/Fig_02.svg",
+    "figures/paper_v3/individual_panels/Fig_02/Fig_02_a.png",
+    "figures/paper_v3/individual_panels/Fig_02/Fig_02_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_02/Fig_02_a.svg",
+    "figures/paper_v3/individual_panels/Fig_02/Fig_02_b.png",
+    "figures/paper_v3/individual_panels/Fig_02/Fig_02_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_02/Fig_02_b.svg"
+  ],
+  "width_mm": 180,
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Actual computational dependencies",
+      "kind": "flow"
+    },
+    {
+      "letter": "b",
+      "title": "Offline representation adaptation",
+      "kind": "flow"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "rendered_text_audit": [
+    {
+      "text": "(a) Actual computational dependencies",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        591.2362204724411,
+        260.375,
+        13.0
+      ]
+    },
+    {
+      "text": "Observed geometry\n+ engineering settings",
+      "font_pt": 8.5,
+      "bbox_px": [
+        59.511916258109224,
+        491.9613233756242,
+        135.75,
+        28.000000000000057
+      ]
+    },
+    {
+      "text": "Normalization\n+ initial CCR",
+      "font_pt": 8.5,
+      "bbox_px": [
+        306.53319529044717,
+        491.9613233756242,
+        82.375,
+        28.000000000000057
+      ]
+    },
+    {
+      "text": "Multi-source candidates\n+ frozen scoring",
+      "font_pt": 8.5,
+      "bbox_px": [
+        497.42947432278504,
+        491.9613233756242,
+        141.25,
+        28.000000000000057
+      ]
+    },
+    {
+      "text": "Atomic cells\n+ joint hypotheses",
+      "font_pt": 8.5,
+      "bbox_px": [
+        512.241974322785,
+        365.263460674665,
+        111.625,
+        28.0
+      ]
+    },
+    {
+      "text": "Physical walls\n+ architectural spaces",
+      "font_pt": 8.5,
+      "bbox_px": [
+        280.97069529044717,
+        365.263460674665,
+        133.5,
+        28.0
+      ]
+    },
+    {
+      "text": "A: saved decisions\nB: post-hoc verification",
+      "font_pt": 8.5,
+      "bbox_px": [
+        58.886916258109224,
+        365.263460674665,
+        137.0,
+        28.0
+      ]
+    },
+    {
+      "text": "Canonical thermal zones\n+ shared interfaces",
+      "font_pt": 8.5,
+      "bbox_px": [
+        54.324416258109224,
+        238.56559797370585,
+        146.125,
+        28.0
+      ]
+    },
+    {
+      "text": "C: engineering entities\n+ RDF model readback",
+      "font_pt": 8.5,
+      "bbox_px": [
+        279.47069529044717,
+        238.56559797370585,
+        136.5,
+        28.0
+      ]
+    },
+    {
+      "text": "EnergyPlus BEM\n+ task assessment",
+      "font_pt": 8.5,
+      "bbox_px": [
+        511.86697432278504,
+        238.56559797370585,
+        112.375,
+        28.0
+      ]
+    },
+    {
+      "text": "(b) Offline representation adaptation",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        156.61479486116866,
+        247.875,
+        13.0
+      ]
+    },
+    {
+      "text": "H0–H3 development\n44 buildings",
+      "font_pt": 8.5,
+      "bbox_px": [
+        67.44941625810922,
+        62.588809219105784,
+        119.87500000000001,
+        28.0
+      ]
+    },
+    {
+      "text": "Validation selection\n13 buildings",
+      "font_pt": 8.5,
+      "bbox_px": [
+        289.97069529044717,
+        62.588809219105784,
+        115.5,
+        28.0
+      ]
+    },
+    {
+      "text": "Frozen evidence model\n14 features; C = 3",
+      "font_pt": 8.5,
+      "bbox_px": [
+        499.86697432278504,
+        62.588809219105784,
+        136.375,
+        28.0
+      ]
+    }
+  ],
+  "figure_title": "Overall framework of evidence-grounded engineering knowledge reconstruction",
+  "planned_sample_size": null,
+  "effective_sample_size": null,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_02.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

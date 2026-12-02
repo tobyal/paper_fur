@@ -1,0 +1,113 @@
+{
+  "figure_id": "Case_Ambiguity_01",
+  "title": "Same-observation stipulated structures",
+  "section": "Supplementary material",
+  "experiment_id": "Preserved measured evidence",
+  "source_experiment": "Preserved measured evidence",
+  "source_v2_figures": [
+    "L01"
+  ],
+  "source_paths": [
+    "results/paper_figures_v2/auxiliary_specs/L01.json"
+  ],
+  "destination": "auxiliary_boards",
+  "statistical_unit": "Fixed illustrative case; no independent inferential sample",
+  "planned_N": null,
+  "effective_N": null,
+  "selection_rule": "Fixed V3 case list; no new sample selection or experiment",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "scientific_checks": [
+    "Same saved inputs and measured output",
+    "Display correspondences separate from inference"
+  ],
+  "caption": "",
+  "limitations": "",
+  "cols": 3,
+  "height_mm": 205,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "data/v5_1/identifiability/identifiability_00/observed_0.geo",
+      "sha256": "01db2c4df94aa55910fdc8d2c4c8d0a2ebaf0c0398f793153f48fba3a567bff2"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Open/state.json",
+      "sha256": "ffd0b37149882b42bf0b153f108531527c11c3f9228a98cdf93add7c3442c386"
+    },
+    {
+      "path": "experiments/paper_validation/engineering_models/identifiability_00/Reference-Partitioned/state.json",
+      "sha256": "008c49c63380a4b902e9f00bec50bbc924d4b3cc8cd06b9955e95a307a4ad4a3"
+    },
+    {
+      "path": "results/paper_figures_v2/auxiliary_specs/L01.json",
+      "sha256": "b6d0b0462444c069413842bf891a0c86c46487fa06f0d5277dacc931b71d03f7"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/auxiliary_boards/Case_Ambiguity_01.png",
+    "figures/paper_v3/auxiliary_boards/Case_Ambiguity_01.pdf",
+    "figures/paper_v3/auxiliary_boards/Case_Ambiguity_01.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_a.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_a.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_a.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_b.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_b.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_b.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_c.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_c.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_c.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_d.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_d.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_d.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_e.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_e.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_e.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_f.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_f.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_f.svg",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_g.png",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_g.pdf",
+    "figures/paper_v3/individual_panels/Case_Ambiguity_01/Case_Ambiguity_01_g.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "identifiability_00 / one shared observation",
+      "kind": "geom3d"
+    },
+    {
+      "letter": "b",
+      "title": "Reference-Open / stipulated physical alternative",
+      "kind": "geom3d"
+    },
+    {
+      "letter": "c",
+      "title": "Reference-Open / all spaces and topology",
+      "kind": "adjacency"
+    },
+    {
+      "letter": "d",
+      "title": "Reference-Open / actual thermal partition",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "e",
+      "title": "Reference-Partitioned / stipulated physical alternative",
+      "kind": "geom3d"
+    },
+    {
+      "letter": "f",
+      "title": "Reference-Partitioned / all spaces and topology",
+      "kind": "adjacency"
+    },
+    {
+      "letter": "g",
+      "title": "Reference-Partitioned / actual thermal partition",
+      "kind": "geom2d"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py"
+}

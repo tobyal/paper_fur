@@ -1,0 +1,251 @@
+{
+  "figure_id": "Fig_24",
+  "title": "Spatial thermal-demand distributions and common reference-region errors",
+  "section": "Results",
+  "experiment_id": "C3",
+  "source_v2_figures": [
+    "E04"
+  ],
+  "source_experiment": "C3",
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [
+    "1196_26_63_131_358"
+  ],
+  "conditions": [
+    "H3 / severe missing"
+  ],
+  "method_roles": [
+    "Reference",
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 1,
+  "effective_N": 1,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [
+    "results/final_consolidation/C3_energy_execution.json",
+    "experiments/final_consolidation/energy_cache/5b493e44b2b219844bba19a40246420a10d237593ade091685af56a892567e99/zone_hourly.csv.gz",
+    "experiments/final_consolidation/reference/1196_26_63_131_358/state.json",
+    "experiments/final_consolidation/energy_cache/0fa88a40c93c7cfef59e9b4d7b566b4bf077bf09db4753ee353719d97b371e72/zone_hourly.csv.gz",
+    "experiments/final_consolidation/energy_cache/933e32d0866639ca52a4fbe7dc0a198959d3cbf30476f972f3544f5a8ad4d447/zone_hourly.csv.gz",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/state.json",
+    "results/paper_figures_v1/manifest_parts/E04.json",
+    "experiments/v5_1/energy_cache/dfe1a551d67d8fb8b403ee1632be314760812d345aa8e7f70fb8ab1d46945f49/zone_hourly.csv.gz",
+    "results/final_consolidation/C3_comparisons.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Observed-Partial/state.json",
+    "results/paper_figures_v2/plot_data/E04.json",
+    "results/paper_figures_v1/plot_data/E04.json"
+  ],
+  "caption": "Spatial annual cooling demand for building 1196/H3 under differential operation at z = 13.5 m. Rows separate native thermal-zone demand, volume-overlap allocation to common reference regions, and signed mapped-minus-reference error. Load and error color limits are shared across methods on the displayed floor; reference error is identically zero and its panel is used for the scale key. Hatching identifies incomplete spatial coverage. Saved crosswalk weights verify native total = allocated total + unallocated demand. A zero allocated load under zero overlap is not a zero native-zone load.",
+  "limitations": "Three independent C3 buildings; repeated H/regime/channel/scale records do not increase independent sample size. Simulated ideal-load thermal demand, not field electricity.",
+  "cols": 4,
+  "height_mm": 165,
+  "spatial_colorbars": [
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "clim": [
+        0,
+        66.46079362888541
+      ],
+      "label": "Annual demand (MWh)"
+    },
+    {
+      "indices": [
+        9,
+        10,
+        11
+      ],
+      "clim": [
+        -1.6917771398562191,
+        1.6917771398562191
+      ],
+      "cmap": "RdBu_r",
+      "label": "Mapped − reference (MWh)"
+    }
+  ],
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/CCR-Full/state.json",
+      "sha256": "869d19b1e3688d68a815df2530d8f2150649444faa87ff3de46616b3f6b9d65d"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Observed-Partial/state.json",
+      "sha256": "49ec540b8aacf111388bf5fdfe41ad41c5ca57009aa6cf0208b8d86dac5987a8"
+    },
+    {
+      "path": "experiments/final_consolidation/energy_cache/0fa88a40c93c7cfef59e9b4d7b566b4bf077bf09db4753ee353719d97b371e72/zone_hourly.csv.gz",
+      "sha256": "d6f6b74600eefe6efec339a5fa1d174a030a5f7bac96fa440610d2c42577443e"
+    },
+    {
+      "path": "experiments/final_consolidation/energy_cache/5b493e44b2b219844bba19a40246420a10d237593ade091685af56a892567e99/zone_hourly.csv.gz",
+      "sha256": "be28fc665f290d351a1660ecc95c1e69f9ef904539c65adda0a8d4f0bf219383"
+    },
+    {
+      "path": "experiments/final_consolidation/energy_cache/933e32d0866639ca52a4fbe7dc0a198959d3cbf30476f972f3544f5a8ad4d447/zone_hourly.csv.gz",
+      "sha256": "f6af2a0acf7bfe477cf6c4927c006b838bc517367a9302512ddc8fa6ec8dc9bd"
+    },
+    {
+      "path": "experiments/final_consolidation/reference/1196_26_63_131_358/state.json",
+      "sha256": "0239407a3a8574b6bbfe0b9f5fa685df600cdb4944e976ad74982eb68518eb83"
+    },
+    {
+      "path": "experiments/v5_1/energy_cache/dfe1a551d67d8fb8b403ee1632be314760812d345aa8e7f70fb8ab1d46945f49/zone_hourly.csv.gz",
+      "sha256": "092b23de51af57b253e9aa8bd1899419e4588350732548a9fb48150d454883aa"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C3_energy_execution.json",
+      "sha256": "16062a580ad3998c1997e3e10a8e6f0178856b3e373b00e2a23a55144618a0fd"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/E04.json",
+      "sha256": "13c37c77f496bd00aa23d369f01c494f0d4dd67176089724e7a98051eac29dc2"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/E04.json",
+      "sha256": "31ef7978c3176febdf2d61125bfaa4112ccf838d79313c1bf06296c2c168d522"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/E04.json",
+      "sha256": "2036feb98c8dcb414bc2b2cf2e266e31e680293cec7617164776943eb5e6f4bb"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_24.png",
+    "figures/paper_v3/main/Fig_24.pdf",
+    "figures/paper_v3/main/Fig_24.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_a.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_a.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_b.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_b.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_c.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_c.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_c.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_d.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_d.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_d.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_e.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_e.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_e.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_f.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_f.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_f.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_g.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_g.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_g.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_h.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_h.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_h.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_i.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_i.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_i.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_j.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_j.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_j.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_k.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_k.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_k.svg",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_l.png",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_l.pdf",
+    "figures/paper_v3/individual_panels/Fig_24/Fig_24_l.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Reference / native zone demand",
+      "kind": "spatial"
+    },
+    {
+      "letter": "b",
+      "title": "Observed-Partial / native zone demand",
+      "kind": "spatial"
+    },
+    {
+      "letter": "c",
+      "title": "CCR-Full / native zone demand",
+      "kind": "spatial"
+    },
+    {
+      "letter": "d",
+      "title": "Integrated-EGKR / native zone demand",
+      "kind": "spatial"
+    },
+    {
+      "letter": "e",
+      "title": "Reference / conserved reference allocation",
+      "kind": "spatial"
+    },
+    {
+      "letter": "f",
+      "title": "Observed-Partial / conserved reference allocation",
+      "kind": "spatial"
+    },
+    {
+      "letter": "g",
+      "title": "CCR-Full / conserved reference allocation",
+      "kind": "spatial"
+    },
+    {
+      "letter": "h",
+      "title": "Integrated-EGKR / conserved reference allocation",
+      "kind": "spatial"
+    },
+    {
+      "letter": "i",
+      "title": "Evaluation layers",
+      "kind": "key"
+    },
+    {
+      "letter": "j",
+      "title": "Observed-Partial / signed reference-region error",
+      "kind": "spatial"
+    },
+    {
+      "letter": "k",
+      "title": "CCR-Full / signed reference-region error",
+      "kind": "spatial"
+    },
+    {
+      "letter": "l",
+      "title": "Integrated-EGKR / signed reference-region error",
+      "kind": "spatial"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Spatial thermal-demand distributions and common reference-region errors",
+  "planned_sample_size": 1,
+  "effective_sample_size": 1,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_24.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

@@ -1,0 +1,110 @@
+{
+  "figure_id": "Fig_21",
+  "title": "Annual thermal-demand correspondence with reference building models",
+  "section": "Results",
+  "experiment_id": "C3",
+  "source_v2_figures": [
+    "E01"
+  ],
+  "source_experiment": "C3",
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [
+    "1196_26_63_131_358",
+    "2193_19_54_128_409",
+    "5914_33_53_142_380"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [
+    "Reference",
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 3,
+  "effective_N": {
+    "buildings": 3,
+    "records_per_method_per_panel": 6
+  },
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [
+    "results/final_consolidation/C3_comparisons.json"
+  ],
+  "caption": "Annual ideal-load heating and cooling demand against the reference building model, under uniform and differential operating regimes. Colors identify methods and shapes identify the three historical buildings; each method/panel contains six H0/H3 records. The axes share physical units and a 1:1 line. Insets show actual residuals in MWh, and numbers indicate coincident records. These are completed EnergyPlus simulations, including explicitly documented exact-source reuse, rather than new runs or field measurements. No fitted R² is used to imply generalization from three buildings.",
+  "limitations": "Three independent C3 buildings; repeated H/regime/channel/scale records do not increase independent sample size. Simulated ideal-load thermal demand, not field electricity.",
+  "cols": 2,
+  "height_mm": 165,
+  "method_legend": [
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "building_legend": true,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_21.png",
+    "figures/paper_v3/main/Fig_21.pdf",
+    "figures/paper_v3/main/Fig_21.svg",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_a.png",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_a.svg",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_b.png",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_b.svg",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_c.png",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_c.pdf",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_c.svg",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_d.png",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_d.pdf",
+    "figures/paper_v3/individual_panels/Fig_21/Fig_21_d.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Uniform / heating",
+      "kind": "agreement"
+    },
+    {
+      "letter": "b",
+      "title": "Uniform / cooling",
+      "kind": "agreement"
+    },
+    {
+      "letter": "c",
+      "title": "Differential / heating",
+      "kind": "agreement"
+    },
+    {
+      "letter": "d",
+      "title": "Differential / cooling",
+      "kind": "agreement"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Annual thermal-demand correspondence with reference building models",
+  "planned_sample_size": 3,
+  "effective_sample_size": {
+    "buildings": 3,
+    "records_per_method_per_panel": 6
+  },
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_21.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

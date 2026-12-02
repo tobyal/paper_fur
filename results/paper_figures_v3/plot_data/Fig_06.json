@@ -1,0 +1,447 @@
+{
+  "figure_id": "Fig_06",
+  "title": "Canonical shared-interface construction and knowledge-consistent BEM assembly",
+  "section": "Methodology",
+  "experiment_id": "Method",
+  "source_v2_figures": [
+    "K02",
+    "K05"
+  ],
+  "source_experiment": "Method",
+  "panels": [
+    {
+      "kind": "flow",
+      "title": "Shared interface and explicit ownership",
+      "nodes": [
+        {
+          "id": "0",
+          "text": "Canonical thermal\nzone A",
+          "box": [
+            0.025,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "1",
+          "text": "One shared geometric\ninterface I",
+          "box": [
+            0.35833333333333334,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Canonical thermal\nzone B",
+          "box": [
+            0.6916666666666667,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Outward boundary A\n+ pairedWith B",
+          "box": [
+            0.025,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "5",
+          "text": "Outward boundary B\n+ pairedWith A",
+          "box": [
+            0.6916666666666667,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        }
+      ],
+      "edges": [
+        [
+          "3",
+          "0",
+          "bounds"
+        ],
+        [
+          "5",
+          "2",
+          "bounds"
+        ],
+        [
+          "3",
+          "1",
+          "derivedFrom"
+        ],
+        [
+          "5",
+          "1",
+          "derivedFrom"
+        ],
+        [
+          "3",
+          "5",
+          "pairedWith",
+          0.45,
+          [
+            0.5,
+            0.04
+          ]
+        ],
+        [
+          "5",
+          "3",
+          "pairedWith",
+          0.45,
+          [
+            0.5,
+            0.4
+          ]
+        ]
+      ],
+      "schematic": true
+    },
+    {
+      "kind": "flow",
+      "title": "Knowledge-consistent BEM assembly",
+      "nodes": [
+        {
+          "id": "0",
+          "text": "Architectural spaces\n→ canonical thermal zones",
+          "box": [
+            0.025,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "1",
+          "text": "0.02 m cluster diameter\n+ narrow-space protection",
+          "box": [
+            0.35833333333333334,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Shared geometry\n+ opposite orientations",
+          "box": [
+            0.6916666666666667,
+            0.5700000000000001,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "3",
+          "text": "bounds / hostedBy /\nreciprocal pairedWith",
+          "box": [
+            0.025,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Geometry + semantic\nvalidation",
+          "box": [
+            0.35833333333333334,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        },
+        {
+          "id": "5",
+          "text": "Actual IDF\nEnergyPlus 23.1",
+          "box": [
+            0.6916666666666667,
+            0.07,
+            0.2633333333333333,
+            0.33999999999999997
+          ]
+        }
+      ],
+      "edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "4"
+        ],
+        [
+          "4",
+          "5"
+        ]
+      ],
+      "schematic": true
+    }
+  ],
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": null,
+  "effective_N": null,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [],
+  "caption": "Canonical shared-interface construction and knowledge-consistent BEM assembly. Adjacent canonical thermal spaces share one geometric interface and carry oppositely oriented boundary representations with reciprocal pairing. Ownership, window hosting and pairing are checked during engineering readback before IDF generation. Architectural spaces and thermal zones are separate objects. The 0.02 m canonicalization setting bounds cluster diameter; it is not a universal displacement guarantee. Geometry and semantic validation supplement, rather than replace, structural evaluation.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 1,
+  "height_mm": 200,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_06.png",
+    "figures/paper_v3/main/Fig_06.pdf",
+    "figures/paper_v3/main/Fig_06.svg",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_a.png",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_a.svg",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_b.png",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_b.svg"
+  ],
+  "width_mm": 180,
+  "display_identity_mapping": [],
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Shared interface and explicit ownership",
+      "kind": "flow"
+    },
+    {
+      "letter": "b",
+      "title": "Knowledge-consistent BEM assembly",
+      "kind": "flow"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "rendered_text_audit": [
+    {
+      "text": "(a) Shared interface and explicit ownership",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        768.4015748031497,
+        288.875,
+        13.0
+      ]
+    },
+    {
+      "text": "Canonical thermal\nzone A",
+      "font_pt": 8.5,
+      "bbox_px": [
+        73.32441625810922,
+        648.6474809752556,
+        108.12500000000001,
+        28.0
+      ]
+    },
+    {
+      "text": "One shared geometric\ninterface I",
+      "font_pt": 8.5,
+      "bbox_px": [
+        281.72069529044717,
+        648.6474809752556,
+        132.0,
+        28.0
+      ]
+    },
+    {
+      "text": "Canonical thermal\nzone B",
+      "font_pt": 8.5,
+      "bbox_px": [
+        513.991974322785,
+        648.6474809752556,
+        108.125,
+        28.0
+      ]
+    },
+    {
+      "text": "Outward boundary A\n+ pairedWith B",
+      "font_pt": 8.5,
+      "bbox_px": [
+        66.13691625810922,
+        477.90287475857986,
+        122.50000000000001,
+        28.0
+      ]
+    },
+    {
+      "text": "Outward boundary B\n+ pairedWith A",
+      "font_pt": 8.5,
+      "bbox_px": [
+        506.74197432278504,
+        477.90287475857986,
+        122.625,
+        28.0
+      ]
+    },
+    {
+      "text": "bounds",
+      "font_pt": 8.0,
+      "bbox_px": [
+        106.94941625810922,
+        585.5198542399182,
+        40.875000000000014,
+        10.0
+      ]
+    },
+    {
+      "text": "bounds",
+      "font_pt": 8.0,
+      "bbox_px": [
+        547.616974322785,
+        585.5198542399182,
+        40.875,
+        10.0
+      ]
+    },
+    {
+      "text": "derivedFrom",
+      "font_pt": 8.0,
+      "bbox_px": [
+        202.55380577427817,
+        585.5198542399182,
+        70.00000000000003,
+        10.0
+      ]
+    },
+    {
+      "text": "derivedFrom",
+      "font_pt": 8.0,
+      "bbox_px": [
+        422.8875848066161,
+        585.5198542399182,
+        70.0,
+        10.0
+      ]
+    },
+    {
+      "text": "pairedWith",
+      "font_pt": 8.0,
+      "bbox_px": [
+        323.9557086614173,
+        421.6050322719096,
+        60.75,
+        10.0
+      ]
+    },
+    {
+      "text": "pairedWith",
+      "font_pt": 8.0,
+      "bbox_px": [
+        323.9557086614173,
+        544.541148747916,
+        60.75,
+        10.0
+      ]
+    },
+    {
+      "text": "(b) Knowledge-consistent BEM assembly",
+      "font_pt": 8.5,
+      "bbox_px": [
+        4.0,
+        374.70078740157504,
+        269.375,
+        13.0
+      ]
+    },
+    {
+      "text": "Architectural spaces\n→ canonical thermal zones",
+      "font_pt": 8.5,
+      "bbox_px": [
+        48.449416258109224,
+        254.94669357368076,
+        157.875,
+        28.0
+      ]
+    },
+    {
+      "text": "0.02 m cluster diameter\n+ narrow-space protection",
+      "font_pt": 8.5,
+      "bbox_px": [
+        268.84569529044717,
+        254.94669357368076,
+        157.75,
+        28.0
+      ]
+    },
+    {
+      "text": "Shared geometry\n+ opposite orientations",
+      "font_pt": 8.5,
+      "bbox_px": [
+        498.42947432278504,
+        254.94669357368076,
+        139.25,
+        28.0
+      ]
+    },
+    {
+      "text": "bounds / hostedBy /\nreciprocal pairedWith",
+      "font_pt": 8.5,
+      "bbox_px": [
+        64.13691625810922,
+        84.20208735700496,
+        126.50000000000001,
+        28.0
+      ]
+    },
+    {
+      "text": "Geometry + semantic\nvalidation",
+      "font_pt": 8.5,
+      "bbox_px": [
+        282.47069529044717,
+        84.20208735700496,
+        130.5,
+        28.0
+      ]
+    },
+    {
+      "text": "Actual IDF\nEnergyPlus 23.1",
+      "font_pt": 8.5,
+      "bbox_px": [
+        520.429474322785,
+        84.20208735700496,
+        95.25,
+        28.0
+      ]
+    }
+  ],
+  "figure_title": "Canonical shared-interface construction and knowledge-consistent BEM assembly",
+  "planned_sample_size": null,
+  "effective_sample_size": null,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_06.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

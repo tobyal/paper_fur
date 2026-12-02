@@ -1,0 +1,121 @@
+{
+  "figure_id": "Fig_09",
+  "title": "Availability and complementarity of multi-source engineering information",
+  "section": "Results",
+  "experiment_id": "V4 source availability",
+  "source_v2_figures": [],
+  "source_experiment": "V4 source availability",
+  "selection_rule": "All 11 historical test buildings with severe internal-wall removal, paired under H0/H3; no metric-based exclusion.",
+  "case_ids": [
+    "1072_18_27_468_184",
+    "1082_33_71_166_497",
+    "1196_26_63_131_358",
+    "2156_9_60_64_259",
+    "2193_19_54_128_409",
+    "2594_20_46_115_328",
+    "4260_25_94_147_519",
+    "5273_26_87_753_219",
+    "5914_33_53_142_380",
+    "6630_24_60_119_332",
+    "9878_25_52_122_368"
+  ],
+  "conditions": [
+    "H0",
+    "H3"
+  ],
+  "method_roles": [
+    "H0",
+    "H3"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 11,
+  "effective_N": 11,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [
+    "results/paper_figures_v3/extracted/Fig_09_overlap_means.csv",
+    "results/paper_figures_v3/extracted/Fig_09_source_buildings.csv"
+  ],
+  "caption": "Availability and complementarity of engineering information in 11 historical buildings with severe internal-wall removal, separately under H0 and H3. Large markers show building macro means and faint markers show individual buildings. Coverage and exclusive coverage use each building's eligible missing-wall area as denominator; pairwise heatmaps use the same normalization before averaging. Candidate sources overlap and their coverage cannot be added. Under H3, horizontal coverage is zero, while cross-storey coverage is 0.88948, exclusive cross-storey coverage is 0.61104, and the union reaches 0.91541. False candidate area describes the candidate stage, not accepted false walls.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 2,
+  "rows": 3,
+  "height_mm": 210,
+  "height_ratios": [
+    1,
+    1.05,
+    0.8
+  ],
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "results/paper_figures_v3/extracted/Fig_09_overlap_means.csv",
+      "sha256": "9f980603d300875d9b99e1875db8efd22061b796a0f8e116a8637ea9f5656d42"
+    },
+    {
+      "path": "results/paper_figures_v3/extracted/Fig_09_source_buildings.csv",
+      "sha256": "de6651285021af30c98d92e9fd5dc634e09a21eab232df57aac7a750da04613f"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_09.png",
+    "figures/paper_v3/main/Fig_09.pdf",
+    "figures/paper_v3/main/Fig_09.svg",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_a.png",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_a.svg",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_b.png",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_b.svg",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_c.png",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_c.pdf",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_c.svg",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_d.png",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_d.pdf",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_d.svg",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_e.png",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_e.pdf",
+    "figures/paper_v3/individual_panels/Fig_09/Fig_09_e.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Covered missing-wall area",
+      "kind": "sourcecoverage"
+    },
+    {
+      "letter": "b",
+      "title": "Exclusive source coverage",
+      "kind": "sourcecoverage"
+    },
+    {
+      "letter": "c",
+      "title": "H0 / shared source coverage",
+      "kind": "heat"
+    },
+    {
+      "letter": "d",
+      "title": "H3 / shared source coverage",
+      "kind": "heat"
+    },
+    {
+      "letter": "e",
+      "title": "False candidate area",
+      "kind": "sourcecoverage"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Availability and complementarity of multi-source engineering information",
+  "planned_sample_size": 11,
+  "effective_sample_size": 11,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_09.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

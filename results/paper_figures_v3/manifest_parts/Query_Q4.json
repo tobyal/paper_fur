@@ -1,0 +1,80 @@
+{
+  "figure_id": "Query_Q4",
+  "title": "Actual query path, returned geometry and location",
+  "section": "Supplementary material",
+  "experiment_id": "Preserved measured evidence",
+  "source_experiment": "Preserved measured evidence",
+  "source_v2_figures": [
+    "K04"
+  ],
+  "source_paths": [],
+  "destination": "auxiliary_boards",
+  "statistical_unit": "Fixed illustrative case; no independent inferential sample",
+  "planned_N": null,
+  "effective_N": null,
+  "selection_rule": "Fixed V3 case list; no new sample selection or experiment",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "scientific_checks": [
+    "Same saved inputs and measured output",
+    "Display correspondences separate from inference"
+  ],
+  "caption": "",
+  "limitations": "",
+  "cols": 2,
+  "rows": 2,
+  "height_mm": 165,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "2f81911cfb8d3f2f1ba2aae651956753b0cacc1e4e35f3eb074cc23f3fb93715"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "99fe706011dacb394110d8a41dc0526230360b7d6114a254226693150a36fe61"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "967fe3e2c491dea1fb8b3719739f96e175ed29adf3918cfb91bd8a48772dad09"
+    },
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/auxiliary_boards/Query_Q4.png",
+    "figures/paper_v3/auxiliary_boards/Query_Q4.pdf",
+    "figures/paper_v3/auxiliary_boards/Query_Q4.svg",
+    "figures/paper_v3/individual_panels/Query_Q4/Query_Q4_a.png",
+    "figures/paper_v3/individual_panels/Query_Q4/Query_Q4_a.pdf",
+    "figures/paper_v3/individual_panels/Query_Q4/Query_Q4_a.svg",
+    "figures/paper_v3/individual_panels/Query_Q4/Query_Q4_b.png",
+    "figures/paper_v3/individual_panels/Query_Q4/Query_Q4_b.pdf",
+    "figures/paper_v3/individual_panels/Query_Q4/Query_Q4_b.svg",
+    "figures/paper_v3/individual_panels/Query_Q4/Query_Q4_c.png",
+    "figures/paper_v3/individual_panels/Query_Q4/Query_Q4_c.pdf",
+    "figures/paper_v3/individual_panels/Query_Q4/Query_Q4_c.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Q4 / Engineering goal → dependency path",
+      "kind": "graph"
+    },
+    {
+      "letter": "b",
+      "title": "Q4 / returned physical objects",
+      "kind": "surface"
+    },
+    {
+      "letter": "c",
+      "title": "Q4 / exact object locator",
+      "kind": "geom2d"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py"
+}

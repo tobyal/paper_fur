@@ -1,0 +1,162 @@
+{
+  "figure_id": "Fig_22",
+  "title": "Monthly and hourly thermal-demand fidelity",
+  "section": "Results",
+  "experiment_id": "C3",
+  "source_v2_figures": [
+    "E02"
+  ],
+  "source_experiment": "C3",
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [
+    "1196_26_63_131_358"
+  ],
+  "conditions": [
+    "H3 / severe missing"
+  ],
+  "method_roles": [
+    "Reference",
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": 1,
+  "effective_N": 1,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [
+    "results/final_consolidation/C3_energy_execution.json",
+    "results/paper_figures_v1/manifest_parts/E02.json",
+    "results/paper_figures_v1/plot_data/E02.json",
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "experiments/v5_1/energy_cache/dfe1a551d67d8fb8b403ee1632be314760812d345aa8e7f70fb8ab1d46945f49/hourly.csv",
+    "results/final_consolidation/C3_comparisons.json",
+    "experiments/final_consolidation/energy_cache/933e32d0866639ca52a4fbe7dc0a198959d3cbf30476f972f3544f5a8ad4d447/hourly.csv",
+    "results/paper_figures_v2/plot_data/E02.json",
+    "experiments/final_consolidation/energy_cache/5b493e44b2b219844bba19a40246420a10d237593ade091685af56a892567e99/hourly.csv",
+    "experiments/final_consolidation/energy_cache/0fa88a40c93c7cfef59e9b4d7b566b4bf077bf09db4753ee353719d97b371e72/hourly.csv"
+  ],
+  "caption": "Monthly and reference-peak-week fidelity for the fixed 1196/H3 differential case. Heating and cooling rows compare completed simulated demands and same-hour residuals. Monthly values are in MWh; hourly kWh over one hour are numerically average kW. Each peak week is selected once from the corresponding reference series and applied unchanged to every method. Distinct line styles preserve visibility where observed and reconstructed outputs coincide. The display is based on saved 8,760-hour outputs and does not select a favorable window independently for each method.",
+  "limitations": "Three independent C3 buildings; repeated H/regime/channel/scale records do not increase independent sample size. Simulated ideal-load thermal demand, not field electricity.",
+  "cols": 3,
+  "height_mm": 145,
+  "method_legend": [
+    "Reference",
+    "Observed-Partial",
+    "CCR-Full",
+    "Integrated-EGKR"
+  ],
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "experiments/final_consolidation/energy_cache/0fa88a40c93c7cfef59e9b4d7b566b4bf077bf09db4753ee353719d97b371e72/hourly.csv",
+      "sha256": "6eb41150b57e6fd9ac8ea49485523928d9b12ec8eddc26db60108b694eccb46c"
+    },
+    {
+      "path": "experiments/final_consolidation/energy_cache/5b493e44b2b219844bba19a40246420a10d237593ade091685af56a892567e99/hourly.csv",
+      "sha256": "e1418f1c7d5d8e9fe0b3871d63407fdd8ecd9c997536f4057323958d93e5ad04"
+    },
+    {
+      "path": "experiments/final_consolidation/energy_cache/933e32d0866639ca52a4fbe7dc0a198959d3cbf30476f972f3544f5a8ad4d447/hourly.csv",
+      "sha256": "07a3dac5104cefba0f8b7b21e6649d3f48c080b0b72ec4944834ecbc1a6e0266"
+    },
+    {
+      "path": "experiments/v5_1/energy_cache/dfe1a551d67d8fb8b403ee1632be314760812d345aa8e7f70fb8ab1d46945f49/hourly.csv",
+      "sha256": "1b746b35d10e4afb61b021664889300aa70b8be3bd4cf617af5da20af47c77cb"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/final_consolidation/C3_energy_execution.json",
+      "sha256": "16062a580ad3998c1997e3e10a8e6f0178856b3e373b00e2a23a55144618a0fd"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/E02.json",
+      "sha256": "a974cfe61cd527d023e35d083def1b557e6f7d71684241d515ddef96635d9557"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/E02.json",
+      "sha256": "db63282d3ffae284ab5d7e51b4bf578c6a8b7941d30175edb8df1a486d71cee6"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/E02.json",
+      "sha256": "674338659d75119de44a21bba62a1128fc3cf1cf98b58e5b9f429ea1328d90ca"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_22.png",
+    "figures/paper_v3/main/Fig_22.pdf",
+    "figures/paper_v3/main/Fig_22.svg",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_a.png",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_a.svg",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_b.png",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_b.svg",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_c.png",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_c.pdf",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_c.svg",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_d.png",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_d.pdf",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_d.svg",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_e.png",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_e.pdf",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_e.svg",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_f.png",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_f.pdf",
+    "figures/paper_v3/individual_panels/Fig_22/Fig_22_f.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Heating / Monthly demand",
+      "kind": "line"
+    },
+    {
+      "letter": "b",
+      "title": "Heating / Reference-peak week",
+      "kind": "line"
+    },
+    {
+      "letter": "c",
+      "title": "Heating / Reference-peak week / residual",
+      "kind": "line"
+    },
+    {
+      "letter": "d",
+      "title": "Cooling / Monthly demand",
+      "kind": "line"
+    },
+    {
+      "letter": "e",
+      "title": "Cooling / Reference-peak week",
+      "kind": "line"
+    },
+    {
+      "letter": "f",
+      "title": "Cooling / Reference-peak week / residual",
+      "kind": "line"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Monthly and hourly thermal-demand fidelity",
+  "planned_sample_size": 1,
+  "effective_sample_size": 1,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_22.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

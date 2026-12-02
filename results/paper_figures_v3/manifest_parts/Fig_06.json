@@ -1,0 +1,64 @@
+{
+  "figure_id": "Fig_06",
+  "title": "Canonical shared-interface construction and knowledge-consistent BEM assembly",
+  "section": "Methodology",
+  "experiment_id": "Method",
+  "source_v2_figures": [
+    "K02",
+    "K05"
+  ],
+  "source_experiment": "Method",
+  "selection_rule": "Prespecified cases from the V3 user brief; all saved planned records in quantitative panels.",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "statistical_unit": "building; repeated conditions are not independent buildings",
+  "planned_N": null,
+  "effective_N": null,
+  "scientific_checks": [
+    "Source files hashed",
+    "Saved measurements only",
+    "Reference geometry used only for evaluation/display",
+    "NA retained separately from zero",
+    "Frozen-source and previous-delivery hashes checked in validation.json",
+    "Actual visual review is versioned by output SHA256 in visual_qa.json"
+  ],
+  "source_paths": [],
+  "caption": "Canonical shared-interface construction and knowledge-consistent BEM assembly. Adjacent canonical thermal spaces share one geometric interface and carry oppositely oriented boundary representations with reciprocal pairing. Ownership, window hosting and pairing are checked during engineering readback before IDF generation. Architectural spaces and thermal zones are separate objects. The 0.02 m canonicalization setting bounds cluster diameter; it is not a universal displacement guarantee. Geometry and semantic validation supplement, rather than replace, structural evaluation.",
+  "limitations": "Historical author buildings were previously inspected; structural measurements are frozen reuse, not a fresh blind test.",
+  "cols": 1,
+  "height_mm": 200,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [],
+  "output_paths": [
+    "figures/paper_v3/main/Fig_06.png",
+    "figures/paper_v3/main/Fig_06.pdf",
+    "figures/paper_v3/main/Fig_06.svg",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_a.png",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_a.pdf",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_a.svg",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_b.png",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_b.pdf",
+    "figures/paper_v3/individual_panels/Fig_06/Fig_06_b.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Shared interface and explicit ownership",
+      "kind": "flow"
+    },
+    {
+      "letter": "b",
+      "title": "Knowledge-consistent BEM assembly",
+      "kind": "flow"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py",
+  "figure_title": "Canonical shared-interface construction and knowledge-consistent BEM assembly",
+  "planned_sample_size": null,
+  "effective_sample_size": null,
+  "conditions_detail": "See panel paths and complete extracted rows for corruption, floor, regime and repeated-condition identifiers.",
+  "plot_data_path": "results/paper_figures_v3/plot_data/Fig_06.json",
+  "source_mapping_scope": "V2 panel reconstruction plus fresh read-only extraction of saved results; see extracted/ provenance."
+}

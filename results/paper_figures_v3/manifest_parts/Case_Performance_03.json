@@ -1,0 +1,135 @@
+{
+  "figure_id": "Case_Performance_03",
+  "title": "Complete local knowledge–performance correspondence 5914_33_53_142_380",
+  "section": "Supplementary material",
+  "experiment_id": "Preserved measured evidence",
+  "source_experiment": "Preserved measured evidence",
+  "source_v2_figures": [
+    "E06"
+  ],
+  "source_paths": [
+    "data/ground_truth/5914_33_53_142_380/reference.json"
+  ],
+  "destination": "auxiliary_boards",
+  "statistical_unit": "Fixed illustrative case; no independent inferential sample",
+  "planned_N": null,
+  "effective_N": null,
+  "selection_rule": "Fixed V3 case list; no new sample selection or experiment",
+  "case_ids": [
+    "5914_33_53_142_380"
+  ],
+  "conditions": [],
+  "method_roles": [],
+  "scientific_checks": [
+    "Same saved inputs and measured output",
+    "Display correspondences separate from inference"
+  ],
+  "caption": "",
+  "limitations": "",
+  "cols": 2,
+  "height_mm": 270,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "data/ground_truth/5914_33_53_142_380/reference.json",
+      "sha256": "7339494d4ee8ef8db8faf33b85ed77629f12d4401f80a0017b1a5ebc8e72a7d1"
+    },
+    {
+      "path": "data/processed/5914_33_53_142_380/clean.geo",
+      "sha256": "5c76c01553c8f3edbfadb160570420f595b846d7e001a1d42a5bdd686bebb535"
+    },
+    {
+      "path": "data/v4/observations/5914_33_53_142_380__missing_interior_L3_S31__H3/observed.geo",
+      "sha256": "3075aff853750baefc0cbe851dd059c5069e4229ce987bd7832a2f5ec7e4136f"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/geometry_registry.json",
+      "sha256": "05e6a413c3e0ea653474312e7f1e2deb29754f4e8e0ea1ee78af529e4d896e30"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.json",
+      "sha256": "97949e655418fd08273fc6ebd8fa37ba48121beef48d9a630880b8803c7c1c13"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/graph/knowledge.ttl",
+      "sha256": "3e3256867b72cef4935806caeaecfd5e4a1d16df4aaf7a6ce71ced65f400efe4"
+    },
+    {
+      "path": "experiments/final_consolidation/core/5914_33_53_142_380__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "5b6d499e71e8f395f9ebf694c37e4840e4211dee311911fc5cc3302c23f89088"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/inference.json",
+      "sha256": "ff08d72fb5519daf40ab39cb554f7812de41e04000a9d5a993d943429120d5a5"
+    },
+    {
+      "path": "experiments/v4/matrix/5914_33_53_142_380__missing_interior_L3_S31__H3/Full-V4/prepared.json",
+      "sha256": "d657881a9be571b871772a3bee3608fe7978e1206f8c1ed1a3ca72f13162c4a4"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/auxiliary_boards/Case_Performance_03.png",
+    "figures/paper_v3/auxiliary_boards/Case_Performance_03.pdf",
+    "figures/paper_v3/auxiliary_boards/Case_Performance_03.svg",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_a.png",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_a.pdf",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_a.svg",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_b.png",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_b.pdf",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_b.svg",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_c.png",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_c.pdf",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_c.svg",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_d.png",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_d.pdf",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_d.svg",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_e.png",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_e.pdf",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_e.svg",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_f.png",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_f.pdf",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_f.svg",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_g.png",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_g.pdf",
+    "figures/paper_v3/individual_panels/Case_Performance_03/Case_Performance_03_g.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "5914 / floor locator",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "b",
+      "title": "5914 / missing fragment 0.1 m",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "c",
+      "title": "5914 / c82: p=0.9905; selected",
+      "kind": "candidate"
+    },
+    {
+      "letter": "d",
+      "title": "5914 / recovered partition",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "e",
+      "title": "5914 / actual assertion dependencies",
+      "kind": "graph"
+    },
+    {
+      "letter": "f",
+      "title": "5914 / adjacent reference regions",
+      "kind": "geom2d"
+    },
+    {
+      "letter": "g",
+      "title": "5914 / adjacent cooling\nWhole-model comparison; not wall causality",
+      "kind": "dots"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py"
+}

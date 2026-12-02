@@ -1,0 +1,97 @@
+{
+  "figure_id": "S08",
+  "title": "Tolerance sensitivity with complete ECDF plateaus",
+  "section": "Supplementary material",
+  "experiment_id": "Preserved measured evidence",
+  "source_experiment": "Preserved measured evidence",
+  "source_v2_figures": [
+    "S04"
+  ],
+  "source_paths": [
+    "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+    "results/final_consolidation/C3_comparisons.json",
+    "results/paper_figures_v2/plot_data/S04.json",
+    "results/paper_figures_v1/manifest_parts/S04.json",
+    "results/paper_figures_v1/plot_data/S04.json"
+  ],
+  "destination": "auxiliary_boards",
+  "statistical_unit": "Fixed illustrative case; no independent inferential sample",
+  "planned_N": null,
+  "effective_N": null,
+  "selection_rule": "Fixed V3 case list; no new sample selection or experiment",
+  "case_ids": [],
+  "conditions": [],
+  "method_roles": [],
+  "scientific_checks": [
+    "Same saved inputs and measured output",
+    "Display correspondences separate from inference"
+  ],
+  "caption": "",
+  "limitations": "",
+  "cols": 2,
+  "height_mm": 160,
+  "source_commit": "a631fc370c9dff47a4307d0d9da69a53213728d8",
+  "source_files": [
+    {
+      "path": "experiments/final_consolidation/core/1196_26_63_131_358__missing_interior_L3_S31__H3/Integrated-EGKR/state.json",
+      "sha256": "dd6b4346f509fd6533d0491eb012883c9c1f0413da36b146920a76d3a707f322"
+    },
+    {
+      "path": "results/final_consolidation/C3_comparisons.json",
+      "sha256": "1632e9b0980d66bcc25344b244cf61b5468481f101adff0e96268007895ce8ec"
+    },
+    {
+      "path": "results/paper_figures_v1/manifest_parts/S04.json",
+      "sha256": "38be5ede31428991208e8f2457b02cf3f52b2889ae77dd1306c56b30ea704a07"
+    },
+    {
+      "path": "results/paper_figures_v1/plot_data/S04.json",
+      "sha256": "75f00a939f4da37637f42e6ff841974ee0688f952df8415368513ed7ae0ba35a"
+    },
+    {
+      "path": "results/paper_figures_v2/plot_data/S04.json",
+      "sha256": "5e740e9e1a55970b72e80ec936b30535cf2857759b4c3404e8effd91bf6c7d7e"
+    }
+  ],
+  "output_paths": [
+    "figures/paper_v3/auxiliary_boards/S08.png",
+    "figures/paper_v3/auxiliary_boards/S08.pdf",
+    "figures/paper_v3/auxiliary_boards/S08.svg",
+    "figures/paper_v3/individual_panels/S08/S08_a.png",
+    "figures/paper_v3/individual_panels/S08/S08_a.pdf",
+    "figures/paper_v3/individual_panels/S08/S08_a.svg",
+    "figures/paper_v3/individual_panels/S08/S08_b.png",
+    "figures/paper_v3/individual_panels/S08/S08_b.pdf",
+    "figures/paper_v3/individual_panels/S08/S08_b.svg",
+    "figures/paper_v3/individual_panels/S08/S08_c.png",
+    "figures/paper_v3/individual_panels/S08/S08_c.pdf",
+    "figures/paper_v3/individual_panels/S08/S08_c.svg",
+    "figures/paper_v3/individual_panels/S08/S08_d.png",
+    "figures/paper_v3/individual_panels/S08/S08_d.pdf",
+    "figures/paper_v3/individual_panels/S08/S08_d.svg"
+  ],
+  "width_mm": 180,
+  "panel_definitions": [
+    {
+      "letter": "a",
+      "title": "Building / heating\n12 task records / method; 3 buildings",
+      "kind": "ecdf"
+    },
+    {
+      "letter": "b",
+      "title": "Building / cooling\n12 task records / method; 3 buildings",
+      "kind": "ecdf"
+    },
+    {
+      "letter": "c",
+      "title": "Zone / heating\n12 task records / method; 3 buildings",
+      "kind": "ecdf"
+    },
+    {
+      "letter": "d",
+      "title": "Zone / cooling\n12 task records / method; 3 buildings",
+      "kind": "ecdf"
+    }
+  ],
+  "generation_script": "scripts/paper_figures_v3/build_all.py"
+}
