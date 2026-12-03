@@ -29,20 +29,21 @@ try {
     if (!(Test-Path -LiteralPath $remoteScript)) { throw "Missing existing connection script: $remoteScript" }
     $tempDir = Join-Path ([IO.Path]::GetTempPath()) ('paper-sync-' + [guid]::NewGuid().ToString('N'))
     $null = New-Item -ItemType Directory -Path $tempDir
-    $files = @(); $dirs = @(); $pending = New-Object 'System.Collections.Generic.Stack[string]'
+    $files = @(); $dirs = @(); $skippedFigures = 0; $pending = New-Object 'System.Collections.Generic.Stack[string]'
     $pending.Push($paperDir)
-    $imageExts = @('.png','.jpg','.jpeg','.svg','.gif','.webp','.tif','.tiff','.bmp','.avif')
     while ($pending.Count -gt 0) {
         foreach ($item in Get-ChildItem -LiteralPath $pending.Pop() -Force) {
             if ($item.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw "Links are not synced: $($item.FullName)" }
             $rel = $item.FullName.Substring($paperDir.Length + 1).Replace('\','/')
             if ($item.PSIsContainer) { $dirs += $rel; $pending.Push($item.FullName); continue }
-            if (($rel.Split('/') -contains 'figures') -and ($imageExts -notcontains $item.Extension.ToLowerInvariant())) {
-                throw "Only image files are allowed inside figures/: $rel"
+            if (($rel.Split('/') -contains 'figures') -and ($item.Extension.ToLowerInvariant() -ne '.png')) {
+                $skippedFigures++
+                continue
             }
             $files += @{ path=$rel; sha256=(Get-Sha256 $item.FullName) }
         }
     }
+    Write-Host ("Figures filter: PNG only; skipped {0} non-PNG file(s), kept locally." -f $skippedFigures)
     $manifest = @{ files=@($files); directories=@($dirs); message=('paper: sync ' + (Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz')) }
     $manifestPath = Join-Path $tempDir 'manifest.json'
     [IO.File]::WriteAllText($manifestPath, ($manifest | ConvertTo-Json -Depth 6), $utf8)
