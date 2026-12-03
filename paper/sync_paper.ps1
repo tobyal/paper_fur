@@ -17,6 +17,12 @@ function Send-File([string]$Source, [string]$Name) {
     & scp.exe -q -o BatchMode=yes -o StrictHostKeyChecking=yes -o ClearAllForwardings=yes $Source "${sshHost}:$remoteTemp/$Name"
     if ($LASTEXITCODE -ne 0) { throw "Upload failed: $Name (exit $LASTEXITCODE)." }
 }
+function Get-Sha256([string]$Path) {
+    $stream = [IO.File]::OpenRead($Path)
+    $algorithm = [Security.Cryptography.SHA256]::Create()
+    try { return ([BitConverter]::ToString($algorithm.ComputeHash($stream))).Replace('-','').ToLowerInvariant() }
+    finally { $stream.Dispose(); $algorithm.Dispose() }
+}
 
 try {
     foreach ($tool in @('ssh.exe', 'scp.exe', 'powershell.exe')) { $null = Get-Command $tool -ErrorAction Stop }
@@ -34,7 +40,7 @@ try {
             if (($rel.Split('/') -contains 'figures') -and ($imageExts -notcontains $item.Extension.ToLowerInvariant())) {
                 throw "Only image files are allowed inside figures/: $rel"
             }
-            $files += @{ path=$rel; sha256=(Get-FileHash -LiteralPath $item.FullName -Algorithm SHA256).Hash.ToLowerInvariant() }
+            $files += @{ path=$rel; sha256=(Get-Sha256 $item.FullName) }
         }
     }
     $manifest = @{ files=@($files); directories=@($dirs); message=('paper: sync ' + (Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz')) }
