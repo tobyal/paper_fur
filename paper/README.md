@@ -12,7 +12,7 @@
 
 连接复用根目录 `scripts/remote.ps1`、SSH 别名 `ubuntuA6000` 及现有 Git 远程 `origin`。发布目标由 `sync_paper_server.py` 顶部 `REMOTE`、`BRANCH` 指定，默认 `origin/main`。Windows 仅需现有 PowerShell/OpenSSH；服务器使用已有 Python 3 和 Git，无额外包。日常无需单独运行辅助程序。
 
-服务器主工作区继续保留当前研究分支。同步使用 Git 内部的独立稀疏工作区 `.git/paper-sync-main/`，从远端最新 `main` 出发，只复制允许发布的论文文件，再普通提交和推送。研究分支的代码、图件历史与暂存区不会被合入 `main`；独立发布区无需日常手动编辑。不重新启动反向代理。
+服务器主工作区继续保留当前研究分支。论文镜像直接存放于独立稀疏工作区 `.git/paper-sync-main/paper/`（完整路径为 `/mnt/sda/ubuntu/lkx/papers/paper_fur/.git/paper-sync-main/paper/`），包括被忽略的 `submission/`。从远端最新 `main` 出发，仅提交白名单中的论文文件；研究根目录不再保存重复的 `paper/` 和 `prompt.md`。服务器 Prompt 保存在 `.git/paper-sync-main/prompt.md`。研究代码、图件历史与暂存区保持独立；发布区无需日常手动编辑。不重新启动反向代理。
 
 同步按 SHA256 判断新增／修改，只传变化文件；同名服务器文件以本地内容为准。**本地删除或改名不会自动删除服务器旧文件**，需要清理时另行确认并处理。远端独有文件保留且不会自动加入本次提交。所有版本中的 `submission/` 递归忽略；也遵守已有 Git 忽略规则。
 

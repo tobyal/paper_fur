@@ -3,7 +3,6 @@ import hashlib
 import json
 import os
 from pathlib import Path, PurePosixPath
-import shutil
 import subprocess
 import sys
 import tempfile
@@ -19,13 +18,13 @@ def git(*args, data=None, ok=(0,), cwd=None):
     return p.stdout
 
 
-def destination(name):
+def destination(name, root):
     p = PurePosixPath(name)
     if not name or p.is_absolute() or any(x in ('.', '..', '.git') for x in p.parts) or str(p) != name:
         raise ValueError(f'Invalid relative paper path: {name!r}')
-    target = Path.cwd() / 'paper' / p
+    target = root / 'paper' / p
     for parent in [target, *target.parents]:
-        if parent == Path.cwd():
+        if parent == root:
             break
         if parent.is_symlink():
             raise ValueError(f'Server symlink is not a sync destination: {parent}')
@@ -64,8 +63,11 @@ def publication_worktree():
         git('checkout', '--detach', ref, cwd=work)
     if work.is_symlink() or Path(git('rev-parse', '--git-common-dir', cwd=work).decode().strip()).resolve() != common:
         raise RuntimeError(f'Unexpected publication worktree: {work}')
-    if git('status', '--porcelain', '--untracked-files=all', cwd=work).strip():
+    if git('status', '--porcelain', '--untracked-files=no', cwd=work).strip():
         raise RuntimeError(f'Publication worktree has unfinished changes: {work}. Resolve them before retrying.')
+    untracked = git('ls-files', '--others', '--exclude-standard', '-z', cwd=work).decode().split('\0')
+    if any(p and not p.startswith('paper/') for p in untracked):
+        raise RuntimeError(f'Publication worktree contains unrelated untracked files: {work}')
     head = git('rev-parse', 'HEAD', cwd=work).decode().strip()
     upstream = git('rev-parse', ref).decode().strip()
     ancestor = git('merge-base', head, upstream).decode().strip()
@@ -88,10 +90,11 @@ def run(action, manifest_path, archive='-'):
     files = {f['path']: f['sha256'] for f in manifest['files']}
     if len(files) != len(manifest['files']):
         raise ValueError('Duplicate manifest paths.')
-    for name in [*files, *manifest['directories']]:
-        destination(name)
     branch, remote, target = preflight()
-    changed = [name for name, sha in files.items() if not destination(name).is_file() or digest(destination(name)) != sha]
+    work = publication_worktree()
+    for name in [*files, *manifest['directories']]:
+        destination(name, work)
+    changed = [name for name, sha in files.items() if not destination(name, work).is_file() or digest(destination(name, work)) != sha]
     if action == 'inspect':
         return dict(branch=branch, changed=changed)
     if action != 'sync':
@@ -110,11 +113,11 @@ def run(action, manifest_path, archive='-'):
                     raise RuntimeError(f'Local file changed during sync: {name}; rerun.')
     if set(changed) - set(payload):
         raise RuntimeError('Server files changed after comparison; rerun sync.')
-    (Path.cwd() / 'paper').mkdir(exist_ok=True)
+    (work / 'paper').mkdir(exist_ok=True)
     for name in manifest['directories']:
-        destination(name).mkdir(parents=True, exist_ok=True)
+        destination(name, work).mkdir(parents=True, exist_ok=True)
     for name, content in payload.items():
-        dest = destination(name)
+        dest = destination(name, work)
         dest.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.NamedTemporaryFile(dir=dest.parent, delete=False) as f:
             temp = Path(f.name)
@@ -124,35 +127,16 @@ def run(action, manifest_path, archive='-'):
             os.replace(temp, dest)
         finally:
             temp.unlink(missing_ok=True)
-    if any(digest(destination(name)) != sha for name, sha in files.items()):
+    if any(digest(destination(name, work)) != sha for name, sha in files.items()):
         raise RuntimeError('Final server hashes do not match the local manifest; no commit made.')
     paths = ['paper/' + name for name in files]
-    ignored = set(git('check-ignore', '-z', '--stdin', data=('\0'.join(paths) + '\0').encode(), ok=(0, 1)).decode().strip('\0').split('\0')) if paths else set()
+    ignored = set(git('check-ignore', '-z', '--stdin', data=('\0'.join(paths) + '\0').encode(), ok=(0, 1), cwd=work).decode().strip('\0').split('\0')) if paths else set()
     if any('submission' in PurePosixPath(p).parts and p not in ignored for p in paths):
         raise RuntimeError('submission is not fully ignored by Git; no commit made.')
     eligible = [p for p in paths if p not in ignored]
     preflight()
     if git('rev-parse', 'HEAD') != initial_head:
         raise RuntimeError('Source branch changed during sync; no commit made. Rerun.')
-    work = publication_worktree()
-    # Only local-manifest, non-ignored files enter the main publication worktree.
-    for p in [*eligible, *('paper/' + name for name in manifest['directories'])]:
-        for parent in [work / p, *(work / p).parents]:
-            if parent == work:
-                break
-            if parent.is_symlink():
-                raise RuntimeError(f'Publication symlink is not a destination: {parent}')
-    for name in manifest['directories']:
-        if 'submission' not in PurePosixPath(name).parts:
-            (work / 'paper' / name).mkdir(parents=True, exist_ok=True)
-    for p in eligible:
-        target_path = work / p
-        target_path.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(Path.cwd() / p, target_path)
-    target_ignored = set(git('check-ignore', '-z', '--stdin', data=('\0'.join(paths) + '\0').encode(), ok=(0, 1), cwd=work).decode().strip('\0').split('\0')) if paths else set()
-    if any('submission' in PurePosixPath(p).parts and p not in target_ignored for p in paths):
-        raise RuntimeError('main must recursively ignore submission before publishing.')
-    eligible = [p for p in eligible if p not in target_ignored]
     committed = False
     if eligible:
         with tempfile.NamedTemporaryFile() as spec:
